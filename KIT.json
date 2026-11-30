@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6deafb3c4b5003d6fc823161b4e0386613120b25",
+ "commit": "f1bb6b5f11eb87d2ed6eb57a07e3af16895a52a8",
  "committed": "2026-12-02",
- "subject": "renderclean: reviewed renders in output/ move to the mini, copied back on demand",
+ "subject": "renderclean.py + tests: move reviewed renders in output/ to the mini (full SHA-256 both sides), restore_render / restore_args copy one back",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
