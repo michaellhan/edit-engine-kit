@@ -189,6 +189,13 @@ def build(top_only: bool = False) -> None:
     for rank, (e, tier) in enumerate(entries, 1):
         src = OUTPUT / e["src"]
         if not src.exists():
+            from . import renderclean  # a reviewed render moved to the mini comes back
+
+            try:
+                renderclean.restore_render(src, OUTPUT)
+            except Exception as exc:  # noqa: BLE001
+                print(f"{e['id']}: copying {src.name} back from the mini failed: {exc}")
+        if not src.exists():
             raise SystemExit(f"{e['id']}: source missing: {src}")
         video, still = MEDIA / f"{e['id']}.mp4", MEDIA / f"{e['id']}.jpg"
         keep |= {video.name, still.name}

@@ -101,24 +101,35 @@ def actionable(q: dict, owners: set[str] | None = None) -> list[dict]:
             and mine(x, owners)]
 
 
-def resolve(edit: str) -> Path | None:
-    """The output file behind a gallery or New-page edit id."""
+def resolve(edit: str, fetch: bool = True) -> Path | None:
+    """The output file behind a gallery or New-page edit id. A reviewed render moved to the mini (renderclean) is
+    copied back first unless fetch=False."""
     if not edit:
         return None
+    path = None
     try:
         data = json.loads(sitegallery.LINEUP.read_text())
         for e in data.get("top", []) + data.get("contestants", []):
             if e.get("id") == edit:
-                return sitegallery.OUTPUT / e["src"]
+                path = sitegallery.OUTPUT / e["src"]
+                break
     except (OSError, ValueError):
         pass
-    try:
-        index = json.loads(sitegallery.NEW_INDEX.read_text())
-        if edit in index:
-            return sitegallery.OUTPUT / index[edit]
-    except (OSError, ValueError):
-        pass
-    return None
+    if path is None:
+        try:
+            index = json.loads(sitegallery.NEW_INDEX.read_text())
+            if edit in index:
+                path = sitegallery.OUTPUT / index[edit]
+        except (OSError, ValueError):
+            pass
+    if path is not None and fetch and not path.exists():
+        from . import renderclean
+
+        try:
+            renderclean.restore_render(path, sitegallery.OUTPUT)
+        except Exception as exc:  # noqa: BLE001 - callers handle a missing original
+            print(f"(output/{path.relative_to(sitegallery.OUTPUT)} is on the mini; copying it back failed: {exc})")
+    return path
 
 
 def sources(out: Path | None) -> list[Path]:

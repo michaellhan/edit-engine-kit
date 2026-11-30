@@ -317,6 +317,13 @@ def maybe_run_remote(argv: list[str], *, module: str | None = None) -> None:
         tracker = track(cmd, argv)  # a rerender asked for in Claude goes on michael-han.com/edits/queue/
     else:
         tracker = None
+    if cmd in REMOTE_COMMANDS and "-h" not in argv and "--help" not in argv:
+        from . import renderclean
+
+        try:  # a reviewed render moved to the mini (renderclean) that the args name comes back first
+            renderclean.restore_args(argv, say=_say)
+        except Exception as exc:  # noqa: BLE001 - never block the job on a restore
+            _say(f"copying moved renders back failed ({exc}); going on")
     if not wants_remote(cmd, argv):
         if cmd in REMOTE_COMMANDS and "-h" not in argv and "--help" not in argv:
             _restore_here(argv)

@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4b31a60401ba251eaa13c1c488b6671b11eb18d1",
+ "commit": "6deafb3c4b5003d6fc823161b4e0386613120b25",
  "committed": "2026-12-02",
- "subject": "taste full_frame: a blurred fill must end on a straight edge, not just be smooth",
+ "subject": "renderclean: reviewed renders in output/ move to the mini, copied back on demand",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

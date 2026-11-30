@@ -1233,6 +1233,16 @@ def auto(paths: Paths | None = None) -> None:
         run(paths, max_projects=20)
     except RuntimeError as exc:
         print(f"assetclean: not run: {exc}")
+    if paths.root != ROOT:
+        return  # tests
+    from . import renderclean  # reviewed renders in output/ move to the mini too (2026-12-02)
+
+    try:
+        rep = renderclean.offload()
+        if rep["files"]:
+            print(f"renderclean: moved {rep['files']} reviewed renders to the mini, {_gb(rep['freed'])} freed here")
+    except Exception as exc:  # noqa: BLE001
+        print(f"renderclean: not run: {exc}")
 
 
 def status(paths: Paths, projects: list[str], quiet_hours: float) -> None:

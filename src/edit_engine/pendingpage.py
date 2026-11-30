@@ -103,7 +103,10 @@ def collect(root: Path) -> list[Item]:
     for ino, paths in by_ino.items():
         paths.sort(key=lambda p: (p.relative_to(root).parts[0] in PENDING_DIRS, len(str(p)), str(p)))
         best = paths[0]
-        st = best.stat()
+        try:
+            st = best.stat()
+        except OSError:  # moved or deleted while we walked (renderclean, a session tidying output/)
+            continue
         rels = [str(p.relative_to(root)) for p in paths]
         if st.st_mtime < REVIEWED_BEFORE and not any(r.split("/")[0] in PENDING_DIRS for r in rels):
             continue
