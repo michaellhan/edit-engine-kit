@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "f1bb6b5f11eb87d2ed6eb57a07e3af16895a52a8",
+ "commit": "ea19b494f64fc76fc615c7de93de6e277778696b",
  "committed": "2026-12-02",
- "subject": "renderclean.py + tests: move reviewed renders in output/ to the mini (full SHA-256 both sides), restore_render / restore_args copy one back",
+ "subject": "Music catalog: batch U songs reserved (revolt under Sukuna, AGRESSAO under Alejandro, Dexter blood theme under Lou Bloom, Funk do Patr\u00e3o slowed under Roy Batty, Toxic under Amy Dunne)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
