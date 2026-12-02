@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "284d040affac3f876de0942fa188202cf4f84a16",
+ "commit": "2081a146a5c015baa9c88c69910af2c8b30c9911",
  "committed": "2026-12-02",
- "subject": "Music catalog: NA MIRA (slowed) under top-gun-1986, the Danger Zone opening-scene bait tagged",
+ "subject": "Music catalog: Real American (Rick Derringer), Hogan's RNC entrance theme, under hogan-rnc (scene song)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
