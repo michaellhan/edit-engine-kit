@@ -10,6 +10,8 @@ context": it ranks a song lower, it never bans it.
     python -m edit_engine.musiccatalog suggest --type rage -n 5
     python -m edit_engine.musiccatalog show phantom_esdeekid_rico_ace
     python -m edit_engine.musiccatalog use 4_raws_esdeekid gojo  # mark a song as used by an edit (suggest --fresh skips it)
+    python -m edit_engine.musiccatalog use STEM TOPIC --scene "the Joker stairs dance"   # a hard-no song heard IN that scene
+    python -m edit_engine.musiccatalog hardno                   # the hard-no genres and how many songs each holds
     python -m edit_engine.musiccatalog refresh                  # pull ratings from output/music-taste*/ and
                                                                 #   the pairing verdicts from output/music-pairing/
     python -m edit_engine.musiccatalog check                    # songs on disk that the catalog doesn't know yet;
@@ -17,6 +19,17 @@ context": it ranks a song lower, it never bans it.
 
 `create` shows the director each offered track's catalog line (`describe`) and the pairing guide, so concepts pick
 music by fit; sessions pick a project's songs with `suggest`.
+
+Trending TikTok audios only (user rule `trending-tiktok-audio-only`, 2026-12-02: "your song selection is mostly
+atrocious stick to trending tiktok audios ... some genres are hard nos"). Most of 60 edits came back "wrong song":
+title puns (Summer of '69 for Summer McIntosh, Jessica for Jessica Ennis-Hill), classic rock, oldies, national songs.
+So every song has a TikTok tier (`tiktok_tier`): "trending" (edit accounts post with it now: `trending.py`'s
+measured scan), "liked" (the user liked it inside an edit: `songverdict.py`), "edit_audio" (phonk / funk / hardtekk
+/ slowed edit uploads), or none. `suggest` offers only tiered songs unless `--any`, best tier first, and never a
+hard-no song (`hard_no`: the catalog's `hard_no_lanes`, or a song's own `hard_no`). A song the user rejected inside
+an edit ("Wrong song") ranks far lower. `use` refuses a hard-no song or a song whose title puns on the topic unless
+`--scene` says it is the song actually heard in that scene; story specs do the same with `song.scene`
+(`song_guard`).
 """
 
 from __future__ import annotations
@@ -40,6 +53,13 @@ FIT_WEIGHT = (1.0, 0.85, 0.7, 0.6)
 # R&B with a guest verse -> sung), a crooner / choir / "male" singer is sung, an instrumental is none; anything finer
 # ("no vocal before the drop", "wordless choir") goes in the note. `check` lists off-schema tags, `use` refuses them.
 VOCALS = ("rap", "sung", "chant", "vocoder", "none")
+# trending TikTok audios first (user rule trending-tiktok-audio-only): a tier's weight on a song's score
+TREND_WEIGHT = {"trending": 1.6, "liked": 1.3, "edit_audio": 0.85, "": 0.3}
+# lanes whose songs are TikTok edit uploads by nature (slowed / sped / montagem / phonk versions)
+EDIT_AUDIO_LANES = ("phonk", "funk", "hardtekk", "slowed_rap", "hyperpop")
+EDIT_AUDIO_WORDS = ("slowed", "sped up", "super slowed", "montagem", "reverb", "nightcore", "phonk")
+REJECTED_WEIGHT = 0.35  # per edit the user said "wrong song" / "song doesn't fit" for (compounding)
+RULE = "trending-tiktok-audio-only"
 
 
 @lru_cache(maxsize=1)
@@ -62,6 +82,90 @@ def _base(stem: str) -> str:
 def song(stem: str) -> dict | None:
     b = _base(stem)
     return next((s for s in songs() if s["stem"] == b), None)
+
+
+def hard_no(s: dict) -> str:
+    """Why the user never wants this song ('' = allowed): its own `hard_no`, else its lane's (`hard_no_lanes`)."""
+    return s.get("hard_no") or (load().get("hard_no_lanes") or {}).get(s.get("lane", ""), "")
+
+
+def verdicts(stem: str) -> dict:
+    """{"bad": [edit ids], "good": [...], "notes": {...}}: what the user said about this song inside edits."""
+    from .songverdict import load as _load
+
+    return _load().get(_base(stem)) or {"bad": [], "good": [], "notes": {}}
+
+
+def trending_info(s: dict) -> dict | None:
+    """The measured trending sound this song is (edit accounts posting with it now), or None."""
+    try:
+        from .trending import trending_rank
+    except ImportError:
+        return None
+    try:
+        return trending_rank(s.get("title", ""), s.get("artist", ""))
+    except Exception:  # noqa: BLE001 - a broken scan file must never block a pick
+        return None
+
+
+def tiktok_tier(s: dict) -> tuple[str, str]:
+    """(tier, evidence): "trending" > "liked" > "edit_audio" > "" (not a TikTok sound we can vouch for)."""
+    t = trending_info(s)
+    if t:
+        n = t.get("accounts") if not isinstance(t.get("accounts"), dict) else t["accounts"].get("count")
+        return "trending", (f"trending on TikTok: {n} edit accounts" if n else "trending on TikTok")
+    v = verdicts(s["stem"])
+    if v["good"] and not v["bad"]:
+        return "liked", f"the user liked it in {', '.join(v['good'][:2])}"
+    words = f"{s.get('title', '')} {s.get('artist', '')} {s.get('stem', '')}".lower().replace("_", " ")
+    if s.get("lane") in EDIT_AUDIO_LANES or any(w in words for w in EDIT_AUDIO_WORDS):
+        return "edit_audio", "a TikTok edit-audio version"
+    return "", "not a trending TikTok sound"
+
+
+_PUN_SKIP = {"the", "and", "you", "your", "for", "with", "this", "that", "from", "what", "love", "life", "time",
+             "man", "one", "all", "get", "got", "inst", "lead", "feat", "remix", "slowed", "version", "theme",
+             "main", "title", "song", "edit", "part"}
+
+
+def title_pun(s: dict, topic: str) -> str:
+    """The word the song's title shares with the edit's topic (its subject), '' when none: a title pun (Jessica for
+    Jessica Ennis-Hill, Summer of '69 for Summer McIntosh) is never a reason to pick a song."""
+    topic_words = set(re.findall(r"[a-z0-9]+", topic.lower()))
+    for w in re.findall(r"[a-z0-9]+", re.sub(r"\(.*?\)", "", s.get("title", "")).lower()):
+        if w in topic_words and w not in _PUN_SKIP and (len(w) >= 4 or w.isdigit()):
+            return w
+    return ""
+
+
+def song_guard(path: str, *, scene: str = "", topic: str = "") -> tuple[list[str], list[str]]:
+    """(refusals, notes) for the song a spec puts under an edit. Refused: a hard-no song or a title pun on the
+    topic, unless `scene` names the scene / event the song is actually heard in. Notes: its TikTok tier and what
+    the user said about it in other edits. Songs the catalog doesn't know pass with a note to tag them."""
+    s = song(Path(path).stem)
+    if s is None:
+        return [], [f"song {Path(path).stem}: not in the music catalog; tag it (lane, moods, fits) and check it is a "
+                    f"trending TikTok sound ({RULE})"]
+    refuse, notes = [], []
+    why = hard_no(s)
+    pun = title_pun(s, topic) if topic else ""
+    if scene:
+        if why or pun:
+            notes.append(f"song {s['title']}: allowed as the song heard in the scene ({scene})")
+    else:
+        if why:
+            refuse.append(f"{s['title']} ({s.get('artist', '')}) is a hard no: {why}. User rule {RULE}: use a "
+                          "trending TikTok sound for the edit's emotion (`python -m edit_engine.musiccatalog suggest "
+                          "\"<brief>\"`). Only if this song is actually heard in the scene, set song.scene.")
+        if pun:
+            refuse.append(f"{s['title']} puns on the topic ('{pun}'): never pick a song for its title ({RULE}). "
+                          "Only if it is the song actually heard in the scene, set song.scene.")
+    tier, ev = tiktok_tier(s)
+    notes.append(f"song {s['title']}: {ev}" + ("" if tier else f" (user rule {RULE}: prefer one that is)"))
+    v = verdicts(s["stem"])
+    if v["bad"]:
+        notes.append(f"song {s['title']}: the user said it was the wrong song in {', '.join(v['bad'][:3])}")
+    return refuse, notes
 
 
 def find_file(stem: str, root: Path = ASSETS) -> Path | None:
@@ -109,8 +213,12 @@ class Pick:
         who = f' by {s["artist"]}' if s.get("artist") else ""
         where = str(self.file) if self.file else "(not on disk)"
         used = f"  USED BY {', '.join(s['used_by'])}" if s.get("used_by") else ""
+        tier, ev = tiktok_tier(s)
+        bad = verdicts(s["stem"])["bad"]
+        said = f"  WRONG SONG in {', '.join(bad[:3])}" if bad else ""
         return (f"{self.score:4.2f}  {s['title']}{who}  [{s['lane']}; {', '.join(s['moods'])}; energy {s['energy']}]"
-                f"  user: {r}{note}{used}\n      fits {', '.join(s['fits'])} -> {where}")
+                f"  {(tier or 'NOT TRENDING').upper()}: {ev}{said}  user: {r}{note}{used}\n"
+                f"      fits {', '.join(s['fits'])} -> {where}")
 
 
 def score(s: dict, wanted: list[tuple[str, float]]) -> tuple[float, str]:
@@ -158,18 +266,27 @@ def lane_tiredness() -> dict[str, float]:
 
 
 def suggest(text: str = "", *, edit_type: str | None = None, n: int = 8, on_disk: bool = True,
-            exclude: tuple[str, ...] = (), fresh: bool = False) -> list[Pick]:
+            exclude: tuple[str, ...] = (), fresh: bool = False, any_song: bool = False) -> list[Pick]:
     """Songs for an edit, best first: they fit the edit type (from `edit_type` or read from `text`), weighted by
-    the user's rating. `exclude`: stems to leave out; `fresh`: also leave out songs another edit uses (`used_by`)."""
+    the user's rating, their TikTok tier and what the user said about them inside other edits. Never a hard-no
+    song; only songs with a TikTok tier unless `any_song`. `exclude`: stems to leave out; `fresh`: also leave out
+    songs another edit uses (`used_by`)."""
     wanted = [(edit_type, 1.0)] if edit_type else types_for(text)
     if not wanted:
         return []
     out = []
     tired = lane_tiredness()
     for s in songs():
-        if s["stem"] in exclude or (fresh and s.get("used_by")):
+        if s["stem"] in exclude or (fresh and s.get("used_by")) or hard_no(s):
             continue
         v, t = score(s, wanted)
+        if v <= 0:
+            continue
+        tier, _ = tiktok_tier(s)
+        if not tier and not any_song:
+            continue
+        v *= TREND_WEIGHT[tier]  # trending TikTok audios first (user rule trending-tiktok-audio-only)
+        v *= REJECTED_WEIGHT ** len(verdicts(s["stem"])["bad"])  # "wrong song" inside an edit
         v *= tired.get(s["lane"], 1.0)  # an over-used lane (UK drill) gives way to other songs that fit
         f = find_file(s["stem"])
         if v > 0 and (f or not on_disk):
@@ -191,16 +308,26 @@ def describe(stem: str) -> str:
     heard = "; ".join(f'{said[r]} {edit_types()[t]["label"]} edits'
                       + (f' ("{s["pair_notes"][t]}")' if (s.get("pair_notes") or {}).get(t) else "")
                       for t, r in pairs.items() if r in said and t in edit_types())
+    why = hard_no(s)
+    if why:
+        return (f'catalog: "{s["title"]}"{who}: HARD NO, never use it ({why}; user rule {RULE}: use a trending '
+                f"TikTok sound)" + (f"; allowed only as the song heard in {s['scene']}" if s.get("scene") else ""))
+    tier, ev = tiktok_tier(s)
+    bad = verdicts(stem)["bad"]
     return (f'catalog: "{s["title"]}"{who}; {s["lane"].replace("_", " ")}, {", ".join(s["moods"])}, energy '
-            f'{s["energy"]}/5; fits {", ".join(edit_types()[t]["label"] for t in s["fits"])} edits; the user {verdict}'
-            f"{note}" + (f"; heard in an edit, the user said it {heard}" if heard else ""))
+            f'{s["energy"]}/5; fits {", ".join(edit_types()[t]["label"] for t in s["fits"])} edits; {ev}; the user '
+            f"{verdict}{note}" + (f"; heard in an edit, the user said it {heard}" if heard else "")
+            + (f"; the user said it was the WRONG SONG in {', '.join(bad[:3])}" if bad else ""))
 
 
 def pairing_guide() -> str:
     """Edit type -> music lanes, for prompts."""
     lines = ["PAIR THE MUSIC TYPE WITH THE EDIT TYPE (user rule). Pick the track whose catalog line fits this edit's "
              "type; a song the user loves in the wrong edit still fails, and a slow or sad song is right for a sad "
-             "or tribute edit."]
+             "or tribute edit.",
+             "TRENDING TIKTOK AUDIOS ONLY (user rule, 2026-12-02): prefer a track whose line says it is trending on "
+             "TikTok or that the user liked in an edit; never a HARD NO track (classic rock, oldies, novelty or "
+             "stadium songs, national songs, a film's own main theme) and never a song picked for its title."]
     for et in edit_types().values():
         lines.append(f"- {et['label']}: {', '.join(x.replace('_', ' ') for x in et['lanes'])}")
     return "\n".join(lines)
@@ -286,14 +413,23 @@ def _dump(data: dict) -> str:
     return "\n".join(parts) + "\n"
 
 
-def use(stem: str, edit: str) -> list[str]:
-    """Record that `edit` (a topic name, e.g. 'gojo') uses this song, so other edits can pick something fresh."""
+def use(stem: str, edit: str, *, scene: str = "") -> list[str]:
+    """Record that `edit` (a topic name, e.g. 'gojo') uses this song, so other edits can pick something fresh.
+    Refuses a hard-no song or a title pun on the topic unless `scene` names the scene the song is heard in."""
     data = json.loads(CATALOG.read_text())
     s = next((x for x in data["songs"] if x["stem"] == _base(stem)), None)
     if s is None:
         raise KeyError(f"{stem}: not in the catalog")
     if bad := problems(s, data):  # the song a session just tagged gets checked the moment it goes under an edit
         raise ValueError(f"{s['stem']}: fix its catalog tags first: " + "; ".join(bad))
+    why = s.get("hard_no") or (data.get("hard_no_lanes") or {}).get(s.get("lane", ""), "")
+    pun = title_pun(s, edit)
+    if (why or pun) and not scene:
+        raise ValueError(f"{s['stem']}: " + (f"a hard no ({why})" if why else f"a title pun on '{pun}'")
+                         + f". User rule {RULE}: put a trending TikTok sound under {edit} (`suggest`). Only if this "
+                         "song is actually heard in that scene: use --scene \"<the scene>\".")
+    if scene:
+        s.setdefault("scenes", {})[edit] = scene
     if edit not in s.setdefault("used_by", []):
         s["used_by"].append(edit)
     CATALOG.write_text(_dump(data))
@@ -365,9 +501,12 @@ def main(argv: list[str]) -> int:
     sp.add_argument("-n", type=int, default=8)
     sp.add_argument("--all", action="store_true", help="include catalogued songs that aren't on disk")
     sp.add_argument("--fresh", action="store_true", help="leave out songs another edit already uses")
+    sp.add_argument("--any", action="store_true", help="also songs that are not trending TikTok sounds (last resort)")
     us = sub.add_parser("use")
     us.add_argument("stem")
     us.add_argument("edit", help="the edit's topic name, e.g. gojo")
+    us.add_argument("--scene", default="", help="a hard-no song allowed because it is heard in this very scene")
+    sub.add_parser("hardno")
     sh = sub.add_parser("show")
     sh.add_argument("stem")
     sub.add_parser("refresh")
@@ -382,14 +521,33 @@ def main(argv: list[str]) -> int:
             print("no edit type recognised; pass --type (see `types`)", file=sys.stderr)
             return 1
         print("edit type: " + ", ".join(f"{t} ({w:.1f})" for t, w in wanted))
-        for p in suggest(a.text, edit_type=a.edit_type, n=a.n, on_disk=not a.all, fresh=a.fresh):
+        picks = suggest(a.text, edit_type=a.edit_type, n=a.n, on_disk=not a.all, fresh=a.fresh, any_song=a.any)
+        for p in picks:
             print(p.line())
+        if len(picks) < a.n and not a.any:
+            print(f"(only {len(picks)} trending / liked / edit-audio songs fit. Fetch a trending sound: "
+                  "`python -m edit_engine.trending list`; `--any` shows the rest, a last resort)")
     elif a.cmd == "show":
         print(describe(a.stem) or f"{a.stem}: not in the catalog")
         f = find_file(a.stem)
         print(f"file: {f}" if f else "file: not on disk")
     elif a.cmd == "use":
-        print(f"{a.stem}: used by {', '.join(use(a.stem, a.edit))}")
+        try:
+            users = use(a.stem, a.edit, scene=a.scene)
+        except ValueError as e:
+            print(str(e), file=sys.stderr)
+            return 1
+        print(f"{a.stem}: used by {', '.join(users)}")
+        s = song(a.stem)
+        if s and not tiktok_tier(s)[0]:
+            print(f"warning: {s['title']} is not a trending TikTok sound (user rule {RULE})", file=sys.stderr)
+    elif a.cmd == "hardno":
+        counts: dict[str, int] = {}
+        for s in songs():
+            if w := hard_no(s):
+                counts[w] = counts.get(w, 0) + 1
+        for w, k in sorted(counts.items(), key=lambda x: -x[1]):
+            print(f"{k:4d}  {w}")
     elif a.cmd == "refresh":
         print(f"{refresh()} songs updated from {', '.join(TASTE_PAGES + (PAIRING_PAGE,))}")
     elif a.cmd == "check":

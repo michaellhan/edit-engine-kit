@@ -212,6 +212,10 @@ class Song(BaseModel):
     # the song's real tempo when the beat tracker misreads it (Immigrant Song's gallop read as 75 BPM, really 112.5):
     # the montage grid is re-tracked at it (audio.beats_at_tempo)
     bpm: float | None = None
+    # the scene / event this song is actually heard in (the Joker stairs: Rock and Roll Part 2). Only that lets a
+    # hard-no song (classic rock, oldies, novelty...) or a title pun on the topic under an edit (user rule
+    # trending-tiktok-audio-only, 2026-12-02; musiccatalog.song_guard)
+    scene: str = ""
 
 
 class MusicCue(BaseModel):
@@ -334,6 +338,18 @@ def check_talking_intro(spec: StorySpec) -> None:
             "talking clip; a second can come later, in the middle: after the drop (a montage shot with audio + "
             "captions and its own `beats`, or a voiceover over the montage), in the outro, or after at least "
             f"{TALK_APART_S:.0f} s of other footage.")
+
+
+def check_song(spec: StorySpec, project: Path, notes: list[str]) -> None:
+    """Trending TikTok audios only (user rule trending-tiktok-audio-only, 2026-12-02: most of 60 edits came back
+    "wrong song"): refuse a hard-no song or a title pun on the project's subject unless song.scene says the song is
+    heard in that scene; note the song's TikTok tier and what the user said about it in other edits."""
+    from .musiccatalog import song_guard
+
+    refuse, said = song_guard(spec.song.path, scene=spec.song.scene, topic=project.name)
+    notes.extend(said)
+    if refuse:
+        raise ValueError(f"{spec.name}: " + " ".join(refuse))
 
 
 def beat_time(grid: list[float], k: float) -> float | None:
@@ -1007,6 +1023,7 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
 
     # story: each shot at its own length
     check_talking_intro(spec)
+    check_song(spec, project, notes)
     at = 0
     # the line that lands is the last story shot, or the last one with sound when only silent black holds follow
     # it (a beat of black after the card for the song's own pickup: harry-potter's "Don't call it a comeback!")

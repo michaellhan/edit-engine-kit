@@ -207,6 +207,76 @@ def test_an_over_used_lane_gives_way(tmp_path, monkeypatch):
         assert all(lane == "uk_rap" or v > tired["uk_rap"] for lane, v in tired.items())
         p = next(p for p in mc.suggest(edit_type="aura", n=200, on_disk=False) if p.song["lane"] == "uk_rap")
         raw, _ = mc.score(p.song, [("aura", 1.0)])
-        assert p.score == pytest.approx(raw * tired["uk_rap"], abs=2e-3)
+        tier = mc.TREND_WEIGHT[mc.tiktok_tier(p.song)[0]] * mc.REJECTED_WEIGHT ** len(mc.verdicts(p.stem)["bad"])
+        assert p.score == pytest.approx(raw * tier * tired["uk_rap"], abs=2e-3)
     finally:
         mc.load.cache_clear()
+
+
+def test_hard_no_songs_are_never_offered_and_the_director_is_told(monkeypatch):
+    """User rule trending-tiktok-audio-only (2026-12-02): classic rock, oldies, novelty, national songs and a film's
+    own theme are hard nos, whatever the topic."""
+    summer = mc.song("summer_of_69_bryan_adams") or next(s for s in mc.songs() if s["title"] == "Summer of 69")
+    assert mc.hard_no(summer) == "classic and dad rock"
+    for et in mc.edit_types():
+        assert not [p for p in mc.suggest(edit_type=et, n=500, on_disk=False, any_song=True) if mc.hard_no(p.song)]
+    assert "HARD NO" in mc.describe(summer["stem"])
+    assert "TRENDING TIKTOK AUDIOS ONLY" in mc.pairing_guide()
+
+
+def test_suggest_offers_only_tiktok_tiered_songs_unless_any(monkeypatch):
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [], "notes": {}})
+    monkeypatch.setattr(mc, "trending_info", lambda s: {"accounts": 9} if s["stem"] == "not_like_us_kendrick_lamar"
+                        else None)
+    strict = mc.suggest(edit_type="hype", n=500, on_disk=False)
+    assert strict and all(mc.tiktok_tier(p.song)[0] for p in strict)
+    assert strict[0].stem == "not_like_us_kendrick_lamar" or any(p.stem == "not_like_us_kendrick_lamar" for p in strict)
+    loose = mc.suggest(edit_type="hype", n=500, on_disk=False, any_song=True)
+    assert len(loose) > len(strict) and any(not mc.tiktok_tier(p.song)[0] for p in loose)
+
+
+def test_a_song_rejected_inside_an_edit_ranks_lower(monkeypatch):
+    monkeypatch.setattr(mc, "trending_info", lambda s: None)
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [], "notes": {}})
+    picks = mc.suggest(edit_type="hype", n=500, on_disk=False, any_song=True)
+    target = picks[0]
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": ["x", "y"] if stem == target.stem else [], "good": [],
+                                                      "notes": {}})
+    again = {p.stem: p.score for p in mc.suggest(edit_type="hype", n=500, on_disk=False, any_song=True)}
+    assert again[target.stem] == pytest.approx(target.score * mc.REJECTED_WEIGHT ** 2, rel=0.02)
+
+
+def test_use_refuses_hard_no_and_title_puns_unless_heard_in_the_scene(tmp_path, monkeypatch):
+    cat = tmp_path / "music_catalog.json"
+    cat.write_text(mc.CATALOG.read_text())
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    mc.load.cache_clear()
+    try:
+        rock = next(s for s in mc.songs() if s["lane"] == "rock")
+        with pytest.raises(ValueError, match="hard no"):
+            mc.use(rock["stem"], "some-edit")
+        assert "scene-edit" in mc.use(rock["stem"], "scene-edit", scene="the song plays in the scene")
+        ok = next(s for s in mc.songs() if not mc.hard_no(s) and s["title"].split()[0].isalpha()
+                  and len(s["title"].split()[0]) >= 5 and not mc.problems(s))
+        topic = ok["title"].split()[0].lower() + "-smith"
+        with pytest.raises(ValueError, match="title pun"):
+            mc.use(ok["stem"], topic)
+    finally:
+        mc.load.cache_clear()
+
+
+def test_title_pun_reads_the_topic_not_filler_words():
+    assert mc.title_pun({"title": "Jessica"}, "jessica-ennis-hill") == "jessica"
+    assert mc.title_pun({"title": "Summer of 69"}, "summer-mcintosh") == "summer"
+    assert mc.title_pun({"title": "Another Love"}, "love-island") == ""
+    assert mc.title_pun({"title": "Dernière danse"}, "teddy-riner") == ""
+
+
+def test_song_guard_refuses_a_hard_no_song_in_a_spec():
+    rock = next(s for s in mc.songs() if s["lane"] == "rock")
+    refuse, _ = mc.song_guard(f"music/{rock['stem']}.m4a", topic="anyone")
+    assert refuse and "hard no" in refuse[0]
+    refuse, notes = mc.song_guard(f"music/{rock['stem']}.m4a", scene="heard in the film's scene", topic="anyone")
+    assert not refuse and any("heard in the scene" in n for n in notes)
+    refuse, notes = mc.song_guard("music/not_in_the_catalog_at_all.m4a")
+    assert not refuse and "not in the music catalog" in notes[0]
