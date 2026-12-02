@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4c8f5d2f0fc54e3cab1ef83c0eac27c024df7bec",
+ "commit": "67e5518556088daedbc84358c6ca231054fa5903",
  "committed": "2026-12-01",
- "subject": "Music catalog: Is She With You? and the Beautiful Lie bait (Zimmer & Junkie XL) under Batman v Superman's 'do you bleed' switch-up",
+ "subject": "Music catalog: NO (Meghan Trainor) under Imran Khan's 'Absolutely not' clapback",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
