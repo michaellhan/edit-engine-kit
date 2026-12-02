@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `33ba7053c8` (2026-12-02) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `121eb1fb69` (2026-12-02) (KIT.json). It runs every job
 on this computer: an Apple-silicon Mac or a Windows 10/11 PC (x64). Updates arrive with `make update` (Mac) or
 `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update` (Windows). Don't edit the engine's code here unless you
 mean to keep a local change: the next update can conflict with it.
@@ -37,7 +37,7 @@ dance / music mashups. The architecture must stay subject- and style-agnostic: s
 - **UTF-8.** setup.ps1 sets `PYTHONUTF8=1` for the user. A terminal opened before setup doesn't have it, and the
   engine then warns that accented names can fail to load: open a new terminal.
 - **Whisper runs on the CPU** (faster-whisper, the same large-v3-turbo model, ~1.6 GB download on first use), slower
-  than on a Mac: about real time on a 4-core laptop. Transcripts are cached, so each file is transcribed once.
+  than on a Mac's GPU, so a long interview takes a while. Transcripts are cached, so each file is transcribed once.
   `EDIT_ENGINE_WHISPER_DEVICE=cuda` uses an NVIDIA GPU when CUDA 12 and cuDNN 9 are installed.
 - **Mac-only features fall back.** Apple Vision does the person matte and caption OCR, so on Windows giant words show
   in front of the subject instead of behind it, and treatment silhouette windows / double exposures and
