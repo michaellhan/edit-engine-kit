@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1cdbac3cc9334edb55ead84a375b002a8593a85b",
+ "commit": "4c364afdca3428f5b0601be221b1ff7496b9462e",
  "committed": "2026-12-02",
- "subject": "Music catalog: Non-Stop (Hamilton) under Doss's 'help me get one more' (Hacksaw Ridge)",
+ "subject": "Music catalog: Things Can Only Get Better lane dance -> dance_classic (dance is not a catalog lane)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
