@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6c51201cb03d8a652cad6cf07bca6f73a9f2d299",
+ "commit": "cc4afbf0c79aaba65e94036c971dd9069fcf61bd",
  "committed": "2026-12-02",
- "subject": "Music catalog: Stronger (Kelly Clarkson) under Miliband's 'hell yes, I'm tough enough'",
+ "subject": "Music catalog: wassup beijing (y2ktears) under Anduril's Fight Unfair",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
