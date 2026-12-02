@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "537a2eb2be4d7f6ce6129e057508a8ea22abc409",
+ "commit": "0f60a5373e9511d2261f6d766508b96a8c688a28",
  "committed": "2026-12-02",
- "subject": "Music catalog: TERRANOVA HARDTEKK (slowed) under rayner",
+ "subject": "Music catalog: Ague under fearless-2006, Immobilize under dark-knight-rises (batch K4/K5 drop songs, trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
