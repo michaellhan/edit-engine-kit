@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "74adc53bc9178abd490d6ad7c06e6c62b9c414ef",
+ "commit": "342e56abb98ba9197e45f13e7a19b57dbdaeb7a1",
  "committed": "2026-12-02",
- "subject": "Music catalog: Jane (Jefferson Starship) under Dan Jansen's Lillehammer 1000 m gold",
+ "subject": "Music catalog: The Terminator theme (Brad Fiedel) under Hermann Maier's Nagano crash to gold",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
