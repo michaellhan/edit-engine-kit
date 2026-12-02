@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "0f60a5373e9511d2261f6d766508b96a8c688a28",
+ "commit": "6699aacaf43b26a4350f43bf0e6d7645b974b29d",
  "committed": "2026-12-02",
- "subject": "Music catalog: Ague under fearless-2006, Immobilize under dark-knight-rises (batch K4/K5 drop songs, trending, fresh)",
+ "subject": "Music catalog: Ethereal under klopp-im-the-normal-one, MY JEALOUSY under kimi-leave-me-alone-i-know-what-im-doing (batch O topics re-picked: the old ones were already made)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
