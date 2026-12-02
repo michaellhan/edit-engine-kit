@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "aae1f67df0a036969d9d88fd8fbe63ea298d622a",
+ "commit": "1d35253a116c3f07c17fa2cacf6f91a787fd36bd",
  "committed": "2026-12-02",
- "subject": "Music catalog: Cool (hardtekk, super slowed) under the blacktip reef sharks and trevally feeding frenzy (BBC nature)",
+ "subject": "Music catalog: Heaven Is a Place on Earth (Belinda Carlisle) under Kristi Yamaguchi's Albertville 1992 free skate",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
