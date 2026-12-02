@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "642ba1fb7f4d2c4c532c56a0361ac5f9228430d2",
+ "commit": "34ea0e952135d34c0972c4e2f957041d9aa5bf36",
  "committed": "2026-12-02",
- "subject": "Music catalog: Alors on danse under farage-not-laughing-now-farewell-flags",
+ "subject": "Music catalog: Out the Way under booker-dipping-into-the-kool-aid",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
