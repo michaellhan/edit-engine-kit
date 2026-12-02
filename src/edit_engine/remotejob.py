@@ -203,8 +203,10 @@ def _download(h: str, marker: str | None) -> list[Path]:
 
     m = f"{h}:{MINI_REPO}"
     newer = f"-newer work/.remote/{marker}.start" if marker else "-mmin -1440"
+    # ! -name '.*.??????': rsync's in-flight temp files (another copy into the mini, e.g. renderclean moving renders
+    # there) are new, listed, then gone before the copy: rsync exit 23 failed two whole jobs' results (2026-12-02)
     r = remote._ssh(h, f"cd {MINI_REPO} && find {' '.join(DOWN_DIRS)} -type f {newer} ! -name '.DS_Store' "
-                       "2>/dev/null; true", timeout=300)
+                       "! -name '.*.??????' 2>/dev/null; true", timeout=300)
     if r.returncode != 0:
         raise remote.RemoteUnavailable(f"listing results on {h} failed: {r.stderr.strip()[-300:]}")
     files = [ln for ln in r.stdout.splitlines() if ln.strip() and not _render_scratch(ln)]
