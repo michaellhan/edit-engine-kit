@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c57c73b64fd8b9338c5cf6f7fdade1fd410a5245",
+ "commit": "6c51201cb03d8a652cad6cf07bca6f73a9f2d299",
  "committed": "2026-12-02",
- "subject": "Music catalog: MONTAGEM INFERNIA (slowed) under Nacht's tag in hell (Black Clover)",
+ "subject": "Music catalog: Stronger (Kelly Clarkson) under Miliband's 'hell yes, I'm tough enough'",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
