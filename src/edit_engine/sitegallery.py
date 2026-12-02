@@ -46,6 +46,10 @@ API = "https://www.michael-han.com/edits/api"
 RATINGS = ROOT / "work" / "feedback" / "site_edits_ratings.json"
 NEW_MEDIA = MEDIA / "new"
 NEW_INDEX = RATINGS.with_name("site_new_index.json")  # New-page id -> src (pendingpage reads it)
+# The unrated edits whose songs fit, in the order the user should watch them (the user, 2026-12-02, with 270+ unrated:
+# "main issue is song ... give me 50 w good songs ... the top 50 and i manual review those"). `new` marks them
+# `pick` (rank) + `pick_why`; the page lists them first on New and serves them first in rating rounds.
+SONG_PICKS = Path(__file__).with_name("site_song_picks.json")
 
 # Top 10 at 720p; contestants smaller, since the repo carries every file GitHub Pages serves.
 TIERS = {"top": (720, 1280, 24), "contestant": (540, 960, 27)}
@@ -273,6 +277,15 @@ def encode_new(src: Path, dest: Path, landscape: bool = False) -> None:
     tmp.replace(dest)
 
 
+def song_picks() -> dict[str, tuple[int, str]]:
+    """New-page id -> (rank, why) from site_song_picks.json; {} when there is none."""
+    try:
+        data = json.loads(SONG_PICKS.read_text())
+    except (OSError, ValueError):
+        return {}
+    return {p["id"]: (n, p.get("why", "")) for n, p in enumerate(data.get("picks", []), 1)}
+
+
 def new(limit: int | None = None) -> None:
     """edits/new/: the newest renders nobody has rated yet (output/pending's list, minus edits already on the
     lineup), on the same Rate / Compare / All page. A rating there takes the edit off this list and off
@@ -331,6 +344,13 @@ def new(limit: int | None = None) -> None:
         if f.suffix in (".mp4", ".jpg") and f.name not in keep:
             f.unlink()
     state_path.write_text(json.dumps({k: v for k, v in state.items() if k in ids}, indent=1))
+    picks = song_picks()
+    for e in out:
+        if e["id"] in picks:
+            e["pick"], e["pick_why"] = picks[e["id"]]
+    for e in kept:  # reviewed: off New, so no longer a pick
+        e.pop("pick", None)
+        e.pop("pick_why", None)
     out += kept
     old_index = json.loads(NEW_INDEX.read_text()) if NEW_INDEX.exists() else {}
     NEW_INDEX.parent.mkdir(parents=True, exist_ok=True)

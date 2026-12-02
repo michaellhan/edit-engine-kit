@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6699aacaf43b26a4350f43bf0e6d7645b974b29d",
+ "commit": "26e80e8da6f9e688034b9decafdc1e84f45917d6",
  "committed": "2026-12-02",
- "subject": "Music catalog: Ethereal under klopp-im-the-normal-one, MY JEALOUSY under kimi-leave-me-alone-i-know-what-im-doing (batch O topics re-picked: the old ones were already made)",
+ "subject": "New page: song picks first (site_song_picks.json): the unrated edits whose songs fit, marked pick/pick_why by sitegallery new",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
