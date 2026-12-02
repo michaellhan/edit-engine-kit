@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c307446ac712244312510fb1f097baaa99778277",
+ "commit": "ccee0cbe7cd3b1a35a010138a078ddb313efd47a",
  "committed": "2026-12-02",
- "subject": "Standing rule: trending TikTok audios only, hard-no genres (classic rock, oldies, novelty, bossa, national songs), no title-pun picks",
+ "subject": "Music catalog: Mr. Blue Sky (ELO) under Sergey Bubka's pole vault gold at Seoul 1988",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

@@ -1174,12 +1174,30 @@ def run(paths: Paths | None = None, *, dry: bool = False, mini: bool = True, onl
     return report
 
 
+def move_sig(pdir: Path) -> str:
+    """What the move pass would look at in pdir: every offload candidate's path, size and mtime, hashed. Unlike
+    newest_file it changes when a file comes back with an old mtime (copy_from_mini and rsync -a keep it), so a
+    project whose files returned from the mini is checked again instead of being skipped for good."""
+    import hashlib
+
+    h = hashlib.sha256()
+    n = 0
+    for rel in offload_candidates(pdir):
+        try:
+            st = (pdir / rel).stat()
+        except OSError:
+            continue
+        h.update(f"{rel}\0{st.st_size}\0{int(st.st_mtime)}\n".encode())
+        n += 1
+    return f"{n}:{h.hexdigest()[:16]}"
+
+
 def _move_pass(paths: Paths, facts: Facts, projects: list[str], done: dict, *, dry: bool, quiet_hours: float,
                only: bool, max_projects: int | None) -> int:
     """This Mac's footage of every rendered, quiet project goes to the mini (rated or not: nothing is lost)."""
     ready = [pr for pr in projects
              if project_status(pr, paths, facts, quiet_hours=quiet_hours, include_unrated=True).finished]
-    sig = {pr: int(newest_file(paths.assets / pr)) for pr in ready}
+    sig = {pr: move_sig(paths.assets / pr) for pr in ready}
     if not only:
         ready = [pr for pr in ready if done.get(f"move:{pr}") != sig[pr]]
     if max_projects is not None:
@@ -1196,7 +1214,7 @@ def _move_pass(paths: Paths, facts: Facts, projects: list[str], done: dict, *, d
     left = f"; {_gb(rep['left'])} only on this Mac stays (mini at its {MINI_FLOOR_GB:g} GB floor)" if rep["left"] else ""
     print(f"assetclean: this Mac: {word} {_gb(rep['freed'])} to the mini ({len(ready)} rendered project(s){extra}){left}")
     if not dry and not rep["left"]:
-        done.update({f"move:{pr}": int(newest_file(paths.assets / pr)) for pr in ready})
+        done.update({f"move:{pr}": move_sig(paths.assets / pr) for pr in ready})
     return rep["freed"]
 
 
