@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "34ea0e952135d34c0972c4e2f957041d9aa5bf36",
+ "commit": "ae0b7d3ae7689dd174391af73b74b6627f458721",
  "committed": "2026-12-02",
- "subject": "Music catalog: Out the Way under booker-dipping-into-the-kool-aid",
+ "subject": "Music catalog: batch 14 song swaps' used_by (michael-johnson, sergey-bubka, kristi-yamaguchi, mary-lou-retton)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
