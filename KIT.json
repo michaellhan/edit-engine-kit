@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "9d19716711fa49e33f92067feaf029200f59b465",
+ "commit": "977472d56e8b722bbc7d2efae35b62c0e35862c2",
  "committed": "2026-12-02",
- "subject": "assetclean tests: the fake mini reports its own free space, not this Mac's disk",
+ "subject": "Music catalog: Mother (Danzig) under Ripley's 'Get away from her, you bitch!' (Aliens), Horner's Resolution and Hyperspace as its bait",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
