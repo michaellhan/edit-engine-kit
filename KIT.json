@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c35570aadce1756d396ed7c5b64e1b6d80cbe82c",
+ "commit": "9b7003934a38203062bdabf38a75f3ea24e42409",
  "committed": "2026-12-02",
- "subject": "Music catalog: High Noon under dick-fosbury, Never Knew under yuna-kim",
+ "subject": "Music catalog: VOIDCORE (slowed) under vistisen-mr-trump-f-off",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
