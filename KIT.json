@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "d46a9c0fc68a51cea7ae82eab901e3ef8fec16cb",
+ "commit": "0a3318eaf83d62969c90e1c62c5b7841f0e01f16",
  "committed": "2026-12-01",
- "subject": "Music catalog: Where Is My Mind (Maxence Cyrin) under Shutter Island's 'live as a monster' ending",
+ "subject": "Music catalog: Flashdance... What a Feeling (Irene Cara) under Flo-Jo's Seoul 1988 200 m world record",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
