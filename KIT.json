@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "681efca171d146a1b90b84b1bc63962ca8d94da4",
+ "commit": "c39c62d13dcf8c5fa96fe9c7119082b613e9f33f",
  "committed": "2026-12-01",
- "subject": "Music catalog: SPIT IN MY FACE! (ThxSoMch) under Magna vs Dante (Black Clover)",
+ "subject": "Music catalog: NO (Meghan Trainor), drop 22.07 after a dead-silent bar",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
