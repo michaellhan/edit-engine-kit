@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "cc4afbf0c79aaba65e94036c971dd9069fcf61bd",
+ "commit": "29ebc584fd2fb07afd7b48743c52d700fa3531ed",
  "committed": "2026-12-02",
- "subject": "Music catalog: wassup beijing (y2ktears) under Anduril's Fight Unfair",
+ "subject": "Music catalog: Apple (Charli XCX) under Ryuk's 'I was bored' (Death Note)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
