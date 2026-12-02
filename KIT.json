@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "73b21350c9e6ac5304d19661569a11f987d8dd9c",
+ "commit": "0a048968a70a16e8cf66b8665d6d1bb8c4a29bed",
  "committed": "2026-12-01",
- "subject": "Music catalog: Dreams (The Cranberries) under Katie Taylor's London 2012 boxing gold",
+ "subject": "Music catalog: Bling-Bang-Bang-Born (Creepy Nuts) under Asta's Devil Union (Black Clover)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
