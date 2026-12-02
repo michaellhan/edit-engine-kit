@@ -12,7 +12,8 @@ context": it ranks a song lower, it never bans it.
     python -m edit_engine.musiccatalog use 4_raws_esdeekid gojo  # mark a song as used by an edit (suggest --fresh skips it)
     python -m edit_engine.musiccatalog refresh                  # pull ratings from output/music-taste*/ and
                                                                 #   the pairing verdicts from output/music-pairing/
-    python -m edit_engine.musiccatalog check                    # songs on disk that the catalog doesn't know yet
+    python -m edit_engine.musiccatalog check                    # songs on disk that the catalog doesn't know yet;
+                                                                #   exits 1 on any off-schema tag (e.g. vocals "male")
 
 `create` shows the director each offered track's catalog line (`describe`) and the pairing guide, so concepts pick
 music by fit; sessions pick a project's songs with `suggest`.
@@ -35,6 +36,10 @@ RATING_WEIGHT = {"love": 1.0, "ok": 0.7, "": 0.6, "no": 0.35}
 # the user's verdict on a song IN a kind of edit (the pairing page) outranks the songs-alone rating
 PAIR_WEIGHT = {"fits": 1.3, "maybe": 0.85, "no": 0.2}
 FIT_WEIGHT = (1.0, 0.85, 0.7, 0.6)
+# a song's "vocals" tag: ONE of these, the voice that carries the song. A mix takes the main one (folk-rap -> rap,
+# R&B with a guest verse -> sung), a crooner / choir / "male" singer is sung, an instrumental is none; anything finer
+# ("no vocal before the drop", "wordless choir") goes in the note. `check` lists off-schema tags, `use` refuses them.
+VOCALS = ("rap", "sung", "chant", "vocoder", "none")
 
 
 @lru_cache(maxsize=1)
@@ -287,11 +292,56 @@ def use(stem: str, edit: str) -> list[str]:
     s = next((x for x in data["songs"] if x["stem"] == _base(stem)), None)
     if s is None:
         raise KeyError(f"{stem}: not in the catalog")
+    if bad := problems(s, data):  # the song a session just tagged gets checked the moment it goes under an edit
+        raise ValueError(f"{s['stem']}: fix its catalog tags first: " + "; ".join(bad))
     if edit not in s.setdefault("used_by", []):
         s["used_by"].append(edit)
     CATALOG.write_text(_dump(data))
     load.cache_clear()
     return s["used_by"]
+
+
+def problems(s: dict, data: dict | None = None) -> list[str]:
+    """What is off-schema in one song's tags ([] = fine): the values suggest(), describe() and the tests rely on."""
+    data = data or load()
+    lanes, types = data["lanes"], data["edit_types"]
+    out = []
+    for k in ("stem", "title"):
+        if not isinstance(s.get(k), str) or not s[k]:
+            out.append(f"{k} missing")
+    if s.get("lane") not in lanes:
+        out.append(f"lane {s.get('lane')!r} is not a catalog lane ({', '.join(lanes)})")
+    moods = s.get("moods")
+    if not isinstance(moods, list) or not moods or not all(isinstance(m, str) and m for m in moods):
+        out.append(f"moods {moods!r} must be a non-empty list of words")
+    e = s.get("energy")
+    if isinstance(e, bool) or not isinstance(e, int) or not 1 <= e <= 5:
+        out.append(f"energy {e!r} must be a whole number 1-5")
+    if s.get("vocals") not in VOCALS:
+        out.append(f"vocals {s.get('vocals')!r} must be one of {', '.join(VOCALS)} (the main voice: a crooner or "
+                   "'male' singer is sung, an instrumental is none; put details in the note)")
+    fits = s.get("fits")
+    if not isinstance(fits, list) or not fits or not set(fits) <= set(types):
+        out.append(f"fits {fits!r} must be a non-empty list of edit types ({', '.join(types)})")
+    if s.get("rating", "") not in RATING_WEIGHT:
+        out.append(f"rating {s.get('rating')!r} must be one of {', '.join(repr(r) for r in RATING_WEIGHT)}")
+    pairs = s.get("pairs") or {}
+    if not isinstance(pairs, dict) or not set(pairs) <= set(types) or not set(pairs.values()) <= set(PAIR_WEIGHT):
+        out.append(f"pairs {pairs!r} must map edit types to {', '.join(PAIR_WEIGHT)}")
+    return out
+
+
+def invalid(data: dict | None = None) -> list[str]:
+    """'stem: problem' for every off-schema tag in the catalog, duplicate stems included."""
+    data = data or load()
+    out, seen = [], set()
+    for i, s in enumerate(data["songs"]):
+        name = s.get("stem") or f"song #{i}"
+        if name in seen:
+            out.append(f"{name}: stem used twice")
+        seen.add(name)
+        out += [f"{name}: {p}" for p in problems(s, data)]
+    return out
 
 
 def check(root: Path = ASSETS) -> list[Path]:
@@ -343,8 +393,12 @@ def main(argv: list[str]) -> int:
     elif a.cmd == "refresh":
         print(f"{refresh()} songs updated from {', '.join(TASTE_PAGES + (PAIRING_PAGE,))}")
     elif a.cmd == "check":
+        bad = invalid()
+        if bad:
+            print(f"{len(bad)} off-schema tag(s) in {CATALOG.name}:\n  " + "\n  ".join(bad), file=sys.stderr)
         miss = check()
         print("\n".join(str(p) for p in miss) or "every song on disk is catalogued")
+        return 1 if bad else 0
     return 0
 
 

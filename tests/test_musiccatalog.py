@@ -16,10 +16,40 @@ def test_every_song_is_tagged_with_known_lanes_and_edit_types():
     for s in mc.songs():
         assert s["lane"] in lanes, s["stem"]
         assert s["fits"] and set(s["fits"]) <= types, s["stem"]
-        assert 1 <= s["energy"] <= 5 and s["vocals"] in {"rap", "sung", "chant", "vocoder", "none"}
+        assert 1 <= s["energy"] <= 5 and s["vocals"] in mc.VOCALS, (s["stem"], s["vocals"])
         assert s.get("rating", "") in mc.RATING_WEIGHT
     for et in mc.edit_types().values():
         assert set(et["lanes"]) <= lanes and et["words"]
+    assert mc.invalid() == []  # what `musiccatalog check` reports
+
+
+def test_off_schema_tags_are_caught_by_check_and_use(tmp_path, monkeypatch, capsys):
+    """Catalog sessions wrote free-text vocals ("male", "crooner", "rap + sung", "none before the drop"): `check`
+    names them and exits 1, and `use` refuses to put such a song under an edit."""
+    assert set(mc.VOCALS) == {"rap", "sung", "chant", "vocoder", "none"}
+    data = json.loads(mc.CATALOG.read_text())
+    good, bad = data["songs"][0], data["songs"][1]
+    assert mc.problems(good, data) == []
+    for v in ("male", "crooner", "rap + sung", "none before the drop", "instrumental", None):
+        assert any("vocals" in p for p in mc.problems({**good, "vocals": v}, data)), v
+    assert mc.problems({**good, "energy": 6, "fits": ["not_a_type"], "rating": None}, data) != []
+    bad["vocals"] = "male"
+    data["songs"].append(dict(good))  # a stem tagged twice
+    cat = tmp_path / "music_catalog.json"
+    cat.write_text(json.dumps(data))
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    monkeypatch.setattr(mc, "check", lambda root=mc.ASSETS: [])
+    mc.load.cache_clear()
+    try:
+        assert {f"{bad['stem']}: " + mc.problems(bad, data)[0], f"{good['stem']}: stem used twice"} <= set(mc.invalid())
+        assert mc.main(["check"]) == 1
+        assert f"{bad['stem']}: vocals 'male'" in capsys.readouterr().err
+        with pytest.raises(ValueError, match="vocals 'male'"):
+            mc.use(bad["stem"], "test-edit")
+        assert "used_by" not in mc.song(bad["stem"]) or "test-edit" not in mc.song(bad["stem"])["used_by"]
+        assert "test-edit" in mc.use(good["stem"], "test-edit")
+    finally:
+        mc.load.cache_clear()
 
 
 def test_types_for_reads_the_edit_type_from_a_topic():
