@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b1d3828fe48ff0f7c8bd33bba2301e60d5ca444b",
+ "commit": "537a2eb2be4d7f6ce6129e057508a8ea22abc409",
  "committed": "2026-12-02",
- "subject": "Music catalog: Fallen Angel under roy-batty, Quinta Conga under lou-bloom (trending, from the widened scan)",
+ "subject": "Music catalog: TERRANOVA HARDTEKK (slowed) under rayner",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
