@@ -1,6 +1,6 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "acb3a7a6d29fd0af55c9e794f2ed1055118a2c64",
+ "commit": "33ba7053c85da05c3723e378265db14af6c8d76a",
  "committed": "2026-12-02",
  "subject": "wip: Windows port",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",

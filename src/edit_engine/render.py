@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import subprocess
 from pathlib import Path
 
@@ -50,7 +51,7 @@ def render_plan(plan: EditPlan, job_dir: Path, out_path: Path, *, concurrency: i
         "@OUT@",
         "--props=@PROPS@",
         "--public-dir=@PUBLIC@",
-        f"--concurrency={concurrency or settings.render_concurrency}",
+        f"--concurrency={min(concurrency or settings.render_concurrency, os.cpu_count() or 1)}",  # Remotion refuses more
         "--codec=h264",
         f"--crf={crf}",
         *([f"--scale={scale:g}"] if scale != 1.0 else []),

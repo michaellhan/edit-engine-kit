@@ -1,6 +1,7 @@
 """Judge calibration: known-answer degradations are what they claim, and the metrics read verdicts correctly."""
 
 import subprocess
+from pathlib import Path
 
 import numpy as np
 
@@ -100,7 +101,7 @@ def test_user_favourite_beats_every_other_candidate(tmp_path):
                                                    {"favourite": None, "note": "captions too big"}]))
     assert latest_favourite(job) == "2-clandestine"
     pairs = user_pairs(tmp_path)
-    assert {(p.a.split("/")[-2], p.b.split("/")[-2]) for p in pairs} == {("2-clandestine", "1-cold-open"),
+    assert {(Path(p.a).parent.name, Path(p.b).parent.name) for p in pairs} == {("2-clandestine", "1-cold-open"),
                                                                          ("2-clandestine", "3-burden")}
     assert all(p.truth == "A" and p.kind == "user" for p in pairs)
     assert latest_favourite(tmp_path / "nojob") is None

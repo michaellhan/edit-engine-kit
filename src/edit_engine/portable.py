@@ -23,7 +23,7 @@ WINDOWS = os.name == "nt"
 
 @contextmanager
 def exclusive(f) -> Iterator[None]:
-    """Hold an exclusive lock shared by every process that appends to the open file `f`."""
+    """Hold an exclusive lock shared by every process that appends to the open file `f` (flushed before release)."""
     if not WINDOWS:
         import fcntl
 
@@ -31,6 +31,7 @@ def exclusive(f) -> Iterator[None]:
         try:
             yield
         finally:
+            f.flush()
             fcntl.flock(f, fcntl.LOCK_UN)
         return
     import msvcrt
@@ -46,6 +47,7 @@ def exclusive(f) -> Iterator[None]:
         try:
             yield
         finally:
+            f.flush()  # inside the lock: Windows appends are seek-to-end + write, not atomic like O_APPEND
             lk.seek(0)
             msvcrt.locking(lk.fileno(), msvcrt.LK_UNLCK, 1)
 
