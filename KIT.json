@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "03101bdc40a847bbe42bef79cd91fff27dd09f44",
+ "commit": "7c5792513bc5a537b09986dca5084e83667de517",
  "committed": "2026-12-02",
- "subject": "Music catalog: Heroes (David Bowie) under Steve Redgrave's fifth gold at Sydney 2000, Pinsent's hug in one long take",
+ "subject": "Music catalog: Ere Mela Mela (Mahmoud Ahmed) under Gebrselassie's Sydney 2000 10,000 m, the horns entering at the line",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
