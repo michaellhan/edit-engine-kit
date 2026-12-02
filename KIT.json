@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "d59d7b5e14a322f76fdc9f5689844d3455c113ad",
+ "commit": "1f78298387feafb91a5e5068a47c809d229a6c78",
  "committed": "2026-12-02",
- "subject": "Music catalog: Don't Stop Believin' (Journey) under Deion's 'you don't believe' presser edit",
+ "subject": "Footage cleanup: the auto run no longer waits for ratings (EDIT_ENGINE_ASSETCLEAN_UNRATED=1)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
