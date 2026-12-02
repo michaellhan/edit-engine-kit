@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "977472d56e8b722bbc7d2efae35b62c0e35862c2",
+ "commit": "d59d7b5e14a322f76fdc9f5689844d3455c113ad",
  "committed": "2026-12-02",
- "subject": "Music catalog: Mother (Danzig) under Ripley's 'Get away from her, you bitch!' (Aliens), Horner's Resolution and Hyperspace as its bait",
+ "subject": "Music catalog: Don't Stop Believin' (Journey) under Deion's 'you don't believe' presser edit",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
