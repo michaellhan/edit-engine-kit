@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "67e5518556088daedbc84358c6ca231054fa5903",
+ "commit": "717fb2121542240cf0a2ee6e5f6cf65dbe49fae8",
  "committed": "2026-12-01",
- "subject": "Music catalog: NO (Meghan Trainor) under Imran Khan's 'Absolutely not' clapback",
+ "subject": "Music catalog: Things Can Only Get Better (D:Ream), beat lands 15.94",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
