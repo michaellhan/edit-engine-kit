@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "a6d34a85be6eff388533f45512212bd80dc00e79",
+ "commit": "4b31a60401ba251eaa13c1c488b6671b11eb18d1",
  "committed": "2026-12-02",
- "subject": "Trending TikTok sounds: scan 166 edit accounts' latest posts (yt-dlp, public), rank named sounds by accounts/videos/views/recency; musiccatalog tiers songs by it",
+ "subject": "taste full_frame: a blurred fill must end on a straight edge, not just be smooth",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

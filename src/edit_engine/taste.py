@@ -44,6 +44,11 @@ SILENCE_DB = -40.0
 JUMP_DB = 8.0  # a persistent step this big (median of 1.5 s before vs after) in music-only stretches = "music jumps / changes volume"
 DROP_LIFT_DB = 4.0
 BAND_MIN = 0.08  # a static band at least this tall (fraction of height) top or bottom is a letterbox / square
+# blurred-fill band (taste._fill_edge, on 108x192 frames): every row softer than FILL_SOFT x the middle rows' detail
+# and no 5x9 patch above FILL_PATCH x it, then a straight edge (>= FILL_EDGE of the columns change by FILL_STEP)
+# into a picture at least FILL_SHARP as detailed; a band on one side only counts when dimmed below FILL_DIM of the
+# picture's brightness and the far side has an edge (>= FILL_MIRROR of the columns) at the mirrored row
+FILL_SOFT, FILL_PATCH, FILL_SHARP, FILL_EDGE, FILL_STEP, FILL_DIM, FILL_MIRROR = 0.5, 1.0, 0.6, 0.7, 0.06, 0.55, 0.55
 FACE_MIN, FACE_MAX = 0.06, 0.6  # readable face height as a fraction of the frame (bigger = extreme close-up)
 FX_SHARE_MAX = 0.5
 
@@ -345,33 +350,86 @@ def check_audio(db: np.ndarray, drop: float | None, plan=None) -> list[Finding]:
     return found
 
 
+def _edge_share(f: np.ndarray, r: int) -> float:
+    """Share of the columns whose colour changes across row r (rows r-2 vs r+1): a straight edge runs across them all."""
+    return float((np.abs(f[r + 1] - f[r - 2]).max(axis=1) > FILL_STEP).mean())
+
+
+def _row_peaks(detail: np.ndarray, bh: int = 5, bw: int = 9) -> np.ndarray:
+    """Per row, the most detailed bh x bw patch around it (box-filtered detail): one sharp head in a dark row shows."""
+    p = np.pad(detail, ((bh // 2, bh // 2), (bw // 2, bw // 2)), mode="edge")
+    c = np.pad(p.cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    return ((c[bh:, bw:] - c[:-bh, bw:] - c[bh:, :-bw] + c[:-bh, :-bw]) / (bh * bw)).max(axis=1)
+
+
+def _fill_edge(f: np.ndarray, rowd: np.ndarray, peaks: np.ndarray, mid: float) -> tuple[int, float]:
+    """A blurred fill above a fitted picture, seen from the top of `f` (flip it for the bottom): (the row where the
+    picture starts, the fill's brightness over the picture's just below) or (0, 0). A fill is soft in every row and
+    every patch (no part of the subject is in it) and ends on a straight edge: the picture's top runs across the
+    whole width, so nearly every column changes there. A smooth stage backdrop has no such edge (the subject starts
+    at a head) or is not soft all the way down (the head is inside it)."""
+    h = f.shape[0]
+    g = f.mean(axis=2)
+    best, score = (0, 0.0), 0.0
+    for r in range(max(3, int(np.ceil(BAND_MIN * h))), int(0.45 * h)):
+        step = _edge_share(f, r)
+        if step < FILL_EDGE or step <= score:
+            continue
+        below = slice(r + 1, r + 1 + h // 8)
+        # the last rows above the edge blend into the picture at 108x192 (and the patches reach 2 rows): skip them
+        if (float(rowd[:r - 2].max()) < FILL_SOFT * mid and float(peaks[:max(1, r - 4)].max()) < FILL_PATCH * mid
+                and float(rowd[below].mean()) > FILL_SHARP * mid):
+            best, score = (r, float(g[:r - 2].mean()) / (float(g[below].mean()) + 1e-3)), step
+    return best
+
+
 def _band_rows(frame: np.ndarray) -> tuple[float, float]:
-    """Height fraction of a static-looking band at the top and bottom: near-black rows or rows with almost no
-    detail compared with the middle of the frame (a blurred fill)."""
-    g = frame.mean(axis=2) / 255.0
+    """Height fraction of a static band at the top and bottom: a black letterbox, or a blurred fill around a
+    fitted picture (stills._blur_fill, a CapCut-style blur background)."""
+    f = frame.astype(np.float32) / 255.0
+    g = f.mean(axis=2)
     h = g.shape[0]
     row_std = g.std(axis=1)
-    grad = np.abs(np.diff(g, axis=1)).mean(axis=1)
-    mid = float(np.median(grad[h // 3: 2 * h // 3])) + 1e-4
 
-    def run(rows) -> int:
+    def black(rows) -> int:
         rows = list(rows)
-        n = dark = 0
+        n = 0
         for r in rows:
-            black = g[r].mean() < 0.06 and row_std[r] < 0.03
-            blur = grad[r] < 0.12 * mid
-            if not (black or blur):
+            if not (g[r].mean() < 0.06 and row_std[r] < 0.03):
                 break
             n += 1
-            dark += black
-        if n and dark * 2 > n:
-            # a letterbox ends on a straight line: the picture starts across the whole width. A dark stage or night
-            # sky ends where the subject begins (a head, a skyline), so the rows past it are still mostly black.
-            edge = g[rows[n:n + 3]]
-            if edge.size and float((edge > 0.08).mean()) < 0.5:
-                return 0
+        # a letterbox ends on a straight line: the picture starts across the whole width. A dark stage or night
+        # sky ends where the subject begins (a head, a skyline), so the rows past it are still mostly black.
+        edge = g[rows[n:n + 3]]
+        if n and edge.size and float((edge > 0.08).mean()) < 0.5:
+            return 0
         return n
-    return run(range(h)) / h, run(range(h - 1, -1, -1)) / h
+
+    # blurred fill: soft rows (little detail next to the middle of the frame) ending on a straight edge
+    detail = np.zeros_like(g)
+    detail[:, :-1] += np.abs(np.diff(g, axis=1))
+    detail[:-1] += np.abs(np.diff(g, axis=0))
+    rowd = detail.mean(axis=1)
+    peaks = _row_peaks(detail)
+    mid = float(np.median(rowd[h // 3: 2 * h // 3])) + 1e-4
+    top = _fill_edge(f, rowd, peaks, mid)
+    bot = _fill_edge(f[::-1], rowd[::-1], peaks[::-1], mid)
+
+    def fill(side, other, flipped) -> int:
+        r, dim = side
+        if not r:
+            return 0
+        # a fitted picture is centred, so its fill shows top and bottom at the same height. A band found on one side
+        # only counts when it is dimmed under the picture (stills darkens its fill to 0.35) and the far side has a
+        # straight edge at the mirrored row too. A bright sky above a horizon, a dark lectern under a speaker or a
+        # dark banner above a trophy is not that.
+        if other[0] and abs(other[0] - r) <= 0.03 * h:
+            return r
+        mirror = max(_edge_share(flipped, q) for q in range(max(2, r - 3), min(h - 2, r + 4)))
+        return r if dim < FILL_DIM and mirror >= FILL_MIRROR else 0
+    t = max(black(range(h)), fill(top, bot, f[::-1]))
+    b = max(black(range(h - 1, -1, -1)), fill(bot, top, f))
+    return t / h, b / h
 
 
 def check_picture(path: Path, duration: float, plan=None) -> list[Finding]:

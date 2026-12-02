@@ -106,6 +106,50 @@ def test_band_rows_detects_letterbox_and_blur_fill():
     assert top == 0
 
 
+def _picture(h: int, w: int, seed: int = 1) -> np.ndarray:
+    """A detailed picture: fine texture over a few broad colour blobs (sharp at 108 px wide, like real footage)."""
+    import cv2
+    rng = np.random.default_rng(seed)
+    broad = cv2.resize(rng.uniform(40, 220, (4, 3, 3)).astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+    fine = cv2.GaussianBlur(rng.normal(0, 45, (h, w, 3)).astype(np.float32), (0, 0), 0.7)
+    return np.clip(broad + fine, 0, 255).astype(np.uint8)
+
+
+def test_band_rows_catches_a_blurred_fill_around_a_fitted_picture():
+    import cv2
+    pic = _picture(61, 108)  # a 16:9 picture fitted into the 108x192 frame
+    fill = cv2.resize(pic, (341, 192))[:, 116:224]  # the same picture scaled to fill, blurred and dimmed
+    fill = (cv2.GaussianBlur(fill.astype(np.float32), (0, 0), 4) * 0.35).astype(np.uint8)
+    frame = fill.copy()
+    frame[65:126] = pic
+    top, bottom = taste._band_rows(frame)
+    assert abs(top - 65 / 192) < 0.03 and abs(bottom - 66 / 192) < 0.03
+    # not dimmed (a CapCut-style blur background): still caught, the bands match top and bottom
+    bright = cv2.GaussianBlur(cv2.resize(pic, (341, 192))[:, 116:224].astype(np.float32), (0, 0), 4).astype(np.uint8)
+    bright[65:126] = pic
+    assert min(taste._band_rows(bright)) >= taste.BAND_MIN
+
+
+def test_band_rows_ignores_a_smooth_bright_backdrop_above_the_subject():
+    # the Bukele CPAC case: a smooth red / blue stage backdrop fills the top third and runs straight into the
+    # speaker's head and shoulders; no straight edge where the picture starts, so the frame fills 9:16
+    h, w = 192, 108
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    t = np.clip((xx + yy * 0.8) / (w + h * 0.8), 0, 1)[..., None]
+    backdrop = (1 - t) * np.array([40, 60, 200], np.float32) + t * np.array([220, 40, 50], np.float32)
+    frame = backdrop.copy()
+    person = _picture(h, w, seed=2).astype(np.float32)
+    head = ((xx - 54) / 20) ** 2 + ((yy - 62) / 26) ** 2 <= 1
+    body = (yy >= 84) & (np.abs(xx - 54) <= 20 + (yy - 84) * 0.9)
+    frame[head | body] = person[head | body]
+    top, bottom = taste._band_rows(frame.astype(np.uint8))
+    assert top < taste.BAND_MIN and bottom < taste.BAND_MIN
+    # a bright smooth sky over a straight horizon (one side only, not dimmed) is scenery, not a fill
+    sky = person.copy()
+    sky[:60] = np.linspace(200, 120, 60)[:, None, None] * np.array([0.6, 0.8, 1.0], np.float32)
+    assert taste._band_rows(sky.astype(np.uint8))[0] < taste.BAND_MIN
+
+
 def test_ingest_reads_review_ratings(tmp_path, monkeypatch):
     out = tmp_path / "output" / "avant"
     out.mkdir(parents=True)
