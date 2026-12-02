@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b9625214587b5269a30786147d667e4311f64571",
+ "commit": "642ba1fb7f4d2c4c532c56a0361ac5f9228430d2",
  "committed": "2026-12-02",
- "subject": "MUSIC_TASTE.md: the 2-account trending bar and the no-experimental-picks guard",
+ "subject": "Music catalog: Alors on danse under farage-not-laughing-now-farewell-flags",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
