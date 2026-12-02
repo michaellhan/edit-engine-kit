@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "445e4991fadab6a97fd1c0fd5550c90cea7f2993",
+ "commit": "6ecdcab9855a3ca0f11fe35e55fddbc6510886b4",
  "committed": "2026-12-02",
- "subject": "Friend kit runs on Windows: setup.ps1, faster-whisper fallback, portable locks and Remotion launch",
+ "subject": "Music catalog: Bol\u00e9ro (Ravel) under Torvill and Dean's Sarajevo perfect sixes",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
