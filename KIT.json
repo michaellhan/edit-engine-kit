@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "e67139731919b72ed767cf64c62f270838c87d6f",
+ "commit": "c8f5bfc0d2809a335135cbd6b7287a7af55e7581",
  "committed": "2026-12-02",
- "subject": "Music catalog: Everybody Hurts (R.E.M.) under Michelle Kwan's Nagano 1998 free skate, silver behind Lipinski",
+ "subject": "Music catalog: Goldfinger (Shirley Bassey) under Michael Johnson's gold shoes and 19.32 at Atlanta 1996",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
