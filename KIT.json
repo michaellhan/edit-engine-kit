@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7e5e41402980bebb7ca363a8e08cff71965819db",
+ "commit": "73b21350c9e6ac5304d19661569a11f987d8dd9c",
  "committed": "2026-12-01",
- "subject": "Music catalog: We Ready (Archie Eversole) under Jimmy Butler's 'I call them teammates' presser-bar edit",
+ "subject": "Music catalog: Dreams (The Cranberries) under Katie Taylor's London 2012 boxing gold",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
