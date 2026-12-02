@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "342e56abb98ba9197e45f13e7a19b57dbdaeb7a1",
+ "commit": "6f281e1360c0dd99bebe3c45295021ec3dcde9bf",
  "committed": "2026-12-02",
- "subject": "Music catalog: The Terminator theme (Brad Fiedel) under Hermann Maier's Nagano crash to gold",
+ "subject": "Music catalog: Oops!... I Did It Again under Jessup's 'you're goddamn right I did' (A Few Good Men)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
