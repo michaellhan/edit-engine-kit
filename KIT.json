@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "9b7003934a38203062bdabf38a75f3ea24e42409",
+ "commit": "03e065358fb822dc1babedd1b5881308781b509e",
  "committed": "2026-12-02",
- "subject": "Music catalog: VOIDCORE (slowed) under vistisen-mr-trump-f-off",
+ "subject": "Music catalog: Currency under jesse-owens, Unravel (phonk) under mary-decker",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
