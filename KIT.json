@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "82c7149b05a7bf243164e010e06ea8727d5002b9",
+ "commit": "d46a9c0fc68a51cea7ae82eab901e3ef8fec16cb",
  "committed": "2026-12-01",
- "subject": "Music catalog: Finally (CeCe Peniston) under El Guerrouj's Athens 1500 m gold",
+ "subject": "Music catalog: Where Is My Mind (Maxence Cyrin) under Shutter Island's 'live as a monster' ending",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
