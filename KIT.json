@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1d79840de825170a993aa687a1007cf85f2805db",
+ "commit": "284d040affac3f876de0942fa188202cf4f84a16",
  "committed": "2026-12-02",
- "subject": "Music catalog: Dog Days Are Over under lula",
+ "subject": "Music catalog: NA MIRA (slowed) under top-gun-1986, the Danger Zone opening-scene bait tagged",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
