@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "330a8ba028c0c970b8b9638275c6d1575bd32ee0",
+ "commit": "ee815ca7c81147fee69b040c19ee8dbfa969c54e",
  "committed": "2026-12-01",
- "subject": "story: the intro's settle stops before a camera cut that sits right at its end (no run into an end card)",
+ "subject": "Music catalog: Without Me (inst lead) under Haliburton's 'I thought it was a three' choke-sign presser edit",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
