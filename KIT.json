@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7839c481aabdea8346250975ce02cefeb1e66fa2",
+ "commit": "03101bdc40a847bbe42bef79cd91fff27dd09f44",
  "committed": "2026-12-02",
- "subject": "Music catalog: Head Over Heels (Tears for Fears) under Greg Louganis's Seoul springboard gold",
+ "subject": "Music catalog: Heroes (David Bowie) under Steve Redgrave's fifth gold at Sydney 2000, Pinsent's hug in one long take",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
