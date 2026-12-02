@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "0a7aede9b2e1f664bc8455ba89b6dfbd79572afb",
+ "commit": "c35570aadce1756d396ed7c5b64e1b6d80cbe82c",
  "committed": "2026-12-02",
- "subject": "Music catalog: SOLTA and MALEMO (trending; YouTube copies, SoundCloud's are DRM-locked) tagged and reserved for alex-pereira and ronaldinho",
+ "subject": "Music catalog: High Noon under dick-fosbury, Never Knew under yuna-kim",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
