@@ -46,6 +46,13 @@ def _no_demucs(monkeypatch):
 
 
 @pytest.fixture(autouse=True)
+def _no_trending_gate(monkeypatch):
+    """Synthetic test songs are not in the music catalog: the trending-only song check (musiccatalog.song_guard) is
+    off unless a test turns it on (test_musiccatalog). Hard-no songs and title puns are still refused."""
+    monkeypatch.setenv("EDIT_ENGINE_TRENDING_GATE", "off")
+
+
+@pytest.fixture(autouse=True)
 def _no_user_rules(monkeypatch):
     """Tests never read or rewrite the real standing rules (user_rules.json, CLAUDE.md); test_userrules sets a path."""
     monkeypatch.setenv("EDIT_ENGINE_USER_RULES", "off")

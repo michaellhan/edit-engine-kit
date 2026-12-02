@@ -344,11 +344,20 @@ def music_options(project: Path, cache: Path, *, slowed: bool = True, only: list
     out: dict[str, MusicRef] = {}
     from .audio import time_scaled
     from .mixer import SLOWED_SPEED
+    from .musiccatalog import song_guard
     from .refmusic import apply_marks, load_marks
     from .vocals import music_vocals, scale_ranges
 
+    left_out: list[str] = []
     for f in _music_files(project / "music"):
         if only and f.stem not in only and f.name not in only:
+            continue
+        # trending TikTok sounds only, no experimental picks (user, 2026-12-02); a reference edit's own song
+        # (ref-music sidecar) is a TikTok sound the user chose
+        refuse, _ = song_guard(str(f), topic=project.name) if load_marks(f) is None else ([], [])
+        if refuse:
+            log.warning("music %s left out: %s", f.name, refuse[0])
+            left_out.append(f"{f.name}: {refuse[0]}")
             continue
         a = analyze_music(f, cache)
         vox = music_vocals(f, cache)  # lyrics/voice lines: music never enters mid-line or under a quote
@@ -376,6 +385,9 @@ def music_options(project: Path, cache: Path, *, slowed: bool = True, only: list
                                                                             svox)), b, svox)
             except Exception as exc:  # noqa: BLE001
                 log.warning("slowed treatment failed for %s: %s", f.name, exc)
+    if not out and left_out:
+        raise ValueError("no music this edit may use (trending TikTok sounds only, user rule "
+                         "trending-tiktok-audio-only):\n  " + "\n  ".join(left_out))
     return out
 
 

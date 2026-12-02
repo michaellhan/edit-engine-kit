@@ -201,3 +201,13 @@ def test_checked_in_files_load():
         assert data["fetched"] and data["source"] and isinstance(data["sounds"], list)
         assert all({"key", "title", "artist", "accounts", "videos", "median_views", "samples"} <= set(s)
                    for s in data["sounds"])
+
+
+def test_release_promos_are_not_part_of_the_title():
+    from edit_engine.trending import split_variant
+
+    assert split_variant("AGRESSAO Out November 13")[0] == "AGRESSAO"
+    assert split_variant("FUNK BATALLA UNRELEASED")[0] == "FUNK BATALLA"
+    assert split_variant("SONG - out now")[0] == "SONG"
+    assert split_variant("Way Out Now")[0] == "Way Out Now"  # a real title ending in "Out Now" stays
+    assert split_variant("Lights Out")[0] == "Lights Out"

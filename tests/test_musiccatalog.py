@@ -229,10 +229,52 @@ def test_suggest_offers_only_tiktok_tiered_songs_unless_any(monkeypatch):
     monkeypatch.setattr(mc, "trending_info", lambda s: {"accounts": 9} if s["stem"] == "not_like_us_kendrick_lamar"
                         else None)
     strict = mc.suggest(edit_type="hype", n=500, on_disk=False)
-    assert strict and all(mc.tiktok_tier(p.song)[0] for p in strict)
+    assert strict and all(mc.tiktok_tier(p.song)[0] in mc.OK_TIERS for p in strict)
     assert strict[0].stem == "not_like_us_kendrick_lamar" or any(p.stem == "not_like_us_kendrick_lamar" for p in strict)
     loose = mc.suggest(edit_type="hype", n=500, on_disk=False, any_song=True)
-    assert len(loose) > len(strict) and any(not mc.tiktok_tier(p.song)[0] for p in loose)
+    assert len(loose) > len(strict) and any(mc.tiktok_tier(p.song)[0] not in mc.OK_TIERS for p in loose)
+
+
+def test_one_account_is_not_a_trend_and_edit_audio_is_not_offered(monkeypatch):
+    """The user, 2026-12-02: "just use what's trending on tiktok no need to be experimental there". A sound one edit
+    account used in 45 days is "seen", a phonk / funk lane guess is "edit_audio": neither is offered or allowed."""
+    monkeypatch.setenv(mc.GATE_ENV, "on")
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [], "notes": {}})
+    accounts = {"not_like_us_kendrick_lamar": 2}
+    funk = next(s for s in mc.songs() if s["lane"] == "funk" and not mc.hard_no(s) and "hype" in s["fits"])
+    accounts[funk["stem"]] = 1
+    monkeypatch.setattr(mc, "trending_info", lambda s: {"accounts": accounts[s["stem"]]} if s["stem"] in accounts
+                        else None)
+    assert mc.tiktok_tier(mc.song("not_like_us_kendrick_lamar"))[0] == "trending"
+    assert mc.tiktok_tier(funk)[0] == "seen"
+    offered = {p.stem for p in mc.suggest(edit_type="hype", n=500, on_disk=False)}
+    assert offered == {"not_like_us_kendrick_lamar"}
+    refuse, _ = mc.song_guard(f"music/{funk['stem']}.m4a", topic="anyone", name="anyone-new-edit")
+    assert refuse and "not a trending TikTok sound" in refuse[0] and "no need to be experimental" in refuse[0]
+    assert "NOT a trending TikTok sound" in mc.describe(funk["stem"])
+    refuse, notes = mc.song_guard("music/not_like_us_kendrick_lamar.m4a", topic="anyone")
+    assert not refuse and any("2 edit accounts" in n for n in notes)
+
+
+def test_song_guard_allows_an_untrending_song_only_when_asked_heard_or_rendered(tmp_path, monkeypatch):
+    monkeypatch.setenv(mc.GATE_ENV, "on")
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [], "notes": {}})
+    monkeypatch.setattr(mc, "trending_info", lambda s: None)
+    s = next(s for s in mc.songs() if not mc.hard_no(s) and s["lane"] == "uk_rap")
+    path = f"music/{s['stem']}.m4a"
+    monkeypatch.chdir(tmp_path)
+    assert mc.song_guard(path, topic="x", name="x-new")[0]
+    refuse, notes = mc.song_guard(path, topic="x", name="x-new", asked="use this song for x")
+    assert not refuse and any("the user asked for it" in n for n in notes)
+    (tmp_path / "output" / "x").mkdir(parents=True)
+    (tmp_path / "output" / "x" / "x-old.mp4").write_bytes(b"")
+    refuse, notes = mc.song_guard(path, topic="x", name="x-old")
+    assert not refuse and any("rerender" in n for n in notes)
+    (tmp_path / "output" / ".offloaded").mkdir()
+    manifest = {"host": "macbook", "files": [{"rel": "x/x-moved.mp4"}]}  # renderclean's list of moved renders
+    (tmp_path / "output" / ".offloaded" / "macbook.json").write_text(json.dumps(manifest))
+    assert not mc.song_guard(path, topic="x", name="x-moved")[0]
+    assert mc.song_guard(path, topic="x", name="x-move")[0]
 
 
 def test_a_song_rejected_inside_an_edit_ranks_lower(monkeypatch):
@@ -272,11 +314,14 @@ def test_title_pun_reads_the_topic_not_filler_words():
     assert mc.title_pun({"title": "Dernière danse"}, "teddy-riner") == ""
 
 
-def test_song_guard_refuses_a_hard_no_song_in_a_spec():
+def test_song_guard_refuses_a_hard_no_song_in_a_spec(monkeypatch):
+    monkeypatch.setenv(mc.GATE_ENV, "on")
     rock = next(s for s in mc.songs() if s["lane"] == "rock")
     refuse, _ = mc.song_guard(f"music/{rock['stem']}.m4a", topic="anyone")
     assert refuse and "hard no" in refuse[0]
     refuse, notes = mc.song_guard(f"music/{rock['stem']}.m4a", scene="heard in the film's scene", topic="anyone")
     assert not refuse and any("heard in the scene" in n for n in notes)
     refuse, notes = mc.song_guard("music/not_in_the_catalog_at_all.m4a")
+    assert refuse and "not in the music catalog" in refuse[0]
+    refuse, notes = mc.song_guard("music/not_in_the_catalog_at_all.m4a", asked="the user named it")
     assert not refuse and "not in the music catalog" in notes[0]

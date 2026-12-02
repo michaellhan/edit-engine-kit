@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "f5b410ae2855fb8fb7ef9d73b89e79d4b1e77c3f",
+ "commit": "b9625214587b5269a30786147d667e4311f64571",
  "committed": "2026-12-02",
- "subject": "remotejob results copy: skip rsync's in-flight temp files (.name.XXXXXX) another copy into the mini leaves; they vanished mid-copy and failed two jobs' results (exit 23)",
+ "subject": "MUSIC_TASTE.md: the 2-account trending bar and the no-experimental-picks guard",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

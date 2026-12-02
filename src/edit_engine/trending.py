@@ -84,6 +84,11 @@ _TRAIL = re.compile(r"(?:\s+|\s*[-–—]\s*)((?:super |ultra |mega |hyper )?(?:
                     r"speed\s*up|nightcore|slowed down))\s*$", re.I)
 _DASH = re.compile(r"\s+[-–—]\s+")
 _FEAT_TAIL = re.compile(r"\s+(feat\.?|ft\.?|featuring)\s.*$", re.I)
+# a release promo in the sound's title ("AGRESSAO Out November 13", "FUNK BATALLA UNRELEASED", "X - out now"): not
+# part of the song's name
+_PROMO = re.compile(r"(?:\s+out\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}(?:st|nd|rd|th)?"
+                    r"|\s*[-–—|]\s*(?:out\s+now|available\s+now)|\s*[(\[](?:out\s+now|available\s+now|unreleased)[)\]]"
+                    r"|\s+unreleased)\s*!*$", re.I)
 _ARTIST_SPLIT = re.compile(r"\s*(?:,|&|;|/|\+|\bx\b|\bfeat\.?|\bft\.?|\bfeaturing\b|\bwith\b|\band\b)\s*", re.I)
 
 
@@ -124,7 +129,7 @@ def canon_variant(label: str) -> str:
 
 def split_variant(title: str | None) -> tuple[str, str | None]:
     """'EXCALIBUR (Ultra Slowed)' -> ('EXCALIBUR', 'ultra slowed'); feat. credits dropped; no variant -> None."""
-    t = (title or "").strip()
+    t = _PROMO.sub("", (title or "").strip())
     variants: list[str] = []
 
     def group(m: re.Match) -> str:

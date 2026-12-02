@@ -110,10 +110,17 @@ goes in. In code:
   spec's `song.scene` names the scene the song is actually heard in (the Joker stairs: Rock and Roll Part 2). Songs
   with a `scene` in the catalog are those exceptions. `musiccatalog hardno` lists them.
 - **No title puns** (`musiccatalog.title_pun`): a song whose title shares a word with the topic is refused the same way.
-- **TikTok tier** (`musiccatalog.tiktok_tier`): `trending` (a sound edit accounts post with now, from
-  `trending_sounds.json`), `liked` (the user loved it by ear or liked it inside an edit), `edit_audio` (phonk, funk,
-  hardtekk, slowed rap, hyperpop: the edit-audio lanes). `suggest` only offers tiered songs (`--any` for the rest)
-  and ranks trending > liked > edit audio.
+- **TikTok tier** (`musiccatalog.tiktok_tier`): `trending` (2+ edit accounts post with it now, from
+  `trending_sounds.json`: `TREND_MIN_ACCOUNTS`), `liked` (the user liked it inside an edit), `seen` (one edit account
+  used it in 45 days: not a trend), `edit_audio` (phonk, funk, hardtekk, slowed rap, hyperpop: a lane guess).
+- **No experimental picks** (the user, later on 2026-12-02: "make sure the songs are good for next batches just use
+  what's trending on tiktok no need to be experimental there"): a new edit may only use `trending` or `liked`
+  (`OK_TIERS`). `suggest` offers nothing else (`--any` shows the rest, for looking only); `song_guard` refuses the
+  rest and any uncatalogued file in story / mog / treatment / songswap, and `create` leaves such tracks out. Only
+  three things let one through: `song.scene` (heard in that scene), `song.asked` (the user's own words naming the
+  song) or a render of that spec name already existing (a rerender keeps its song). The pool is small (~35 sounds
+  clear the bar plus the liked ones): widen it by adding edit accounts to `trending_accounts.json` and rescanning,
+  never by lowering the bar.
 - **Verdicts inside edits** (`songverdict.py` -> `work/feedback/song_verdicts.json`): the user's site notes ("wrong
   song", "song fits") mapped to the song under each edit. A song rejected inside an edit ranks far lower
   (`REJECTED_WEIGHT` per rejection) and `describe` says WRONG SONG; refreshed when older than 6 h.

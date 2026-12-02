@@ -216,6 +216,10 @@ class Song(BaseModel):
     # hard-no song (classic rock, oldies, novelty...) or a title pun on the topic under an edit (user rule
     # trending-tiktok-audio-only, 2026-12-02; musiccatalog.song_guard)
     scene: str = ""
+    # the user's own words asking for this song ("use Toxic for Amy Dunne"): only that lets a new edit use a song
+    # that is not a trending TikTok sound (2+ edit accounts post with it now) or one the user liked in an edit
+    # (2026-12-02: "just use what's trending on tiktok no need to be experimental there")
+    asked: str = ""
 
 
 class MusicCue(BaseModel):
@@ -342,11 +346,14 @@ def check_talking_intro(spec: StorySpec) -> None:
 
 def check_song(spec: StorySpec, project: Path, notes: list[str]) -> None:
     """Trending TikTok audios only (user rule trending-tiktok-audio-only, 2026-12-02: most of 60 edits came back
-    "wrong song"): refuse a hard-no song or a title pun on the project's subject unless song.scene says the song is
-    heard in that scene; note the song's TikTok tier and what the user said about it in other edits."""
+    "wrong song"; then "just use what's trending on tiktok no need to be experimental there"): refuse a hard-no
+    song or a title pun on the project's subject unless song.scene says the song is heard in that scene, and a song
+    that is not trending (or liked by the user in an edit) unless song.asked holds the user's words or this spec
+    was rendered before (a rerender keeps its song); note the song's TikTok tier and the user's verdicts on it."""
     from .musiccatalog import song_guard
 
-    refuse, said = song_guard(spec.song.path, scene=spec.song.scene, topic=project.name)
+    refuse, said = song_guard(spec.song.path, scene=spec.song.scene, topic=project.name, name=spec.name,
+                              asked=spec.song.asked)
     notes.extend(said)
     if refuse:
         raise ValueError(f"{spec.name}: " + " ".join(refuse))
