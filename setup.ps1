@@ -19,8 +19,14 @@ function Run {  # a native command; stop when it fails (no named parameters: pip
   if ($LASTEXITCODE -ne 0) { Die "$($args -join ' ') failed (exit $LASTEXITCODE)" }
 }
 function Refresh-Path {  # pick up what winget just installed without opening a new terminal
-  $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" +
-              [Environment]::GetEnvironmentVariable("Path", "User") + ";" + $env:Path
+  # each folder once: cmd.exe (npm's install scripts) stops finding programs when PATH passes ~8 KB
+  $seen = @{}; $parts = @()
+  $all = @([Environment]::GetEnvironmentVariable("Path", "Machine"), [Environment]::GetEnvironmentVariable("Path", "User"), $env:Path) -join ";"
+  foreach ($d in $all.Split(";")) {
+    $k = $d.Trim().TrimEnd("\").ToLowerInvariant()
+    if ($k -and -not $seen.ContainsKey($k)) { $seen[$k] = 1; $parts += $d.Trim() }
+  }
+  $env:Path = $parts -join ";"
 }
 function Has($cmd) { [bool](Get-Command $cmd -ErrorAction SilentlyContinue) }
 function Hash([string[]]$files) {
