@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "9f5046d6565223c26f38964b8bde22f01b494054",
+ "commit": "4c8f5d2f0fc54e3cab1ef83c0eac27c024df7bec",
  "committed": "2026-12-01",
- "subject": "Music catalog: vocals tags back on schema; check and use reject off-schema tags",
+ "subject": "Music catalog: Is She With You? and the Beautiful Lie bait (Zimmer & Junkie XL) under Batman v Superman's 'do you bleed' switch-up",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
