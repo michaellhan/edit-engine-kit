@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6d253043579812ad82430071d9ffb1a41e7adf89",
+ "commit": "82c7149b05a7bf243164e010e06ea8727d5002b9",
  "committed": "2026-12-01",
- "subject": "Music catalog: Who Want Smoke?? (Nardo Wick) under Anthony Edwards' 'see y'all for Game 7' presser-bar edit",
+ "subject": "Music catalog: Finally (CeCe Peniston) under El Guerrouj's Athens 1500 m gold",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
