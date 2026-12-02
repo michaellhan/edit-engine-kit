@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "717fb2121542240cf0a2ee6e5f6cf65dbe49fae8",
+ "commit": "f90cb478817475223900168a2bfdddd9972c4aa1",
  "committed": "2026-12-01",
- "subject": "Music catalog: Things Can Only Get Better (D:Ream), beat lands 15.94",
+ "subject": "Music catalog: One Of The Girls (The Weeknd, JENNIE, Lily-Rose Depp) under Noelle vs Vanica (Black Clover)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
