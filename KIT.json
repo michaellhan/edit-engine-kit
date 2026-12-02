@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "72280b0fce3efa55b6dbd4ed52d771649bbe86cd",
+ "commit": "1cdbac3cc9334edb55ead84a375b002a8593a85b",
  "committed": "2026-12-02",
- "subject": "Music catalog: The Man (Taylor Swift) under Ardern's 'did anyone ask Barack Obama and John Key' clapback",
+ "subject": "Music catalog: Non-Stop (Hamilton) under Doss's 'help me get one more' (Hacksaw Ridge)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
