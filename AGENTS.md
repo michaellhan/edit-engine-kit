@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `84051150da` (2026-12-02) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `e436c54320` (2026-12-02) (KIT.json). It runs every job
 on this computer: an Apple-silicon Mac or a Windows 10/11 PC (x64). Updates arrive with `make update` (Mac) or
 `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update` (Windows). Don't edit the engine's code here unless you
 mean to keep a local change: the next update can conflict with it.
@@ -132,8 +132,12 @@ caption design: the user's "franz captions" (the 4 inbox-1129 refs' kinetic type
 music pairing (docs/MUSIC_TASTE.md):
   ├─ musiccatalog.py + music_catalog.json  every song tagged (lane, moods, energy, fits edit types, user rating);
   │                 suggest / describe / pairing_guide feed `create`'s director
-  └─ musictaste.py   by-ear rating pages (output/music-taste*/review.html): full songs from their drop;
-                     `pairing` -> output/music-pairing: songs rated per edit type beside a loop of that edit
+  ├─ musictaste.py   by-ear rating pages (output/music-taste*/review.html): full songs from their drop;
+  │                 `pairing` -> output/music-pairing: songs rated per edit type beside a loop of that edit
+  ├─ trending.py + trending_accounts.json -> trending_sounds.json  what TikTok edit accounts post with now (scan,
+  │                 list, rank); trendlib.py fetch / tag puts the top sounds in assets/music-library + the catalog
+  ├─ songverdict.py  the user's "wrong song" / "song fits" site notes -> per-song verdicts (suggest ranks by them)
+  └─ songswap.py     a finished spec's song swapped: copy named for the new song, drop / payoff re-timed
 niche research (`python -m edit_engine.niches`, docs/NICHES.md):
   └─ niches/         probe (public TikTok metrics, the only source of numbers) -> build (re-fetch, score, rank)
                      -> data/niches.json: 60 micro-niches, evidence-levelled, each with style, brief, footage
@@ -270,6 +274,9 @@ powershell -ExecutionPolicy Bypass -File setup.ps1 [-Update]   # Windows: the sa
 .venv/bin/python -m edit_engine.musictaste build [--only P --out DIR]   # by-ear rating page; then `musiccatalog refresh`
 .venv/bin/python -m edit_engine.musictaste pairing   # songs rated per edit type (fits/maybe/no); then `musiccatalog refresh`
 .venv/bin/python -m edit_engine.musiccatalog use STEM TOPIC   # this edit uses the song; `suggest --fresh` skips it
+.venv/bin/python -m edit_engine.trending scan | list [--niche X]   # trending TikTok sounds on edit accounts (public)
+.venv/bin/python -m edit_engine.trendlib fetch -n 110 && .venv/bin/python -m edit_engine.trendlib tag   # into the library
+.venv/bin/python -m edit_engine.songswap SPEC STEM [--payoff T]   # copy of a spec with another song, re-timed
 .venv/bin/edit-engine avant <job|candidate dir> --concept NAME [--scale 0.5] [--label L]
                                    # an avant form over a finished edit -> output/avant/; --list, --no-render
 .venv/bin/edit-engine verify output/x.mp4

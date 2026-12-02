@@ -96,6 +96,52 @@ Round-2 files are in `assets/music-taste/music/<stem>` (e.g. `phantom_esdeekid_r
   (Daddy Cool, Rasputin) and indie (Kids) are not.
 - The user doesn't know song names: offer songs by ear (the musictaste page), not by title.
 
+## 2026-12-02: trending TikTok audios only, hard-no genres
+
+The user, after rating ~60 new edits, most "wrong song": "your song selection is mostly atrocious stick to trending
+tiktok audios ... some genres are hard nos". The cause: the old "title relates to the subject" clause produced
+title-pun oldies and classic rock (Summer of '69 under Summer McIntosh, Born to Run under Kipchoge, Waka Waka under
+Iniesta). Standing rule `trending-tiktok-audio-only` (src/edit_engine/user_rules.json) says what worked and what never
+goes in. In code:
+
+- **Hard no** (`musiccatalog.hard_no`): the catalog's `hard_no_lanes` (rock, retro_pop, novelty) and a `hard_no`
+  reason on songs in other lanes (oldies, crooners, bossa / samba / son, national songs, film themes...). Never
+  offered by `suggest`, refused by `musiccatalog use` and by story / mog / treatment (`story.check_song`) unless the
+  spec's `song.scene` names the scene the song is actually heard in (the Joker stairs: Rock and Roll Part 2). Songs
+  with a `scene` in the catalog are those exceptions. `musiccatalog hardno` lists them.
+- **No title puns** (`musiccatalog.title_pun`): a song whose title shares a word with the topic is refused the same way.
+- **TikTok tier** (`musiccatalog.tiktok_tier`): `trending` (a sound edit accounts post with now, from
+  `trending_sounds.json`), `liked` (the user loved it by ear or liked it inside an edit), `edit_audio` (phonk, funk,
+  hardtekk, slowed rap, hyperpop: the edit-audio lanes). `suggest` only offers tiered songs (`--any` for the rest)
+  and ranks trending > liked > edit audio.
+- **Verdicts inside edits** (`songverdict.py` -> `work/feedback/song_verdicts.json`): the user's site notes ("wrong
+  song", "song fits") mapped to the song under each edit. A song rejected inside an edit ranks far lower
+  (`REJECTED_WEIGHT` per rejection) and `describe` says WRONG SONG; refreshed when older than 6 h.
+
+### Trending sounds: scan, fetch, tag
+
+    python -m edit_engine.trending scan                 # 166 edit accounts' latest posts (public, yt-dlp), ~12 min
+    python -m edit_engine.trending list [--niche nba]   # the ranking: accounts using it, videos, views, recency
+    python -m edit_engine.trendlib fetch -n 110         # download the top sounds not in the catalog yet
+    python -m edit_engine.trendlib tag                  # drops (loudness), one Gemini listen each, catalogue them
+
+`trending_accounts.json` lists the accounts (13 niches). The 2026-12-02 scan: 2,195 videos, 73% "original sound"
+(re-uploads, song unknown); slowed Brazilian montagem / phonk lead soccer, motorsport and fighting, US rap leads NBA
+and NFL. Only ~40 named sounds are used by two or more accounts, so treat the ranking below that as a preference, not
+proof. Re-scan every day or two (pulls are cached 12 h). Fetched files land in `assets/music-library/music/` with
+`.src.txt`, `.info.json` and `.trend.json` (the sound's numbers); catalog notes start "trending TikTok sound #N".
+
+### Swapping the song of a finished edit
+
+    python -m edit_engine.songswap assets/P/story/SPEC.json STEM [--payoff T]
+
+Copies the spec to `<name without the old song>-<new song>.json`, copies the song into the project, and re-times it:
+a `drop` spec gets the new song's strongest drop; a long-take `start` spec keeps its payoff on a hit (T = the
+payoff's timeline second, estimated from the old song when not given). The original spec and render are untouched.
+The 2026-12-02 redos (`work/redo_songs/`: plan.json, driver.py, state.json, logs/) used it for every edit the user
+marked "wrong song" (on the Queue tab) and for the best of the 175 unrated edits with hard-no songs, which were moved
+off the New tab to `output/superseded/hard-no-song/` (README there lists each and how to restore it).
+
 ## Night 3 library (2026-11-29): unrated, picked from TikTok evidence
 
 `assets/music-library/music/` holds 103 songs added for the batch-B edits: the songs under our reference TikToks

@@ -309,6 +309,11 @@ def maybe_run_remote(argv: list[str], *, module: str | None = None) -> None:
         return
     cmd = module.rsplit(".", 1)[-1] if module else next((a for a in argv if not a.startswith("-")), None)
     if cmd in REMOTE_COMMANDS and "-h" not in argv and "--help" not in argv:
+        from .ratedguard import check
+
+        # A render the user rated is never written over unless asked (exit 65, nothing runs). First: before track()
+        # sets EDIT_ENGINE_QUEUE_ID for a job that renders an existing name, and before the upload to the mini
+        check(cmd, argv)
         from .userrules import refresh
 
         refresh()  # notes marked "for all edits" become rules before the job starts (and ship with src/ to the mini)

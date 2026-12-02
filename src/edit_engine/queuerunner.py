@@ -410,7 +410,7 @@ def prep_supervise(qid: str) -> None:
     print(f"[queuerunner {_now()}] --plan-only check for {qid}: {_short(p['cmd'])}", flush=True)
     rc: int | None = None
     try:
-        rc = subprocess.run(p["cmd"], cwd=REPO_ROOT, env=_job_env(), stdin=subprocess.DEVNULL,
+        rc = subprocess.run(p["cmd"], cwd=REPO_ROOT, env=_job_env(qid), stdin=subprocess.DEVNULL,
                             timeout=RENDER_TIMEOUT_S).returncode
     except subprocess.TimeoutExpired:
         rc = 124
@@ -476,12 +476,15 @@ def _launch(qid: str, log: Path, mode: str = "_supervise") -> None:
                     str(VENV / "python"), qid, str(log)], cwd=REPO_ROOT, check=True, start_new_session=True)
 
 
-def _job_env() -> dict:
+def _job_env(qid: str | None = None) -> dict:
     # QUEUE_TRACK off: queuetrack.py would list a runner job as a second "asked in Claude" item; the runner already
     # owns this item's status
+    # EDIT_ENGINE_QUEUE_ID: the job is this item's asked-for rerender, so ratedguard lets it write over the rated
+    # render it redoes (queuetrack is off, so it adds nothing there)
     # EDIT_ENGINE_LOCAL_FALLBACK: with EDIT_ENGINE_QUEUE_LOCAL_OK=1 a job may still run here when no mini answers;
     # otherwise it waits for the mini and exits 75 (remote.with_host)
     return {**os.environ, "PYTHONUNBUFFERED": "1", "EDIT_ENGINE_QUEUE_TRACK": "off",
+            **({"EDIT_ENGINE_QUEUE_ID": qid} if qid else {}),
             **({"EDIT_ENGINE_LOCAL_FALLBACK": "1"} if LOCAL_OK else {})}
 
 
@@ -652,7 +655,7 @@ def supervise(qid: str) -> None:
         print(f"dry run: not running the job (would run: {shlex.join(r['cmd'])})", flush=True)
         rc: int | None = 0
     else:
-        env = _job_env()
+        env = _job_env(qid)
         try:
             # caffeinate -i: idle sleep would drop the ssh session and with it the mini job
             rc = subprocess.run(["/usr/bin/caffeinate", "-i", *r["cmd"]], cwd=REPO_ROOT, env=env,
