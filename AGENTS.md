@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `c39c62d13d` (2026-12-01) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `6d25304357` (2026-12-01) (KIT.json). It runs every job
 on this Mac. Updates arrive with `make update`. Don't edit the engine's code here unless you mean to keep a local
 change: the next update can conflict with it.
 

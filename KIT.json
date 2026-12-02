@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c39c62d13dcf8c5fa96fe9c7119082b613e9f33f",
+ "commit": "6d253043579812ad82430071d9ffb1a41e7adf89",
  "committed": "2026-12-01",
- "subject": "Music catalog: NO (Meghan Trainor), drop 22.07 after a dead-silent bar",
+ "subject": "Music catalog: Who Want Smoke?? (Nardo Wick) under Anthony Edwards' 'see y'all for Game 7' presser-bar edit",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
