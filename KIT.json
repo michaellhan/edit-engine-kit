@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1f78298387feafb91a5e5068a47c809d229a6c78",
+ "commit": "023260a737a8947560203c756841596d7477c55a",
  "committed": "2026-12-02",
- "subject": "Footage cleanup: the auto run no longer waits for ratings (EDIT_ENGINE_ASSETCLEAN_UNRATED=1)",
+ "subject": "Music catalog: In the Air Tonight (Phil Collins) under Creasy's 'I wish you had more time' (Man on Fire), the drum fill on the drop",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 78
+ "pinned_packages": 79
 }
