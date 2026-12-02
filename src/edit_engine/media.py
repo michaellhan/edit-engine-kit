@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 from dataclasses import dataclass
@@ -17,7 +18,8 @@ class MediaError(RuntimeError):
 def require_binary(name: str) -> str:
     path = shutil.which(name)
     if not path:
-        raise MediaError(f"`{name}` not found on PATH. Install it (e.g. `brew install ffmpeg`).")
+        hint = ("run setup.ps1, then open a new terminal" if os.name == "nt" else "e.g. `brew install ffmpeg`")
+        raise MediaError(f"`{name}` not found on PATH. Install it ({hint}).")
     return path
 
 

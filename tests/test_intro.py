@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
@@ -16,7 +17,7 @@ FPS = 30
 
 def test_parse_intro():
     s = parse_intro("clips/karp.mp4@12.5-31")
-    assert (s.path.endswith("clips/karp.mp4"), s.start, s.end) == (True, 12.5, 31.0)
+    assert (Path(s.path) == Path("clips/karp.mp4"), s.start, s.end) == (True, 12.5, 31.0)
     assert parse_intro("a.mp4@1:02.5-1:20").start == pytest.approx(62.5)
     assert parse_intro("a.mp4@-10").start is None and parse_intro("a.mp4@-10").end == 10
     whole = parse_intro("a.mp4")

@@ -25,6 +25,14 @@ jobs:
         shell: powershell
         run: powershell -ExecutionPolicy Bypass -File setup.ps1
 
+      - name: New terminal (the PATH and PYTHONUTF8 that setup set for the user)
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          foreach ($scope in "User", "Machine") {
+            [Environment]::GetEnvironmentVariable("Path", $scope).Split(";") | Where-Object { $_ } | Add-Content $env:GITHUB_PATH
+          }
+
       - name: setup.ps1 again (nothing to do)
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         shell: powershell
