@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4c364afdca3428f5b0601be221b1ff7496b9462e",
+ "commit": "5a5d05759347d79c5358dae1161a7157fd976dea",
  "committed": "2026-12-02",
- "subject": "Music catalog: Things Can Only Get Better lane dance -> dance_classic (dance is not a catalog lane)",
+ "subject": "Music catalog: Automotivo Bibi Fogosa, Sua Cavalona (hardstyle) and Von Dutch under the Wemby and Ben Johnson presser edits",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
