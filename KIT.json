@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "f90cb478817475223900168a2bfdddd9972c4aa1",
+ "commit": "b007b88ed33850914543f88f43e91f2a9f90a58b",
  "committed": "2026-12-01",
- "subject": "Music catalog: One Of The Girls (The Weeknd, JENNIE, Lily-Rose Depp) under Noelle vs Vanica (Black Clover)",
+ "subject": "Music catalog: Diva (Beyonce) under Sha'Carri Richardson's Paris 4x100 m anchor leg",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
