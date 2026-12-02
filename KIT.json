@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "023260a737a8947560203c756841596d7477c55a",
+ "commit": "7839c481aabdea8346250975ce02cefeb1e66fa2",
  "committed": "2026-12-02",
- "subject": "Music catalog: In the Air Tonight (Phil Collins) under Creasy's 'I wish you had more time' (Man on Fire), the drum fill on the drop",
+ "subject": "Music catalog: Head Over Heels (Tears for Fears) under Greg Louganis's Seoul springboard gold",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
