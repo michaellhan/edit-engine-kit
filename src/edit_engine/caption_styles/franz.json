@@ -1,0 +1,236 @@
+{
+  "name": "franz",
+  "label": "franz captions",
+  "about": "The user's name (2026-11-30) for the kinetic lyric / speech typography of four reference edits in assets/references/inbox-1129 (Demon Slayer by bnx.sfx, the favourite; Gojo by dodobowe; Kirishima by 4.vfxxx; Quincy Hall by gucciprodz_). The words are part of the edit: they land on the sung or spoken frame and change with the music. Three sizes do the emphasis: ordinary words small and thin (Kirishima's italic 'THIS IS MY QUIRK'), a short line set big in a font of its own (Demon Slayer: every phrase a different face and colour, 'mark has' cream condensed between the eyes, 'shockingly that person is not' pink rounded beside a profile), and the punch word giant, ultra-condensed and stretched tall across the frame for a few frames ('INDESTRUCTIBLE', 'RED' / 'RIOT', 'APPEARED', 'THE STRONGEST'). Colours come from the shot (the eyes' pink, the red set, the hat's cream), white on dark and black on light otherwise. Text sits around faces, never on a mouth; a giant word over a face goes difference-blended so the face shows through.",
+  "refs": [
+    "assets/references/inbox-1129/bnx.sfx_7705861532105673990.mp4",
+    "assets/references/inbox-1129/dodobowe_7700828500885851405.mp4",
+    "assets/references/inbox-1129/4.vfxxx_7705769954636827924.mp4",
+    "assets/references/inbox-1129/gucciprodz__7699206966157004062.mp4"
+  ],
+  "cards": {
+    "max_words": 4,
+    "max_line_chars": 10,
+    "gap_break_s": 0.32,
+    "min_frames": 6,
+    "tail_frames": 5,
+    "max_hold_s": 2.0,
+    "end_on_cut_frames": 8,
+    "snap_cut_frames": 2
+  },
+  "tiers": {
+    "whisper": {
+      "fonts": [
+        {
+          "family": "Inter",
+          "weight": 400,
+          "italic": true,
+          "case": "upper",
+          "tracking": 0.01,
+          "em": 0.62
+        }
+      ],
+      "size_w": 0.085,
+      "shadow": "soft",
+      "color": "base",
+      "width": 0.84,
+      "line_chars": 26
+    },
+    "normal": {
+      "fonts": [
+        {
+          "family": "Anton",
+          "weight": 400,
+          "case": "lower",
+          "tracking": 0.0,
+          "em": 0.5,
+          "scale": 1.15
+        },
+        {
+          "family": "Poppins",
+          "weight": 800,
+          "case": "lower",
+          "tracking": -0.02,
+          "em": 0.62,
+          "scale": 0.92
+        },
+        {
+          "family": "League Gothic",
+          "weight": 400,
+          "case": "upper",
+          "tracking": 0.01,
+          "em": 0.36,
+          "scale": 1.35
+        },
+        {
+          "family": "Playfair Display",
+          "weight": 700,
+          "italic": true,
+          "case": "as_is",
+          "tracking": 0.0,
+          "em": 0.55,
+          "scale": 1.0
+        },
+        {
+          "family": "Oswald",
+          "weight": 600,
+          "case": "upper",
+          "tracking": 0.02,
+          "em": 0.5,
+          "scale": 1.05
+        },
+        {
+          "family": "Tinos",
+          "weight": 700,
+          "case": "upper",
+          "tracking": 0.02,
+          "em": 0.66,
+          "scale": 0.9
+        }
+      ],
+      "size_w": 0.2,
+      "shadow": "lift",
+      "color": "accent_or_base",
+      "accent_every": 3,
+      "width": 0.82,
+      "emph_scale": 1.18
+    },
+    "punch": {
+      "fonts": [
+        {
+          "family": "League Gothic",
+          "weight": 400,
+          "case": "upper",
+          "tracking": 0.0,
+          "em": 0.36
+        },
+        {
+          "family": "Anton",
+          "weight": 400,
+          "case": "upper",
+          "tracking": 0.0,
+          "em": 0.5
+        },
+        {
+          "family": "League Gothic",
+          "weight": 400,
+          "case": "upper",
+          "tracking": 0.0,
+          "em": 0.36
+        },
+        {
+          "family": "Tinos",
+          "weight": 700,
+          "case": "upper",
+          "tracking": -0.01,
+          "em": 0.66
+        }
+      ],
+      "fill": 0.5,
+      "width": 0.94,
+      "shadow": "none",
+      "color": "accent_or_base",
+      "blend_over_face": "difference",
+      "hold_min": 6,
+      "speech_size_w": 0.2
+    }
+  },
+  "punch": {
+    "max_share": 0.2,
+    "min_gap_s": 1.4,
+    "lyrics_min_gap_s": 3.0,
+    "snap_beat_frames": 3,
+    "min_chars": 3,
+    "hold_beats": [
+      0.5,
+      2.0
+    ],
+    "strobe": true
+  },
+  "colour": {
+    "base_on_dark": "#ffffff",
+    "base_on_light": "#0c0c0c",
+    "light_luma": 0.62,
+    "accent_min_sat": 0.42,
+    "accent_min_val": 0.35,
+    "accent_min_share": 0.015,
+    "min_contrast": 3.0
+  },
+  "placement": {
+    "ys": [
+      0.5,
+      0.42,
+      0.6,
+      0.33,
+      0.7,
+      0.26,
+      0.78
+    ],
+    "side_xs": [
+      0.3,
+      0.7
+    ],
+    "face_margin": 0.035,
+    "outro_free": true
+  },
+  "behind": {
+    "about": "Giant words behind the subject (behind.py): a giant lyric word goes behind the person or character when the subject covers 6-42% of the word (no frame over 60%), so the figure is seen in front and the word still reads; otherwise it stays in front (difference over a face). Person matte, else Vision's subject lift (anime, game art).",
+    "enabled": true,
+    "min_cover": 0.06,
+    "max_cover": 0.42,
+    "peak_cover": 0.6,
+    "matte": "auto",
+    "spread": 0.003,
+    "feather": 0.002
+  },
+  "measured": {
+    "source": "python -m edit_engine.captionstudy (work/caption_study/franz-anime, 2026-11-30): the 3 anime refs, 48 captions in 104 s",
+    "heights_are": "Vision line box / frame height (about cap height for all caps); font size ~ height x 1.28",
+    "small": {
+      "height": 0.047,
+      "range": [
+        0.025,
+        0.065
+      ],
+      "frames": 24,
+      "words": 2,
+      "glyph_aspect": 0.72,
+      "reveal": 0.31
+    },
+    "mid": {
+      "height": 0.137,
+      "range": [
+        0.086,
+        0.165
+      ],
+      "frames": 20,
+      "words": 2,
+      "glyph_aspect": 0.57,
+      "reveal": 0.6
+    },
+    "giant": {
+      "height": 0.474,
+      "range": [
+        0.291,
+        0.985
+      ],
+      "frames": 10,
+      "frames_range": [
+        2,
+        33
+      ],
+      "words": 1,
+      "glyph_aspect": 0.2
+    },
+    "starts_on_cut": 0.33,
+    "starts_on_cut_chance": 0.14,
+    "starts_on_beat": 0.35,
+    "starts_on_beat_chance": 0.28,
+    "ends_on_cut": 0.5,
+    "over_a_face": 0.0,
+    "centre_middle_third": 0.71,
+    "per_min": 27.7,
+    "colours": "giants black 11 / white 9 / orange 1 / red 1; mid white 4 / black 3 / red 1 / cream 1",
+    "applied": "whisper 0.085 W (width-fitted), normal 0.2 W stacked at 10 chars, giant fill 0.5 for 0.5-2 beats, starts snap to a cut within 2 frames, accent on every 3rd line card"
+  }
+}

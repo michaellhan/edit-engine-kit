@@ -1,0 +1,233 @@
+{
+ "style": "anime",
+ "essence": "Anime edits are high-contrast, two-gear narrative-to-payoff shorts built around one crystal-clear idea—an iconic power-up, an emotional character parallel, a badass standoff, or a comedic tonal twist. Rather than spamming random fight clips from frame one, the best edits hook immediately with recognizable dialogue, stark visual contrast, or lyric sync, hold tension patiently so the premise lands, and detonate cleanly on the beat drop into rhythmic, tightly synced action and aura showcases before exiting sharply for replays.",
+ "hook_patterns": [
+  "Dialogue or quote cold open with immediate clear premise: start frame 0 on an iconic line, sarcastic exchange, or breaking-news/lore statement using word-synced caption text over music: duck so viewers lock into the setup immediately (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7164418386884087045, TikTok_7570074605528829206, TikTok_7518908405004668182).",
+  "Visual contrast cold open: open on an arresting threat, explosion, or high-contrast dark profile for 2-4 beats before snapping to the calm hero in an opposing color palette (TikTok_7066848865374178566, TikTok_7176367736094739717, TikTok_7388151221896383750).",
+  "Diegetic SFX cold open with music silent: withhold the song for 1-4 beats while a physical sound (weapon swing/chop, heavy breathing, ambient wind) hits dry into a crisp character title card, then bring the groove in cleanly (TikTok_7499896162980269318, TikTok_7356950764507434272, TikTok_7176367736094739717).",
+  "Lyric-to-character kinetic cold open: sync an instantly recognizable opening vocal line directly to character mouth movement, emotion, or lore with kinetic typography across the first 2-8 beats (TikTok_7408528135517474080, TikTok_7516558415536213254, TikTok_7533305082209930498).",
+  "Character dossier or roll-call hook: open with a stark date/title card or rapid 3-character name announcements to frame the edit as a high-craft showcase from second one (TikTok_7498729966985628983, TikTok_7600016928698043679, TikTok_7635312266388278549, TikTok_7594259561410825474)."
+ ],
+ "arcs": [
+  "Two-Gear Punchline-to-Drop (12-18s, loop-ready, preferred by user-liked edits): hook(quote, soundbite, music: duck) -> build(reaction/smirk/cutout bridge, 2-4 beats) -> drop(beat-synced 1-beat and 2-beat montage, 8-16 beats, music: play) -> ending(abrupt bar-end cut for instant replay).",
+  "Power-Up Tension-to-Calm Payoff (11-20s): hook(threat/contrast, 2-4 beats) -> build(long unbroken aura/dialogue hold, soundbite, music: duck or rising play) -> pre_drop(eye close-up or dip_black pause, 1-2 beats, music: silent or duck) -> drop(tight impact cuts, 4-8 beats) -> payoff(wide pull_out release, 4-8 beats) -> ending(quick fade_black).",
+  "Wholesome/Comedic Twist Loop (14-22s): hook(innocent dialogue setup, soundbite, music: duck) -> build(reaction escalation, 2-4 beats) -> drop(rhythmic dance/meme payoff hold, 8-12 beats, music: play) -> payoff(3-4 consecutive 1-beat shake hits) -> ending(abrupt hard cut on final beat).",
+  "Narrative Breakdown to Action Flow Montage (25-40s): hook(lyric or emotional scream cold open, 4-8 beats) -> quote(escalating dialogue exchange, soundbite, music: duck) -> build(transformation/eye riser, 4 beats) -> drop(velocity whip/zoom combat montage, 16-32 beats, music: play) -> ending(hero close-up button shot, clean cut).",
+  "Dual-Drop Epic with Midpoint Dropout (40-60s): hook(standoff/establishing, 4-8 beats) -> quote(iconic dialogue build, soundbite, music: duck) -> drop(montage 1 with title drop, 16-24 beats, music: play) -> quote(midpoint iconic line + eye match-cut, soundbite, music: silent) -> drop(escalated climax montage 2, 16-24 beats, music: play) -> payoff(solemn aftermath wide, 4-8 beats) -> ending(short fade_black)."
+ ],
+ "audio": [
+  "Track choices center on high-impact bass drops (~100-152 BPM): Brazilian phonk/funk, dark rage-trap, bass-boosted slowed-and-reverb pop/hip-hop, or ironic upbeat pop/indie-rock/chiptune contrasts. Once the drop hits, let the groove ride continuously without choppy mid-drop restarts.",
+  "Duck music cleanly (music: duck) under on-camera dialogue or narration during hook and quote moments so every spoken word is effortless to follow, then jump or open straight into full-volume music: play on the exact final syllable of the punchline or callout.",
+  "Clear all dialogue on the drop for maximum rhythmic punch (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7164418386884087045, TikTok_7518908405004668182), OR layer brief high-energy Japanese shouts, attack names, or manic laughs on top of the beat as percussive accents without ducking the bass (TikTok_7356950764507434272, TikTok_7388151221896383750, TikTok_7498729966985628983, TikTok_7533305082209930498).",
+  "Use music: silent strategically for 1-4 beats right before a major drop or during a midpoint iconic quote so a whisper, scream, or diegetic sound (axe chop, finger snap, 'Bankai', 'Here it comes...') hangs in stark air before the bass detonates (TikTok_7176367736094739717, TikTok_7499896162980269318, TikTok_7555510756926573846, Youtube_thMXb5r792s).",
+  "Apply SFX with discipline: place riser or reverse into the drop, subDrop or boom on the drop impact frame, whoosh tucked under whip/zoom_through transitions, and glitch/click only on matching visual glitches or UI cuts. Skipping added SFX entirely also works strongly when the song's own bass drop is punchy (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7164418386884087045)."
+ ],
+ "techniques": [
+  {
+   "name": "Dialogue-to-Drop Precision Pivot",
+   "recipe": "Open with hook and quote moments set to length 'soundbite' with music: duck, normal speed shots (2-4s holds or natural shot-reverse-shot cuts), and caption text synced to speech. Align the last_word of the punchline or callout to land 1 beat before the bar; trigger sfx: riser or impact at end (optional), cut captions completely, switch to drop moment with music: play jumping straight onto the bass drop via transition: cut or flash.",
+   "when": "Opening half of any narrative, meme, or standoff edit where a quote sets up the premise.",
+   "why": "Builds clear conceptual investment and turns a familiar line into a coiled spring so the beat drop hits with immediate comedic or hype payoff.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "7711428497234873633",
+    "TikTok_7164418386884087045",
+    "TikTok_7516558415536213254",
+    "TikTok_7518908405004668182",
+    "TikTok_7570074605528829206"
+   ]
+  },
+  {
+   "name": "Pre-Drop Breath Pause (Eye Close-Up or Blackout Hold)",
+   "recipe": "Insert a 1-to-2 beat build/pre-drop moment directly before drop. Set music: silent (or heavy duck), use transition: dip_black or cut to an extreme eye close-up shot with move: push_in and speed: slow or normal (optional subtitle/typewriter whisper), then slam into drop with music: play jumping to the drop bar, effect: flash and shake at start, and sfx: subDrop or boom at start.",
+   "when": "Immediately before the primary drop (or second drop) after a tense buildup.",
+   "why": "Creates a micro-pocket of stillness and direct eye contact that dramatically magnifies the perceived loudness and impact of the beat drop.",
+   "seen_in": [
+    "TikTok_7066848865374178566",
+    "TikTok_7176367736094739717",
+    "TikTok_7555510756926573846",
+    "TikTok_7620855399352159510",
+    "TikTok_7408528135517474080",
+    "Youtube_thMXb5r792s"
+   ]
+  },
+  {
+   "name": "1-Beat and 2-Beat Hard-Cut Alternation",
+   "recipe": "During the drop moment (music: play), alternate shots strictly on the beat grid between 1-beat punches and 2-beat breathers (e.g., 1, 2, 1, 2, 1, 1, 2) using transition: cut, speed: normal or slow, and zero or minimal effects (shake off or rare flash at start) while contrasting dark cinema/anime shots with high-contrast graphic/art/map frames.",
+   "when": "High-tempo drops (100-152 BPM) where clarity of each image and crisp musical groove matter more than heavy VFX.",
+   "why": "Locks the viewer directly onto the track's rhythm without feeling robotic or muddy, directly matching user preference for clean on-beat editing.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "7711428497234873633",
+    "TikTok_7499896162980269318",
+    "TikTok_7516558415536213254"
+   ]
+  },
+  {
+   "name": "Long-Hold Buildup into Compressed Drop Cluster",
+   "recipe": "Hold a single continuous 8-to-12 beat shot during build (speed: normal or slow, move: drift or push_in, music: play or duck under voiceover), then snap into 2-to-4 tight 1-to-2 beat shots at drop start with effect: shake and zoom_punch on each_cut and sfx: impact at start, before releasing into a 4-to-8 beat wide payoff shot with move: pull_out.",
+   "when": "When you have one high-budget continuous power-up, aura eruption, or sweeping sakuga buildup clip.",
+   "why": "Duration contrast makes a brief drop hit far harder than frantic cutting throughout, while respecting the original animation.",
+   "seen_in": [
+    "TikTok_7066848865374178566",
+    "TikTok_7176367736094739717",
+    "TikTok_7356950764507434272",
+    "TikTok_7600016928698043679",
+    "TikTok_7656120291608775954"
+   ]
+  },
+  {
+   "name": "Velocity Whip-Zoom Flow Chaining",
+   "recipe": "Across a drop moment (music: play), give action shots 2-4 beats each using speed: velocity_hit or ramp_in into ramp_out, link cuts with transition: whip or zoom_through (plus occasional blur), add sfx: whoosh at each_cut and effect: shake or zoom_punch at start of heavy downbeats.",
+   "when": "Action-heavy combat montages bridging multiple camera angles or disparate anime episodes.",
+   "why": "Creates elastic, continuous camera momentum that makes 2-4 beat clips feel hyper-fast while preserving fight choreography readability.",
+   "seen_in": [
+    "TikTok_7388151221896383750",
+    "TikTok_7408528135517474080",
+    "TikTok_7498729966985628983",
+    "TikTok_7518908405004668182",
+    "TikTok_7533305082209930498",
+    "TikTok_7570074605528829206",
+    "TikTok_7594259561410825474",
+    "Youtube_thMXb5r792s"
+   ]
+  },
+  {
+   "name": "White-Flash Drop Entry and Beat Accents",
+   "recipe": "Bridge the final beat of build into drop using transition: flash paired with effect: flash at start (and optional effect: shake + sfx: subDrop/impact at start). During drop, trigger brief effect: flash selectively on major downbeats or big palette shifts rather than every single cut.",
+   "when": "Pivoting from a bright daylight/broadcast/dialogue setup into a dark stylized hype montage, or emphasizing peak kick hits.",
+   "why": "Cleanses the viewer's retina across jarring lighting shifts and physically sells the bass drop transient.",
+   "seen_in": [
+    "7711428497234873633",
+    "TikTok_7356950764507434272",
+    "TikTok_7533305082209930498",
+    "TikTok_7555510756926573846",
+    "TikTok_7570074605528829206",
+    "TikTok_7600016928698043679"
+   ]
+  },
+  {
+   "name": "Eye-Pinned and Pose Match-Cut Transition",
+   "recipe": "Frame two shots with identical subject placement (character eyes centered, open laughing mouths, over-the-shoulder turns, or circular sky/planet to iris). Drive out of shot 1 with move: push_in or punch_in and transition: match or zoom_through into shot 2 on the beat (add effect: flash or blur_in at start and sfx: whoosh/impact).",
+   "when": "Bridging a transformation into a drop, linking two paralleled characters, or escalating mid-montage.",
+   "why": "Locks eye-trace dead-center across cuts so fast transitions feel effortless and delivers high-rewatch thematic payoffs.",
+   "seen_in": [
+    "TikTok_7516558415536213254",
+    "TikTok_7499896162980269318",
+    "TikTok_7594259561410825474",
+    "Youtube_thMXb5r792s",
+    "TikTok_7620855399352159510",
+    "TikTok_7635312266388278549"
+   ]
+  },
+  {
+   "name": "Diegetic SFX Cold Open into Title Punch",
+   "recipe": "Start with a 2-to-4 beat hook moment with music: silent. Cut a rapid motion shot (1 beat, speed: fast or normal) with sfx: whoosh at start directly into an impact cut (1 beat) with sfx: impact or boom and effect: shake at start, then pop text preset: title (character name or date) on the next beat as music: play enters on the build.",
+   "when": "Atmospheric or intense character studies that need an instant scroll-stopping physical shock before the song starts.",
+   "why": "Dry diegetic audio followed by a crisp title stamp breaks TikTok feed monotony faster than fading straight into a song.",
+   "seen_in": [
+    "TikTok_7499896162980269318",
+    "TikTok_7176367736094739717",
+    "TikTok_7356950764507434272",
+    "TikTok_7600016928698043679"
+   ]
+  },
+  {
+   "name": "Glitch, RGB-Split, and Strobe Climax Spike",
+   "recipe": "Reserve a 2-to-4 beat climax sub-moment late in drop (music: play). Cut 1-beat or half-beat high-contrast impact frames using transition: glitch or flash, stack effect: rgb_split, glitch, or strobe with effect: shake and sfx: glitch at start, then immediately release into a clean hero close-up or wide shot.",
+   "when": "Mid-drop bridge or final 2-4 beats before resolution in dark/aggressive phonk, trap, or horror-action edits.",
+   "why": "Creates an unmistakable peak in visual intensity and texture contrast without fatiguing the eye across the entire video.",
+   "seen_in": [
+    "TikTok_7356950764507434272",
+    "TikTok_7518908405004668182",
+    "TikTok_7570074605528829206",
+    "TikTok_7600016928698043679",
+    "TikTok_7620855399352159510",
+    "TikTok_7635312266388278549"
+   ]
+  },
+  {
+   "name": "Outro 1-Beat Kinetic Sprint",
+   "recipe": "After holding a steady 4-to-8 beat groove or hero shot in drop, shift the final 3-to-4 beats into consecutive 1-beat cuts (transition: cut or whip, speed: velocity_hit or normal) with effect: shake and zoom_punch at each_cut, ending abruptly on the last beat of the bar with zero fade-out.",
+   "when": "Final 1.5-2.5 seconds of short punchy edits (12-20s) built for high completion and auto-looping.",
+   "why": "Spikes kinetic energy right as viewers decide whether to swipe, launching them smoothly back into frame 1 on loop.",
+   "seen_in": [
+    "TikTok_7164418386884087045",
+    "TikTok_7499896162980269318",
+    "TikTok_7516558415536213254",
+    "TikTok_7656120291608775954"
+   ]
+  },
+  {
+   "name": "Midpoint Dropout Centerpiece Quote",
+   "recipe": "Between two drop moments in longer edits (35s+), insert a 4-to-8 beat quote moment with music: silent or heavy duck, speed: slow or very_slow, move: push_in on an iconic close-up or eye match-cut with crisp subtitle or kinetic text, then re-enter drop 2 with transition: flash, effect: shake, and sfx: subDrop at start.",
+   "when": "Halfway through a 35-60s AMV to prevent montage fatigue and deliver the character's most iconic quote.",
+   "why": "Resets emotional tension and creates a goosebump pause-and-rewatch landmark before the second drop hits.",
+   "seen_in": [
+    "Youtube_thMXb5r792s",
+    "TikTok_7555510756926573846",
+    "TikTok_7620855399352159510",
+    "TikTok_7533305082209930498"
+   ]
+  },
+  {
+   "name": "Drop Impact Word Punctuation (Zero Captions After Drop)",
+   "recipe": "Use word-synced caption or subtitle text cleanly during hook and quote moments, then terminate all captions at the exact drop frame. Optionally flash 1-2 oversized impact or kinetic words for 1-2 beats directly on the drop downbeat or vocal hook (effect: zoom_punch or flash at start) before leaving the remaining montage 100% text-free.",
+   "when": "Any dialogue-led or lyric-led edit transitioning into high-speed action.",
+   "why": "Guarantees comprehension for muted scrollers during setup, punctuates the drop like a poster frame, and keeps combat visuals completely unobstructed.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "7711428497234873633",
+    "TikTok_7164418386884087045",
+    "TikTok_7600016928698043679",
+    "TikTok_7570074605528829206",
+    "TikTok_7499896162980269318"
+   ]
+  }
+ ],
+ "typography": [
+  "Keep text share restrained (0-12% across most top anime edits; up to ~20% only in dialogue-heavy intros) and treat text as a deliberate structural tool rather than nonstop clutter.",
+  "During hook and quote moments, use the caption (word-synced) or subtitle preset at bottom-center in bold clean sans-serif or crisp serif, highlighting 1 key punchline or emotional word per phrase in yellow, cyan, or crimson.",
+  "Cut running captions to zero the instant the drop begins so the montage breathes visually (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7164418386884087045).",
+  "Reserve title, kinetic, and impact presets for rare high-impact landmarks: a 1-2 beat opening date/character title, lyric-synced kinetic words over an atmospheric intro, or a single oversized impact word timed to the drop hit.",
+  "Use typewriter sparingly for rapid screaming pre-drops or character-dossier exposition (TikTok_7356950764507434272, TikTok_7635312266388278549).",
+  "Always proofread captions and title cards carefully—typos and auto-caption stutters were a recurring drag on otherwise elite edits."
+ ],
+ "look": [
+  "Prefer full-bleed vertical framing using layout: fill (subject-tracked 9:16 crop) or layout: fit_blur when wide horizontal fight choreography or multi-character symmetry would be destroyed by cropping; avoid heavy static black letterbox bars (18 of 22 references use 0% letterbox, and the remaining 4 keep bars subtle at 3-5.5%).",
+  "Signature anime edit color treatment is dark, high-contrast, and OLED-friendly (low mean luma 0.13-0.44, low overall saturation 0.02-0.22): crush blacks deeply and isolate 1-2 vibrant neon accent hues (electric cyan eyes/water, crimson blood/flames, toxic neon green, violet aura, or warm golden bloom).",
+  "Use deliberate palette contrast between acts: bright daylight, warm golden-hour, or blown-out white frames in the hook/quote setup snapping into dark selective-color shadows on the drop (or dark chaos snapping into a stark high-key white hero shot).",
+  "Prioritize sharp line clarity and soft highlight bloom; deploy rgb_split, glitch, and strobe strictly as brief 1-to-2 beat impact punctuation rather than constant muddying filters."
+ ],
+ "pacing": [
+  "Total runtime priors: 11-19s for tight, loopable single-concept edits (highest replay efficiency and matched by both user-liked edits); 23-38s for multi-part AMV showcases; 42-60s+ only when carried by a rich narrative standoff or multi-character showcase.",
+  "Music tempo priors: 100-152 BPM (or half-time 70-92 BPM felt in double-time).",
+  "Two-gear pacing contrast is the core rhythm across the corpus: slow, patient holds of 1.5-5.0s (4-12 beats) during hook/quote/build, snapping into crisp 0.4-0.9s cuts (1-2 beats per cut) for rhythmic grid montages or 1.0-2.6s flow-chained shots (2-4 beats per cut) when preserving complex sakuga action.",
+  "Observed overall cut-rate priors: 0.33-0.76 cuts/s (median shot 0.57-1.75s) for most top performers, rising to 1.2-1.65 cuts/s (median ~0.47s, strict 1-beat cadence) only during deliberate rapid-grid or collage sprints.",
+  "Effect intensity priors: flash rate 0.0 (clean cuts) to 0.14-0.36/s (standard AMV drops), peaking at 0.46-0.95/s only in heavy flash/strobe builds; shake rate 0.0 (clean readability) to 0.09-0.23/s (selective drop impacts), peaking at 0.30-0.47/s only in distorted phonk/rage edits.",
+  "Slow-motion share stays modest (0-16% overall), used selectively via ramp_in, ramp_out, velocity_hit, or slow hero walkouts rather than dragging whole sequences down."
+ ],
+ "endings": [
+  "Abrupt bar-end hard cut on peak kinetic energy or final lyric syllable—zero fade-out, zero black tail—for maximum completion rate and seamless TikTok looping (TikTok_7164418386884087045, 7711428497234873633, TikTok_7499896162980269318, TikTok_7388151221896383750).",
+  "Short atmospheric cool-down (0.5-1.0s fade_black): resolve onto a calm wide hero pull_out or intense direct-to-lens eye close-up so the audio reverb tail decays smoothly into loop frame 1 (TikTok_7066848865374178566, TikTok_7176367736094739717).",
+  "Thematic callback button shot: end on a visual mirror of the opening pose or character parallel (1-2 beats) right before cutting clean (TikTok_7516558415536213254, TikTok_7555510756926573846, TikTok_7594259561410825474)."
+ ],
+ "footage_priorities": [
+  "Expressive dialogue and reaction close-ups (smirks, shock, tears, defiant stares) that sell the edit's clear premise in the first 3 seconds.",
+  "Extreme close-ups of eyes (opening, narrowing, glowing, or reflecting sky/light)—the highest-leverage asset for pre-drop pauses, match cuts, zoom_through transitions, and closing button shots.",
+  "Iconic transformation, aura-eruption, or signature-gesture clips (finger snap, sword draw, form change) to anchor the exact drop frame.",
+  "Fluid sakuga action or dynamic motion clips with clear silhouettes and strong camera movement that hold up under velocity_hit, ramp_in/ramp_out, and whip transitions.",
+  "Wide atmospheric hero stances or aftermath shots (calm water, sunset silhouette, sweeping arena) for contrast resets, pull_out payoffs, and endings.",
+  "Visual-contrast or parallel-era clips (bright pastoral/daylight vs. dark battle, young vs. older character, matching poses between linked characters, or high-contrast impact frames) that deepen the concept beyond raw fight footage."
+ ],
+ "avoid": [
+  "Long static creator logo outros or untrimmed solid-black tails (2-6s of dead screen at the end was the single most common retention and loop killer across the references).",
+  "Loose off-beat cutting during the drop—cuts drifting 2-3 frames off kicks/snares flatten percussive energy (user explicitly highlighted tight on-beat editing as a top quality).",
+  "Vague, aimless montages without a clear premise or bloated static intros (>10-15s without strong dialogue hooks, visual escalation, or captions).",
+  "Over-cutting great sakuga choreography or burying action under constant shake, strobe, and heavy blur until the frame becomes unreadable.",
+  "Keeping running captions on screen during fast drop montages, or shipping unproofread typos and auto-caption stutters.",
+  "Copy-pasting the exact same drop montage twice back-to-back without fresh footage or visual escalation (TikTok_7356950764507434272, TikTok_7533305082209930498).",
+  "Crushing dark grades so low (luma below ~0.20) that action turns muddy on dimmed phones, or leaving raw Japanese broadcast credits/subtitles uncropped in corners.",
+  "Heavy static horizontal letterboxing or unmotivated 90-degree sideways rotation that shrinks the image or forces casual vertical scrollers to tilt their phone."
+ ]
+}

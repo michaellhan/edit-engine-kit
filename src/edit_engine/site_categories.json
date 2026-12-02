@@ -1,0 +1,89 @@
+{
+ "_doc": "Categories on michael-han.com/edits (search, category chips, sort by category). sitecats.py scores each edit's title (x3), blurb (x2), id (x1) and AI reviewer summary (x1) against these keywords (whole words, accents ignored) and picks the best; ties go to the earlier category. `ids` pins an edit (or every edit whose id starts with the key) to a category. The page shows the chips in this order.",
+ "categories": [
+  {"id": "anime", "label": "Anime", "keywords": [
+   "anime", "manga", "attack on titan", "eren", "levi ackerman", "rumbling", "death note", "light yagami", "l lawliet",
+   "jujutsu kaisen", "gojo", "toji", "sukuna", "naruto", "shippuden", "itachi", "hinata", "rock lee", "one piece",
+   "luffy", "gear 5", "bleach", "ichigo", "black clover", "asta", "code geass", "lelouch", "vinland saga", "thorfinn",
+   "askeladd", "demon slayer", "rengoku", "chainsaw man", "denji", "makima", "solo leveling", "sung jinwoo",
+   "tokyo ghoul", "kaneki", "dragon ball", "goku", "ultra instinct", "one punch man", "saitama", "jojo",
+   "hunter x hunter", "my hero academia", "haikyuu", "spy x family", "frieren", "evangelion"]},
+  {"id": "film", "label": "Film & TV", "keywords": [
+   "film", "movie", "tv series", "james bond", "007", "john wick", "american psycho", "dead poets society", "obi wan",
+   "star wars", "revenge of the sith", "anakin", "shawshank", "wolf of wall street", "pulp fiction", "taxi driver",
+   "die hard", "terminator", "jurassic park", "harry potter", "neville longbottom", "deathly hallows", "braveheart",
+   "daniel plainview", "there will be blood", "kill bill", "avengers", "endgame", "infinity war", "marvel", "iron man",
+   "thanos", "black panther", "joker", "arthur fleck", "django", "taken", "liam neeson", "breaking bad",
+   "walter white", "interstellar", "gladiator", "maximus", "fight club", "tyler durden", "lord of the rings", "lotr",
+   "gandalf", "scarface", "mad max", "fury road", "whiplash", "inception", "troy", "achilles", "the batman", "batman",
+   "rocky", "300", "leonidas", "the matrix", "neo", "paul atreides", "dune", "top gun", "maverick", "peaky blinders",
+   "thomas shelby", "ragnar", "vikings", "darkest hour", "gary oldman", "arcane", "spider verse", "spider man",
+   "mission impossible", "tom cruise", "cillian murphy", "anton chigurh", "no country for old men", "pirates of the caribbean",
+   "jack sparrow", "black myth", "wukong", "video game", "gameplay"]},
+  {"id": "basketball", "label": "Basketball", "keywords": [
+   "nba", "wnba", "basketball", "dunk", "buzzer beater", "wembanyama", "wemby", "lebron", "curry", "durant", "kyrie",
+   "giannis", "antetokounmpo", "jokic", "kobe", "iverson", "nowitzki", "garnett", "ray allen", "popovich", "craig sager",
+   "lillard", "brunson", "anthony edwards", "maxey", "westbrook", "kawhi", "draymond", "tatum", "jaylen brown", "lamelo",
+   "lavar ball", "isaiah thomas", "derrick rose", "joakim noah", "tony allen", "rasheed wallace", "ron artest",
+   "jr smith", "dillon brooks", "deni avdija", "jimmy butler", "caitlin clark", "mazzulla", "warriors", "spurs",
+   "lakers", "celtics", "knicks", "gilgeous alexander", "lendeborg", "march madness"]},
+  {"id": "nfl", "label": "NFL", "keywords": [
+   "nfl", "super bowl", "touchdown", "quarterback", "caleb williams", "chicago bears", "bears", "mahomes", "tom brady",
+   "aaron rodgers", "richard rodgers", "kelce", "belichick", "marshawn lynch", "richard sherman", "minneapolis miracle"]},
+  {"id": "soccer", "label": "Soccer", "keywords": [
+   "soccer", "world cup", "champions league", "premier league", "la liga", "fifa", "messi", "ronaldo", "cristiano",
+   "maradona", "zidane", "zlatan", "ibrahimovic", "iniesta", "gotze", "sergio ramos", "gareth bale", "bale", "aguero",
+   "rapinoe", "leicester", "liverpool", "barcelona", "real madrid", "manchester city", "lamine yamal", "yamal"]},
+  {"id": "fighting", "label": "Fighting", "keywords": [
+   "boxing", "boxer", "ufc", "mma", "knockout", "heavyweight", "muhammad ali", "mike tyson", "tyson fury", "wilder",
+   "mcgregor", "khabib", "nate diaz", "holloway", "gervonta", "tank davis", "topuria", "foreman", "bruce lee",
+   "martial arts"]},
+  {"id": "olympics", "label": "Olympics", "keywords": [
+   "olympic", "olympics", "paris 2024", "tokyo 2020", "beijing 2008", "pyeongchang", "milano cortina", "atlanta 1996",
+   "london 2012", "usain bolt", "simone biles", "michael phelps", "kerri strug", "miracle on ice", "derek redmond",
+   "kipchoge", "ingebrigtsen", "noah lyles", "duplantis", "mclaughlin", "femke bol", "cole hocker", "marchand",
+   "malinin", "alysa liu", "pole vault", "high jump", "hurdles", "sprint", "sprinter"]},
+  {"id": "motorsport", "label": "Motorsport", "keywords": [
+   "f1", "formula 1", "formula one", "grand prix", "nascar", "motogp", "verstappen", "lewis hamilton", "leclerc",
+   "senna", "schumacher", "valentino rossi", "isle of man tt", "peter hickman", "ken block", "gymkhana", "chastain",
+   "hail melon", "rally", "le mans", "motorsport", "racing"]},
+  {"id": "sports", "label": "More sports", "keywords": [
+   "golf", "masters", "pga", "tiger woods", "mickelson", "bubba watson", "mcilroy", "tennis", "federer", "nadal",
+   "djokovic", "wimbledon", "hockey", "nhl", "ovechkin", "crosby", "baseball", "mlb", "jeter", "ohtani", "yankees",
+   "cycling", "tour de france", "froome", "skiing", "streif", "kitzbuehel", "ski jump", "snowboard", "shaun white",
+   "skateboard", "skateboarding", "tony hawk", "horigome", "surfing", "medina", "teahupoo", "figure skating", "chess",
+   "gukesh", "carlsen", "sindarov", "deadlift", "eddie hall", "strongman", "climbing", "honnold", "el cap",
+   "free solo", "macaskill", "skydive", "luke aikins", "baumgartner", "red bull stratos", "marathon", "athlete"]},
+  {"id": "politics", "label": "Politics", "keywords": [
+   "politics", "political", "politician", "president", "prime minister", "senator", "senate", "congress",
+   "parliament", "debate", "election", "obama", "trump", "biden", "kamala harris", "pelosi", "ocasio cortez", "aoc",
+   "bernie sanders", "elizabeth warren", "katie porter", "buttigieg", "crockett", "nikki haley", "mccain", "christie",
+   "bentsen", "reagan", "thatcher", "liz truss", "david cameron", "theresa may", "boris johnson", "farage",
+   "dennis skinner", "starmer", "macron", "trudeau", "mark carney", "poilievre", "bukele", "lee kuan yew", "tharoor",
+   "jaishankar", "victor gao", "mamdani", "fauci", "hitchens"]},
+  {"id": "history", "label": "History", "keywords": [
+   "history", "historical", "empire", "ancient", "medieval", "mongol", "genghis", "alexander the great", "gaugamela",
+   "napoleon", "roman empire", "apollo 11", "moon landing", "oppenheimer", "trinity test", "manhattan project",
+   "world war", "ww2", "wwii", "churchill"]},
+  {"id": "tech", "label": "Tech & science", "keywords": [
+   "ai", "artificial intelligence", "tech", "technology", "palantir", "alex karp", "karp", "thiel", "nvidia", "jensen",
+   "anthropic", "openai", "alpoge", "riemann", "terence tao", "mathematician", "mathematics", "physics", "physicist",
+   "feynman", "carl sagan", "pale blue dot", "spacex", "starship", "falcon heavy", "rocket", "elon musk", "steve jobs",
+   "alphago", "deepmind", "jim simons", "science", "scientist", "bilderberg"]},
+  {"id": "culture", "label": "Music & culture", "keywords": [
+   "music video", "dance", "dancing", "dancer", "singer", "concert", "michael jackson", "fred astaire", "street dance",
+   "megacities", "chongqing", "shanghai", "skyline", "steve irwin", "wildlife", "travel"]}
+ ],
+ "fallback": "culture",
+ "ids": {
+  "oppenheimer-double-exposure": "history",
+  "cillian-murphy": "film",
+  "winston-churchill": "film",
+  "bruce-lee": "fighting",
+  "steve-irwin": "culture",
+  "fauci": "politics",
+  "hitchens": "politics",
+  "christie": "politics",
+  "bentsen": "politics"
+ }
+}

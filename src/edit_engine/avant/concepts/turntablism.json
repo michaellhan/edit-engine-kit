@@ -1,0 +1,17 @@
+{
+ "name": "turntablism",
+ "title": "TURNTABLISM",
+ "logline": "Scratching time itself.",
+ "rules": [
+  {
+   "technique": "remap",
+   "where": {
+    "range": "post_drop",
+    "min_frames": 12
+   },
+   "params": {
+    "patterns": "stutter,scratch,rewind,strobe,freeze"
+   }
+  }
+ ]
+}

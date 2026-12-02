@@ -1,0 +1,46 @@
+{
+  "name": "genius",
+  "description": "Math / science genius aura edit (Oppenheimer-score energy): one person's story told through archive photos, their own tweets and papers, and the problem itself as beautiful animation (zeta spirals, fluid turbulence, chalkboards). A doubting expert quote over near-black opens it, then the score swells into a montage that builds to the proof. Warm amber-and-black film grade, crushed blacks, fine grain, slow push-ins on faces, white flashes only on the biggest swells; elegant serif impact words for a name, a problem or a date, small clean captions.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.04,
+    "punch_scale": 1.1,
+    "punch_frames": 8
+  },
+  "impacts": {
+    "flash_opacity": 0.85,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 8,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.18,
+    "saturate": 0.72,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#3a2410",
+    "tintOpacity": 0.16,
+    "tintBlend": "soft-light",
+    "vignette": 0.4,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {"fontFamily": "Inter", "color": "#f2f2f0", "weight": 600, "size": 50, "accent": "#ffffff", "phrase": true, "emphasis": "bright", "shadow": "lift"},
+      "subtitle": {"fontFamily": "Oswald", "color": "#111111", "weight": 600, "size": 34, "box": "#EFE8D8", "tracking": 0.08},
+      "impact": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "case": "upper", "tracking": 0.14, "shadow": "glow"},
+      "title": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "tracking": 0.04, "shadow": "glow"},
+      "kinetic": {"fontFamily": "League Gothic", "color": "#f2f2f0", "weight": 400, "case": "upper", "tracking": 0.18, "shadow": "soft"},
+      "typewriter": {"fontFamily": "Inter", "color": "#e8e8e6", "weight": 500},
+      "drop": {"fontFamily": "Montserrat", "color": "#d9d9d9", "weight": 600, "opacity": 0.85, "tracking": 0.02, "shadow": "none"}
+    }
+  }
+}

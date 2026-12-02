@@ -1,0 +1,33 @@
+{
+ "name": "ghost_scanner",
+ "title": "GHOST × SCANNER",
+ "logline": "The line turns the ghost world real, one bar at a time.",
+ "look": {
+  "grain": 0.08
+ },
+ "rules": [
+  {
+   "technique": "ghost",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {
+    "swellBars": 1
+   }
+  },
+  {
+   "technique": "scan",
+   "where": {
+    "range": "post_drop",
+    "on_bars": true
+   },
+   "params": {
+    "beats": 2,
+    "old": "ghost",
+    "directions": "down",
+    "color": "#bff3ff"
+   }
+  }
+ ]
+}

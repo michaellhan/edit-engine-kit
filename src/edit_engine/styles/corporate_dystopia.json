@@ -1,0 +1,99 @@
+{
+  "name": "corporate_dystopia",
+  "description": "Palantir / corporate-dystopian aura: cold teal-steel grade, crushed contrast, heavy vignette, slow creeping zooms, hard white flashes on the hits.",
+  "keywords": [
+    "palantir",
+    "corporate",
+    "dystopia",
+    "surveillance",
+    "tech",
+    "ai",
+    "defense",
+    "aura",
+    "empire",
+    "data"
+  ],
+  "cut": {
+    "beats_per_cut": {
+      "low": 2,
+      "mid": 1,
+      "high": 1
+    },
+    "intro_hold_beats": 4,
+    "min_clip_s": 0.32,
+    "max_clip_s": 2.4,
+    "pacing": {
+      "intro": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "groove": {
+        "beats_per_cut": 2
+      },
+      "build": {
+        "beats_per_cut": 2,
+        "accelerate_to": 1
+      },
+      "drop": {
+        "pattern": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "hold_first": 4
+      },
+      "breakdown": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "outro": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      }
+    }
+  },
+  "motion": {
+    "kenburns": 0.07,
+    "punch_scale": 1.14,
+    "punch_frames": 7,
+    "punch_on": [
+      "high"
+    ],
+    "punch_every": 4,
+    "slowmo": 0.6
+  },
+  "impacts": {
+    "onset_percentile": 88,
+    "flash_opacity": 0.85,
+    "flash_frames": 4,
+    "flash_color": "#ffffff",
+    "shake_px": 14,
+    "shake_frames": 6,
+    "max_per_second": 0.6,
+    "flash_every_bars": 4,
+    "shake_sections": [
+      "drop"
+    ]
+  },
+  "grade": {
+    "contrast": 1.32,
+    "saturate": 0.45,
+    "brightness": 0.92,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#2a5a6e",
+    "tintOpacity": 0.32,
+    "tintBlend": "soft-light",
+    "vignette": 0.65,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": true,
+    "uppercase": true,
+    "color": "#e6edf0",
+    "letterSpacing": 0.42,
+    "weight": 800,
+    "fontFamily": "Helvetica Neue, Arial, sans-serif"
+  }
+}

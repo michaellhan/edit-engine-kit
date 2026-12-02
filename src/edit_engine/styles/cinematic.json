@@ -1,0 +1,113 @@
+{
+  "name": "cinematic",
+  "description": "Cinematic look (any topic): a film-trailer read of the subject. Full 9:16 frame (no letterbox band), filmic teal-and-amber grade, fewer and longer shots (2-4 beats each, a hero shot may hold a full bar), slow push-ins and drifts instead of punches, one or two soft flashes at chapter turns only, no shake. Music-led: an emotive or brooding song carries the arc (quiet open -> swell -> release); a spoken line is optional and plays as voiceover over images or a short on-camera beat, never a long talking-head setup. Shots chosen for composition and light (silhouettes, wide establishing frames, faces in close-up, slow motion), not for action density. Elegant serif type used sparingly: a small chapter or context label, or the song's line.",
+  "keywords": [
+    "cinematic",
+    "film",
+    "trailer",
+    "epic",
+    "story"
+  ],
+  "cut": {
+    "beats_per_cut": {
+      "low": 4,
+      "mid": 2,
+      "high": 2
+    },
+    "intro_hold_beats": 8,
+    "min_clip_s": 0.8,
+    "max_clip_s": 4.0
+  },
+  "motion": {
+    "kenburns": 0.08,
+    "punch_scale": 1.05,
+    "punch_frames": 10,
+    "slowmo": 0.5
+  },
+  "impacts": {
+    "flash_opacity": 0.45,
+    "flash_frames": 6,
+    "flash_color": "#fff3e0",
+    "shake_px": 0,
+    "shake_frames": 0,
+    "max_per_second": 0.25
+  },
+  "grade": {
+    "contrast": 1.12,
+    "saturate": 0.9,
+    "brightness": 0.98,
+    "sepia": 0.08,
+    "hueRotate": 0,
+    "tint": "#1f6f7a",
+    "tintOpacity": 0.14,
+    "tintBlend": "soft-light",
+    "vignette": 0.42,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": true,
+    "color": "#efe6d8",
+    "letterSpacing": 0.18,
+    "weight": 500,
+    "fontFamily": "Cormorant Garamond",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f0",
+        "weight": 600,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": true,
+        "emphasis": "bright",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Cormorant Garamond",
+        "color": "#efe6d8",
+        "weight": 500,
+        "size": 44
+      },
+      "impact": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.14,
+        "shadow": "glow"
+      },
+      "title": {
+        "fontFamily": "Tinos",
+        "color": "#efe6d8",
+        "weight": 400,
+        "tracking": 0.3,
+        "shadow": "none"
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 2.0,
+    "target_lufs": -10.0
+  }
+}

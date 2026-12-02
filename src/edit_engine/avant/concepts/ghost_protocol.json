@@ -1,0 +1,22 @@
+{
+ "name": "ghost_protocol",
+ "title": "GHOST PROTOCOL",
+ "logline": "Only what moves exists.",
+ "look": {
+  "grain": 0.1
+ },
+ "rules": [
+  {
+   "technique": "ghost",
+   "where": {
+    "range": "post_drop",
+    "skip_first": true,
+    "every": 3
+   },
+   "params": {
+    "flickerEvery": 2,
+    "tint": "#a8ecff"
+   }
+  }
+ ]
+}

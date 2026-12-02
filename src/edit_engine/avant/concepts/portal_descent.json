@@ -1,0 +1,17 @@
+{
+ "name": "portal_descent",
+ "title": "PORTAL",
+ "logline": "Every shot lives inside the last one.",
+ "rules": [
+  {
+   "technique": "portal",
+   "where": {
+    "range": "post_drop"
+   },
+   "params": {
+    "frames": 9,
+    "s0": 0.09
+   }
+  }
+ ]
+}

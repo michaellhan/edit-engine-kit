@@ -1,0 +1,3916 @@
+{
+ "slice": "corp_companies",
+ "niches": [
+  {
+   "id": "alex_karp_palantir",
+   "name": "Alex Karp / Palantir CEO aura",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "alex karp",
+    "palantir",
+    "palantir aip"
+   ],
+   "summary": "Karp interview soundbites (verified captions quote lines like \"if you're evil, you're not bad\", \"on OCCASION\", warnings to adversaries) cut over Palantir/defense B-roll. Several unrelated accounts with 250-5K followers repeatedly get 90K-550K views in Oct-Nov 2026. Hypothesis: Karp's odd delivery (hair, tai chi, combative lines) gives a quotable hook and Palantir's stock/news cycle keeps it topical.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "casketbasket_",
+     "role": "small_outperformer",
+     "niche_share": "some (Oct 2026 run of Palantir/Karp edits; later drifted to other political figures)",
+     "probe": {
+      "followers": 2339,
+      "n": 23,
+      "median_views": 11100,
+      "median_views_per_follower": 4.75,
+      "share_over_100k": 0.26,
+      "share_over_followers": 0.74,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-05-03",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T03:48:01Z"
+     }
+    },
+    {
+     "handle": "iaries11",
+     "role": "small_outperformer",
+     "niche_share": "some (3 'palantir edit' posts + AI posts)",
+     "probe": {
+      "followers": 249,
+      "n": 16,
+      "median_views": 762,
+      "median_views_per_follower": 3.06,
+      "share_over_100k": 0.12,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-08-19",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:49:37Z"
+     }
+    },
+    {
+     "handle": "viktermanuel",
+     "role": "small_outperformer",
+     "niche_share": "some (Karp interview clips among robot/tech-news posts)",
+     "probe": {
+      "followers": 4941,
+      "n": 19,
+      "median_views": 58100,
+      "median_views_per_follower": 11.76,
+      "share_over_100k": 0.26,
+      "share_over_followers": 0.84,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-04-25",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:50:21Z"
+     }
+    },
+    {
+     "handle": "583097_",
+     "role": "small_outperformer",
+     "niche_share": "most (2 videos, both Palantir/Karp/SpaceX)",
+     "probe": {
+      "followers": 290,
+      "n": 2,
+      "median_views": 374050,
+      "median_views_per_follower": 1289.83,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-10-12",
+       "2026-10-24"
+      ],
+      "fetched_at": "2026-11-28T03:48:56Z"
+     }
+    },
+    {
+     "handle": "rope.over.abyss",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 318,
+      "n": 2,
+      "median_views": 170229,
+      "median_views_per_follower": 535.31,
+      "share_over_100k": 0.5,
+      "share_over_followers": 1.0,
+      "posts_per_week": 14.0,
+      "window": [
+       "2026-10-29",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:49:12Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@casketbasket_/video/7694077721118412045",
+     "id": "7694077721118412045",
+     "handle": "casketbasket_",
+     "posted": "2026-10-07",
+     "duration_s": 23,
+     "views": 291400,
+     "likes": 43700,
+     "comments": 283,
+     "shares": 5997,
+     "saves": 6593,
+     "author_followers": 2339,
+     "author_videos": 23,
+     "author_verified": false,
+     "views_per_follower": 124.58,
+     "caption": "“if you’re evil, you’re not bad” ##palantir##ai##peterthiel##anduril",
+     "hashtags": [
+      "palantir",
+      "ai",
+      "peterthiel",
+      "anduril"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "casketbasket_",
+      "original": true,
+      "id": "7694077732191308557"
+     },
+     "fetched_at": "2026-11-28T03:57:48Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@casketbasket_/video/7694828610300955918",
+     "id": "7694828610300955918",
+     "handle": "casketbasket_",
+     "posted": "2026-10-10",
+     "duration_s": 18,
+     "views": 205000,
+     "likes": 28600,
+     "comments": 145,
+     "shares": 3843,
+     "saves": 4219,
+     "author_followers": 2339,
+     "author_videos": 23,
+     "author_verified": false,
+     "views_per_follower": 87.64,
+     "caption": "“on OCCASION” #alexkarp #palantir #fyp #foryoupage #peterthiel ",
+     "hashtags": [
+      "alexkarp",
+      "palantir",
+      "fyp",
+      "foryoupage",
+      "peterthiel"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "casketbasket_",
+      "original": true,
+      "id": "7694828615939427085"
+     },
+     "fetched_at": "2026-11-28T03:58:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@iaries11/video/7706488739328986390",
+     "id": "7706488739328986390",
+     "handle": "iaries11",
+     "posted": "2026-11-10",
+     "duration_s": 26,
+     "views": 187700,
+     "likes": 24800,
+     "comments": 157,
+     "shares": 2320,
+     "saves": 4070,
+     "author_followers": 249,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 753.82,
+     "caption": "palantir edit #palantir #artificialintelligence #ai #alexkarp",
+     "hashtags": [
+      "palantir",
+      "artificialintelligence",
+      "ai",
+      "alexkarp"
+     ],
+     "sound": {
+      "title": "original sound - iEdits",
+      "author": "iEdits",
+      "original": true,
+      "id": "7706489182315678486"
+     },
+     "fetched_at": "2026-11-28T03:58:49Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@iaries11/video/7707946205770255638",
+     "id": "7707946205770255638",
+     "handle": "iaries11",
+     "posted": "2026-11-14",
+     "duration_s": 18,
+     "views": 91500,
+     "likes": 10600,
+     "comments": 77,
+     "shares": 1228,
+     "saves": 1785,
+     "author_followers": 249,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 367.47,
+     "caption": "palantir edit #palantir #artificialintelligence #ai #alexkarp",
+     "hashtags": [
+      "palantir",
+      "artificialintelligence",
+      "ai",
+      "alexkarp"
+     ],
+     "sound": {
+      "title": "original sound - iEdits",
+      "author": "iEdits",
+      "original": true,
+      "id": "7707946316491590423"
+     },
+     "fetched_at": "2026-11-28T03:59:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7706036220803026190",
+     "id": "7706036220803026190",
+     "handle": "viktermanuel",
+     "posted": "2026-11-09",
+     "duration_s": 26,
+     "views": 94500,
+     "likes": 14700,
+     "comments": 96,
+     "shares": 1378,
+     "saves": 2336,
+     "author_followers": 4941,
+     "author_videos": 19,
+     "author_verified": false,
+     "views_per_follower": 19.13,
+     "caption": "Palantir CEO Alex Karp warns adversaries during interview. #palantir #siliconvalley #alexkarp #technews #anduril ",
+     "hashtags": [
+      "palantir",
+      "siliconvalley",
+      "alexkarp",
+      "technews",
+      "anduril"
+     ],
+     "sound": {
+      "title": "Bad Love (Slowed)",
+      "author": "Mannequin & GHOSTSHELL",
+      "original": false,
+      "id": "7313738119294732290"
+     },
+     "fetched_at": "2026-11-28T03:59:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7632986072905026829",
+     "id": "7632986072905026829",
+     "handle": "viktermanuel",
+     "posted": "2026-04-26",
+     "duration_s": 14,
+     "views": 79700,
+     "likes": 5149,
+     "comments": 44,
+     "shares": 283,
+     "saves": 1115,
+     "author_followers": 4941,
+     "author_videos": 19,
+     "author_verified": false,
+     "views_per_follower": 16.13,
+     "caption": "This is what Alex Karp said during an interview. #blackmirror #tech #palantir #distopia ",
+     "hashtags": [
+      "blackmirror",
+      "tech",
+      "palantir",
+      "distopia"
+     ],
+     "sound": {
+      "title": "dereal (Super Slowed)",
+      "author": "FutureVille & .diedlonely",
+      "original": false,
+      "id": "7469962288940173328"
+     },
+     "fetched_at": "2026-11-28T03:59:49Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@583097_/video/7695844518960172310",
+     "id": "7695844518960172310",
+     "handle": "583097_",
+     "posted": "2026-10-12",
+     "duration_s": 26,
+     "views": 549100,
+     "likes": 50700,
+     "comments": 284,
+     "shares": 5119,
+     "saves": 6588,
+     "author_followers": 290,
+     "author_videos": 2,
+     "author_verified": false,
+     "views_per_follower": 1893.45,
+     "caption": "#palantir #alexkarp #elonmusk #spacex ",
+     "hashtags": [
+      "palantir",
+      "alexkarp",
+      "elonmusk",
+      "spacex"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "583097_",
+      "original": true,
+      "id": "7695844526212090646"
+     },
+     "fetched_at": "2026-11-28T04:00:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rope.over.abyss/video/7702108175641709855",
+     "id": "7702108175641709855",
+     "handle": "rope.over.abyss",
+     "posted": "2026-10-29",
+     "duration_s": 11,
+     "views": 338200,
+     "likes": 44500,
+     "comments": 218,
+     "shares": 5026,
+     "saves": 6016,
+     "author_followers": 318,
+     "author_videos": 2,
+     "author_verified": false,
+     "views_per_follower": 1063.52,
+     "caption": "Thiel x Karp edit #peterthiel #alexkarp #palantir #praxis #jbg #hegel #ubermensch #futurism #edit #techno #edit",
+     "hashtags": [
+      "peterthiel",
+      "alexkarp",
+      "palantir",
+      "praxis",
+      "jbg",
+      "hegel",
+      "ubermensch",
+      "futurism",
+      "edit",
+      "techno"
+     ],
+     "sound": {
+      "title": "original sound - rope.over.abyss",
+      "author": "Lucerné",
+      "original": true,
+      "id": "7702108178133093150"
+     },
+     "fetched_at": "2026-11-28T04:00:35Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "casketbasket_",
+     "seen_on": [
+      "https://www.tiktok.com/@casketbasket_/video/7694077721118412045",
+      "https://www.tiktok.com/@casketbasket_/video/7694828610300955918"
+     ]
+    },
+    {
+     "title": "original sound - iEdits",
+     "author": "iEdits",
+     "seen_on": [
+      "https://www.tiktok.com/@iaries11/video/7706488739328986390",
+      "https://www.tiktok.com/@iaries11/video/7707946205770255638"
+     ]
+    },
+    {
+     "title": "Bad Love (Slowed)",
+     "author": "Mannequin & GHOSTSHELL",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7706036220803026190"
+     ]
+    },
+    {
+     "title": "dereal (Super Slowed)",
+     "author": "FutureVille & .diedlonely",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7632986072905026829"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "583097_",
+     "seen_on": [
+      "https://www.tiktok.com/@583097_/video/7695844518960172310"
+     ]
+    },
+    {
+     "title": "original sound - rope.over.abyss",
+     "author": "Lucerné",
+     "seen_on": [
+      "https://www.tiktok.com/@rope.over.abyss/video/7702108175641709855"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Caption is a quoted Karp line in quotation marks; the edit opens on that soundbite",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@casketbasket_/video/7694077721118412045"
+    },
+    {
+     "aspect": "music",
+     "claim": "Mostly 'original sound' (creator-mixed audio: interview VO over a track); viktermanuel used 'Bad Love (Slowed)' by Mannequin & GHOSTSHELL and 'dereal (Super Slowed)'",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "Short: 11-26 s in reference set",
+     "evidence": "observed",
+     "source": "docs/REFERENCES.md durations for these videos"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Quote -> drop -> defense montage (drones, command centers, AIP UI) is the common shape",
+     "evidence": "hypothesis",
+     "source": "inferred from captions/hashtags (#anduril #ai)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category Alex Karp",
+     "url": "https://commons.wikimedia.org/wiki/Category:Alex_Karp",
+     "permission": "unclear",
+     "licence": "per-file (8 files: AI Summit 2023 photo, Davos Jan 2026 photos)",
+     "notes": "Stills only; licence must be read from each file page before use."
+    },
+    {
+     "name": "DVIDS (US Department of War visual information)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US government work, not eligible for US copyright (per DVIDS copyright page)",
+     "notes": "Page asks for a non-endorsement disclaimer, no implied endorsement, and to check items owned by non-government parties. Good for drones, fighter jets, soldiers, command centers (defense-tech B-roll). Contractor-made clips (e.g. company promo reposted) may not be PD."
+    },
+    {
+     "name": "Broadcast/interview clips (CNBC Karp interviews)",
+     "url": "https://www.tiktok.com/@cnbc/video/7568880214927871287",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    },
+    {
+     "name": "Palantir official YouTube (AIPCon, earnings, demos)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "company-owned",
+     "notes": "No licence page fetched; treat as rights-managed. Corporate rarely takes down fan edits (hypothesis)."
+    }
+   ],
+   "hashtags": [
+    "palantir",
+    "ai",
+    "peterthiel",
+    "anduril",
+    "alexkarp",
+    "fyp",
+    "foryoupage",
+    "artificialintelligence",
+    "siliconvalley",
+    "technews",
+    "blackmirror",
+    "tech",
+    "distopia",
+    "elonmusk",
+    "spacex",
+    "praxis",
+    "jbg",
+    "hegel",
+    "ubermensch",
+    "futurism",
+    "edit",
+    "techno"
+   ],
+   "competition": "At least 6 distinct small accounts posted Karp/Palantir edits in Oct-Nov 2026 (casketbasket_, iaries11, viktermanuel, 583097_, rope.over.abyss, xpalantir, paypalthiel). No dominant big account seen (observed via probes). The audience is shared with the Thiel niche.",
+   "risks": [
+    "Political polarisation: comments split between fans and critics (Palantir surveillance / ICE / Gaza contracts); some accounts in this scene drift into far-right figures (casketbasket_ later posted Richard Spencer edits, observed in probe captions) - keep the account clearly about companies/tech, avoid that adjacency.",
+    "Broadcast interview audio is claimable (CNBC, Fox, Axios).",
+    "Stock-promotion perception (PLTR retail investors)."
+   ],
+   "concept_seeds": [
+    "Karp 'we will scare our enemies' type soundbite -> drop on DVIDS drone/jet montage with Palantir-style map-UI overlays (hypothesis)",
+    "Earnings-day edit: Karp shareholder-letter line as kinetic text, stock chart ramp, beat-synced",
+    "Karp vs short sellers: CNBC rant line -> hard cut to black + title",
+    "'Philosopher CEO': Karp PhD/Frankfurt school stills (Commons) -> boardroom -> battlefield triptych"
+   ],
+   "queries_used": [
+    "palmer luckey anduril edit (tiktok.com)",
+    "alex karp edit palantir (tiktok.com)",
+    "peter thiel edit thielpill (tiktok.com)",
+    "anduril edit fyp (tiktok.com)",
+    "seed handles from docs/REFERENCES.md probed directly"
+   ],
+   "notes": "Seed handle skiconzi could not be probed (probe crashed: yt-dlp returned no playlist JSON, 'NoneType has no attribute get'); its reference video (Intoxicated - Martin Solveig, GTA; 47K) is unverified here."
+  },
+  {
+   "id": "peter_thiel",
+   "name": "Peter Thiel aura / 'thielpill' edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "peter thiel",
+    "paypal mafia",
+    "founders fund",
+    "palantir"
+   ],
+   "summary": "Admiring-to-ironic Thiel edits (stare, interview pauses, 'antichrist' lectures, PayPal mafia). Three tiny accounts (624-3.7K followers) post mostly Thiel and get median 10K-92K views, tops 390K-710K. Hypothesis: Thiel's antichrist lecture tour and political profile keep him in the feed; edits work as both stan and irony content.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "paypalthiel",
+     "role": "small_outperformer",
+     "niche_share": "most (almost every post is a Thiel edit)",
+     "probe": {
+      "followers": 3689,
+      "n": 30,
+      "median_views": 91750,
+      "median_views_per_follower": 24.87,
+      "share_over_100k": 0.43,
+      "share_over_followers": 1.0,
+      "posts_per_week": 2.7,
+      "window": [
+       "2026-08-10",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:48:15Z"
+     }
+    },
+    {
+     "handle": "thieldihrider",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 624,
+      "n": 15,
+      "median_views": 10000,
+      "median_views_per_follower": 16.03,
+      "share_over_100k": 0.13,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.5,
+      "window": [
+       "2026-09-15",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:50:59Z"
+     }
+    },
+    {
+     "handle": "xpalantir",
+     "role": "small_outperformer",
+     "niche_share": "most since Sep 2026 (Thiel/Karp 'faustian spirit' series; earlier looksmax edits)",
+     "probe": {
+      "followers": 2936,
+      "n": 25,
+      "median_views": 69800,
+      "median_views_per_follower": 23.77,
+      "share_over_100k": 0.36,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-02-06",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:50:40Z"
+     }
+    },
+    {
+     "handle": "gaylrd.ae",
+     "role": "one_hit",
+     "niche_share": "one video (Palantir/Thiel robotics edit, 834K on 13.5K)",
+     "probe": {
+      "followers": 13500,
+      "n": 30,
+      "median_views": 8446,
+      "median_views_per_follower": 0.63,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.43,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-02-09",
+       "2026-08-08"
+      ],
+      "fetched_at": "2026-11-28T03:55:24Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@paypalthiel/video/7690098713955421454",
+     "id": "7690098713955421454",
+     "handle": "paypalthiel",
+     "posted": "2026-09-27",
+     "duration_s": 11,
+     "views": 708900,
+     "likes": 55200,
+     "comments": 263,
+     "shares": 3572,
+     "saves": 8833,
+     "author_followers": 3689,
+     "author_videos": 81,
+     "author_verified": false,
+     "views_per_follower": 192.17,
+     "caption": "Peter Thiel does not bs. #fyp #peterthiel #thiel #palantir #edit",
+     "hashtags": [
+      "fyp",
+      "peterthiel",
+      "thiel",
+      "palantir",
+      "edit"
+     ],
+     "sound": {
+      "title": "song in bio",
+      "author": "DVSPAIR",
+      "original": true,
+      "id": "7645246765968476942"
+     },
+     "fetched_at": "2026-11-28T04:01:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@paypalthiel/video/7689496131083963662",
+     "id": "7689496131083963662",
+     "handle": "paypalthiel",
+     "posted": "2026-09-25",
+     "duration_s": 17,
+     "views": 464400,
+     "likes": 42300,
+     "comments": 352,
+     "shares": 6684,
+     "saves": 6270,
+     "author_followers": 3689,
+     "author_videos": 81,
+     "author_verified": false,
+     "views_per_follower": 125.89,
+     "caption": "Time to thielpill maxx #fyp #peterthiel #palantir #flock #edit",
+     "hashtags": [
+      "fyp",
+      "peterthiel",
+      "palantir",
+      "flock",
+      "edit"
+     ],
+     "sound": {
+      "title": "SCREAMTEKK - Slowed",
+      "author": "wharoxmane",
+      "original": false,
+      "id": "7658559226982926337"
+     },
+     "fetched_at": "2026-11-28T04:01:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@paypalthiel/video/7687104524816895246",
+     "id": "7687104524816895246",
+     "handle": "paypalthiel",
+     "posted": "2026-09-19",
+     "duration_s": 17,
+     "views": 432600,
+     "likes": 31100,
+     "comments": 171,
+     "shares": 761,
+     "saves": 5130,
+     "author_followers": 3689,
+     "author_videos": 81,
+     "author_verified": false,
+     "views_per_follower": 117.27,
+     "caption": "Which one had the most aura #fyp #peterthiel #palantir #edit #billionaires",
+     "hashtags": [
+      "fyp",
+      "peterthiel",
+      "palantir",
+      "edit",
+      "billionaires"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "★彡",
+      "original": true,
+      "id": "7621695565704874782"
+     },
+     "fetched_at": "2026-11-28T04:02:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thieldihrider/video/7692865509137665313",
+     "id": "7692865509137665313",
+     "handle": "thieldihrider",
+     "posted": "2026-10-04",
+     "duration_s": 54,
+     "views": 392000,
+     "likes": 41300,
+     "comments": 300,
+     "shares": 7468,
+     "saves": 5730,
+     "author_followers": 624,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 628.21,
+     "caption": "37-year friendship... wow #peterthiel #alexkarp #palantir #thielite #fyp ",
+     "hashtags": [
+      "peterthiel",
+      "alexkarp",
+      "palantir",
+      "thielite",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - thieldihrider",
+      "author": "thieldihrider",
+      "original": true,
+      "id": "7692865528944528160"
+     },
+     "fetched_at": "2026-11-28T04:02:39Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thieldihrider/video/7688003667873516833",
+     "id": "7688003667873516833",
+     "handle": "thieldihrider",
+     "posted": "2026-09-21",
+     "duration_s": 22,
+     "views": 174300,
+     "likes": 12200,
+     "comments": 97,
+     "shares": 685,
+     "saves": 2020,
+     "author_followers": 624,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 279.33,
+     "caption": "The year 2100 #peterthiel #palantir #thielite #edit #fyp ",
+     "hashtags": [
+      "peterthiel",
+      "palantir",
+      "thielite",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - thieldihrider",
+      "author": "thieldihrider",
+      "original": true,
+      "id": "7688003702108146464"
+     },
+     "fetched_at": "2026-11-28T04:02:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xpalantir/video/7697724281186159880",
+     "id": "7697724281186159880",
+     "handle": "xpalantir",
+     "posted": "2026-10-17",
+     "duration_s": 17,
+     "views": 451800,
+     "likes": 58400,
+     "comments": 410,
+     "shares": 3809,
+     "saves": 8536,
+     "author_followers": 2936,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 153.88,
+     "caption": "#peterthiel #palantir #alexkarp #faustian #faustianspirit ",
+     "hashtags": [
+      "peterthiel",
+      "palantir",
+      "alexkarp",
+      "faustian",
+      "faustianspirit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "xpalantir",
+      "original": true,
+      "id": "7697724341437991696"
+     },
+     "fetched_at": "2026-11-28T04:03:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xpalantir/video/7691896371242110226",
+     "id": "7691896371242110226",
+     "handle": "xpalantir",
+     "posted": "2026-10-02",
+     "duration_s": 20,
+     "views": 341300,
+     "likes": 28500,
+     "comments": 251,
+     "shares": 2333,
+     "saves": 7148,
+     "author_followers": 2936,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 116.25,
+     "caption": "#peterthiel #palantir #alexkarp #faustian #faustianspirit ",
+     "hashtags": [
+      "peterthiel",
+      "palantir",
+      "alexkarp",
+      "faustian",
+      "faustianspirit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "xpalantir",
+      "original": true,
+      "id": "7691896450184514312"
+     },
+     "fetched_at": "2026-11-28T04:04:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@gaylrd.ae/video/7668325338778258702",
+     "id": "7668325338778258702",
+     "handle": "gaylrd.ae",
+     "posted": "2026-07-30",
+     "duration_s": 13,
+     "views": 834300,
+     "likes": 93900,
+     "comments": 2015,
+     "shares": 17700,
+     "saves": 18252,
+     "author_followers": 13500,
+     "author_videos": 80,
+     "author_verified": false,
+     "views_per_follower": 61.8,
+     "caption": "this mf looks like an scp | #edit #aftereffects #palantir #peterthiel #robotics ",
+     "hashtags": [
+      "edit",
+      "aftereffects",
+      "palantir",
+      "peterthiel",
+      "robotics"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "gaylord6000",
+      "original": true,
+      "id": "7668325396932217613"
+     },
+     "fetched_at": "2026-11-28T03:53:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "song in bio",
+     "author": "DVSPAIR",
+     "seen_on": [
+      "https://www.tiktok.com/@paypalthiel/video/7690098713955421454"
+     ]
+    },
+    {
+     "title": "SCREAMTEKK - Slowed",
+     "author": "wharoxmane",
+     "seen_on": [
+      "https://www.tiktok.com/@paypalthiel/video/7689496131083963662"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "★彡",
+     "seen_on": [
+      "https://www.tiktok.com/@paypalthiel/video/7687104524816895246"
+     ]
+    },
+    {
+     "title": "original sound - thieldihrider",
+     "author": "thieldihrider",
+     "seen_on": [
+      "https://www.tiktok.com/@thieldihrider/video/7692865509137665313",
+      "https://www.tiktok.com/@thieldihrider/video/7688003667873516833"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "xpalantir",
+     "seen_on": [
+      "https://www.tiktok.com/@xpalantir/video/7697724281186159880",
+      "https://www.tiktok.com/@xpalantir/video/7691896371242110226"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "gaylord6000",
+     "seen_on": [
+      "https://www.tiktok.com/@gaylrd.ae/video/7668325338778258702"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Slowed hardtekk/phonk tracks: 'SCREAMTEKK - Slowed', 'IM SEXY AND I KNOW IT (HARDTEKK) - SLOWED', 'Talking body slowed', 'never be the same'",
+     "evidence": "verified",
+     "source": "probe sound fields of paypalthiel videos"
+    },
+    {
+     "aspect": "text",
+     "claim": "Captions are short punchy verdicts ('Peter Thiel does not bs.', 'Ruthless stare', 'Which one had the most aura') - comment bait",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "structure",
+     "claim": "xpalantir posts the same hashtag block (#faustian #faustianspirit) on every video: a series identity",
+     "evidence": "observed",
+     "source": "probe --full captions of @xpalantir"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Ranking/versus formats ('Which one had the most aura' billionaires) drive comments",
+     "evidence": "hypothesis",
+     "source": "caption of https://www.tiktok.com/@paypalthiel/video/7687104524816895246"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category Peter Thiel",
+     "url": "https://commons.wikimedia.org/wiki/Category:Peter_Thiel",
+     "permission": "unclear",
+     "licence": "per-file (67 image files, no video)",
+     "notes": "Stills only (Ken Burns / photo-card use)."
+    },
+    {
+     "name": "Broadcast/interview clips (Thiel interviews/podcasts)",
+     "url": "https://www.tiktok.com/@eddiethemediatrainer/video/7521152372928810296",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    },
+    {
+     "name": "DVIDS (US Department of War visual information)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US government work, not eligible for US copyright (per DVIDS copyright page)",
+     "notes": "Page asks for a non-endorsement disclaimer, no implied endorsement, and to check items owned by non-government parties. Good for drones, fighter jets, soldiers, command centers (defense-tech B-roll). Contractor-made clips (e.g. company promo reposted) may not be PD."
+    }
+   ],
+   "hashtags": [
+    "fyp",
+    "peterthiel",
+    "thiel",
+    "palantir",
+    "edit",
+    "flock",
+    "billionaires",
+    "alexkarp",
+    "thielite",
+    "faustian",
+    "faustianspirit",
+    "aftereffects",
+    "robotics"
+   ],
+   "competition": "3-4 dedicated micro accounts plus Palantir accounts cross-posting Thiel (observed). Critical journalism (More Perfect Union) also covers Thiel heavily, e.g. https://www.tiktok.com/@moreperfectunion/video/7682156751923301645 (observed in search). No dominant fan-edit account.",
+   "risks": [
+    "Highly political figure (Vance, antichrist lectures, network states); expect hostile comments.",
+    "Some 'thielite' captions are parasocial/ironic ('dilfs', 'my beautiful king') - tone is ambiguous; a brand account should pick admiring-but-witty, not thirst.",
+    "Interview audio is claimable."
+   ],
+   "concept_seeds": [
+    "'Competition is for losers' Zero to One line -> montage of monopolies (Google, PayPal, Palantir) on the drop",
+    "PayPal mafia lineup: Thiel, Musk, Hoffman, Levchin cards with beat-synced name slams",
+    "Thiel stare + slowed hardtekk, 3 s stills punch-in (low effort, matches what works)",
+    "Antichrist lecture quote as white serif text over dark grade, cathedral -> data center cut"
+   ],
+   "queries_used": [
+    "palmer luckey anduril edit (tiktok.com)",
+    "alex karp edit palantir (tiktok.com)",
+    "peter thiel edit thielpill (tiktok.com)",
+    "anduril edit fyp (tiktok.com)",
+    "seed handles from docs/REFERENCES.md probed directly"
+   ],
+   "notes": "xpalantir's top video (https://www.tiktok.com/@xpalantir/video/7694618663281757458, 594K) was left out of videos because its video probe returned author_followers 0 (probe glitch; handle probe says 2,936). The '#faustian #faustianspirit' series on xpalantir could be split into its own 'Western techno-optimism' niche centrally. Other probed Thiel video lines are in research/cc_vids*.jsonl."
+  },
+  {
+   "id": "american_defense_tech_stack",
+   "name": "Palantir x Anduril x SpaceX 'new American defense-tech' montage",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "palantir",
+    "anduril",
+    "spacex",
+    "palmer luckey",
+    "defense tech"
+   ],
+   "summary": "Company-level edits stacking Palantir, Anduril and SpaceX (rockets, autonomous jets, drones) as one techno-patriotic montage. Tiny accounts (290-2.3K followers) got 199K-1.1M views. Hypothesis: works without a person's face - footage is spectacle (launches, Fury/Roadrunner tests) and the 'arsenal of democracy' framing.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "mercurytm",
+     "role": "small_outperformer",
+     "niche_share": "one video in niche (multifandom editor; 836K Palantir/SpaceX)",
+     "probe": {
+      "followers": 1178,
+      "n": 30,
+      "median_views": 1603,
+      "median_views_per_follower": 1.36,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.6,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-10-16",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:49:02Z"
+     }
+    },
+    {
+     "handle": "aggi.cc",
+     "role": "small_outperformer",
+     "niche_share": "one video in niche (1.1M Palantir/Anduril; otherwise TV edits)",
+     "probe": {
+      "followers": 1856,
+      "n": 30,
+      "median_views": 7790,
+      "median_views_per_follower": 4.2,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.83,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-05-05",
+       "2026-06-16"
+      ],
+      "fetched_at": "2026-11-28T03:48:43Z"
+     }
+    },
+    {
+     "handle": "583097_",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 290,
+      "n": 2,
+      "median_views": 374050,
+      "median_views_per_follower": 1289.83,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-10-12",
+       "2026-10-24"
+      ],
+      "fetched_at": "2026-11-28T03:48:56Z"
+     }
+    },
+    {
+     "handle": "casketbasket_",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 2339,
+      "n": 23,
+      "median_views": 11100,
+      "median_views_per_follower": 4.75,
+      "share_over_100k": 0.26,
+      "share_over_followers": 0.74,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-05-03",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T03:48:01Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mercurytm/video/7701095341470354721",
+     "id": "7701095341470354721",
+     "handle": "mercurytm",
+     "posted": "2026-10-26",
+     "duration_s": 22,
+     "views": 836400,
+     "likes": 103000,
+     "comments": 417,
+     "shares": 9855,
+     "saves": 12635,
+     "author_followers": 1178,
+     "author_videos": 30,
+     "author_verified": false,
+     "views_per_follower": 710.02,
+     "caption": "#palantir#spacex#edit#fyp#engeneering ",
+     "hashtags": [
+      "palantir",
+      "spacex",
+      "edit",
+      "fyp",
+      "engeneering"
+     ],
+     "sound": {
+      "title": "audio originale",
+      "author": "mercury.DV",
+      "original": true,
+      "id": "7701095360139184928"
+     },
+     "fetched_at": "2026-11-28T04:04:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aggi.cc/video/7639624802000489750",
+     "id": "7639624802000489750",
+     "handle": "aggi.cc",
+     "posted": "2026-05-14",
+     "duration_s": 16,
+     "views": 1100000,
+     "likes": 90800,
+     "comments": 552,
+     "shares": 11600,
+     "saves": 14022,
+     "author_followers": 1856,
+     "author_videos": 65,
+     "author_verified": false,
+     "views_per_follower": 592.67,
+     "caption": "#palantir #anduril #edit #fyp #peterthiel ",
+     "hashtags": [
+      "palantir",
+      "anduril",
+      "edit",
+      "fyp",
+      "peterthiel"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Aggi.cc",
+      "original": true,
+      "id": "7639624778566863638"
+     },
+     "fetched_at": "2026-11-28T04:04:23Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@583097_/video/7700289970879204630",
+     "id": "7700289970879204630",
+     "handle": "583097_",
+     "posted": "2026-10-24",
+     "duration_s": 26,
+     "views": 199000,
+     "likes": 20500,
+     "comments": 188,
+     "shares": 1581,
+     "saves": 3989,
+     "author_followers": 290,
+     "author_videos": 2,
+     "author_verified": false,
+     "views_per_follower": 686.21,
+     "caption": "🚀 #elonmusk #spacex #palantir #anduril #alexkarp ",
+     "hashtags": [
+      "elonmusk",
+      "spacex",
+      "palantir",
+      "anduril",
+      "alexkarp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "583097_",
+      "original": true,
+      "id": "7700289988923018006"
+     },
+     "fetched_at": "2026-11-28T04:04:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@casketbasket_/video/7696280437487832333",
+     "id": "7696280437487832333",
+     "handle": "casketbasket_",
+     "posted": "2026-10-13",
+     "duration_s": 13,
+     "views": 351100,
+     "likes": 54800,
+     "comments": 266,
+     "shares": 6102,
+     "saves": 8398,
+     "author_followers": 2339,
+     "author_videos": 23,
+     "author_verified": false,
+     "views_per_follower": 150.11,
+     "caption": "Palantir/Anduril/BillyBounce #fyp #foryoupage #anduril #palantir #alexkarp ",
+     "hashtags": [
+      "fyp",
+      "foryoupage",
+      "anduril",
+      "palantir",
+      "alexkarp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "casketbasket_",
+      "original": true,
+      "id": "7696280419599223565"
+     },
+     "fetched_at": "2026-11-28T03:58:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@casketbasket_/video/7698858622805232910",
+     "id": "7698858622805232910",
+     "handle": "casketbasket_",
+     "posted": "2026-10-20",
+     "duration_s": 16,
+     "views": 70900,
+     "likes": 7183,
+     "comments": 64,
+     "shares": 468,
+     "saves": 1297,
+     "author_followers": 2339,
+     "author_videos": 23,
+     "author_verified": false,
+     "views_per_follower": 30.31,
+     "caption": "SpaceX/Palantir/Anduril edit #fyp #foryoupage #spacex #palantir #anduril ",
+     "hashtags": [
+      "fyp",
+      "foryoupage",
+      "spacex",
+      "palantir",
+      "anduril"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "casketbasket_",
+      "original": true,
+      "id": "7698858697824553742"
+     },
+     "fetched_at": "2026-11-28T04:04:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "audio originale",
+     "author": "mercury.DV",
+     "seen_on": [
+      "https://www.tiktok.com/@mercurytm/video/7701095341470354721"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Aggi.cc",
+     "seen_on": [
+      "https://www.tiktok.com/@aggi.cc/video/7639624802000489750"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "583097_",
+     "seen_on": [
+      "https://www.tiktok.com/@583097_/video/7700289970879204630"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "casketbasket_",
+     "seen_on": [
+      "https://www.tiktok.com/@casketbasket_/video/7696280437487832333",
+      "https://www.tiktok.com/@casketbasket_/video/7698858622805232910"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Captions name the stack explicitly ('SpaceX/Palantir/Anduril edit', 'Palantir/Anduril/BillyBounce')",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original sounds (creator mixes); mercurytm edits in DaVinci Resolve per bio",
+     "evidence": "observed",
+     "source": "probe profile bio of @mercurytm"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "13-26 s in reference set",
+     "evidence": "observed",
+     "source": "docs/REFERENCES.md"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "DVIDS (US Department of War visual information)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US government work, not eligible for US copyright (per DVIDS copyright page)",
+     "notes": "Page asks for a non-endorsement disclaimer, no implied endorsement, and to check items owned by non-government parties. Good for drones, fighter jets, soldiers, command centers (defense-tech B-roll). Contractor-made clips (e.g. company promo reposted) may not be PD."
+    },
+    {
+     "name": "NASA images and video",
+     "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+     "permission": "permitted",
+     "licence": "generally not subject to US copyright; credit NASA (per NASA media guidelines)",
+     "notes": "Covers NASA-produced footage of commercial launches (e.g. crewed SpaceX missions); third-party material on NASA sites is marked and excluded."
+    },
+    {
+     "name": "SpaceX media on Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Media_by_SpaceX",
+     "permission": "permitted",
+     "licence": "Commons says SpaceX released its own images under the 'Cc-zero-SpaceX' template (CC0); 1,309 files",
+     "notes": "Check each file's description page; stills mostly, some video. SpaceX's own YouTube/X launch videos are not covered by this and are rights-managed."
+    },
+    {
+     "name": "Broadcast/interview clips (60 Minutes Luckey interview)",
+     "url": "https://www.tiktok.com/@60minutes/video/7505941527517023531",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    },
+    {
+     "name": "Anduril official product videos",
+     "url": "",
+     "permission": "restricted",
+     "licence": "company-owned (no licence page fetched)",
+     "notes": "Fury/Roadrunner/Barracuda promo reels; DVIDS carries some government-shot test footage (verify per item)."
+    }
+   ],
+   "hashtags": [
+    "palantir",
+    "spacex",
+    "edit",
+    "fyp",
+    "engeneering",
+    "anduril",
+    "peterthiel",
+    "elonmusk",
+    "alexkarp",
+    "foryoupage"
+   ],
+   "competition": "One-off hits by multifandom editors rather than dedicated accounts (observed): the niche looks under-served. Anduril/Palmer Luckey on its own showed no small fan-edit account in search (only news accounts: 60minutes, cnbc, bloombergbusiness).",
+   "risks": [
+    "Militarism / weapons glorification - TikTok may limit reach of weapons content (hypothesis).",
+    "Marked defense footage: DVIDS asks to obscure distinctive markings for commercial use.",
+    "Political (Gaza/Ukraine contexts)."
+   ],
+   "concept_seeds": [
+    "Starship catch -> Anduril Fury takeoff -> Palantir map UI, each hit on a downbeat, title 'THE NEW ARSENAL'",
+    "Luckey 'world gun store' line -> drop on drone swarm montage (DVIDS)",
+    "Tolkien naming angle: Palantir / Anduril / Mithril names as LOTR-style title cards over defense footage"
+   ],
+   "queries_used": [
+    "palmer luckey anduril edit (tiktok.com)",
+    "alex karp edit palantir (tiktok.com)",
+    "peter thiel edit thielpill (tiktok.com)",
+    "anduril edit fyp (tiktok.com)",
+    "seed handles from docs/REFERENCES.md probed directly"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "elon_tesla_roadster",
+   "name": "Elon Musk / Tesla Roadster & 'real-life Iron Man' edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "elon musk",
+    "tesla roadster",
+    "tesla",
+    "spacex"
+   ],
+   "summary": "Hype edits around the Tesla Roadster reveal (Oct 2026) and 'Elon builds everything' framing. Four separate small accounts (746-9.4K followers) hit 260K-1.3M views within days in mid-Oct 2026, plus a 64K account at 1M. Hypothesis: event-driven spike - fresh product footage + Iron Man comparison.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "goneditsz",
+     "role": "small_outperformer",
+     "niche_share": "one video in niche (1.3M on 746 followers)",
+     "probe": {
+      "followers": 746,
+      "n": 5,
+      "median_views": 70200,
+      "median_views_per_follower": 94.1,
+      "share_over_100k": 0.4,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.2,
+      "window": [
+       "2026-06-02",
+       "2026-11-20"
+      ],
+      "fetched_at": "2026-11-28T03:58:32Z"
+     }
+    },
+    {
+     "handle": "_marcoeditzz_",
+     "role": "small_outperformer",
+     "niche_share": "one video in niche (1.1M on 2.4K)",
+     "probe": {
+      "followers": 2392,
+      "n": 30,
+      "median_views": 69500,
+      "median_views_per_follower": 29.06,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-02-05",
+       "2026-11-03"
+      ],
+      "fetched_at": "2026-11-28T03:59:12Z"
+     }
+    },
+    {
+     "handle": "mersin.alt",
+     "role": "small_outperformer",
+     "niche_share": "some (3 Elon/Tesla edits, 261K-798K)",
+     "probe": {
+      "followers": 9352,
+      "n": 14,
+      "median_views": 190400,
+      "median_views_per_follower": 20.36,
+      "share_over_100k": 0.64,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.7,
+      "window": [
+       "2026-09-12",
+       "2026-11-10"
+      ],
+      "fetched_at": "2026-11-28T04:00:42Z"
+     }
+    },
+    {
+     "handle": "s1gma_aep",
+     "role": "established",
+     "niche_share": "one video (64K followers, multifandom)",
+     "probe": {
+      "followers": 64300,
+      "n": 30,
+      "median_views": 94100,
+      "median_views_per_follower": 1.46,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.57,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-17",
+       "2026-11-23"
+      ],
+      "fetched_at": "2026-11-28T03:53:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@goneditsz/video/7697926833429318934",
+     "id": "7697926833429318934",
+     "handle": "goneditsz",
+     "posted": "2026-10-18",
+     "duration_s": 28,
+     "views": 1300000,
+     "likes": 225500,
+     "comments": 1199,
+     "shares": 13300,
+     "saves": 25336,
+     "author_followers": 746,
+     "author_videos": 5,
+     "author_verified": false,
+     "views_per_follower": 1742.63,
+     "caption": "Elon Musk New Tesla Roadster #tesla #elonmusk #teslaroadster #spacex #edit  ",
+     "hashtags": [
+      "tesla",
+      "elonmusk",
+      "teslaroadster",
+      "spacex",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "gon",
+      "original": true,
+      "id": "7697926850055523094"
+     },
+     "fetched_at": "2026-11-28T04:02:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@_marcoeditzz_/video/7698407805165997314",
+     "id": "7698407805165997314",
+     "handle": "_marcoeditzz_",
+     "posted": "2026-10-19",
+     "duration_s": 12,
+     "views": 1100000,
+     "likes": 177000,
+     "comments": 1254,
+     "shares": 16900,
+     "saves": 21366,
+     "author_followers": 2392,
+     "author_videos": 31,
+     "author_verified": false,
+     "views_per_follower": 459.87,
+     "caption": "Realife ironman? #elonmusk #ironman #roadster #tesla #edit ",
+     "hashtags": [
+      "elonmusk",
+      "ironman",
+      "roadster",
+      "tesla",
+      "edit"
+     ],
+     "sound": {
+      "title": "Shape of you GoldZoro Hardtekk",
+      "author": "goldzoroprod",
+      "original": true,
+      "id": "7684970791892830984"
+     },
+     "fetched_at": "2026-11-28T04:02:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mersin.alt/video/7697280340116720918",
+     "id": "7697280340116720918",
+     "handle": "mersin.alt",
+     "posted": "2026-10-16",
+     "duration_s": 8,
+     "views": 797700,
+     "likes": 113400,
+     "comments": 1660,
+     "shares": 10300,
+     "saves": 17831,
+     "author_followers": 9352,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 85.3,
+     "caption": "Tesla Really Shocked The World With This one 🔥😭 | Tesla Edit | Flying Car Edit | song - Retines Tekk || #teslaroadster #flyingcars #teslathrusters #teslanewcar #roadster ",
+     "hashtags": [
+      "teslaroadster",
+      "flyingcars",
+      "teslathrusters",
+      "teslanewcar",
+      "roadster"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "Chefão",
+      "original": true,
+      "id": "7435799828558023480"
+     },
+     "fetched_at": "2026-11-28T04:03:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mersin.alt/video/7697193131657317635",
+     "id": "7697193131657317635",
+     "handle": "mersin.alt",
+     "posted": "2026-10-16",
+     "duration_s": 8,
+     "views": 326700,
+     "likes": 38600,
+     "comments": 333,
+     "shares": 7753,
+     "saves": 6514,
+     "author_followers": 9352,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 34.93,
+     "caption": "Elon Be Making Anything Atp 😭🔥 | Tesla Roadster Edit | song - Retines Tekk || #teslaroadster #flyingcars #rocketleague #teslathrusters #teslanewcar ",
+     "hashtags": [
+      "teslaroadster",
+      "flyingcars",
+      "rocketleague",
+      "teslathrusters",
+      "teslanewcar"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "Chefão",
+      "original": true,
+      "id": "7435799828558023480"
+     },
+     "fetched_at": "2026-11-28T04:02:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mersin.alt/video/7697712643074739478",
+     "id": "7697712643074739478",
+     "handle": "mersin.alt",
+     "posted": "2026-10-17",
+     "duration_s": 8,
+     "views": 260700,
+     "likes": 28200,
+     "comments": 262,
+     "shares": 3332,
+     "saves": 4619,
+     "author_followers": 9352,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 27.88,
+     "caption": "Elon Musk Gonna Create Everything In The Future 🔥😭 | Elon Musk Edit | song - Retines Tekk || #teslaroadster #teslathrusters #teslaflyingcar #elonmuskin10years #ironman ",
+     "hashtags": [
+      "teslaroadster",
+      "teslathrusters",
+      "teslaflyingcar",
+      "elonmuskin10years",
+      "ironman"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "Chefão",
+      "original": true,
+      "id": "7435799828558023480"
+     },
+     "fetched_at": "2026-11-28T04:03:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@s1gma_aep/video/7670644404599704853",
+     "id": "7670644404599704853",
+     "handle": "s1gma_aep",
+     "posted": "2026-08-05",
+     "duration_s": 25,
+     "views": 1000000,
+     "likes": 107600,
+     "comments": 2228,
+     "shares": 6196,
+     "saves": 16381,
+     "author_followers": 64300,
+     "author_videos": 218,
+     "author_verified": false,
+     "views_per_follower": 15.55,
+     "caption": "\"This is Elon Musk\" - Elon Musk edit | Loucura Letal Funk (Slowed) . . . #edit #new #elonmusk #aftereffects #elonmuskedit ",
+     "hashtags": [
+      "edit",
+      "new",
+      "elonmusk",
+      "aftereffects",
+      "elonmuskedit"
+     ],
+     "sound": {
+      "title": "asl audio",
+      "author": "Sigma AEP",
+      "original": true,
+      "id": "7670644454230870802"
+     },
+     "fetched_at": "2026-11-28T04:03:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "gon",
+     "seen_on": [
+      "https://www.tiktok.com/@goneditsz/video/7697926833429318934"
+     ]
+    },
+    {
+     "title": "Shape of you GoldZoro Hardtekk",
+     "author": "goldzoroprod",
+     "seen_on": [
+      "https://www.tiktok.com/@_marcoeditzz_/video/7698407805165997314"
+     ]
+    },
+    {
+     "title": "som original",
+     "author": "Chefão",
+     "seen_on": [
+      "https://www.tiktok.com/@mersin.alt/video/7697280340116720918",
+      "https://www.tiktok.com/@mersin.alt/video/7697193131657317635",
+      "https://www.tiktok.com/@mersin.alt/video/7697712643074739478"
+     ]
+    },
+    {
+     "title": "asl audio",
+     "author": "Sigma AEP",
+     "seen_on": [
+      "https://www.tiktok.com/@s1gma_aep/video/7670644404599704853"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Hardtekk: 'Shape of you GoldZoro Hardtekk' (goldzoroprod) on the 1.1M edit; others are creator 'original sound'/'som original' re-uploads",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "music",
+     "claim": "s1gma_aep's caption credits 'Loucura Letal Funk (Slowed)' (probe sound: 'asl audio' by Sigma AEP); mersin.alt captions credit a song starting 'Retines...' (truncated)",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@s1gma_aep/video/7670644404599704853 and https://www.tiktok.com/@mersin.alt/video/7697193131657317635"
+    },
+    {
+     "aspect": "text",
+     "claim": "Caption pattern: hype line + emoji + '| Tesla Edit |' + song credit",
+     "evidence": "observed",
+     "source": "probe captions of @mersin.alt"
+    },
+    {
+     "aspect": "hook",
+     "claim": "'Realife ironman?' comparison hook",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@_marcoeditzz_/video/7698407805165997314"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "SpaceX media on Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Media_by_SpaceX",
+     "permission": "permitted",
+     "licence": "Commons says SpaceX released its own images under the 'Cc-zero-SpaceX' template (CC0); 1,309 files",
+     "notes": "Check each file's description page; stills mostly, some video. SpaceX's own YouTube/X launch videos are not covered by this and are rights-managed."
+    },
+    {
+     "name": "NASA images and video",
+     "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+     "permission": "permitted",
+     "licence": "generally not subject to US copyright; credit NASA (per NASA media guidelines)",
+     "notes": "Covers NASA-produced footage of commercial launches (e.g. crewed SpaceX missions); third-party material on NASA sites is marked and excluded."
+    },
+    {
+     "name": "Tesla event livestreams / product videos",
+     "url": "",
+     "permission": "restricted",
+     "licence": "company-owned",
+     "notes": "No licence page fetched; the Roadster reveal footage the edits use is Tesla's."
+    }
+   ],
+   "hashtags": [
+    "tesla",
+    "elonmusk",
+    "teslaroadster",
+    "spacex",
+    "edit",
+    "ironman",
+    "roadster",
+    "flyingcars",
+    "teslathrusters",
+    "teslanewcar",
+    "rocketleague",
+    "teslaflyingcar",
+    "elonmuskin10years",
+    "new",
+    "aftereffects",
+    "elonmuskedit"
+   ],
+   "competition": "Crowded at the top (Elon is a mass topic; many big edit accounts) but the Oct 2026 spike was won by tiny accounts (observed). Spikes are event-bound (hypothesis): plan around launches/unveilings.",
+   "risks": [
+    "Polarising figure; politics in comments.",
+    "Event-driven: decays fast after the news cycle (hypothesis).",
+    "Tesla/SpaceX livestream footage is rights-managed."
+   ],
+   "concept_seeds": [
+    "Roadster 0-60 clip with speed-ramp on the drop, 'IRON MAN IS REAL' title",
+    "Starship catch (CC0 stills + NASA footage) -> Roadster -> Optimus, 'he builds everything' list edit",
+    "Musk 2008 near-bankruptcy quote -> Falcon 1 failure -> first landing, rise arc"
+   ],
+   "queries_used": [
+    "elon musk edit spacex aura (tiktok.com)",
+    "\"#spacex\" \"#edit\" starship elon aura (tiktok.com)",
+    "seed handles from docs/REFERENCES.md AI/tech rows"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "jensen_huang_nvidia",
+   "name": "Jensen Huang / Nvidia edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "jensen huang",
+    "nvidia"
+   ],
+   "summary": "Jensen edits around his Nov 2026 exit and return as CEO ('hes baack', 'Jensen saved Nvidia') and GPU memes. One small account (anuk_36, 1.5K followers) got 390K and 484K; big edit accounts (@edits, kamino.aep, sfynx3) also hit ~0.7-1.3M on Jensen. Hypothesis: news-driven peak in Nov 2026; baseline interest (leather jacket, GTC) is evergreen.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "anuk_36",
+     "role": "small_outperformer",
+     "niche_share": "some (2 Jensen hits among mixed 'larp' edits)",
+     "probe": {
+      "followers": 1469,
+      "n": 30,
+      "median_views": 2629,
+      "median_views_per_follower": 1.79,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.7,
+      "posts_per_week": 4.3,
+      "window": [
+       "2026-10-07",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:51:17Z"
+     }
+    },
+    {
+     "handle": "kamino.aep",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 341200,
+      "n": 30,
+      "median_views": 4238,
+      "median_views_per_follower": 0.01,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.07,
+      "posts_per_week": 12.4,
+      "window": [
+       "2026-11-09",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:59:54Z"
+     }
+    },
+    {
+     "handle": "sfynx3",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 575500,
+      "n": 30,
+      "median_views": 254250,
+      "median_views_per_follower": 0.44,
+      "share_over_100k": 0.87,
+      "share_over_followers": 0.27,
+      "posts_per_week": 18.9,
+      "window": [
+       "2026-11-14",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:54:44Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anuk_36/video/7707721920803818784",
+     "id": "7707721920803818784",
+     "handle": "anuk_36",
+     "posted": "2026-11-13",
+     "duration_s": 11,
+     "views": 484200,
+     "likes": 59300,
+     "comments": 972,
+     "shares": 7122,
+     "saves": 9332,
+     "author_followers": 1469,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 329.61,
+     "caption": "#edit #nvidia #jensenhuang #tec #fyp ",
+     "hashtags": [
+      "edit",
+      "nvidia",
+      "jensenhuang",
+      "tec",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anuk",
+      "original": true,
+      "id": "7707721924139060001"
+     },
+     "fetched_at": "2026-11-28T04:06:48Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anuk_36/video/7711428497234873633",
+     "id": "7711428497234873633",
+     "handle": "anuk_36",
+     "posted": "2026-11-23",
+     "duration_s": 15,
+     "views": 389700,
+     "likes": 65900,
+     "comments": 424,
+     "shares": 7564,
+     "saves": 7607,
+     "author_followers": 1469,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 265.28,
+     "caption": "hes baack#edit #jensenhuang #nvidia #larp #technology ",
+     "hashtags": [
+      "edit",
+      "jensenhuang",
+      "nvidia",
+      "larp",
+      "technology"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anuk",
+      "original": true,
+      "id": "7711428514281065249"
+     },
+     "fetched_at": "2026-11-28T04:06:59Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@edits/video/7712160434836524306",
+     "id": "7712160434836524306",
+     "handle": "edits",
+     "posted": "2026-11-25",
+     "duration_s": 9,
+     "views": 1300000,
+     "likes": 202400,
+     "comments": 601,
+     "shares": 11500,
+     "saves": 12931,
+     "author_followers": 2100000,
+     "author_videos": 1230,
+     "author_verified": true,
+     "views_per_follower": 0.62,
+     "caption": "Jensen saved Nvidia | Song: LUNATIC - CASAP | ib: @symmaxxer | #jensenhuang #jensenedit #gta6 #edit #edits",
+     "hashtags": [
+      "jensenhuang",
+      "jensenedit",
+      "gta6",
+      "edit",
+      "edits"
+     ],
+     "sound": {
+      "title": "LUNATIC - Slowed",
+      "author": "CASAP",
+      "original": false,
+      "id": "7704417201616766977"
+     },
+     "fetched_at": "2026-11-28T04:02:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kamino.aep/video/7707030765460065558",
+     "id": "7707030765460065558",
+     "handle": "kamino.aep",
+     "posted": "2026-11-11",
+     "duration_s": 11,
+     "views": 942200,
+     "likes": 119800,
+     "comments": 470,
+     "shares": 19700,
+     "saves": 9764,
+     "author_followers": 341200,
+     "author_videos": 601,
+     "author_verified": false,
+     "views_per_follower": 2.76,
+     "caption": "bro has priorities 💀 #nvidia #jensenhuang #spiderman #edit #fyp ",
+     "hashtags": [
+      "nvidia",
+      "jensenhuang",
+      "spiderman",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "BREGA DO SANS",
+      "author": "SEKIMANE & DJ K3YVE",
+      "original": false,
+      "id": "7650130350588872720"
+     },
+     "fetched_at": "2026-11-28T04:03:23Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sfynx3/video/7712109985714490657",
+     "id": "7712109985714490657",
+     "handle": "sfynx3",
+     "posted": "2026-11-25",
+     "duration_s": 12,
+     "views": 741500,
+     "likes": 113200,
+     "comments": 286,
+     "shares": 10400,
+     "saves": 9508,
+     "author_followers": 575500,
+     "author_videos": 577,
+     "author_verified": false,
+     "views_per_follower": 1.29,
+     "caption": "Was This His Plan😭⁉️ // Song: SETHRONTEKK - #jensenhuang #nvidea #nvideaceo #edit #viral ",
+     "hashtags": [
+      "jensenhuang",
+      "nvidea",
+      "nvideaceo",
+      "edit",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐒𝐅𝐘𝐍𝐗",
+      "original": true,
+      "id": "7712110001212443431"
+     },
+     "fetched_at": "2026-11-28T04:03:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Anuk",
+     "seen_on": [
+      "https://www.tiktok.com/@anuk_36/video/7707721920803818784",
+      "https://www.tiktok.com/@anuk_36/video/7711428497234873633"
+     ]
+    },
+    {
+     "title": "LUNATIC - Slowed",
+     "author": "CASAP",
+     "seen_on": [
+      "https://www.tiktok.com/@edits/video/7712160434836524306"
+     ]
+    },
+    {
+     "title": "BREGA DO SANS",
+     "author": "SEKIMANE & DJ K3YVE",
+     "seen_on": [
+      "https://www.tiktok.com/@kamino.aep/video/7707030765460065558"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝐒𝐅𝐘𝐍𝐗",
+     "seen_on": [
+      "https://www.tiktok.com/@sfynx3/video/7712109985714490657"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "'LUNATIC - Slowed' (CASAP), 'BREGA DO SANS' (SEKIMANE & DJ K3YVE) on the big-account Jensen edits; anuk_36 uses original sound",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Comeback narrative caption ('hes baack', 'Jensen saved Nvidia')",
+     "evidence": "observed",
+     "source": "probe captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Videos of Jen-Hsun Huang",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_Jen-Hsun_Huang",
+     "permission": "unclear",
+     "licence": "per-file (2 .webm videos)",
+     "notes": "Very thin; GTC/Computex keynotes themselves are Nvidia-owned."
+    },
+    {
+     "name": "Nvidia GTC/Computex keynotes",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Nvidia-owned",
+     "notes": "No licence page fetched."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "nvidia",
+    "jensenhuang",
+    "tec",
+    "fyp",
+    "larp",
+    "technology",
+    "jensenedit",
+    "gta6",
+    "edits",
+    "spiderman",
+    "nvidea",
+    "nvideaceo",
+    "viral"
+   ],
+   "competition": "Big multifandom accounts are jumping on it (observed), so a small account competes with them; only one small outperformer found.",
+   "risks": [
+    "The Nov 2026 scandal storyline (espionage allegation) is contested - avoid stating claims as fact; search snippets flagged several AI-parody videos.",
+    "Keynote footage is Nvidia's."
+   ],
+   "concept_seeds": [
+    "'The comeback': resignation headline -> board vote -> GTC stage walk-on on the drop",
+    "Leather jacket evolution 1993->2026 photo cards, beat-synced",
+    "'More GPUs' keynote line -> datacenter rack montage"
+   ],
+   "queries_used": [
+    "jensen huang nvidia edit (tiktok.com)",
+    "\"#jensenhuang\" \"#edit\" (tiktok.com)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ai_labs_agi",
+   "name": "AI labs / AGI aura (Anthropic Claude, OpenAI, 'AI revolution')",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "anthropic",
+    "claude",
+    "openai",
+    "agi",
+    "ai labs"
+   ],
+   "summary": "Edits framing frontier AI as a civilisational turning point (Claude, AGI, 'AI revolution'). A 249-follower account got 194K; anuk_36 got 65K on a Claude edit; econpill's 'Big 4 AI' got 527K. Evidence is thinner and spread across accounts that do it occasionally.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "iaries11",
+     "role": "small_outperformer",
+     "niche_share": "some (AI + Palantir edits since Nov 2026)",
+     "probe": {
+      "followers": 249,
+      "n": 16,
+      "median_views": 762,
+      "median_views_per_follower": 3.06,
+      "share_over_100k": 0.12,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-08-19",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:49:37Z"
+     }
+    },
+    {
+     "handle": "anuk_36",
+     "role": "small_outperformer",
+     "niche_share": "one video in niche",
+     "probe": {
+      "followers": 1469,
+      "n": 30,
+      "median_views": 2629,
+      "median_views_per_follower": 1.79,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.7,
+      "posts_per_week": 4.3,
+      "window": [
+       "2026-10-07",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:51:17Z"
+     }
+    },
+    {
+     "handle": "econpill",
+     "role": "established",
+     "niche_share": "one video in niche",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@iaries11/video/7705331199845223702",
+     "id": "7705331199845223702",
+     "handle": "iaries11",
+     "posted": "2026-11-07",
+     "duration_s": 26,
+     "views": 193900,
+     "likes": 37200,
+     "comments": 590,
+     "shares": 1581,
+     "saves": 5369,
+     "author_followers": 249,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 778.71,
+     "caption": "ai revolution #edit #agi #claude #anthropic",
+     "hashtags": [
+      "edit",
+      "agi",
+      "claude",
+      "anthropic"
+     ],
+     "sound": {
+      "title": "All I Need",
+      "author": "Clams Casino",
+      "original": false,
+      "id": "6865055124083968002"
+     },
+     "fetched_at": "2026-11-28T04:07:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anuk_36/video/7712171468880104743",
+     "id": "7712171468880104743",
+     "handle": "anuk_36",
+     "posted": "2026-11-25",
+     "duration_s": 13,
+     "views": 65000,
+     "likes": 9371,
+     "comments": 51,
+     "shares": 838,
+     "saves": 1136,
+     "author_followers": 1469,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 44.25,
+     "caption": "Claude solved it after 167years#edit #claude #riemannhypothesis #anthropic #larp ",
+     "hashtags": [
+      "edit",
+      "claude",
+      "riemannhypothesis",
+      "anthropic",
+      "larp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anuk",
+      "original": true,
+      "id": "7712171481588845345"
+     },
+     "fetched_at": "2026-11-28T04:07:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7659349719809903879",
+     "id": "7659349719809903879",
+     "handle": "econpill",
+     "posted": "2026-07-06",
+     "duration_s": 19,
+     "views": 526600,
+     "likes": 49800,
+     "comments": 398,
+     "shares": 3230,
+     "saves": 9815,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 15.72,
+     "caption": "Big 4 Tech edit | Big 4 AI edit #softwaredeveloper #openai #claude #gemini #grok #chatgpt",
+     "hashtags": [
+      "softwaredeveloper",
+      "openai",
+      "claude",
+      "gemini",
+      "grok",
+      "chatgpt"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7659349827323169557"
+     },
+     "fetched_at": "2026-11-28T04:06:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "All I Need",
+     "author": "Clams Casino",
+     "seen_on": [
+      "https://www.tiktok.com/@iaries11/video/7705331199845223702"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Anuk",
+     "seen_on": [
+      "https://www.tiktok.com/@anuk_36/video/7712171468880104743"
+     ]
+    },
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7659349719809903879"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "'All I Need' (Clams Casino) used on the 194K iaries11 AI edit",
+     "evidence": "verified",
+     "source": "probe sound field of https://www.tiktok.com/@iaries11/video/7705331199845223702"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Claim-style captions ('Claude solved it after 167years' Riemann) - sensational hooks",
+     "evidence": "observed",
+     "source": "probe caption of anuk_36 video"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Lab keynotes / product launch videos",
+     "url": "",
+     "permission": "restricted",
+     "licence": "company-owned",
+     "notes": "No licence page fetched."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "agi",
+    "claude",
+    "anthropic",
+    "riemannhypothesis",
+    "larp",
+    "softwaredeveloper",
+    "openai",
+    "gemini",
+    "grok",
+    "chatgpt"
+   ],
+   "competition": "No dedicated small account found; few posts each (observed). Weak because only iaries11's one video clearly beats 5x followers repeatably.",
+   "risks": [
+    "Misinformation risk (e.g. unverified 'Claude solved Riemann' claim in a probed caption).",
+    "Rapid news churn; parody/AI-generated footage in this space (search results flagged AI parodies of Altman/Amodei)."
+   ],
+   "concept_seeds": [
+    "'Scaling laws' chart animation -> datacenter -> model release headlines on the drop",
+    "Lab founders lineup (Altman, Amodei, Hassabis) cards, versus format"
+   ],
+   "queries_used": [
+    "\"#samaltman\" \"#edit\" (tiktok.com)",
+    "sam altman openai edit phonk (tiktok.com)"
+   ],
+   "notes": "Overlaps the Thinkers/scientists slice if it becomes about people like Hassabis; kept here as company/lab edits."
+  },
+  {
+   "id": "wall_street_banks",
+   "name": "Wall Street bank edits (JP Morgan, Morgan Stanley, investment banking)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "jp morgan",
+    "morgan stanley",
+    "goldman sachs",
+    "investment banking"
+   ],
+   "summary": "Institution-as-protagonist edits: 'JP Morgan edit', 'Investment banking', 'Morgan Stanley edit' - towers, trading floors, suits, money, to a hard track. econpill (33.5K followers) gets 1.5M-2.5M on each. Hypothesis: aspirational career content for students (finance-bro aesthetic) with a recurring institution format that can be templated per firm.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "econpill",
+     "role": "small_outperformer",
+     "niche_share": "most (finance/law/consulting institution edits)",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7619678410083814676",
+     "id": "7619678410083814676",
+     "handle": "econpill",
+     "posted": "2026-03-21",
+     "duration_s": 13,
+     "views": 2500000,
+     "likes": 271800,
+     "comments": 363,
+     "shares": 11400,
+     "saves": 28612,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 74.63,
+     "caption": "JP Morgan edit #jpmorgan #investmentbanking #wallstreet #finance #banking (I AM NOT AFFILIATED WITH JP MORGAN CHASE)",
+     "hashtags": [
+      "jpmorgan",
+      "investmentbanking",
+      "wallstreet",
+      "finance",
+      "banking"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7619678558843702034"
+     },
+     "fetched_at": "2026-11-28T04:05:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7613282687037721876",
+     "id": "7613282687037721876",
+     "handle": "econpill",
+     "posted": "2026-03-04",
+     "duration_s": 14,
+     "views": 2100000,
+     "likes": 236100,
+     "comments": 192,
+     "shares": 9947,
+     "saves": 29423,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 62.69,
+     "caption": "Investment banking #finance #edit #fyp ",
+     "hashtags": [
+      "finance",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "econpill",
+      "original": true,
+      "id": "7613282740754582293"
+     },
+     "fetched_at": "2026-11-28T04:06:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7651266641401105682",
+     "id": "7651266641401105682",
+     "handle": "econpill",
+     "posted": "2026-06-14",
+     "duration_s": 25,
+     "views": 1500000,
+     "likes": 187200,
+     "comments": 303,
+     "shares": 6653,
+     "saves": 24409,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 44.78,
+     "caption": "Morgan Stanley edit | Wealth Management edit #wealthmanagement #banking #wallstreet #finance",
+     "hashtags": [
+      "wealthmanagement",
+      "banking",
+      "wallstreet",
+      "finance"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7651266707721898759"
+     },
+     "fetched_at": "2026-11-28T04:05:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7619678410083814676",
+      "https://www.tiktok.com/@econpill/video/7651266641401105682"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7613282687037721876"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "One institution per video, named in the caption ('JP Morgan edit', 'Morgan Stanley edit | Wealth Management edit'); 'I AM NOT AFFILIATED WITH JP MORGAN CHASE' disclaimer",
+     "evidence": "observed",
+     "source": "probe captions of @econpill"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original sound per edit (creator-made mix)",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Stock B-roll of NYC/finance districts",
+     "url": "",
+     "permission": "unclear",
+     "licence": "depends on source (Pexels/Pixabay-type free licences need a fetched licence page)",
+     "notes": "Not verified this round."
+    },
+    {
+     "name": "Film footage (The Wolf of Wall Street, Margin Call, Succession)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "studio-owned",
+     "notes": "Common in finance edits (search snippets mentioned Wolf of Wall Street phonk edits); claim risk."
+    }
+   ],
+   "hashtags": [
+    "jpmorgan",
+    "investmentbanking",
+    "wallstreet",
+    "finance",
+    "banking",
+    "edit",
+    "fyp",
+    "wealthmanagement"
+   ],
+   "competition": "Only one small account found doing it at this level (econpill); 'Wolf of Wall Street' film edits are a large adjacent space (search result snippets). Under-served by small accounts (hypothesis).",
+   "risks": [
+    "Single-account evidence - could be econpill-specific (account promotes its finance game praxisecon.com per bio).",
+    "Trademark/brand use: add a non-affiliation note as econpill does."
+   ],
+   "concept_seeds": [
+    "'Goldman Sachs edit': 200 West St exterior -> trading floor -> deal tombstones, kinetic firm name",
+    "Bulge-bracket tier list edit (versus/ranking format)",
+    "'Analyst to MD' career-ladder edit with salaries as kinetic numbers"
+   ],
+   "queries_used": [
+    "investment banking edit wall street phonk (tiktok.com)",
+    "jp morgan edit jamie dimon (tiktok.com)",
+    "\"#goldmansachs\" edit wall street aura (tiktok.com)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "private_equity_blackstone",
+   "name": "Private equity / Blackstone / BlackRock edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "blackstone",
+    "blackrock",
+    "private equity",
+    "stephen schwarzman",
+    "larry fink"
+   ],
+   "summary": "'Private Equity edit | Blackstone edit' - econpill's best performer (4.5M) plus 1.5M and 1.1M (BlackRock). The same firms also go viral from the critical side (grizzly.aep's BlackRock edit 1.8M on 24.7K). Hypothesis: 'they own everything' mystique works whether framed as aspiration or critique.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "econpill",
+     "role": "small_outperformer",
+     "niche_share": "some (3 PE/asset-manager edits)",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    },
+    {
+     "handle": "grizzly.aep",
+     "role": "small_outperformer",
+     "niche_share": "one video (critical BlackRock edit)",
+     "probe": {
+      "followers": 24700,
+      "n": 30,
+      "median_views": 22650,
+      "median_views_per_follower": 0.92,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.4,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-05-29",
+       "2026-11-20"
+      ],
+      "fetched_at": "2026-11-28T03:48:30Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7625611075710438676",
+     "id": "7625611075710438676",
+     "handle": "econpill",
+     "posted": "2026-04-06",
+     "duration_s": 14,
+     "views": 4500000,
+     "likes": 480800,
+     "comments": 450,
+     "shares": 17700,
+     "saves": 58795,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 134.33,
+     "caption": "Private Equity edit | Blackstone edit #privateequity #blackstone #finance #wallstreet",
+     "hashtags": [
+      "privateequity",
+      "blackstone",
+      "finance",
+      "wallstreet"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7625611131171654417"
+     },
+     "fetched_at": "2026-11-28T04:05:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7661266920171244818",
+     "id": "7661266920171244818",
+     "handle": "econpill",
+     "posted": "2026-07-11",
+     "duration_s": 25,
+     "views": 1500000,
+     "likes": 180200,
+     "comments": 340,
+     "shares": 6347,
+     "saves": 23002,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 44.78,
+     "caption": "Blackstone edit | Private Equity edit #blackstone #privateequity #wallstreet",
+     "hashtags": [
+      "blackstone",
+      "privateequity",
+      "wallstreet"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7661266966737324801"
+     },
+     "fetched_at": "2026-11-28T03:45:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7636000422385274130",
+     "id": "7636000422385274130",
+     "handle": "econpill",
+     "posted": "2026-05-04",
+     "duration_s": 20,
+     "views": 1100000,
+     "likes": 128000,
+     "comments": 268,
+     "shares": 6198,
+     "saves": 17593,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 32.84,
+     "caption": "Blackrock edit #blackrock",
+     "hashtags": [
+      "blackrock"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7636000474588187413"
+     },
+     "fetched_at": "2026-11-28T04:06:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@grizzly.aep/video/7646938999277292830",
+     "id": "7646938999277292830",
+     "handle": "grizzly.aep",
+     "posted": "2026-06-02",
+     "duration_s": 35,
+     "views": 1800000,
+     "likes": 288300,
+     "comments": 1212,
+     "shares": 19300,
+     "saves": 41293,
+     "author_followers": 24700,
+     "author_videos": 181,
+     "author_verified": false,
+     "views_per_follower": 72.87,
+     "caption": "Do you think BlackRock is a bad company? || Big companies are the root of all evil || #grizzlyaep #blackrock #palantir #elonmusk #capitalism ",
+     "hashtags": [
+      "grizzlyaep",
+      "blackrock",
+      "palantir",
+      "elonmusk",
+      "capitalism"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Grizz",
+      "original": true,
+      "id": "7646939035126631199"
+     },
+     "fetched_at": "2026-11-28T04:07:24Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7625611075710438676",
+      "https://www.tiktok.com/@econpill/video/7661266920171244818",
+      "https://www.tiktok.com/@econpill/video/7636000422385274130"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Grizz",
+     "seen_on": [
+      "https://www.tiktok.com/@grizzly.aep/video/7646938999277292830"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Double-keyword captions ('Private Equity edit | Blackstone edit') for search",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Question hook on the critical version ('Do you think BlackRock is a bad company?')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@grizzly.aep/video/7646938999277292830"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Broadcast/interview clips (Schwarzman/Fink interviews)",
+     "url": "https://www.tiktok.com/@wallstreetoasis/video/7378124194883718406",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    }
+   ],
+   "hashtags": [
+    "privateequity",
+    "blackstone",
+    "finance",
+    "wallstreet",
+    "blackrock",
+    "grizzlyaep",
+    "palantir",
+    "elonmusk",
+    "capitalism"
+   ],
+   "competition": "Two small accounts with opposite framings both win (observed). Few others seen.",
+   "risks": [
+    "Political (housing, 'BlackRock owns everything' conspiracy content).",
+    "Single dominant pro account."
+   ],
+   "concept_seeds": [
+    "'$1 trillion' Blackstone milestone -> asset montage (Hilton, real estate) with counting numbers on beats",
+    "BlackRock Aladdin: data-center + world-map visual, 'the computer that runs $21T' title (verify figure)",
+    "Schwarzman 'think big' quote -> PE deal montage"
+   ],
+   "queries_used": [
+    "private equity edit blackstone tiktok (tiktok.com)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "hedge_fund_quant",
+   "name": "Hedge fund / quant firm edits (Citadel, Jane Street)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "citadel",
+    "ken griffin",
+    "jane street",
+    "quant finance"
+   ],
+   "summary": "'Hedge fund edit | Citadel edit' (1.2M) and 'Quant Finance edit | Jane Street Edit' (1.3M) by econpill. Serious prestige framing (not the student 'quant larp' meme, which belongs to the ironic slice).",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "econpill",
+     "role": "small_outperformer",
+     "niche_share": "some (2 videos)",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7647190772432948487",
+     "id": "7647190772432948487",
+     "handle": "econpill",
+     "posted": "2026-06-03",
+     "duration_s": 13,
+     "views": 1200000,
+     "likes": 98200,
+     "comments": 161,
+     "shares": 3630,
+     "saves": 12344,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 35.82,
+     "caption": "Hedge fund edit | Citadel edit #hedgefund #citadel #finance #wallstreet",
+     "hashtags": [
+      "hedgefund",
+      "citadel",
+      "finance",
+      "wallstreet"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7647190816975112981"
+     },
+     "fetched_at": "2026-11-28T04:05:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7627103813479976200",
+     "id": "7627103813479976200",
+     "handle": "econpill",
+     "posted": "2026-04-10",
+     "duration_s": 16,
+     "views": 1300000,
+     "likes": 106500,
+     "comments": 176,
+     "shares": 6275,
+     "saves": 15541,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 38.81,
+     "caption": "Quant Finance edit | Quant edit | Jane Street Edit #quantfinance #finance #janestreet #wallstreet #thebigshort",
+     "hashtags": [
+      "quantfinance",
+      "finance",
+      "janestreet",
+      "wallstreet",
+      "thebigshort"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7627103868144339729"
+     },
+     "fetched_at": "2026-11-28T04:05:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7647190772432948487",
+      "https://www.tiktok.com/@econpill/video/7627103813479976200"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Same institution template as econpill's bank edits",
+     "evidence": "observed",
+     "source": "probe captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Broadcast/interview clips (Ken Griffin interviews (CNBC, Bloomberg))",
+     "url": "https://www.tiktok.com/@cnbc/video/7502156815854095659",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    }
+   ],
+   "hashtags": [
+    "hedgefund",
+    "citadel",
+    "finance",
+    "wallstreet",
+    "quantfinance",
+    "janestreet",
+    "thebigshort"
+   ],
+   "competition": "No other small account found; Jane Street TikTok is dominated by internship/recruiting content (observed in search). Weak: one account, two videos.",
+   "risks": [
+    "Thin evidence; topic sits close to the ironic 'quant larp' slice - keep it serious.",
+    "Citadel has a reputation for legal aggressiveness (hypothesis)."
+   ],
+   "concept_seeds": [
+    "Citadel Miami HQ render + Griffin quote, 'the market maker' title",
+    "Jane Street puzzle-shirt / OCaml code aesthetic -> trading screens montage"
+   ],
+   "queries_used": [
+    "ken griffin citadel edit (tiktok.com)",
+    "\"#janestreet\" edit (tiktok.com)",
+    "quant finance edit renaissance technologies jim simons edit (tiktok.com)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "consulting_biglaw",
+   "name": "McKinsey / Big Law prestige-career edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "mckinsey",
+    "consulting",
+    "kirkland & ellis",
+    "big law"
+   ],
+   "summary": "econpill extends the institution template to McKinsey (1.2M, 968K) and Big Law / Kirkland & Ellis (814K). Same audience (students choosing careers).",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "econpill",
+     "role": "small_outperformer",
+     "niche_share": "some (3-4 videos)",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7698026893328583943",
+     "id": "7698026893328583943",
+     "handle": "econpill",
+     "posted": "2026-10-18",
+     "duration_s": 20,
+     "views": 1200000,
+     "likes": 151700,
+     "comments": 219,
+     "shares": 5121,
+     "saves": 19675,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 35.82,
+     "caption": "McKinsey edit | Consulting edit #mckinsey #consulting #finance #wallstreet",
+     "hashtags": [
+      "mckinsey",
+      "consulting",
+      "finance",
+      "wallstreet"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7698026929983294224"
+     },
+     "fetched_at": "2026-11-28T04:06:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7682408283298123016",
+     "id": "7682408283298123016",
+     "handle": "econpill",
+     "posted": "2026-09-06",
+     "duration_s": 29,
+     "views": 814400,
+     "likes": 86300,
+     "comments": 291,
+     "shares": 3645,
+     "saves": 10221,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 24.31,
+     "caption": "Big Law edit | Lawyer edit | Kirkland and Ellis edit #law #lawedit #kirklandellis #lawyer #lawyeredit",
+     "hashtags": [
+      "law",
+      "lawedit",
+      "kirklandellis",
+      "lawyer",
+      "lawyeredit"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7682408332886477575"
+     },
+     "fetched_at": "2026-11-28T04:06:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7698026893328583943",
+      "https://www.tiktok.com/@econpill/video/7682408283298123016"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Caption 'McKinsey edit | Consulting edit' - firm + category keywords",
+     "evidence": "observed",
+     "source": "probe captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Stock office/city B-roll",
+     "url": "",
+     "permission": "unclear",
+     "licence": "source-dependent",
+     "notes": "Not verified."
+    }
+   ],
+   "hashtags": [
+    "mckinsey",
+    "consulting",
+    "finance",
+    "wallstreet",
+    "law",
+    "lawedit",
+    "kirklandellis",
+    "lawyer",
+    "lawyeredit"
+   ],
+   "competition": "Only econpill found; McKinsey TikTok is otherwise memes and career coaching (observed in search).",
+   "risks": [
+    "Single account.",
+    "Firms are litigious about trademark misuse (hypothesis); add non-affiliation note."
+   ],
+   "concept_seeds": [
+    "MBB tier-list edit",
+    "'The Firm' McKinsey mystique: alumni CEOs cards on beats"
+   ],
+   "queries_used": [
+    "mckinsey edit consulting (tiktok.com)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "eat_the_rich_corporate_critique",
+   "name": "Anti-corporate 'eat the rich' dark edits (BlackRock, Nestle, Palantir)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "blackrock",
+    "nestle",
+    "palantir",
+    "larry ellison",
+    "corporatocracy"
+   ],
+   "summary": "Critical aura edits: ominous grade, senator-hearing audio ('Money, Senator.'), corporate scandals (Nestle baby formula). grizzly.aep (24.7K) hit 1.8M, 1.2M, 718K, 456K in June 2026. Hypothesis: same visual grammar as hype edits but villain framing; outrage drives shares.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "grizzly.aep",
+     "role": "small_outperformer",
+     "niche_share": "some (corporate-critique run in Jun-Jul 2026; also film and politics edits)",
+     "probe": {
+      "followers": 24700,
+      "n": 30,
+      "median_views": 22650,
+      "median_views_per_follower": 0.92,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.4,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-05-29",
+       "2026-11-20"
+      ],
+      "fetched_at": "2026-11-28T03:48:30Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@grizzly.aep/video/7646938999277292830",
+     "id": "7646938999277292830",
+     "handle": "grizzly.aep",
+     "posted": "2026-06-02",
+     "duration_s": 35,
+     "views": 1800000,
+     "likes": 288300,
+     "comments": 1212,
+     "shares": 19300,
+     "saves": 41293,
+     "author_followers": 24700,
+     "author_videos": 181,
+     "author_verified": false,
+     "views_per_follower": 72.87,
+     "caption": "Do you think BlackRock is a bad company? || Big companies are the root of all evil || #grizzlyaep #blackrock #palantir #elonmusk #capitalism ",
+     "hashtags": [
+      "grizzlyaep",
+      "blackrock",
+      "palantir",
+      "elonmusk",
+      "capitalism"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Grizz",
+      "original": true,
+      "id": "7646939035126631199"
+     },
+     "fetched_at": "2026-11-28T04:07:24Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@grizzly.aep/video/7655388399297137950",
+     "id": "7655388399297137950",
+     "handle": "grizzly.aep",
+     "posted": "2026-06-25",
+     "duration_s": 41,
+     "views": 1200000,
+     "likes": 195200,
+     "comments": 1771,
+     "shares": 16800,
+     "saves": 29894,
+     "author_followers": 24700,
+     "author_videos": 181,
+     "author_verified": false,
+     "views_per_follower": 48.58,
+     "caption": "Nestle || #grizzlyaep #capitalism #eattherich #nestle #babyformula ",
+     "hashtags": [
+      "grizzlyaep",
+      "capitalism",
+      "eattherich",
+      "nestle",
+      "babyformula"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Grizz",
+      "original": true,
+      "id": "7655388373892303647"
+     },
+     "fetched_at": "2026-11-28T04:07:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@grizzly.aep/video/7652924556297981214",
+     "id": "7652924556297981214",
+     "handle": "grizzly.aep",
+     "posted": "2026-06-19",
+     "duration_s": 43,
+     "views": 717600,
+     "likes": 113000,
+     "comments": 602,
+     "shares": 10300,
+     "saves": 25430,
+     "author_followers": 24700,
+     "author_videos": 181,
+     "author_verified": false,
+     "views_per_follower": 29.05,
+     "caption": "💵 corporatocracy || Palantir || #grizzlyaep #eattherich #donaldtrump #palantir #blackrock  ",
+     "hashtags": [
+      "grizzlyaep",
+      "eattherich",
+      "donaldtrump",
+      "palantir",
+      "blackrock"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Grizz",
+      "original": true,
+      "id": "7652924586878651167"
+     },
+     "fetched_at": "2026-11-28T04:00:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@grizzly.aep/video/7655045564920319262",
+     "id": "7655045564920319262",
+     "handle": "grizzly.aep",
+     "posted": "2026-06-24",
+     "duration_s": 32,
+     "views": 456300,
+     "likes": 86400,
+     "comments": 323,
+     "shares": 6114,
+     "saves": 18571,
+     "author_followers": 24700,
+     "author_videos": 181,
+     "author_verified": false,
+     "views_per_follower": 18.47,
+     "caption": "Money, Senator. || #grizzlyaep #capitalism #eattherich #palantir #mkultra ",
+     "hashtags": [
+      "grizzlyaep",
+      "capitalism",
+      "eattherich",
+      "palantir",
+      "mkultra"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Grizz",
+      "original": true,
+      "id": "7655045611934206750"
+     },
+     "fetched_at": "2026-11-28T04:07:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Grizz",
+     "seen_on": [
+      "https://www.tiktok.com/@grizzly.aep/video/7646938999277292830",
+      "https://www.tiktok.com/@grizzly.aep/video/7655388399297137950",
+      "https://www.tiktok.com/@grizzly.aep/video/7652924556297981214",
+      "https://www.tiktok.com/@grizzly.aep/video/7655045564920319262"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Caption format 'Title || Subject || #grizzlyaep ...' with a quoted line ('Money, Senator.')",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original sound (creator-mixed)",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Congressional hearing video",
+     "url": "",
+     "permission": "unclear",
+     "licence": "not fetched (hypothesis: committee-recorded video is a US government work; C-SPAN-produced coverage is not - C-SPAN copyright page returned 403)",
+     "notes": "Verify per source before use."
+    },
+    {
+     "name": "DVIDS (US Department of War visual information)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US government work, not eligible for US copyright (per DVIDS copyright page)",
+     "notes": "Page asks for a non-endorsement disclaimer, no implied endorsement, and to check items owned by non-government parties. Good for drones, fighter jets, soldiers, command centers (defense-tech B-roll). Contractor-made clips (e.g. company promo reposted) may not be PD."
+    }
+   ],
+   "hashtags": [
+    "grizzlyaep",
+    "blackrock",
+    "palantir",
+    "elonmusk",
+    "capitalism",
+    "eattherich",
+    "nestle",
+    "babyformula",
+    "donaldtrump",
+    "mkultra"
+   ],
+   "competition": "One strong small account found; critical journalism outlets (More Perfect Union) are big established players (observed).",
+   "risks": [
+    "Overtly political/activist; defamation risk if claims are wrong.",
+    "Account bio shows partisan positions - a brand account would need factual sourcing.",
+    "Platform may limit political content reach (hypothesis)."
+   ],
+   "concept_seeds": [
+    "'Money, Senator' hearing line -> lobbying spend numbers kinetic text",
+    "Nestle formula scandal timeline edit (archival news stills)"
+   ],
+   "queries_used": [
+    "seed handle grizzly.aep probed (docs/REFERENCES.md)"
+   ],
+   "notes": "Included as the critical mirror of the corporate aura niche; decide centrally whether the engine should run critique accounts."
+  },
+  {
+   "id": "tech_dystopia_robots",
+   "name": "Black Mirror tech-dystopia (Palantir/robots/military AI news edits)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "palantir",
+    "humanoid robots",
+    "tesla optimus",
+    "military ai"
+   ],
+   "summary": "Ominous slowed-music edits of robots, military tech and Palantir capability clips framed as 'our near future'. viktermanuel (4.9K) hit 498K, 184K, 173K, 140K; gaylrd.ae's Palantir robotics 'SCP' edit got 834K on 13.5K. Hypothesis: fear/awe hook ('Terrifying!', 'Robots are here').",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "viktermanuel",
+     "role": "small_outperformer",
+     "niche_share": "most (robots/Palantir/AI news edits)",
+     "probe": {
+      "followers": 4941,
+      "n": 19,
+      "median_views": 58100,
+      "median_views_per_follower": 11.76,
+      "share_over_100k": 0.26,
+      "share_over_followers": 0.84,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-04-25",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:50:21Z"
+     }
+    },
+    {
+     "handle": "gaylrd.ae",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 13500,
+      "n": 30,
+      "median_views": 8446,
+      "median_views_per_follower": 0.63,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.43,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-02-09",
+       "2026-08-08"
+      ],
+      "fetched_at": "2026-11-28T03:55:24Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7652971871561977119",
+     "id": "7652971871561977119",
+     "handle": "viktermanuel",
+     "posted": "2026-06-19",
+     "duration_s": 27,
+     "views": 497600,
+     "likes": 37400,
+     "comments": 475,
+     "shares": 1616,
+     "saves": 5626,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 100.71,
+     "caption": "This is most likely what the future will look like. 😂🫩 #fyp #politicians #siliconvalley #relatablememes #viral ",
+     "hashtags": [
+      "fyp",
+      "politicians",
+      "siliconvalley",
+      "relatablememes",
+      "viral"
+     ],
+     "sound": {
+      "title": "Buckled Moonlight",
+      "author": "Couch Surfing Cats",
+      "original": false,
+      "id": "7642346767804139561"
+     },
+     "fetched_at": "2026-11-28T04:07:48Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7653429086286531854",
+     "id": "7653429086286531854",
+     "handle": "viktermanuel",
+     "posted": "2026-06-20",
+     "duration_s": 18,
+     "views": 173300,
+     "likes": 17200,
+     "comments": 125,
+     "shares": 954,
+     "saves": 3389,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 35.07,
+     "caption": "“POV: Billionaires and politicians pulling up with Tesla Robot bodyguards. #relatablememes #memes #memetiktok #relateable ",
+     "hashtags": [
+      "relatablememes",
+      "memes",
+      "memetiktok",
+      "relateable"
+     ],
+     "sound": {
+      "title": "MELTDOWN (feat. Drake) (Instrumental)",
+      "author": "Travis Scott",
+      "original": false,
+      "id": "7263186849857652737"
+     },
+     "fetched_at": "2026-11-28T04:07:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7632765911144942862",
+     "id": "7632765911144942862",
+     "handle": "viktermanuel",
+     "posted": "2026-04-25",
+     "duration_s": 8,
+     "views": 140200,
+     "likes": 16300,
+     "comments": 142,
+     "shares": 956,
+     "saves": 3118,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 28.37,
+     "caption": "Robots are here. #blackmirror #distopia #robot #news #palantir ",
+     "hashtags": [
+      "blackmirror",
+      "distopia",
+      "robot",
+      "news",
+      "palantir"
+     ],
+     "sound": {
+      "title": "ominous",
+      "author": "insensible",
+      "original": false,
+      "id": "7299618713351227393"
+     },
+     "fetched_at": "2026-11-28T04:08:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7648125817872043278",
+     "id": "7648125817872043278",
+     "handle": "viktermanuel",
+     "posted": "2026-06-06",
+     "duration_s": 18,
+     "views": 183500,
+     "likes": 22700,
+     "comments": 92,
+     "shares": 1134,
+     "saves": 3572,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 37.14,
+     "caption": "United States Military video. Palantir, tech, robots. #palantir #robots #military #army #armylife ",
+     "hashtags": [
+      "palantir",
+      "robots",
+      "military",
+      "army",
+      "armylife"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "vikter",
+      "original": true,
+      "id": "7648125840417016590"
+     },
+     "fetched_at": "2026-11-28T04:08:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@gaylrd.ae/video/7668325338778258702",
+     "id": "7668325338778258702",
+     "handle": "gaylrd.ae",
+     "posted": "2026-07-30",
+     "duration_s": 13,
+     "views": 834300,
+     "likes": 93900,
+     "comments": 2015,
+     "shares": 17700,
+     "saves": 18252,
+     "author_followers": 13500,
+     "author_videos": 80,
+     "author_verified": false,
+     "views_per_follower": 61.8,
+     "caption": "this mf looks like an scp | #edit #aftereffects #palantir #peterthiel #robotics ",
+     "hashtags": [
+      "edit",
+      "aftereffects",
+      "palantir",
+      "peterthiel",
+      "robotics"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "gaylord6000",
+      "original": true,
+      "id": "7668325396932217613"
+     },
+     "fetched_at": "2026-11-28T03:53:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7709329519793982733",
+     "id": "7709329519793982733",
+     "handle": "viktermanuel",
+     "posted": "2026-11-18",
+     "duration_s": 31,
+     "views": 80600,
+     "likes": 4869,
+     "comments": 72,
+     "shares": 1353,
+     "saves": 1398,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 16.31,
+     "caption": "The news coming out lately is making me suspicious . #powergrid #cyberattack #poweroutage #outage #faa ",
+     "hashtags": [
+      "powergrid",
+      "cyberattack",
+      "poweroutage",
+      "outage",
+      "faa"
+     ],
+     "sound": {
+      "title": "Dark Suspense",
+      "author": "Suspense Sound Lab",
+      "original": false,
+      "id": "7646540498425874449"
+     },
+     "fetched_at": "2026-11-28T04:04:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Buckled Moonlight",
+     "author": "Couch Surfing Cats",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7652971871561977119"
+     ]
+    },
+    {
+     "title": "MELTDOWN (feat. Drake) (Instrumental)",
+     "author": "Travis Scott",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7653429086286531854"
+     ]
+    },
+    {
+     "title": "ominous",
+     "author": "insensible",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7632765911144942862"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "vikter",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7648125817872043278"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "gaylord6000",
+     "seen_on": [
+      "https://www.tiktok.com/@gaylrd.ae/video/7668325338778258702"
+     ]
+    },
+    {
+     "title": "Dark Suspense",
+     "author": "Suspense Sound Lab",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7709329519793982733"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Dark/slowed tracks: 'Buckled Moonlight', 'MELTDOWN (feat. Drake) (Instrumental)', 'ominous', 'dereal (Super Slowed)', 'Dark Suspense'",
+     "evidence": "verified",
+     "source": "probe sound fields of viktermanuel videos"
+    },
+    {
+     "aspect": "hook",
+     "claim": "#blackmirror #distopia framing and 'POV: Billionaires ... with Tesla Robot bodyguards' captions",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "footage",
+     "claim": "gaylrd.ae edits in After Effects (#aftereffects) - heavier VFX than the rest",
+     "evidence": "observed",
+     "source": "probe caption"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "DVIDS (US Department of War visual information)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US government work, not eligible for US copyright (per DVIDS copyright page)",
+     "notes": "Page asks for a non-endorsement disclaimer, no implied endorsement, and to check items owned by non-government parties. Good for drones, fighter jets, soldiers, command centers (defense-tech B-roll). Contractor-made clips (e.g. company promo reposted) may not be PD."
+    },
+    {
+     "name": "Robot company demo videos (Figure, Boston Dynamics, Tesla Optimus, Unitree)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "company-owned",
+     "notes": "No licence page fetched."
+    }
+   ],
+   "hashtags": [
+    "fyp",
+    "politicians",
+    "siliconvalley",
+    "relatablememes",
+    "viral",
+    "memes",
+    "memetiktok",
+    "relateable",
+    "blackmirror",
+    "distopia",
+    "robot",
+    "news",
+    "palantir",
+    "robots",
+    "military",
+    "army",
+    "armylife",
+    "edit",
+    "aftereffects",
+    "peterthiel",
+    "robotics",
+    "powergrid",
+    "cyberattack",
+    "poweroutage",
+    "outage",
+    "faa"
+   ],
+   "competition": "Few accounts; viktermanuel posts irregularly (observed).",
+   "risks": [
+    "Fear-mongering / misinformation if clips are AI-generated or mislabeled.",
+    "Company demo footage claims."
+   ],
+   "concept_seeds": [
+    "Humanoid robot montage -> Palantir-style surveillance UI -> 'are you ready?' title",
+    "Robot bodyguard POV edit with slowed dark track"
+   ],
+   "queries_used": [
+    "seed handle viktermanuel probed (docs/REFERENCES.md)"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "sam_altman_openai",
+   "name": "Sam Altman / OpenAI edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "sam altman",
+    "openai"
+   ],
+   "summary": "Altman future-prediction clips and Thiel-Altman tie-ins. Only scattered evidence: viktermanuel 105K (4.9K followers), paypalthiel 138K.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "viktermanuel",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 4941,
+      "n": 19,
+      "median_views": 58100,
+      "median_views_per_follower": 11.76,
+      "share_over_100k": 0.26,
+      "share_over_followers": 0.84,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-04-25",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:50:21Z"
+     }
+    },
+    {
+     "handle": "paypalthiel",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 3689,
+      "n": 30,
+      "median_views": 91750,
+      "median_views_per_follower": 24.87,
+      "share_over_100k": 0.43,
+      "share_over_followers": 1.0,
+      "posts_per_week": 2.7,
+      "window": [
+       "2026-08-10",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:48:15Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@viktermanuel/video/7667884156528889118",
+     "id": "7667884156528889118",
+     "handle": "viktermanuel",
+     "posted": "2026-07-29",
+     "duration_s": 33,
+     "views": 105300,
+     "likes": 3724,
+     "comments": 213,
+     "shares": 866,
+     "saves": 1208,
+     "author_followers": 4941,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 21.31,
+     "caption": "Sam Altman CEO of Openai shares his prediction on how the future might look.        #samaltman #palantir #openai #siliconvalley #technews ",
+     "hashtags": [
+      "samaltman",
+      "palantir",
+      "openai",
+      "siliconvalley",
+      "technews"
+     ],
+     "sound": {
+      "title": "vertigo",
+      "author": "insensible & énouement",
+      "original": false,
+      "id": "7312315967845550081"
+     },
+     "fetched_at": "2026-11-28T04:08:20Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@paypalthiel/video/7683163942692064526",
+     "id": "7683163942692064526",
+     "handle": "paypalthiel",
+     "posted": "2026-09-08",
+     "duration_s": 13,
+     "views": 138200,
+     "likes": 8174,
+     "comments": 78,
+     "shares": 1156,
+     "saves": 1090,
+     "author_followers": 3689,
+     "author_videos": 81,
+     "author_verified": false,
+     "views_per_follower": 37.46,
+     "caption": "No wonder peter thiel wanted that #fyp #samaltman #openai #peterthiel #edit",
+     "hashtags": [
+      "fyp",
+      "samaltman",
+      "openai",
+      "peterthiel",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "pslcoon",
+      "original": true,
+      "id": "7661625784671128334"
+     },
+     "fetched_at": "2026-11-28T04:08:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "vertigo",
+     "author": "insensible & énouement",
+     "seen_on": [
+      "https://www.tiktok.com/@viktermanuel/video/7667884156528889118"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "pslcoon",
+     "seen_on": [
+      "https://www.tiktok.com/@paypalthiel/video/7683163942692064526"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "'vertigo' on the viktermanuel Altman clip",
+     "evidence": "verified",
+     "source": "probe sound field"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Broadcast/interview clips (Vanity Fair Altman interview)",
+     "url": "https://www.tiktok.com/@vanityfair/video/7693220365308333325",
+     "permission": "restricted",
+     "licence": "rights-managed broadcaster footage",
+     "notes": "What the fan edits actually use (interview soundbites); claim/takedown risk; fair-use transformative argument only."
+    }
+   ],
+   "hashtags": [
+    "samaltman",
+    "palantir",
+    "openai",
+    "siliconvalley",
+    "technews",
+    "fyp",
+    "peterthiel",
+    "edit"
+   ],
+   "competition": "Search returned mostly news/commentary accounts, no dedicated small edit account (observed).",
+   "risks": [
+    "Polarising; heavy critical coverage (e.g. Ronan Farrow investigation post in search results).",
+    "Thin evidence."
+   ],
+   "concept_seeds": [
+    "Altman 'AGI is coming' line -> datacenter build-out montage (Stargate)",
+    "OpenAI board-crisis 5 days timeline edit"
+   ],
+   "queries_used": [
+    "sam altman openai edit phonk (tiktok.com)",
+    "\"#samaltman\" \"#edit\" (tiktok.com)"
+   ],
+   "notes": ""
+  }
+ ]
+}

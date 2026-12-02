@@ -1,0 +1,97 @@
+{
+  "name": "china_cinematic",
+  "description": "China cinematic: warm golden-hour grade, rich reds, full 9:16 frame, smooth push-ins, gentle impacts and fewer, longer shots.",
+  "keywords": [
+    "china",
+    "chinese",
+    "cinematic",
+    "shanghai",
+    "beijing",
+    "dynasty",
+    "travel",
+    "city",
+    "skyline",
+    "culture"
+  ],
+  "cut": {
+    "beats_per_cut": {
+      "low": 4,
+      "mid": 2,
+      "high": 1
+    },
+    "intro_hold_beats": 4,
+    "min_clip_s": 0.4,
+    "max_clip_s": 3.0,
+    "pacing": {
+      "intro": {
+        "beats_per_cut": 8,
+        "snap": "downbeat"
+      },
+      "groove": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "build": {
+        "beats_per_cut": 4,
+        "accelerate_to": 1
+      },
+      "drop": {
+        "pattern": [
+          4,
+          2,
+          2
+        ],
+        "hold_first": 4
+      },
+      "breakdown": {
+        "beats_per_cut": 8,
+        "snap": "downbeat"
+      },
+      "outro": {
+        "beats_per_cut": 8,
+        "snap": "downbeat"
+      }
+    }
+  },
+  "motion": {
+    "kenburns": 0.09,
+    "punch_scale": 1.08,
+    "punch_frames": 9,
+    "punch_on": [
+      "high"
+    ],
+    "punch_every": 6,
+    "slowmo": 0.5
+  },
+  "impacts": {
+    "onset_percentile": 92,
+    "flash_opacity": 0.6,
+    "flash_frames": 5,
+    "flash_color": "#fff1d6",
+    "shake_px": 6,
+    "shake_frames": 5,
+    "max_per_second": 0.35,
+    "flash_every_bars": 0,
+    "shake_sections": []
+  },
+  "grade": {
+    "contrast": 1.15,
+    "saturate": 1.25,
+    "brightness": 1.0,
+    "sepia": 0.18,
+    "hueRotate": -6,
+    "tint": "#c8782a",
+    "tintOpacity": 0.22,
+    "tintBlend": "overlay",
+    "vignette": 0.45,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": true,
+    "uppercase": false,
+    "color": "#ffe9c4",
+    "letterSpacing": 0.25,
+    "weight": 600,
+    "fontFamily": "Georgia, 'Songti SC', serif"
+  }
+}

@@ -1,0 +1,712 @@
+{
+ "version": 3,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationFrames": 240,
+ "audio": {
+  "src": "showcase/audio.wav",
+  "sourcePath": "",
+  "start": 0,
+  "end": 8,
+  "fadeOutFrames": 8,
+  "volume": 0,
+  "mix": null
+ },
+ "look": {
+  "grade": {
+   "contrast": 1.25,
+   "saturate": 0.55,
+   "brightness": 0.95,
+   "sepia": 0,
+   "hueRotate": 0,
+   "tint": "#2a5a6e",
+   "tintOpacity": 0.28,
+   "tintBlend": "soft-light",
+   "vignette": 0.55,
+   "letterbox": 0
+  },
+  "text": {
+   "show_title": true,
+   "uppercase": true,
+   "color": "#e6edf0",
+   "letterSpacing": 0.42,
+   "weight": 800,
+   "fontFamily": "Helvetica Neue, Arial, sans-serif"
+  },
+  "flashColor": "#ffffff",
+  "flashOpacity": 0.85,
+  "shakePx": 14,
+  "punchScale": 1.14,
+  "grain": 0.2
+ },
+ "clips": [
+  {
+   "id": "s0",
+   "src": "showcase/s0.mp4",
+   "fromFrame": 0,
+   "durationFrames": 30,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.0,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 1.0,
+    "segmentId": "s0",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "dipBlack",
+    "frames": 12,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 0,
+   "postRoll": 8
+  },
+  {
+   "id": "s1",
+   "src": "showcase/s1.mp4",
+   "fromFrame": 30,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s1",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "whip",
+    "frames": 10,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s2",
+   "src": "showcase/s2.mp4",
+   "fromFrame": 56,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s2",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "zoomThrough",
+    "frames": 10,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s3",
+   "src": "showcase/s3.mp4",
+   "fromFrame": 82,
+   "durationFrames": 24,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8,
+    "segmentId": "s3",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "glitch",
+    "frames": 10,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s4",
+   "src": "showcase/s4.mp4",
+   "fromFrame": 106,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s4",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "flash",
+    "frames": 8,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s5",
+   "src": "showcase/s5.mp4",
+   "fromFrame": 132,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s5",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "dipBlack",
+    "frames": 10,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s6",
+   "src": "showcase/s6.mp4",
+   "fromFrame": 158,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s6",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "blur",
+    "frames": 12,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s7",
+   "src": "showcase/s7.mp4",
+   "fromFrame": 184,
+   "durationFrames": 26,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.0,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 0.8666666666666667,
+    "segmentId": "s7",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "match",
+    "frames": 8,
+    "direction": "left",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 8
+  },
+  {
+   "id": "s8",
+   "src": "showcase/s8.mp4",
+   "fromFrame": 210,
+   "durationFrames": 30,
+   "zoomFrom": 1.0,
+   "zoomTo": 1.06,
+   "energy": "high",
+   "section": "drop",
+   "role": "",
+   "speed": 1.0,
+   "source": {
+    "path": "",
+    "start": 0.0,
+    "duration": 1.0,
+    "segmentId": "s8",
+    "subjectX": 0.5,
+    "subjectY": 0.5,
+    "avoidBoxes": [],
+    "layout": "fill",
+    "track": [],
+    "speedKeys": [],
+    "motionBlur": 0.0
+   },
+   "transitionIn": {
+    "kind": "whip",
+    "frames": 8,
+    "direction": "up",
+    "intensity": 1.0
+   },
+   "preRoll": 8,
+   "postRoll": 0
+  }
+ ],
+ "impacts": [
+  {
+   "frame": 82,
+   "kind": "punch",
+   "intensity": 1,
+   "durationFrames": 6
+  },
+  {
+   "frame": 132,
+   "kind": "shake",
+   "intensity": 1,
+   "durationFrames": 6
+  },
+  {
+   "frame": 184,
+   "kind": "flash",
+   "intensity": 0.6,
+   "durationFrames": 4
+  }
+ ],
+ "texts": [
+  {
+   "text": "Palantir",
+   "fromFrame": 2,
+   "durationFrames": 28,
+   "preset": "title",
+   "words": [],
+   "position": "center",
+   "fontFamily": "",
+   "size": 0,
+   "color": "",
+   "weight": 0
+  },
+  {
+   "text": "No mercy",
+   "fromFrame": 31,
+   "durationFrames": 25,
+   "preset": "impact",
+   "words": [
+    {
+     "text": "No",
+     "frame": 31
+    },
+    {
+     "text": "mercy",
+     "frame": 38
+    }
+   ],
+   "position": "center",
+   "fontFamily": "Anton",
+   "size": 0,
+   "color": "",
+   "weight": 0
+  },
+  {
+   "text": "We are building the software that runs the West.",
+   "fromFrame": 58,
+   "durationFrames": 48,
+   "preset": "caption",
+   "words": [
+    {
+     "text": "We",
+     "frame": 58
+    },
+    {
+     "text": "are",
+     "frame": 63
+    },
+    {
+     "text": "building",
+     "frame": 68
+    },
+    {
+     "text": "the",
+     "frame": 73
+    },
+    {
+     "text": "software",
+     "frame": 78
+    },
+    {
+     "text": "that",
+     "frame": 83
+    },
+    {
+     "text": "runs",
+     "frame": 88
+    },
+    {
+     "text": "the",
+     "frame": 93
+    },
+    {
+     "text": "West.",
+     "frame": 98
+    }
+   ],
+   "position": "lower",
+   "fontFamily": "Montserrat",
+   "size": 0,
+   "color": "",
+   "weight": 0
+  },
+  {
+   "text": "Palantir Technologies. Denver, Colorado.",
+   "fromFrame": 108,
+   "durationFrames": 40,
+   "preset": "typewriter",
+   "words": [],
+   "position": "upper",
+   "fontFamily": "Cormorant Garamond",
+   "size": 0,
+   "color": "",
+   "weight": 600
+  },
+  {
+   "text": "The future is already here",
+   "fromFrame": 150,
+   "durationFrames": 46,
+   "preset": "kinetic",
+   "words": [],
+   "position": "center",
+   "fontFamily": "Bebas Neue",
+   "size": 0,
+   "color": "",
+   "weight": 0
+  },
+  {
+   "text": "Alex Karp, CEO of Palantir Technologies",
+   "fromFrame": 200,
+   "durationFrames": 38,
+   "preset": "subtitle",
+   "words": [],
+   "position": "lower",
+   "fontFamily": "Inter",
+   "size": 0,
+   "color": "",
+   "weight": 0
+  }
+ ],
+ "tracks": [
+  {
+   "target": "global",
+   "prop": "scale",
+   "keyframes": [
+    {
+     "frame": 0,
+     "value": 1,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 27,
+     "value": 1.14,
+     "easing": "easeInExpo"
+    },
+    {
+     "frame": 30,
+     "value": 1,
+     "easing": "hold"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "shake",
+   "keyframes": [
+    {
+     "frame": 60,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 61,
+     "value": 12,
+     "easing": "hold"
+    },
+    {
+     "frame": 76,
+     "value": 0,
+     "easing": "easeOut"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "rotation",
+   "keyframes": [
+    {
+     "frame": 110,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 116,
+     "value": -3,
+     "easing": "easeOutExpo"
+    },
+    {
+     "frame": 130,
+     "value": 0,
+     "easing": "easeInOut"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "rgbSplit",
+   "keyframes": [
+    {
+     "frame": 150,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 151,
+     "value": 22,
+     "easing": "hold"
+    },
+    {
+     "frame": 157,
+     "value": 0,
+     "easing": "easeOutExpo"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "glitch",
+   "keyframes": [
+    {
+     "frame": 196,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 197,
+     "value": 0.7,
+     "easing": "hold"
+    },
+    {
+     "frame": 200,
+     "value": 0,
+     "easing": "hold"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "blur",
+   "keyframes": [
+    {
+     "frame": 226,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 239,
+     "value": 18,
+     "easing": "easeIn"
+    }
+   ]
+  },
+  {
+   "target": "global",
+   "prop": "opacity",
+   "keyframes": [
+    {
+     "frame": 228,
+     "value": 1,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 239,
+     "value": 0,
+     "easing": "easeIn"
+    }
+   ]
+  },
+  {
+   "target": "s2",
+   "prop": "contrast",
+   "keyframes": [
+    {
+     "frame": 56,
+     "value": 1,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 80,
+     "value": 1.45,
+     "easing": "linear"
+    }
+   ]
+  },
+  {
+   "target": "s2",
+   "prop": "brightness",
+   "keyframes": [
+    {
+     "frame": 56,
+     "value": 1.3,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 64,
+     "value": 1,
+     "easing": "easeOutExpo"
+    }
+   ]
+  },
+  {
+   "target": "s6",
+   "prop": "saturate",
+   "keyframes": [
+    {
+     "frame": 158,
+     "value": 0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 182,
+     "value": 1,
+     "easing": "easeIn"
+    }
+   ]
+  },
+  {
+   "target": "s7",
+   "prop": "x",
+   "keyframes": [
+    {
+     "frame": 184,
+     "value": -70,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 210,
+     "value": 70,
+     "easing": "linear"
+    }
+   ]
+  },
+  {
+   "target": "s7",
+   "prop": "scale",
+   "keyframes": [
+    {
+     "frame": 184,
+     "value": 1.0,
+     "easing": "easeInOut"
+    },
+    {
+     "frame": 210,
+     "value": 1.08,
+     "easing": "linear"
+    }
+   ]
+  }
+ ],
+ "beatFrames": [],
+ "meta": {
+  "style": "showcase",
+  "topic": "Palantir",
+  "tempo": 120,
+  "seed": 0,
+  "windowStart": 0,
+  "windowEnd": 8,
+  "director": "none",
+  "notes": []
+ }
+}

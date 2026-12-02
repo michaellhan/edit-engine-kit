@@ -1,0 +1,26 @@
+{
+ "name": "palimpsest",
+ "title": "DOUBLE EXPOSURE PALIMPSEST",
+ "logline": "His silhouette contains the war.",
+ "look": {
+  "grain": 0.06,
+  "grade": {
+   "tintOpacity": 0.0,
+   "vignette": 0.1
+  }
+ },
+ "rules": [
+  {
+   "technique": "palimpsest",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {
+    "everyBeats": 2,
+    "floor": 0.72,
+    "figure": 0.22
+   }
+  }
+ ]
+}

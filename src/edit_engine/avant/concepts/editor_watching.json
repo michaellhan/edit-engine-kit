@@ -1,0 +1,19 @@
+{
+ "name": "editor_watching",
+ "title": "THE EDITOR IS WATCHING",
+ "logline": "The edit edits itself.",
+ "rules": [
+  {
+   "technique": "timeline",
+   "where": {
+    "range": "post_drop"
+   },
+   "params": {
+    "errorBars": 1,
+    "errorMute": 1,
+    "errorTitle": "Export failed",
+    "errorText": "The render could not be completed because the viewer is still watching."
+   }
+  }
+ ]
+}

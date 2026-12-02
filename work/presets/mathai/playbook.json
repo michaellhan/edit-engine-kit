@@ -1,0 +1,270 @@
+{
+ "style": "mathai",
+ "essence": "High-contrast, music-driven STEM, AI, tech, and intellectual-figure TikTok edits that pair a crystal-clear premise (a breaking-news clip, a sharp interview or speech quote, a credibility contrast, or a hypnotic mathematical build) with an explosive, beat-locked visual payoff. Rather than glossy, over-produced movie trailers, the strongest mathai edits commit to punchy edit-style swagger: disciplined silence or ducked tension during the setup, an abrupt tonal and pacing flip on the musical drop, clean zero-shake hard cuts (or sparing white flashes and dark-mode motion accents), and iconic visual proof—Manim visualizations, equations, stock surges, hardware CGI, archival portraits, or decisive real-world action—that rewards rewatches.",
+ "hook_patterns": [
+  "Breaking-news or current-events cold open with clear cause-and-effect stakes: open frame 1 on an anchor, keynote, or public figure stating an unmistakable headline premise while music ducks underneath and tight captions reinforce the claim (7711428497234873633, TikTok_7621559765054803231, TikTok_7684338391630023958).",
+  "Authoritative or philosophical dialogue cold open: start uncut on a compelling speaker (interview, lecture, film climax, or campus debate) whose rising argument builds directly toward a punchline or ironic reversal synced to the drop (https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZPNPpWH85_, TikTok_7300244304197356805, TikTok_7663196211075206432, TikTok_7683667166515694862).",
+  "Charisma/raw-broadcast contrast + stat card or question hook: open on ungraded real-world footage paired with either an authentic broadcast credential/stat banner or a bold centered curiosity/debate question that makes viewers wait for the reveal (https_www_tiktok_com_t_ZPNPTtWbo_, https_www_tiktok_com_t_ZPNPshXKW_, TikTok_7699289155272002829, TikTok_7704286783080533268).",
+  "2-second aesthetic manifesto title over a hypnotic visual loop: hold a single loopable hero clip with a centered two-word title or hero formula + question over a rising vocal pickup, then slam straight into 1-beat drop cuts (https_www_tiktok_com_t_ZTP71nnug_, TikTok_7596837680508423446, TikTok_7322124911869168928).",
+  "Hypnotic single-take math/geometry build on pure black: start frame 1 with an animated spirograph, unit circle, or Fibonacci spiral drawing on pure black so visual completion bias holds attention straight into the drop (TikTok_7623744202043591944, TikTok_7622232912599059734, TikTok_7616057324355980577, TikTok_7632961484925963542, TikTok_7643511267654634785).",
+  "Kinetic pattern-mystery or match-cut cold open: immediately flash escalating clues (e.g., 31 -> 314 -> 3,141; e -> pi -> i textbook highlights; pan-reveal onto an iconic photo) so pattern-seeking curiosity locks viewers in before the explanation or drop (TikTok_7092099833745526022, TikTok_7622396179074043156, TikTok_7285701491455773959, TikTok_7448802993681485063).",
+  "Rival-debate or meme-headline bait-and-switch: use an instantly readable meme setup (rival functions arguing, doctored newspaper punch-ins, underdog narrative) that pivots sharply into dark high-status STEM/AI imagery on the drop (TikTok_7623420966592335126, TikTok_7567405562615385362, TikTok_7665669390603455766, TikTok_7710662827861626126)."
+ ],
+ "arcs": [
+  "Current-events or dialogue setup -> visual bridge -> beat-drop proof montage: quote (soundbite, music: duck) -> build (2-4 beats, music: play, reveal overlay or cutout stinger) -> drop (12-16 beats, music: play, crisp 1-2 beat hard-cut visual proof) -> ending (2-4 beats, punch-in hold + short fade_black or sharp cut) [7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZTP71TYke_, TikTok_7683667166515694862, TikTok_7684338391630023958].",
+  "Raw broadcast setback/question -> tonal grade flip -> dark slow-mo hero montage: hook (8-12 beats, raw full-color footage + centered question text, music: play) -> drop (12-16 beats, music: play, instant dark desaturated grade flip + slow-motion hero clips) -> ending (4 beats, iconic climax hold -> abrupt cliffhanger cut) [https_www_tiktok_com_t_ZPNPshXKW_, TikTok_7704286783080533268].",
+  "Raw two-shot contrast -> real-time tension -> single-hit boom payoff: hook (8-12 beats, charismatic subject + authentic credential graphic, music: play) -> build (8-12 beats, uncut normal-speed tension buildup) -> payoff (1 beat, decisive peak action aligned to natural lyric pause + boom sfx) -> ending (4-6 beats, raw aftermath hold) [https_www_tiktok_com_t_ZPNPTtWbo_].",
+  "Patient speech slow-burn -> voiceover L-cut -> scale-escalating drop montage: quote (long soundbite, music: duck + building score/applause) -> build (4-8 beats, voiceover over wide establishing B-roll) -> drop (16-24 beats, music: play, clean hard-cut scale escalation with 1 mid-drop close-up breather) -> ending (2 beats, hard cut to black) [https_www_tiktok_com_t_ZPNPpWH85_, TikTok_7300244304197356805, TikTok_7554718076512587030].",
+  "2-second manifesto micro-edit: hook (4 beats, centered title over hypnotic loop, music: play) -> drop (8-10 beats, 1-beat center-locked cuts) -> payoff (3 beats, hero breather shot) -> drop (8-10 beats, 1-beat cuts) -> ending (1 beat, abrupt loop cut) [https_www_tiktok_com_t_ZTP71nnug_].",
+  "Single-take math/geometric build -> drop visualization showcase: hook (8-16 beats, continuous dark-mode geometric animation with pre-drop push_in, music: play) -> drop (16-24 beats, rapid Manim/formula/archival showcase) -> ending (2-4 beats, iconic equation flash or concentric reveal) [TikTok_7623744202043591944, TikTok_7622232912599059734, TikTok_7616057324355980577, TikTok_7632961484925963542].",
+  "Kinetic cold open -> silent educational breather -> explosive drop payoff: hook (8-12 beats, high-energy pattern tease, music: play) -> quote (soundbite, music: silent, calm unedited explanation + organic SFX) -> drop (8-16 beats, music jumps to drop on punchline word with white flash -> fast montage of symbols, formulas, and pioneers) -> ending (4 beats, hero portrait hold) [TikTok_7092099833745526022, TikTok_7663196211075206432]."
+ ],
+ "audio": [
+  "Prioritize standout, high-taste music choices matched to the edit's attitude rather than generic filler: slowed bass-heavy dark trap at 80-83 BPM for cold swagger and scale (https_www_tiktok_com_t_ZPNPTtWbo_, https_www_tiktok_com_t_ZPNPpWH85_), swaggering pop/hip-hop at 95-102 BPM for current-events or ironic hype (https_www_tiktok_com_t_ZPNPshXKW_, 7711428497234873633), emotional synth-pop at 125 BPM for philosophical motivation (https_www_tiktok_com_t_ZTP71TYke_), euphoric club/hyperpop or sped-up pop at 144-152 BPM for rapid 1-beat montages (https_www_tiktok_com_t_ZTP71nnug_, https_www_tiktok_com_t_ZPNyoMJcQ_, TikTok_7622232912599059734, TikTok_7616057324355980577), and distorted dark phonk or vocal-chop electronic at 77-99 BPM for pure dark-mode mathcore (TikTok_7092099833745526022, TikTok_7623744202043591944, TikTok_7622396179074043156, TikTok_7596837680508423446).",
+  "Back-time the song's chorus or main bass drop precisely to the first frame after a spoken punchline: keep music on duck across the quote moment so the track's own verse and pre-chorus build naturally under speech, then hit play at full volume directly on the drop with zero awkward splices (https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7300244304197356805, TikTok_7684338391630023958).",
+  "Use complete silence (music: silent) before key punchlines to double perceived drop loudness: mute music during a calm explanation or final 2-3 second tension pause, then jump straight to the drop bar on the final spoken keyword (TikTok_7092099833745526022, TikTok_7554718076512587030, TikTok_7663196211075206432, TikTok_7665669390603455766).",
+  "Practice radical SFX restraint: most user-liked and multi-million-view edits add zero whooshes, risers, or hits, letting clean track drops carry impact (https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZPNPshXKW_, https_www_tiktok_com_t_ZPNPpWH85_, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZTP71nnug_, TikTok_7623744202043591944, TikTok_7622232912599059734). When adding SFX, save everything for a single decisive boom or impact synced to peak physical action inside a natural lyric pause (https_www_tiktok_com_t_ZPNPTtWbo_), or retain organic diegetic risers like accelerating collision clacks or erupting crowd applause (TikTok_7092099833745526022, https_www_tiktok_com_t_ZPNPpWH85_, TikTok_7684338391630023958).",
+  "Keep speech hygiene binary: during quote moments, leave dialogue dry and fully intelligible with music ducked or silent; the exact instant the drop hits, cut all speech to zero (or interrupt a speaker mid-sentence on the beat as in TikTok_7683667166515694862) so the music owns the montage cleanly."
+ ],
+ "techniques": [
+  {
+   "name": "Chorus Back-Timed Quote Setup into Drop",
+   "recipe": "Create a quote moment (length: 'soundbite', music: duck) holding 1-4 clean normal-speed shots (layout: fill or fit_blur) with word-synced caption text, back-timing the track so the pre-drop build peaks on last_word. Transition via cut (or flash for chart/shock pivots) into a drop moment (12-16 beats, music: play jumping cleanly onto the chorus/bass downbeat) with all captions removed and shots cutting every 1-2 beats.",
+   "when": "Whenever you have a strong 4-35s breaking-news clip, interview quote, or movie dialogue delivering a clear premise or philosophical thesis.",
+   "why": "Lets viewers fully absorb the idea and builds organic musical tension so the drop feels earned and emotionally resonant without artificial risers.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZTP71TYke_",
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "7711428497234873633",
+    "https_www_tiktok_com_t_ZPNPpWH85_",
+    "TikTok_7300244304197356805",
+    "TikTok_7684338391630023958"
+   ]
+  },
+  {
+   "name": "Silent Explanation Bait-and-Switch",
+   "recipe": "Open with a short hook moment (4-8 beats, music: play, fast kinetic shots), transition via dip_black into a quote moment (length: 'soundbite', music: silent) holding an uncut normal-speed explanation clip with clean original audio and caption text. On last_word (the punchline keyword), trigger effects: flash and sfx: impact, then jump music straight to the drop bar for a fast-cut drop moment (1-2 beats per shot).",
+   "when": "When pairing an intellectual or counterintuitive STEM/AI explanation with an aggressive phonk or electro drop.",
+   "why": "Total musical silence in the midsection resets the viewer's ears and maximizes tonal whiplash and perceived loudness when the drop slams back in.",
+   "seen_in": [
+    "TikTok_7092099833745526022",
+    "TikTok_7554718076512587030",
+    "TikTok_7663196211075206432",
+    "TikTok_7665669390603455766"
+   ]
+  },
+  {
+   "name": "Zero-FX Beat-Locked Montage with Mid-Drop Hero Breather",
+   "recipe": "In the drop moment (16-24 beats, music: play), cut shots cleanly with transitions: cut and zero shake or flash effects, locking 5-6 consecutive center-framed shots to 1 beat each (0.4-0.6s at 120-152 BPM, speed: normal or slight slow). At the midpoint, break rhythm with a single payoff breather shot lasting 2-4 beats (1.1-1.5s) showing a strong human close-up, direct eye contact, or tactile detail, then resume 1-beat cuts to an abrupt on-beat ending.",
+   "when": "As the default post-drop montage engine for club, hyperpop, synth-pop, or dark-trap tracks when footage is strong and visually diverse.",
+   "why": "Clean beat-locked cuts feel confident, high-taste, and edit-native rather than tacky; the mid-drop breather prevents visual fatigue and anchors the montage on human aura.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZTP71nnug_",
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "https_www_tiktok_com_t_ZPNPpWH85_",
+    "https_www_tiktok_com_t_ZTP71TYke_",
+    "TikTok_7622232912599059734",
+    "TikTok_7632961484925963542"
+   ]
+  },
+  {
+   "name": "Raw Two-Shot Contrast + Lyric-Gap Single Boom Hit",
+   "recipe": "Build a two-moment edit with music: play continuously (slowed ~80 BPM trap) and zero visual FX. Moment 1 (hook, 8-12 beats): single uncut normal-speed shot of the subject smiling or showing an authentic stat/credential graphic (layout: fill). Hard cut to Moment 2 (build + payoff + ending, 16-20 beats): single unbroken normal-speed action clip slid on the timeline so the decisive climax frame lands inside a natural vocal gap, firing a single sfx: boom (or impact) on that exact frame, then holding 4-6 beats of raw aftermath.",
+   "when": "When you have one charismatic/credible opening clip and one unmistakable, real-time peak-action moment (like a live demo breakthrough, competition clinch, or decisive confrontation) and want raw edit swagger rather than cinematic over-editing.",
+   "why": "Extreme restraint—zero flashes, zero shakes, zero slowmo—makes the lone booming impact hit feel shockingly heavy and effortless.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNPTtWbo_",
+    "TikTok_7332485066226027782"
+   ]
+  },
+  {
+   "name": "Raw-to-Dark Tonal Flip + Slow-Mo Dissolve Montage",
+   "recipe": "Open with a hook moment (8-12 beats, music: play) of raw, ungraded full-color broadcast/real-world shots (2-4 beats each) under a static centered title/impact question. On the chorus drop (drop moment, 12-16 beats, music: play), clear all text and flip instantaneously into heavily desaturated, crushed-black slow-motion hero clips (speed: slow, transitions: blur or soft cross-dissolve, 2-4 beats per shot, zero shake, zero flash), escalating to a 4-6 beat climax shot before an abrupt dip_black cliffhanger.",
+   "when": "When turning a setback, rivalry, or skeptical setup into a cold, regal aura montage over a mid-tempo (90-115 BPM) swaggering pop or hip-hop track.",
+   "why": "The stark contrast between flat raw TV footage and dark, crisp slow-motion highlights creates huge perceived elevation without needing jarring VFX.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNPshXKW_",
+    "TikTok_7704286783080533268",
+    "TikTok_7700204009277148417"
+   ]
+  },
+  {
+   "name": "Clean White-Flash Drop Pivot (Zero-Shake Punching Hits)",
+   "recipe": "At the exact downbeat transitioning from quote or build into drop (music: play), use transition: flash (effects: flash at start, 1-3 frames decaying cleanly, zero shake) onto a high-contrast visual payoff (e.g., surging green stock chart, stark white symbol, or hero portrait). Optionally fire 1-2 additional beat-synced flash hits across the first 4 beats of the drop before settling into crisp hard cuts.",
+   "when": "When jumping from a talking-head news clip, calm explanation, or dark setup into a sudden visual shock like a vertical stock surge, iconic symbol, or subject reversal.",
+   "why": "Punctuates the exact premise-to-payoff pivot with tactile percussive energy while keeping footage sharp and uncluttered by camera shake.",
+   "seen_in": [
+    "7711428497234873633",
+    "TikTok_7092099833745526022",
+    "TikTok_7704286783080533268",
+    "TikTok_7285701491455773959",
+    "TikTok_7699030170040126772",
+    "TikTok_7665669390603455766"
+   ]
+  },
+  {
+   "name": "Single-Take Geometric/Quote Build with Pre-Drop Push-In",
+   "recipe": "Dedicate the entire hook/build moment (8-16 beats, music: play or duck) to a single unbroken shot—either a pure-black generative math animation (spirograph, unit circle, Fibonacci spiral) or a deadpan interview quote—applying a smooth continuous move: push_in (especially accelerating across the final 4 beats before the drop). Hard cut cleanly on the drop downbeat into a multi-clip showcase.",
+   "when": "When opening with a mesmerizing mathematical process animation or an unsettling solo corporate/thinker quote that earns patience through continuous visual tightening.",
+   "why": "Triggers completion bias and steadily compresses visual tension so the very first hard cut on the drop lands with maximum release.",
+   "seen_in": [
+    "TikTok_7623744202043591944",
+    "TikTok_7622232912599059734",
+    "TikTok_7616057324355980577",
+    "TikTok_7632961484925963542",
+    "TikTok_7621559765054803231",
+    "TikTok_7643511267654634785"
+   ]
+  },
+  {
+   "name": "2-Second Manifesto Title Hook into Immediate Drop",
+   "recipe": "Start with a concise hook moment (4 beats / ~2s, music: play on pre-drop vocal/synth build) holding one hypnotic center-framed loop (layout: fill, speed: normal or slow) with a static centered title preset (2-4 words defining the theme or aesthetic). At the 4-beat downbeat, clear the title and cut straight into a 1-beat-per-shot drop montage.",
+   "when": "For short 8-15s vibe manifestos, aesthetic STEM/AI showcases, or rapid-fire trend audios with a built-in 2-second vocal pickup.",
+   "why": "Gives scrollers an instant conceptual label to care about and hits the drop before anyone can swipe away, driving massive completion and loop counts.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZTP71nnug_",
+    "TikTok_7322124911869168928",
+    "TikTok_7596837680508423446",
+    "TikTok_7710662827861626126"
+   ]
+  },
+  {
+   "name": "Pre-Drop Telegraph Bridge (Match Cut or Visual Stinger)",
+   "recipe": "In the final 2-4 beats of the build moment just before the drop, bridge the setup into the payoff by either fading/popping in an iconic emblem or cutout stinger over the outgoing shot with a 1-2 word impact text punch, or cutting via transition: match (e.g., rising object to caught object, or center-pinned symbol) directly into beat 1 of the drop.",
+   "when": "When pivoting from a serious news clip, film dialogue, or cartoon setup into a meme-driven or historical-aura montage.",
+   "why": "Telegraphs the punchline half a bar early so the viewer's brain clicks into the joke right as the bass hits.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNyoMJcQ_",
+    "7711428497234873633",
+    "TikTok_7699289155272002829",
+    "TikTok_7700738702644972801",
+    "TikTok_7699030170040126772"
+   ]
+  },
+  {
+   "name": "Pause-Bait Sub-Beat Flash Burst",
+   "recipe": "Inside a fast drop moment (music: play), allocate a 2-to-4 beat burst of 4-10 dense stills or screenshots (LaTeX derivations, textbook pages with center-aligned symbols, Reddit/AI headlines, archival portraits) cut at 0.25-0.5 beats each (0.12-0.25s) with transitions: cut, then immediately resolve onto a cleaner 2-4 beat motion or hero shot.",
+   "when": "Midway through a high-energy STEM, AI-critique, or historical montage when you have rich readable artifacts or iconic portraits.",
+   "why": "Creates deliberate information overload that compels viewers to pause, scrub back, and rewatch to read what flashed past, directly boosting watch time.",
+   "seen_in": [
+    "TikTok_7622396179074043156",
+    "TikTok_7285701491455773959",
+    "TikTok_7621559765054803231",
+    "TikTok_7698311311519698194",
+    "TikTok_7442486328807230728",
+    "TikTok_7448802993681485063",
+    "TikTok_7663196211075206432"
+   ]
+  },
+  {
+   "name": "Organic Black-and-White Polarity Strobe via Clip Selection",
+   "recipe": "Instead of relying on synthetic flash overlays, alternate pure #000000 black-background Manim/dark-mode clips with stark white-background mathematical plots, LaTeX proof pages, or inverted frames on strong drop beats (1-2 beats per shot, transitions: cut or flash).",
+   "when": "During high-energy math/physics drops where clean vector sharpness must be preserved without muddying typography.",
+   "why": "Delivers a visceral luminance jolt on downbeats purely through shot contrast while keeping equations razor-sharp.",
+   "seen_in": [
+    "TikTok_7616057324355980577",
+    "TikTok_7092099833745526022",
+    "TikTok_7643511267654634785",
+    "TikTok_7623420966592335126",
+    "TikTok_7699289155272002829",
+    "TikTok_7567405562615385362"
+   ]
+  },
+  {
+   "name": "Speech-to-Voiceover L-Cut into Scale-Establishing B-Roll",
+   "recipe": "During the final 4-8 beats of a long quote moment (music: duck swelling toward play), cut the picture away mid-sentence from the static speaker to a wide symbolic or architectural establishing shot (layout: fill or fit_blur, speed: normal or slow) while keeping the speaker's voiceover and caption text running cleanly right up to the drop downbeat.",
+   "when": "In 25-60s speech or interview edits where holding one talking-head angle for the entire setup would feel stagnant before the drop.",
+   "why": "Expands the scope from one person to a massive real-world consequence or metaphor right as the rhetoric peaks.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNPpWH85_",
+    "TikTok_7300244304197356805",
+    "TikTok_7554718076512587030",
+    "TikTok_7663196211075206432"
+   ]
+  },
+  {
+   "name": "Internal Phase-Skipping Jump Cuts on Slow Math/Tech Clips",
+   "recipe": "Take slow educational Manim animations, chalkboard derivations, or product/simulation renders, accelerate them with speed: fast (2x-4x) or hard-cut out intermediate drawing stages every 1-2 beats (transitions: cut) so each cut jumps straight from setup axes -> mid-build -> resolved climax curve.",
+   "when": "When cutting slow-paced YouTube math explanations, simulations, or software demos into a 120-150 BPM drop montage.",
+   "why": "Compresses 30-60 seconds of lecture pacing into 2-4 seconds of pure visual payoff so complex concepts feel choreographed to the beat.",
+   "seen_in": [
+    "TikTok_7632961484925963542",
+    "TikTok_7622232912599059734",
+    "TikTok_7616057324355980577",
+    "TikTok_7448802993681485063",
+    "TikTok_7092099833745526022"
+   ]
+  },
+  {
+   "name": "Dark-Mode Mathcore Whip-Zoom & RGB Glitch Accents",
+   "recipe": "Reserve exclusively for aggressive 77-99 BPM phonk or stutter-vocal mathcore drops over static equations, chalkboards, and 2D/3D vector renders: bridge shots every 1-2 beats with transitions: whip or glitch, pulsing effects: rgb_split or zoom_punch (and brief shake only on heavy kick transients, never continuous) with sfx: whoosh/glitch kept minimal so the track leads.",
+   "when": "Only when the edit is pure dark-mode formula/symbol hype over distorted phonk or glitch-vocal electronic beats—not for clean live-action, news, or prestige speech edits.",
+   "why": "Injects physical, visceral kinetic velocity into otherwise static equations and vector graphs so they feel locked to distorted bass kicks.",
+   "seen_in": [
+    "TikTok_7092099833745526022",
+    "TikTok_7622396179074043156",
+    "TikTok_7596837680508423446",
+    "TikTok_7448802993681485063",
+    "TikTok_7665669390603455766"
+   ]
+  },
+  {
+   "name": "Mid-Sentence Debate or Quote Drop Interrupt",
+   "recipe": "Hold a quick 0.5-1 beat reaction shot of an opposing speaker starting their reply ('Can I do—'), then hard-cut both dialogue and picture mid-syllable directly onto the drop downbeat (music: play, transitions: cut) into high-prestige STEM/historical proof footage.",
+   "when": "When using a street interview, debate, or skeptical prompt as an ironic setup for a math/AI flex montage.",
+   "why": "Denying the answer creates instant comedic shock and high forward energy right at the drop.",
+   "seen_in": [
+    "TikTok_7683667166515694862",
+    "TikTok_7332485066226027782"
+   ]
+  }
+ ],
+ "typography": [
+  "Drop custom captions completely when the beat drop hits: run speech captions or premise titles during hook/quote/build and clear the screen cleanly on drop beat 1 so fast visuals, charts, and faces read effortlessly (7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZPNPshXKW_, https_www_tiktok_com_t_ZPNPpWH85_, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZTP71nnug_, TikTok_7300244304197356805, TikTok_7683667166515694862, TikTok_7684338391630023958).",
+  "For spoken hooks, use clean word-synced caption text in 1-3 word chunks or crisp cumulative short phrases: bold or italic white sans-serif with subtle dark shadow or tight solid black pill box (7711428497234873633, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNPpWH85_, https_www_tiktok_com_t_ZPNyoMJcQ_), anchored in the lower third without obscuring faces or broadcast tickers. Optionally tint only 1-2 high-stakes keywords in red or yellow during slow quotes (TikTok_7300244304197356805, TikTok_7683667166515694862).",
+  "For silent or music-only hooks, use a concise dead-center title or impact text block (2-8 words max) in bold white italic/geometric sans-serif or classic serif with crisp dark drop shadow (https_www_tiktok_com_t_ZPNPshXKW_, https_www_tiktok_com_t_ZTP71nnug_, TikTok_7699289155272002829, TikTok_7596837680508423446).",
+  "Leverage authentic diegetic/native typography instead of adding redundant overlays: preserve real broadcast lower-thirds and stat cards (https_www_tiktok_com_t_ZPNPTtWbo_, 7711428497234873633), crisp LaTeX Computer Modern serif math notation (TikTok_7092099833745526022, TikTok_7623744202043591944, TikTok_7622232912599059734), and dark-mode chart/headline UIs.",
+  "Use kinetic or typewriter text sparingly for 1-to-3 beat chapter punches ('THE / GREATEST / CONSTANT' in TikTok_7623744202043591944; 'UNTIL HE BECAME' in TikTok_7665669390603455766) rather than cluttering fast montage cuts."
+ ],
+ "look": [
+  "Favor dark, low-saturation, high-contrast palettes: measured saturation across most top performers and user-liked edits sits between 0.00 and 0.18 with dark-to-mid luma (0.01-0.38)—pure #000000 dark-mode canvases for Manim/formula visuals, crushed-black near-monochrome or bleach-bypass grades for live-action aura montages (https_www_tiktok_com_t_ZPNPshXKW_, https_www_tiktok_com_t_ZPNPpWH85_), or a cohesive color wash like cobalt-violet (https_www_tiktok_com_t_ZTP71nnug_) to unify mixed sources.",
+  "Use selective single-color accents against monochrome/black baselines so key motifs pop instantly: neon Nvidia green for stock surges and GPUs (7711428497234873633), coral/crimson for pi, apples, or flags (TikTok_7623744202043591944, https_www_tiktok_com_t_ZPNPpWH85_, TikTok_7699289155272002829), electric blue/gold for Tesla energy (TikTok_7303649921591233825, TikTok_7700204009277148417), or late-edit neon magenta/cyan for geometric payoffs (TikTok_7596837680508423446).",
+  "Contrast Act 1 and Act 2 visually: keep setup footage raw, flat, and ungraded (TV news, studio interview, broadcast game) so the abrupt flip on the drop into dark stylized footage, sleek dark-mode CGI/charts, or bright epic outdoor scale feels dramatic (7711428497234873633, https_www_tiktok_com_t_ZPNPshXKW_, https_www_tiktok_com_t_ZTP71TYke_).",
+  "Use layout: fill (full-bleed 9:16 subject-tracked framing) as the mobile default, switching to fit_blur (or clean centered framing on pure black for dark-mode math/UI clips) whenever wide horizontal equations, stock charts, broadcast lower-thirds, or 2.35:1 cinema compositions would break if cropped (7711428497234873633, https_www_tiktok_com_t_ZPNPpWH85_, https_www_tiktok_com_t_ZTP71TYke_, TikTok_7632961484925963542).",
+  "Keep primary focal points (eyes, central equations, logos, vanishing points) center-locked across fast cuts so sub-second montages stay hypnotic and readable without eye strain (https_www_tiktok_com_t_ZTP71nnug_, TikTok_7622396179074043156, TikTok_7623744202043591944)."
+ ],
+ "pacing": [
+  "Total runtime priors: 9-19s for punchy current-events, meme-premise, or micro-aesthetic hype edits (https_www_tiktok_com_t_ZTP71nnug_ 8.9s, 7711428497234873633 15.2s, https_www_tiktok_com_t_ZPNPTtWbo_ 16.4s, https_www_tiktok_com_t_ZPNyoMJcQ_ 17.2s, https_www_tiktok_com_t_ZPNPshXKW_ 17.6s); 20-32s for visual-build or multi-beat mathcore edits (TikTok_7623744202043591944 20.4s, TikTok_7622232912599059734 26.5s, TikTok_7092099833745526022 30.5s); 40-62s only when anchored by an exceptionally compelling speech or philosophical monologue (https_www_tiktok_com_t_ZTP71TYke_ 46.4s, https_www_tiktok_com_t_ZPNPpWH85_ 57.2s, TikTok_7663196211075206432 61.4s).",
+  "Two-gear setup-to-drop contrast: hold patient 2-13s setups (or 20-43s for rare high-gravity speeches with rhythmic captions/builds; intro/build ranges 2-28 beats per cut), then compress sharply at the drop into 1-2.5 beats per cut.",
+  "Fast high-BPM drop cadence (100-152 BPM club, pop, electro, current-events): 0.40s-0.75s median shot length (~1-1.5 beats per cut), occasionally alternating 1-beat hits with 2-beat holds and 1 mid-montage 2-4 beat (1.1-1.5s) breather (https_www_tiktok_com_t_ZTP71nnug_, https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, TikTok_7683667166515694862, TikTok_7616057324355980577).",
+  "Mid-tempo heavy-drop or slow-mo aura cadence (75-95 BPM trap, phonk, swaggering pop): 0.75s-1.9s per shot (~1.5-3 beats per cut), relying on internal animation/morphing or slow-motion glide rather than frantic chopping (TikTok_7623744202043591944, https_www_tiktok_com_t_ZPNPshXKW_, TikTok_7554718076512587030, https_www_tiktok_com_t_ZPNPpWH85_).",
+  "Pause-bait micro-bursts: 0.12s-0.25s (quarter-to-half beat) clusters of 4-10 stills/screenshots used strictly as short punctuation inside a drop, never sustained for the whole video.",
+  "Anti-montage raw option: 1-2 total cuts across 15-17s when an uncut real-time tension buildup and single decisive climax action carry the entire edit (https_www_tiktok_com_t_ZPNPTtWbo_).",
+  "Beat-grid discipline: snap the primary drop pivot and key montage cuts tightly onto exact musical beats and downbeats (user explicitly praises edits on beat in https_www_tiktok_com_t_ZPNyoMJcQ_; top mathcore references hit 55%-86% on-beat alignment)."
+ ],
+ "endings": [
+  "Abrupt on-beat loop-ready cutoff: end cleanly on the final peak beat or iconic frame with zero dead black tail so TikTok auto-loops directly back into frame 1 (https_www_tiktok_com_t_ZTP71nnug_, TikTok_7622232912599059734, TikTok_7698311311519698194, TikTok_7700738702644972801, TikTok_7710662827861626126).",
+  "Hero payoff hold + tight fade_black (0.3-1.0s): land on the strongest iconic closing image (historic genius portrait, CEO gesturing, summit/scale shot, completed concentric math artwork) for 2-4 beats, then exit with a crisp fade_black synced to the audio fade (7711428497234873633, https_www_tiktok_com_t_ZTP71TYke_, TikTok_7092099833745526022, TikTok_7384847124174769415).",
+  "Cliffhanger or raw aftermath cutoff: cut to black right before a climactic shot resolves (https_www_tiktok_com_t_ZPNPshXKW_), right as a decisive real-world aftermath concludes (https_www_tiktok_com_t_ZPNPTtWbo_), or right after a haunting closing thesis/eyes-closing beat (TikTok_7554718076512587030, TikTok_7663196211075206432).",
+  "Iconic symbol/equation mic-drop: flash a universally revered STEM symbol or equation (Euler's identity, Schrodinger equation, E=mc^2) across the final 1-2 beats to spark recognition comments and instant rewatches (TikTok_7622232912599059734, TikTok_7567405562615385362)."
+ ],
+ "footage_priorities": [
+  "1. Premise-anchoring hook clip: a crisp breaking-news anchor, keynote/interview soundbite with a clear punchline, viral debate question, or charismatic subject paired with an authentic stat/credential banner (7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZPNPTtWbo_, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNPpWH85_).",
+  "2. Unmistakable visual payoff/proof shot: the single strongest visual receipt for the drop downbeat—a skyrocketing stock chart, colliding-blocks pi reveal, decisive real-time climax moment, iconic symbol reveal, or massive scale spectacle (7711428497234873633, TikTok_7092099833745526022, https_www_tiktok_com_t_ZPNPTtWbo_, https_www_tiktok_com_t_ZTP71TYke_).",
+  "3. Clean dark-mode math, AI, and hardware visuals: #000000-background Manim/3Blue1Brown animations, geometric spirals/unit circles, sleek 3D GPU/chip CGI renders, or dark-mode charts that glue seamlessly on hard cuts (TikTok_7623744202043591944, TikTok_7622232912599059734, TikTok_7616057324355980577, 7711428497234873633).",
+  "4. Expressive hero close-ups and tactile details: direct eye contact, stage/keynote aura shots, extreme close-ups of eyes or hands, and slow-motion action/celebration shots to humanize technical subjects and serve as mid-drop breathers (https_www_tiktok_com_t_ZTP71nnug_, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNPshXKW_, 7711428497234873633).",
+  "5. Archival prestige and multi-texture B-roll: high-contrast B&W portraits/footage of legendary thinkers (Einstein, Newton, Tesla, Euler, Feynman, Oppenheimer), classical art, maps, and grand real-world scale footage (rockets, parades, data centers, landscapes) to alternate visual textures across the drop (https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZPNPpWH85_, https_www_tiktok_com_t_ZTP71nnug_, TikTok_7683667166515694862).",
+  "6. Pause-bait density inserts: readable LaTeX proofs, textbook scans, patent blueprints, or dark-mode Reddit/news screenshots to pack into short sub-beat bursts (TikTok_7622396179074043156, TikTok_7683667166515694862, TikTok_7621559765054803231, TikTok_7698311311519698194)."
+ ],
+ "avoid": [
+  "Overly polished 'cinematic movie-trailer' fluff when raw edit style hits harder: avoid bloated synthetic risers, slow glossy filler, or pretentious pacing that dulls TikTok edit punch (explicit user note on https_www_tiktok_com_t_ZPNPTtWbo_: 'more edit style, not cinematic').",
+  "Gratuitous camera shake, strobe, and VFX spam: all 7 user-liked edits use 0% camera shake and 6 of 7 use 0% flash; do not slap constant shake, rgb_split, or strobe onto live-action, news, or clean Manim edits where crisp hard cuts and grade/luma contrast hit much harder.",
+  "Dead black screen tails and multi-second creator/CTA outros: lingering 1-4.5s on empty black (https_www_tiktok_com_t_ZPNyoMJcQ_, TikTok_7285701491455773959, TikTok_7300244304197356805, TikTok_7683667166515694862) or tacking on 2s branded/YouTube membership end cards (TikTok_7665669390603455766, TikTok_7622396179074043156) tanks completion rate and breaks looping.",
+  "Premise-free blank or logo-only openings: starting with 0.5-3.2s of pure black or an unexplained creator logo (TikTok_7596837680508423446, TikTok_7622396179074043156, TikTok_7442375509348027666) or an unfocused meandering setup without a clear single-sentence idea invites immediate scroll-away.",
+  "Sloppy off-beat drop and montage cuts: letting cuts float off the beat grid wastes strong music choices (flagged as a weakness across https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, https_www_tiktok_com_t_ZTP71nnug_, TikTok_7442375509348027666, TikTok_7710662827861626126).",
+  "Copy-pasting the same montage loop twice: duplicating an identical 6-7 clip sequence verbatim in the second half of the drop (TikTok_7285701491455773959, TikTok_7623420966592335126, TikTok_7425265473400425735) feels template-driven and stalls momentum; escalate visuals or end shorter.",
+  "Caption typos, uncaptioned long speech, and text collisions: proofread every caption carefully (typos hurt 7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, https_www_tiktok_com_t_ZTP71TYke_, https_www_tiktok_com_t_ZPNPpWH85_), never leave 10s+ spoken hooks uncaptioned for sound-off viewers (TikTok_7092099833745526022, TikTok_7605769743965883661), and never let added captions collide with news tickers or baked-in source subtitles (7711428497234873633, TikTok_7700204009277148417).",
+  "Scraped watermarks, sideways-rotated horizontal clips, and cropped equations: avoid visible stock/channel watermarks (TikTok_7448802993681485063, https_www_tiktok_com_t_ZTP71TYke_, TikTok_7700738702644972801), never rotate 16:9 clips 90 degrees sideways (TikTok_7448802993681485063), and never clip mathematical notation off frame edges (TikTok_7616057324355980577, TikTok_7632961484925963542).",
+  "Stepping down visually at the ending: do not close a sleek dark-mode CGI/math climax on flat, mundane beige footage (weakness noted in 7711428497234873633); save one of your highest-contrast, most iconic shots for the final beat."
+ ]
+}

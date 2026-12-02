@@ -1,0 +1,46 @@
+{
+ "name": "propaganda_print",
+ "title": "PROPAGANDA PRINT",
+ "logline": "Developed by the beat.",
+ "look": {
+  "grain": 0.0,
+  "grade": {
+   "saturate": 1.0,
+   "tintOpacity": 0.0,
+   "contrast": 1.0
+  }
+ },
+ "rules": [
+  {
+   "technique": "dither",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {
+    "base": 0.02,
+    "gain": 0.5,
+    "cell": 5,
+    "ink": "#151311",
+    "paper": "#e9e1cf",
+    "levelsMax": 6,
+    "photo": 0.95
+   }
+  },
+  {
+   "technique": "dither",
+   "where": {
+    "range": "post_drop"
+   },
+   "params": {
+    "base": 0.3,
+    "gain": 0.8,
+    "cell": 5,
+    "ink": "#a8141c",
+    "paper": "#efe6d2",
+    "photo": 0.86,
+    "photoEndBeats": 6
+   }
+  }
+ ]
+}

@@ -1,0 +1,3316 @@
+{
+ "slice": "futurist_gaps",
+ "niches": [
+  {
+   "id": "china_cyberpunk_megacity",
+   "name": "China cyberpunk megacity night edits (Chongqing / Shanghai / Shenzhen)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "chongqing",
+    "shanghai lujiazui",
+    "shenzhen",
+    "china cyberpunk city",
+    "liziba monorail"
+   ],
+   "summary": "Short (8-40 s) night or sunset drone/skyline edits of Chinese megacities framed as 'cyberpunk' / 'Blade Runner' / 'living in the future'. Several tiny accounts (445, 4.3K, 13.2K followers) got 100K-4M views on single Chongqing/Shanghai clips. Hypothesis: the 'is this real or AI?' reaction and the China-futurism meme (#chinamaxxing) drive shares/saves.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "weix7n",
+     "role": "small_outperformer",
+     "niche_share": "most (China/HK/Singapore skylines)",
+     "probe": {
+      "followers": 13200,
+      "n": 22,
+      "median_views": 43300,
+      "median_views_per_follower": 3.28,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.91,
+      "posts_per_week": 4.1,
+      "window": [
+       "2024-01-01",
+       "2024-02-08"
+      ],
+      "fetched_at": "2026-11-28T04:25:23Z"
+     }
+    },
+    {
+     "handle": "ejayoffical",
+     "role": "small_outperformer",
+     "niche_share": "most (Chongqing cyberpunk travel clips)",
+     "probe": {
+      "followers": 445,
+      "n": 30,
+      "median_views": 1198,
+      "median_views_per_follower": 2.69,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.97,
+      "posts_per_week": 2.4,
+      "window": [
+       "2026-08-20",
+       "2026-11-15"
+      ],
+      "fetched_at": "2026-11-28T04:33:07Z"
+     }
+    },
+    {
+     "handle": "tomorroworld_",
+     "role": "small_outperformer",
+     "niche_share": "most (Chinese city night edits)",
+     "probe": {
+      "followers": 90000,
+      "n": 30,
+      "median_views": 44200,
+      "median_views_per_follower": 0.49,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.17,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-09-24",
+       "2026-10-13"
+      ],
+      "fetched_at": "2026-11-28T04:23:22Z"
+     }
+    },
+    {
+     "handle": "samjohnsonn_",
+     "role": "small_outperformer",
+     "niche_share": "some (cinematic city/corecore, Chongqing hits)",
+     "probe": {
+      "followers": 44200,
+      "n": 30,
+      "median_views": 12750,
+      "median_views_per_follower": 0.29,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.27,
+      "posts_per_week": 0.4,
+      "window": [
+       "2024-12-10",
+       "2026-07-09"
+      ],
+      "fetched_at": "2026-11-28T04:25:33Z"
+     }
+    },
+    {
+     "handle": "cityviews888",
+     "role": "established",
+     "niche_share": "most (Chinese cyberpunk city drone edits)",
+     "probe": {
+      "followers": 653800,
+      "n": 30,
+      "median_views": 1100000,
+      "median_views_per_follower": 1.68,
+      "share_over_100k": 1.0,
+      "share_over_followers": 0.8,
+      "posts_per_week": 0.6,
+      "window": [
+       "2023-10-16",
+       "2024-09-06"
+      ],
+      "fetched_at": "2026-11-28T04:24:07Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@weix7n/video/7320728921824169249",
+     "id": "7320728921824169249",
+     "handle": "weix7n",
+     "posted": "2024-01-05",
+     "duration_s": 15,
+     "views": 4000000,
+     "likes": 506500,
+     "comments": 2854,
+     "shares": 17300,
+     "saves": 93127,
+     "author_followers": 13200,
+     "author_videos": 22,
+     "author_verified": false,
+     "views_per_follower": 303.03,
+     "caption": "Sunset view of Chongqing, China.  #fyp #china #chongqing #aesthetic #中国 #重庆 #skyline #sunset #cyberpunk ",
+     "hashtags": [
+      "fyp",
+      "china",
+      "chongqing",
+      "aesthetic",
+      "中国",
+      "重庆",
+      "skyline",
+      "sunset",
+      "cyberpunk"
+     ],
+     "sound": {
+      "title": "resonance",
+      "author": "batsmoocher",
+      "original": true,
+      "id": "7133971104036653867"
+     },
+     "fetched_at": "2026-11-28T04:26:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ejayoffical/video/7687168169550597389",
+     "id": "7687168169550597389",
+     "handle": "ejayoffical",
+     "posted": "2026-09-19",
+     "duration_s": 13,
+     "views": 420900,
+     "likes": 29100,
+     "comments": 158,
+     "shares": 6162,
+     "saves": 4836,
+     "author_followers": 445,
+     "author_videos": 114,
+     "author_verified": false,
+     "views_per_follower": 945.84,
+     "caption": "Raining night in cyberpunk city. #fyp #chongqing #chinatravel ",
+     "hashtags": [
+      "fyp",
+      "chongqing",
+      "chinatravel"
+     ],
+     "sound": {
+      "title": "原創音樂",
+      "author": "EJaytrip",
+      "original": true,
+      "id": "7687168506902727437"
+     },
+     "fetched_at": "2026-11-28T04:34:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ejayoffical/video/7697473843908152590",
+     "id": "7697473843908152590",
+     "handle": "ejayoffical",
+     "posted": "2026-10-17",
+     "duration_s": 12,
+     "views": 109400,
+     "likes": 5106,
+     "comments": 16,
+     "shares": 1139,
+     "saves": 1039,
+     "author_followers": 445,
+     "author_videos": 114,
+     "author_verified": false,
+     "views_per_follower": 245.84,
+     "caption": "The cyberpunk city in China. #fyp #chongqing #chinatravel ",
+     "hashtags": [
+      "fyp",
+      "chongqing",
+      "chinatravel"
+     ],
+     "sound": {
+      "title": "原創音樂",
+      "author": "EJaytrip",
+      "original": true,
+      "id": "7697473925285956366"
+     },
+     "fetched_at": "2026-11-28T04:34:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@feibosi/video/7592136867101822238",
+     "id": "7592136867101822238",
+     "handle": "feibosi",
+     "posted": "2026-01-06",
+     "duration_s": 8,
+     "views": 204300,
+     "likes": 29100,
+     "comments": 97,
+     "shares": 3530,
+     "saves": 4345,
+     "author_followers": 4338,
+     "author_videos": 83,
+     "author_verified": false,
+     "views_per_follower": 47.1,
+     "caption": "Cyberpunk city Chongqing 🇨🇳 #chongqing #china #cyberpunk #fyp #fypシ ",
+     "hashtags": [
+      "chongqing",
+      "china",
+      "cyberpunk",
+      "fyp",
+      "fypシ"
+     ],
+     "sound": {
+      "title": "Limerence sedyy edit",
+      "author": "SedyyFilms",
+      "original": true,
+      "id": "7478130069873986327"
+     },
+     "fetched_at": "2026-11-28T04:23:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tomorroworld_/video/7571373065452539149",
+     "id": "7571373065452539149",
+     "handle": "tomorroworld_",
+     "posted": "2025-11-11",
+     "duration_s": 16,
+     "views": 422500,
+     "likes": 52800,
+     "comments": 114,
+     "shares": 4475,
+     "saves": 6650,
+     "author_followers": 90000,
+     "author_videos": 171,
+     "author_verified": false,
+     "views_per_follower": 4.69,
+     "caption": "#fyp #china #shanghai ",
+     "hashtags": [
+      "fyp",
+      "china",
+      "shanghai"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "pal",
+      "original": true,
+      "id": "7511141742503136031"
+     },
+     "fetched_at": "2026-11-28T04:24:35Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tomorroworld_/video/7591759226066701581",
+     "id": "7591759226066701581",
+     "handle": "tomorroworld_",
+     "posted": "2026-01-05",
+     "duration_s": 9,
+     "views": 203200,
+     "likes": 22200,
+     "comments": 40,
+     "shares": 2820,
+     "saves": 3259,
+     "author_followers": 90000,
+     "author_videos": 171,
+     "author_verified": false,
+     "views_per_follower": 2.26,
+     "caption": "#fyp #chongqing #cyberpunk ",
+     "hashtags": [
+      "fyp",
+      "chongqing",
+      "cyberpunk"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Tom.rmx",
+      "original": true,
+      "id": "7585970643926125325"
+     },
+     "fetched_at": "2026-11-28T04:23:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@samjohnsonn_/video/7568779609039211797",
+     "id": "7568779609039211797",
+     "handle": "samjohnsonn_",
+     "posted": "2025-11-04",
+     "duration_s": 11,
+     "views": 2700000,
+     "likes": 471500,
+     "comments": 1155,
+     "shares": 39500,
+     "saves": 69097,
+     "author_followers": 44200,
+     "author_videos": 96,
+     "author_verified": false,
+     "views_per_follower": 61.09,
+     "caption": "Chongqing frame. ",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound",
+      "author": "Jas",
+      "original": true,
+      "id": "7441718875253394208"
+     },
+     "fetched_at": "2026-11-28T04:26:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@cityviews888/video/7256777794187693338",
+     "id": "7256777794187693338",
+     "handle": "cityviews888",
+     "posted": "2023-07-17",
+     "duration_s": 24,
+     "views": 1300000,
+     "likes": 139100,
+     "comments": 1025,
+     "shares": 13000,
+     "saves": 22522,
+     "author_followers": 653800,
+     "author_videos": 173,
+     "author_verified": false,
+     "views_per_follower": 1.99,
+     "caption": "Chongqing city #cyberpunk #bladerunner2049 #future #neonlights #skyscraper #nightcity #infrastructure #cityview #travel #china #fyp #chongqing ",
+     "hashtags": [
+      "cyberpunk",
+      "bladerunner2049",
+      "future",
+      "neonlights",
+      "skyscraper",
+      "nightcity",
+      "infrastructure",
+      "cityview",
+      "travel",
+      "china",
+      "fyp",
+      "chongqing"
+     ],
+     "sound": {
+      "title": "Simpsonwave 1995 spaceshipsounds",
+      "author": "spaceshipfm",
+      "original": true,
+      "id": "7155185684574227243"
+     },
+     "fetched_at": "2026-11-28T04:37:11Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "resonance",
+     "author": "batsmoocher",
+     "seen_on": [
+      "https://www.tiktok.com/@weix7n/video/7320728921824169249"
+     ]
+    },
+    {
+     "title": "原創音樂",
+     "author": "EJaytrip",
+     "seen_on": [
+      "https://www.tiktok.com/@ejayoffical/video/7687168169550597389",
+      "https://www.tiktok.com/@ejayoffical/video/7697473843908152590"
+     ]
+    },
+    {
+     "title": "Limerence sedyy edit",
+     "author": "SedyyFilms",
+     "seen_on": [
+      "https://www.tiktok.com/@feibosi/video/7592136867101822238"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "pal",
+     "seen_on": [
+      "https://www.tiktok.com/@tomorroworld_/video/7571373065452539149"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Tom.rmx",
+     "seen_on": [
+      "https://www.tiktok.com/@tomorroworld_/video/7591759226066701581"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Jas",
+     "seen_on": [
+      "https://www.tiktok.com/@samjohnsonn_/video/7568779609039211797"
+     ]
+    },
+    {
+     "title": "Simpsonwave 1995 spaceshipsounds",
+     "author": "spaceshipfm",
+     "seen_on": [
+      "https://www.tiktok.com/@cityviews888/video/7256777794187693338"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Night / sunset drone or rooftop shots of Chongqing (Raffles City, Hongya Cave, Liziba), Shanghai Lujiazui, Shenzhen Futian; no talking, no text beyond caption.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@weix7n/video/7320728921824169249 and https://www.tiktok.com/@ejayoffical/video/7687168169550597389"
+    },
+    {
+     "aspect": "music",
+     "claim": "Atmospheric/slowed sounds: 'resonance' (weix7n 4M), 'Limerence sedyy edit' (feibosi), 'Simpsonwave 1995 spaceshipsounds' (cityviews888), 'MEMORIZING (SUPER SLOWED)' (tomorroworld_ top-5).",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "Very short: 8-9 s clips (feibosi 8 s, tomorroworld_ 9 s) do as well as longer ones; likely a single slow move or 2-4 cuts, loop-friendly.",
+     "evidence": "verified",
+     "source": "probe duration_s of https://www.tiktok.com/@feibosi/video/7592136867101822238 and https://www.tiktok.com/@tomorroworld_/video/7591759226066701581 (cut count is hypothesis)"
+    },
+    {
+     "aspect": "text",
+     "claim": "Captions are hashtag-only or one line ('Raining night in cyberpunk city.'); hashtags #cyberpunk #bladerunner2049 #nightcity.",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "grade",
+     "claim": "Teal/orange neon night grade, rain/wet streets favoured (hypothesis from captions 'Raining night', 'neonlights').",
+     "evidence": "hypothesis",
+     "source": "caption of https://www.tiktok.com/@ejayoffical/video/7687168169550597389"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Creator drone/travel footage on TikTok/Douyin",
+     "url": "https://www.tiktok.com/@victoriachmel/video/7644934615408332064",
+     "permission": "restricted",
+     "licence": "all rights reserved; some creators add 'no content reuse' to captions",
+     "notes": "Reposting others' city clips is the norm in this niche but carries takedown risk; search snippet shows 'Copyright @ no content reuse'."
+    },
+    {
+     "name": "Wikimedia Commons Chongqing/Shanghai CC BY-SA photos and video",
+     "url": "",
+     "permission": "unclear",
+     "licence": "per-file CC licences (check each)",
+     "notes": "No URL from search this pass; mostly stills, few night drone videos (hypothesis)."
+    },
+    {
+     "name": "Own stock purchase (Pond5/Artgrid/Storyblocks Chongqing night aerials)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "commercial stock licence",
+     "notes": "Hypothesis: the cleanest route for an automated account; no URL verified this pass."
+    }
+   ],
+   "hashtags": [
+    "fyp",
+    "china",
+    "chongqing",
+    "aesthetic",
+    "中国",
+    "重庆",
+    "skyline",
+    "sunset",
+    "cyberpunk",
+    "chinatravel",
+    "fypシ",
+    "shanghai",
+    "bladerunner2049",
+    "future",
+    "neonlights",
+    "skyscraper",
+    "nightcity",
+    "infrastructure",
+    "cityview",
+    "travel"
+   ],
+   "competition": "Observed: one big account (cityviews888, 654K, median 1.1M views) dominates the format; several small ones (weix7n 13.2K, ejayoffical 445, feibosi 4.3K, tomorroworld_ 90K, samjohnsonn_ 44K) each hit 100K-4M. weix7n's window is Jan-Feb 2024 (inactive since?). Travel creators (journeyofjackson, hughchongqing) post similar but talk-over content.",
+   "risks": [
+    "Footage ownership: most edits repost other people's drone footage",
+    "Political framing (China-vs-US comparisons) can attract hostile comments; keep it aesthetic",
+    "AI-generated city clips circulate; must not pass AI footage off as real"
+   ],
+   "concept_seeds": [
+    "Chongqing Liziba monorail through the building -> drop on the train entering, then Raffles City skybridge pull-back (hypothesis)",
+    "'Is this real?' hook: 1 s of black text, then rain-soaked Hongya Cave night drone, slowed sound, 9 s loop",
+    "Three cities in 15 s: Shanghai Lujiazui sunset -> Shenzhen Futian light show -> Chongqing layered highways, cut on each downbeat",
+    "Blade Runner 2049 audio motif under a Chongqing night flight (pairs with blade_runner_2049_cyberpunk niche)"
+   ],
+   "queries_used": [
+    "chongqing cyberpunk edit",
+    "shenzhen future city edit 4k",
+    "shanghai skyline edit slowed",
+    "chongqing edit fyp night",
+    "china cyberpunk city edit douyin 4k fyp",
+    "\"china is from the future\" edit",
+    "shenzhen night edit cyberpunk fyp drone"
+   ],
+   "notes": "feibosi's 204K Chongqing video was found via a search URL under @_si.rius; the probe resolved it to @feibosi. feibosi's own median is low (0.28 mvpf): the Chongqing clip is its outlier. Sources for trend context: SCMP and AOL on viral China-vs-NYC infrastructure TikToks (search results, not fetched)."
+  },
+  {
+   "id": "china_megaprojects",
+   "name": "Chinese megaprojects / infrastructure aura (bridges, high-speed rail, dams, tunnels)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "huajiang grand canyon bridge",
+    "beipanjiang",
+    "hong kong-zhuhai-macao bridge",
+    "china high-speed rail",
+    "cr450",
+    "three gorges dam",
+    "shenzhen-zhongshan link",
+    "xiong'an"
+   ],
+   "summary": "Engineering-marvel clips of Chinese bridges, HSR, tunnels and dams. Demand is real (People's Daily reports overseas viewers asking if the footage is AI), but this pass found mostly mid/large explainer or news-repost accounts, not small edit accounts. No phonk/aura-style megaproject edit account was found; the gap itself may be the opportunity (hypothesis).",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "realmegaproject",
+     "role": "established",
+     "niche_share": "most (China megaprojects, state-media style)",
+     "probe": {
+      "followers": 666700,
+      "n": 30,
+      "median_views": 26600,
+      "median_views_per_follower": 0.04,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.07,
+      "posts_per_week": 1.5,
+      "window": [
+       "2026-07-10",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:23:05Z"
+     }
+    },
+    {
+     "handle": "3dspectra",
+     "role": "established",
+     "niche_share": "some (3D-animated Chinese engineering explainers)",
+     "probe": {
+      "followers": 143200,
+      "n": 30,
+      "median_views": 30100,
+      "median_views_per_follower": 0.21,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.33,
+      "posts_per_week": 5.1,
+      "window": [
+       "2026-10-14",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T04:37:21Z"
+     }
+    },
+    {
+     "handle": "kagan_dunlap",
+     "role": "established",
+     "niche_share": "one video (Huajiang bridge)",
+     "probe": {
+      "followers": 1500000,
+      "n": 30,
+      "median_views": 30800,
+      "median_views_per_follower": 0.02,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.03,
+      "posts_per_week": 29.0,
+      "window": [
+       "2026-11-20",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:33:52Z"
+     }
+    },
+    {
+     "handle": "csgan927",
+     "role": "one_hit",
+     "niche_share": "one video (Tianshan Shengli tunnel)",
+     "probe": {
+      "followers": 4256,
+      "n": 30,
+      "median_views": 164,
+      "median_views_per_follower": 0.04,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.0,
+      "posts_per_week": 4.7,
+      "window": [
+       "2026-10-14",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:34:04Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@realmegaproject/video/7684062051043429653",
+     "id": "7684062051043429653",
+     "handle": "realmegaproject",
+     "posted": "2026-09-11",
+     "duration_s": 486,
+     "views": 1600000,
+     "likes": 15500,
+     "comments": 25,
+     "shares": 139,
+     "saves": 2020,
+     "author_followers": 666700,
+     "author_videos": 169,
+     "author_verified": false,
+     "views_per_follower": 2.4,
+     "caption": "#MegaProject Guangxi Zhuang autonomous region already has a coastline. So why spend years cutting a canal through the mountains? The answer is terrain. The 134.2-km Pinglu Canal will give southwest China a new southbound water route to Beibu Gulf, with giant ship locks moving 5,000-ton-class vessels across a total drop of about 65 meters. A short canal on the map. A much bigger connection to the world. #PingluCanal #NewRouteToTheSea",
+     "hashtags": [
+      "megaproject",
+      "pinglucanal",
+      "newroutetothesea"
+     ],
+     "sound": {
+      "title": "原声 - MegaProject超级工程",
+      "author": "MegaProject超级工程",
+      "original": true,
+      "id": "7684062252475550485"
+     },
+     "fetched_at": "2026-11-28T04:37:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@3dspectra/video/7701962819700411670",
+     "id": "7701962819700411670",
+     "handle": "3dspectra",
+     "posted": "2026-10-29",
+     "duration_s": 128,
+     "views": 1600000,
+     "likes": 109000,
+     "comments": 362,
+     "shares": 1177,
+     "saves": 5505,
+     "author_followers": 143200,
+     "author_videos": 390,
+     "author_verified": false,
+     "views_per_follower": 11.17,
+     "caption": "How Did Ancient China Build a Canal Straight Through a Mountain 2,000 Years Ago? 🤯 #canal #engineering #architecture #3danimation #learnontiktok ",
+     "hashtags": [
+      "canal",
+      "engineering",
+      "architecture",
+      "3danimation",
+      "learnontiktok"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "3D SPECTRA",
+      "original": true,
+      "id": "7701962930627136278"
+     },
+     "fetched_at": "2026-11-28T04:37:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kagan_dunlap/video/7491681222284873006",
+     "id": "7491681222284873006",
+     "handle": "kagan_dunlap",
+     "posted": "2025-04-10",
+     "duration_s": 95,
+     "views": 881800,
+     "likes": 49800,
+     "comments": 3542,
+     "shares": 5030,
+     "saves": 3179,
+     "author_followers": 1500000,
+     "author_videos": 7871,
+     "author_verified": true,
+     "views_per_follower": 0.59,
+     "caption": "The Tallest bridge in the world is almost completed. The Huajiang Grand Canyon Bridge.",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound",
+      "author": "Kagan Dunlap",
+      "original": true,
+      "id": "7491681242799262507"
+     },
+     "fetched_at": "2026-11-28T04:34:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@csgan927/video/7589130785630932231",
+     "id": "7589130785630932231",
+     "handle": "csgan927",
+     "posted": "2025-12-29",
+     "duration_s": 54,
+     "views": 14100,
+     "likes": 1543,
+     "comments": 7,
+     "shares": 132,
+     "saves": 73,
+     "author_followers": 4256,
+     "author_videos": 858,
+     "author_verified": false,
+     "views_per_follower": 3.31,
+     "caption": "Tianshan Shengli Tunnel: A 22.13km Engineering Marvel Opens in Xinjiang, Changing Travel Between Urumqi and Korla ￼ Home News  Interviews Videos Shows Clients TTW App About Us Contact Us Search for:  Tianshan Shengli Tunnel: A 22.13km Engineering Marvel Opens in Xinjiang, Changing Travel Between Urumqi and Korla  Published on December 27, 2025 ￼ Urumqi, Xinjiang, Dec. 26, 2025 – The Tianshan Shengli Tunnel, located on the Urumqi-Yuli Expressway in the Xinjiang Uygur Autonomous Region, has officially opened to traffic, setting a new world record as the longest expressway tunnel in the world. Spanning an impressive 22.13 kilometers, the tunnel now offers a significantly faster and safer route across the Tianshan Mountains, cutting travel time between Urumqi and Korla in half. This engineering marvel not only marks a milestone in China’s infrastructure development but also boosts economic and social connections within the Xinjiang region, promoting greater integration between the northern and southern parts of the province. The Tianshan Shengli Tunnel is part of the larger G0711 Urumqi-Yuli Expressway project, which officially began operating on the same day. The expressway spans a total length of 324.7 kilometers, transforming travel in the region and dramatically improving the accessibility of both northern and southern Xinjiang. The Tianshan Mountains, a vast mountain range stretching 2,500 kilometers across central Xinjiang, have long been a natural barrier separating the two largest cities of the region, Urumqi in the north and Korla in the south. Prior to the construction of the tunnel and expressway, the journey between the two cities took over 7 hours, primarily due to the difficult terrain and challenging mountain passes. With the new tunnel, travel time between Urumqi and Korla has been slashed to approximately 3 hours, creating new opportunities for business, tourism, and daily commutes. This will likely have a profound impact on local economic integration, as the region will now benefit from more seamless transportation for goods and people across northern and southern Xinjiang. The tunnel also serves as a critical artery for external exchanges, connecting Xinjiang more efficiently with other parts of China and neighboring countries. By cutting down the travel time, it becomes a vital corridor for trade, tourism, and cultural exchange, which are expected to further develop in the coming years. The construction of the Tianshan Shengli Tunnel was no small feat. It involved overcoming a range of extreme engineering challenges, many of which are unparalleled in the construction of expressway tunnels. The tunnel was built under incredibly harsh conditions, with engineers having to address several major difficulties that arose during the project. ￼ Home News  Interviews Videos Shows Clients TTW App About Us Contact Us Search for:  Tianshan Shengli Tunnel: A 22.13km Engineering Marvel Opens in Xinjiang, Changing Travel Between Urumqi and Korla  Published on December 27, 2025 ￼ Urumqi, Xinjiang, Dec. 26, 2025 – The Tianshan Shengli Tunnel, located on the Urumqi-Yuli Expressway in the Xinjiang Uygur Autonomous Region, has officially opened to traffic, setting a new world record as the longest expressway tunnel in the world. Spanning an impressive 22.13 kilometers, the tunnel now offers a significantly faster and safer route across the Tianshan Mountains, cutting travel time between Urumqi and Korla in half. This engineering marvel not only marks a milestone in China’s infrastructure development but also boosts economic and social connections within the Xinjiang region, promoting greater integration between the northern and southern parts of the province. The Tianshan Shengli Tunnel is part of the larger G0711 Urumqi-Yuli Expressway project, which officially began operating on the same day. The expressway spans a total length of 324.7 kilometers, transforming travel in the region. #china ",
+     "hashtags": [
+      "china"
+     ],
+     "sound": {
+      "title": "original sound - MyDream",
+      "author": "MyDream",
+      "original": true,
+      "id": "7589130834377050898"
+     },
+     "fetched_at": "2026-11-28T04:34:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@realmegaproject/video/7314851656397573381",
+     "id": "7314851656397573381",
+     "handle": "realmegaproject",
+     "posted": "2023-12-21",
+     "duration_s": 38,
+     "views": 17500,
+     "likes": 1462,
+     "comments": 16,
+     "shares": 21,
+     "saves": 25,
+     "author_followers": 666700,
+     "author_videos": 169,
+     "author_verified": false,
+     "views_per_follower": 0.03,
+     "caption": "The Hong Kong-Zhuhai-Macao Bridge is like a giant dragon gliding over the sea. #bridge #China #infrastructure #road #project #fyp #drone",
+     "hashtags": [
+      "bridge",
+      "china",
+      "infrastructure",
+      "road",
+      "project",
+      "fyp",
+      "drone"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "MegaProject超级工程",
+      "original": true,
+      "id": "7314851662832274182"
+     },
+     "fetched_at": "2026-11-28T04:23:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chinavibe/video/7474615094190787886",
+     "id": "7474615094190787886",
+     "handle": "chinavibe",
+     "posted": "2025-02-23",
+     "duration_s": 15,
+     "views": 71800,
+     "likes": 2320,
+     "comments": 58,
+     "shares": 254,
+     "saves": 150,
+     "author_followers": 216000,
+     "author_videos": 2728,
+     "author_verified": false,
+     "views_per_follower": 0.33,
+     "caption": "China's new high-speed train model CR450 is currently undergoing extensive tests and evaluations on its prototypes. 🚄⚡Known as the world's fastest high-speed train, the CR450 is capable of running at 450 kilometers per hour in tests and 400 kilometers per hour in operation, according to China State Railway Group.  #CR450 #HighSpeedTrain #ChinaInnovation #NextGenTravel #Speed ",
+     "hashtags": [
+      "cr450",
+      "highspeedtrain",
+      "chinainnovation",
+      "nextgentravel",
+      "speed"
+     ],
+     "sound": {
+      "title": "速度激情",
+      "author": "Official Sound Studio",
+      "original": false,
+      "id": "7067112710052022273"
+     },
+     "fetched_at": "2026-11-28T04:34:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sheriff_0_1/video/7480939845553032453",
+     "id": "7480939845553032453",
+     "handle": "sheriff_0_1",
+     "posted": "2025-03-12",
+     "duration_s": 78,
+     "views": 32800,
+     "likes": 1402,
+     "comments": 56,
+     "shares": 346,
+     "saves": 125,
+     "author_followers": 78800,
+     "author_videos": 208,
+     "author_verified": false,
+     "views_per_follower": 0.42,
+     "caption": "Dadong river suspension bridge in Chongqing China.#bridge #suspension #engineering ",
+     "hashtags": [
+      "bridge",
+      "suspension",
+      "engineering"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Sheriff",
+      "original": true,
+      "id": "7480937500872919863"
+     },
+     "fetched_at": "2026-11-28T04:35:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "原声 - MegaProject超级工程",
+     "author": "MegaProject超级工程",
+     "seen_on": [
+      "https://www.tiktok.com/@realmegaproject/video/7684062051043429653"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "3D SPECTRA",
+     "seen_on": [
+      "https://www.tiktok.com/@3dspectra/video/7701962819700411670"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Kagan Dunlap",
+     "seen_on": [
+      "https://www.tiktok.com/@kagan_dunlap/video/7491681222284873006"
+     ]
+    },
+    {
+     "title": "original sound - MyDream",
+     "author": "MyDream",
+     "seen_on": [
+      "https://www.tiktok.com/@csgan927/video/7589130785630932231"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "MegaProject超级工程",
+     "seen_on": [
+      "https://www.tiktok.com/@realmegaproject/video/7314851656397573381"
+     ]
+    },
+    {
+     "title": "速度激情",
+     "author": "Official Sound Studio",
+     "seen_on": [
+      "https://www.tiktok.com/@chinavibe/video/7474615094190787886"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Sheriff",
+     "seen_on": [
+      "https://www.tiktok.com/@sheriff_0_1/video/7480939845553032453"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Top performers are fact-led: superlative hook (world's highest/longest), drone reveal, travel-time-saved payoff ('70 minutes to 1 minute').",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@kagan_dunlap/video/7491681222284873006 and Huajiang search results"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Drone reveals of bridges over canyons; 3D animation of construction (3dspectra 1.6M on an ancient canal explainer).",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@3dspectra/video/7701962819700411670 (views from probe)"
+    },
+    {
+     "aspect": "music",
+     "claim": "Mostly original sound/voiceover; CR450 clip uses '速度激情'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "hook",
+     "claim": "The 'looks AI-generated but isn't' framing is a ready-made hook.",
+     "evidence": "observed",
+     "source": "https://en.people.cn/n3/2026/0414/c90000-20446345.html"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Xinhua / People's Daily / CGTN / China Daily photo and video",
+     "url": "https://en.people.cn/n3/2026/0414/c90000-20446345.html",
+     "permission": "restricted",
+     "licence": "state-media copyright (credits Xinhua photographers)",
+     "notes": "Widely reposted on TikTok; rights-managed."
+    },
+    {
+     "name": "CCCC (China Communications Construction) official TikTok aerials",
+     "url": "https://www.tiktok.com/@ccccltdofficial/video/7367670370637335838",
+     "permission": "restricted",
+     "licence": "corporate copyright",
+     "notes": "Builder's own aerials of Guizhou bridges; may tolerate fan reuse, no licence seen."
+    },
+    {
+     "name": "Wikimedia Commons (Huajiang / Beipanjiang bridge photos)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "per-file CC",
+     "notes": "No URL from search this pass; mostly stills (hypothesis)."
+    }
+   ],
+   "hashtags": [
+    "megaproject",
+    "pinglucanal",
+    "newroutetothesea",
+    "canal",
+    "engineering",
+    "architecture",
+    "3danimation",
+    "learnontiktok",
+    "china",
+    "bridge",
+    "infrastructure",
+    "road",
+    "project",
+    "fyp",
+    "drone",
+    "cr450",
+    "highspeedtrain",
+    "chinainnovation",
+    "nextgentravel",
+    "speed",
+    "suspension"
+   ],
+   "competition": "Observed: realmegaproject (667K, median 26.6K, mvpf 0.04) and big news accounts (kagan_dunlap 1.5M, People's Daily, Metro, Daily Mail) carry the topic; realmegaproject's top video (1.6M Guangxi canal) shows ceiling. No small dedicated edit account found in ~20 searches. Hypothesis: low competition for an aesthetic edit format.",
+   "risks": [
+    "Seen as state propaganda; comment sections polarised (China vs US)",
+    "Unverified superlative claims circulate (e.g. AI-paved highway); fact-check captions",
+    "State-media footage is rights-managed"
+   ],
+   "concept_seeds": [
+    "Huajiang Grand Canyon Bridge: 625 m number card -> wingsuit/bungee drop footage on the drop of the song",
+    "'Looks AI, isn't': 5 real megaprojects (Daxing airport, HZMB, Huajiang bridge, Lhasa-Nyingchi rail, 68-hairpin road) one per bar",
+    "HSR map 2008 -> 2020 growth animation, hard cut to CR450 pass-by at the drop",
+    "Three Gorges ship lift timelapse as slow build, release on the gates opening"
+   ],
+   "queries_used": [
+    "china infrastructure edit",
+    "china high speed rail edit phonk",
+    "china megaproject bridge aura edit",
+    "huajiang grand canyon bridge edit",
+    "three gorges dam edit",
+    "fuxing bullet train edit cr450",
+    "\"china vs america\" infrastructure edit",
+    "guizhou bridges drone edit fyp highest bridge world china",
+    "china megaproject edit phonk \"#megaproject\" china",
+    "china engineering aura edit \"china\" \"bridge\" #edit #aura",
+    "xiong'an OR \"china builds\" edit drone megacity fyp"
+   ],
+   "notes": "Xiong'an and Beipanjiang searches returned nothing edit-specific. chinaminutes (507K, median 1.35M) is a huge China-curiosity repost account (context only, not probed for niche share). The Victor Gao / Xi statecraft niche was not redone."
+  },
+  {
+   "id": "spacex_starship_nasa",
+   "name": "SpaceX Starship launches / Mechazilla catch + NASA (Artemis II, Shuttle) space edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "spacex starship",
+    "super heavy booster catch",
+    "mechazilla",
+    "artemis ii",
+    "space shuttle",
+    "nasa"
+   ],
+   "summary": "Launch/catch footage cut to music ('wait for the sound...'). A 30K Starship account hit 12.2M on one clip and a 60.7K space account posts repeatable 370K-930K videos; big repost accounts (launchheaven 1.4M, space_br_fans 1.7M) show the ceiling. NASA footage is generally not copyrighted in the US, a strong licensing story.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "spacex.aerospace",
+     "role": "small_outperformer",
+     "niche_share": "most (Starship)",
+     "probe": {
+      "followers": 30000,
+      "n": 14,
+      "median_views": 25450,
+      "median_views_per_follower": 0.85,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.36,
+      "posts_per_week": 0.4,
+      "window": [
+       "2024-11-08",
+       "2025-06-19"
+      ],
+      "fetched_at": "2026-11-28T04:27:09Z"
+     }
+    },
+    {
+     "handle": "vxcuumnoheaven",
+     "role": "small_outperformer",
+     "niche_share": "most (space/NASA/SpaceX)",
+     "probe": {
+      "followers": 60700,
+      "n": 30,
+      "median_views": 40050,
+      "median_views_per_follower": 0.66,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.43,
+      "posts_per_week": 3.1,
+      "window": [
+       "2026-08-23",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T04:28:21Z"
+     }
+    },
+    {
+     "handle": "launchheaven",
+     "role": "established",
+     "niche_share": "most (SpaceX news reposts)",
+     "probe": {
+      "followers": 1400000,
+      "n": 30,
+      "median_views": 37600,
+      "median_views_per_follower": 0.03,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.03,
+      "posts_per_week": 2.5,
+      "window": [
+       "2026-08-26",
+       "2026-11-17"
+      ],
+      "fetched_at": "2026-11-28T04:27:29Z"
+     }
+    },
+    {
+     "handle": "space_br_fans",
+     "role": "established",
+     "niche_share": "most (Starship edits)",
+     "probe": {
+      "followers": 1700000,
+      "n": 30,
+      "median_views": 26750,
+      "median_views_per_follower": 0.02,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-08-16",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T04:27:21Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@spacex.aerospace/video/7502556564553829674",
+     "id": "7502556564553829674",
+     "handle": "spacex.aerospace",
+     "posted": "2025-05-09",
+     "duration_s": 19,
+     "views": 12200000,
+     "likes": 204100,
+     "comments": 2051,
+     "shares": 9844,
+     "saves": 14913,
+     "author_followers": 30000,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 406.67,
+     "caption": "wait for the sound… #starship #spacex #starshipsuperheavy #spacexstarship ",
+     "hashtags": [
+      "starship",
+      "spacex",
+      "starshipsuperheavy",
+      "spacexstarship"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "spacex.aerospace",
+      "original": true,
+      "id": "7502556645222812458"
+     },
+     "fetched_at": "2026-11-28T04:27:39Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@spacex.aerospace/video/7470189368280485166",
+     "id": "7470189368280485166",
+     "handle": "spacex.aerospace",
+     "posted": "2025-02-11",
+     "duration_s": 25,
+     "views": 80300,
+     "likes": 2363,
+     "comments": 46,
+     "shares": 233,
+     "saves": 435,
+     "author_followers": 30000,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 2.68,
+     "caption": "super heavy booster return on flight 7 #starship #spacex #starshipsuperheavy #spacexstarship #boostercatch creds: dustin farrell. ",
+     "hashtags": [
+      "starship",
+      "spacex",
+      "starshipsuperheavy",
+      "spacexstarship",
+      "boostercatch"
+     ],
+     "sound": {
+      "title": "Gulf war theme",
+      "author": "commonwealthlegion",
+      "original": true,
+      "id": "7369154764062378785"
+     },
+     "fetched_at": "2026-11-28T04:27:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@spacex.aerospace/video/7461808424943226158",
+     "id": "7461808424943226158",
+     "handle": "spacex.aerospace",
+     "posted": "2025-01-20",
+     "duration_s": 12,
+     "views": 47600,
+     "likes": 1269,
+     "comments": 39,
+     "shares": 35,
+     "saves": 87,
+     "author_followers": 30000,
+     "author_videos": 14,
+     "author_verified": false,
+     "views_per_follower": 1.59,
+     "caption": "mechazilla catches Booster 14 back from space | #starship #spacex #starshipsuperheavy #spacexstarship #boostercatch #flight7 #ift7 #fyp #foryou #trend #viral #tiktok ",
+     "hashtags": [
+      "starship",
+      "spacex",
+      "starshipsuperheavy",
+      "spacexstarship",
+      "boostercatch",
+      "flight7",
+      "ift7",
+      "fyp",
+      "foryou",
+      "trend",
+      "viral",
+      "tiktok"
+     ],
+     "sound": {
+      "title": "All For Nothing",
+      "author": "Zachariehs",
+      "original": true,
+      "id": "7447300410584484650"
+     },
+     "fetched_at": "2026-11-28T04:27:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vxcuumnoheaven/video/7646195428836379926",
+     "id": "7646195428836379926",
+     "handle": "vxcuumnoheaven",
+     "posted": "2026-05-31",
+     "duration_s": 19,
+     "views": 153300,
+     "likes": 9971,
+     "comments": 181,
+     "shares": 701,
+     "saves": 2005,
+     "author_followers": 60700,
+     "author_videos": 124,
+     "author_verified": false,
+     "views_per_follower": 2.53,
+     "caption": "The space shuttle edit??? #fyp #edit #space #spaceshuttle #viral ",
+     "hashtags": [
+      "fyp",
+      "edit",
+      "space",
+      "spaceshuttle",
+      "viral"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "A E R O Z O O M I E",
+      "original": true,
+      "id": "7641463356750154529"
+     },
+     "fetched_at": "2026-11-28T04:28:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vxcuumnoheaven/video/7696284408801922336",
+     "id": "7696284408801922336",
+     "handle": "vxcuumnoheaven",
+     "posted": "2026-10-13",
+     "duration_s": 17,
+     "views": 461400,
+     "likes": 65100,
+     "comments": 274,
+     "shares": 4074,
+     "saves": 6464,
+     "author_followers": 60700,
+     "author_videos": 124,
+     "author_verified": false,
+     "views_per_follower": 7.6,
+     "caption": "On October 13, 2026, at 6:33 a.m. EDT, a SpaceX Falcon 9 rocket launched the CRS-35 cargo resupply mission from Space Launch Complex 40 at Cape Canaveral Space Force Station. This twilight phenomenon occurred because the pre-dawn liftoff sent the rocket into the upper atmosphere, where high-altitude sunlight illuminated the rapidly expanding exhaust gases and micro-droplets of frozen water vapor while the ground remained in darkness. CREDIT-Jess Rush on instagram (oklaroots) #fyp #space #vxcuum #spacetok #spacex ",
+     "hashtags": [
+      "fyp",
+      "space",
+      "vxcuum",
+      "spacetok",
+      "spacex"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sportclippa",
+      "original": true,
+      "id": "7624565603814329101"
+     },
+     "fetched_at": "2026-11-28T04:36:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@launchheaven/video/7690683070092987678",
+     "id": "7690683070092987678",
+     "handle": "launchheaven",
+     "posted": "2026-09-28",
+     "duration_s": 26,
+     "views": 2200000,
+     "likes": 170900,
+     "comments": 1695,
+     "shares": 10100,
+     "saves": 17950,
+     "author_followers": 1400000,
+     "author_videos": 1393,
+     "author_verified": false,
+     "views_per_follower": 1.57,
+     "caption": "LIFTOFF! SpaceX shares drone footage of Starship’s 14th Flight Test | Source: SpaceX | #SpaceX #Starship #fyp ",
+     "hashtags": [
+      "spacex",
+      "starship",
+      "fyp"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "4ZUTH·",
+      "original": true,
+      "id": "7451282263608953622"
+     },
+     "fetched_at": "2026-11-28T04:37:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@launchheaven/video/7220972062251355438",
+     "id": "7220972062251355438",
+     "handle": "launchheaven",
+     "posted": "2023-04-12",
+     "duration_s": 12,
+     "views": 200500,
+     "likes": 12900,
+     "comments": 105,
+     "shares": 413,
+     "saves": 1698,
+     "author_followers": 1400000,
+     "author_videos": 1393,
+     "author_verified": false,
+     "views_per_follower": 0.14,
+     "caption": "Starship Phonk Edit 4K 60 FPS #SpaceX #4K ",
+     "hashtags": [
+      "spacex",
+      "4k"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "𝐵 𝑜 𝑢 𝑛 𝑑",
+      "original": true,
+      "id": "7064189466482592514"
+     },
+     "fetched_at": "2026-11-28T04:26:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "spacex.aerospace",
+     "seen_on": [
+      "https://www.tiktok.com/@spacex.aerospace/video/7502556564553829674"
+     ]
+    },
+    {
+     "title": "Gulf war theme",
+     "author": "commonwealthlegion",
+     "seen_on": [
+      "https://www.tiktok.com/@spacex.aerospace/video/7470189368280485166"
+     ]
+    },
+    {
+     "title": "All For Nothing",
+     "author": "Zachariehs",
+     "seen_on": [
+      "https://www.tiktok.com/@spacex.aerospace/video/7461808424943226158"
+     ]
+    },
+    {
+     "title": "оригинальный звук",
+     "author": "A E R O Z O O M I E",
+     "seen_on": [
+      "https://www.tiktok.com/@vxcuumnoheaven/video/7646195428836379926"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "sportclippa",
+     "seen_on": [
+      "https://www.tiktok.com/@vxcuumnoheaven/video/7696284408801922336"
+     ]
+    },
+    {
+     "title": "son original",
+     "author": "4ZUTH·",
+     "seen_on": [
+      "https://www.tiktok.com/@launchheaven/video/7690683070092987678"
+     ]
+    },
+    {
+     "title": "оригинальный звук",
+     "author": "𝐵 𝑜 𝑢 𝑛 𝑑",
+     "seen_on": [
+      "https://www.tiktok.com/@launchheaven/video/7220972062251355438"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "'wait for the sound...' caption; the raw engine roar is the payoff (12.2M views).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@spacex.aerospace/video/7502556564553829674"
+    },
+    {
+     "aspect": "music",
+     "claim": "Epic/ambient sounds on catch edits: 'Gulf war theme', 'All For Nothing'; launchheaven's phonk edit is 'оригинальный звук'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Official SpaceX tower-view / drone footage of Flight 14 and catches is the base material of the biggest reposts.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@launchheaven/video/7690683070092987678"
+    },
+    {
+     "aspect": "music",
+     "claim": "Artemis II fan edits use Harry Styles 'Sign of the Times', Vicetone 'Nevada' (slowed), Interstellar piano.",
+     "evidence": "observed",
+     "source": "https://www.tiktok.com/discover/artemis-edit?lang=en (search snippet)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NASA Image and Video Library / mission video (Artemis, Shuttle, Apollo)",
+     "url": "https://nasa.gov/nasa-brand-center/images-and-media",
+     "permission": "permitted",
+     "licence": "NASA media generally not subject to US copyright; NASA insignia/logos excluded; identifiable persons need permission for commercial use; check third-party music in NASA videos",
+     "notes": "Strongest footage story in this slice; JPL has its own policy (https://jpl.nasa.gov/jpl-image-use-policy)."
+    },
+    {
+     "name": "SpaceX Flickr photos",
+     "url": "https://petapixel.com/2015/03/23/spacex-is-now-publishing-its-photos-into-the-public-domain-thanks-to-a-tweet",
+     "permission": "permitted",
+     "licence": "Photos moved to public domain / CC0 in 2015 (reported); verify current Flickr labels",
+     "notes": "Stills only; SpaceX launch VIDEO on X/YouTube is not covered by this licence."
+    },
+    {
+     "name": "SpaceX launch webcasts / tower-view videos on X",
+     "url": "https://www.tiktok.com/@launchheaven/video/7690683070092987678",
+     "permission": "restricted",
+     "licence": "SpaceX copyright (no licence seen)",
+     "notes": "Reposted widely without visible takedowns (observed), still rights-managed."
+    }
+   ],
+   "hashtags": [
+    "starship",
+    "spacex",
+    "starshipsuperheavy",
+    "spacexstarship",
+    "boostercatch",
+    "flight7",
+    "ift7",
+    "fyp",
+    "foryou",
+    "trend",
+    "viral",
+    "tiktok",
+    "edit",
+    "space",
+    "spaceshuttle",
+    "vxcuum",
+    "spacetok",
+    "4k"
+   ],
+   "competition": "Observed: big SpaceX repost accounts (launchheaven 1.4M, space_br_fans 1.7M) and edit accounts (vraxen.vfx 528K, mostly off-topic now). Small Starship-only accounts are few; spacex.aerospace stopped posting in June 2025. Artemis II edits were a spring-2026 spike (#artemis2edit).",
+   "risks": [
+    "SpaceX webcast footage is not licensed",
+    "Musk-related political polarisation in comments",
+    "Disaster footage (Challenger/Columbia, Starship anomalies) needs respectful handling",
+    "NASA logo/insignia not covered by public-domain status"
+   ],
+   "concept_seeds": [
+    "'wait for the sound' format: 3 s silent tower view -> Raptor ignition hits on the drop",
+    "Mechazilla catch: slow build on booster descent, chopsticks close exactly on the beat",
+    "Artemis II: Saturn V/Apollo 1969 archival -> SLS 2026 launch, same framing, cut on the downbeat (NASA PD footage)",
+    "Shuttle program tribute: STS launches in 4K remasters, title card per orbiter"
+   ],
+   "queries_used": [
+    "starship catch edit",
+    "spacex edit phonk aura",
+    "artemis edit nasa",
+    "artemis ii crew edit fyp",
+    "spacex launch edit 4k cinematic",
+    "#artemis2edit",
+    "\"spacex edit\" starship tiktok video",
+    "space shuttle edit challenger columbia aura",
+    "#starshipedit spacex",
+    "mechazilla catch edit starbase",
+    "NASA images and media usage guidelines public domain video",
+    "SpaceX flickr photos license CC BY-NC public domain"
+   ],
+   "notes": "spacexfan8 search URLs resolve to @launchheaven (probe). Probe could not list @spacexfan8 or @space.aero.x (status 10221). Elon/Tesla Roadster is already in the DB; this niche is the launch/catch hardware itself."
+  },
+  {
+   "id": "jane_street_quant",
+   "name": "Jane Street / quant trading aura and 'Jane Street larp'",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "jane street",
+    "quant trading",
+    "project jane street",
+    "the big short quant"
+   ],
+   "summary": "Two forms: (1) econpill's 'Quant Finance edit | Jane Street Edit' (1.3M on 33.5K followers) and (2) student 'Jane Street larp' memes (aahilnj, 7.9K followers, 104K on 'project Jane street'). No dedicated small Jane Street edit account beyond econpill was found.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "econpill",
+     "role": "small_outperformer",
+     "niche_share": "some (finance-firm edits; one Jane Street/quant edit)",
+     "probe": {
+      "followers": 33500,
+      "n": 17,
+      "median_views": 1200000,
+      "median_views_per_follower": 35.82,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-03-04",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:45:25Z"
+     }
+    },
+    {
+     "handle": "aahilnj",
+     "role": "small_outperformer",
+     "niche_share": "some (student/intern larp memes)",
+     "probe": {
+      "followers": 7931,
+      "n": 30,
+      "median_views": 5695,
+      "median_views_per_follower": 0.72,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.3,
+      "posts_per_week": 3.5,
+      "window": [
+       "2026-09-28",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:45:30Z"
+     }
+    },
+    {
+     "handle": "wall.street.world",
+     "role": "one_hit",
+     "niche_share": "most (Wall Street figures; low performance)",
+     "probe": {
+      "followers": 24000,
+      "n": 30,
+      "median_views": 2261,
+      "median_views_per_follower": 0.09,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.13,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-05-25",
+       "2026-06-01"
+      ],
+      "fetched_at": "2026-11-28T04:28:43Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@econpill/video/7627103813479976200",
+     "id": "7627103813479976200",
+     "handle": "econpill",
+     "posted": "2026-04-10",
+     "duration_s": 16,
+     "views": 1300000,
+     "likes": 106500,
+     "comments": 176,
+     "shares": 6275,
+     "saves": 15541,
+     "author_followers": 33500,
+     "author_videos": 18,
+     "author_verified": false,
+     "views_per_follower": 38.81,
+     "caption": "Quant Finance edit | Quant edit | Jane Street Edit #quantfinance #finance #janestreet #wallstreet #thebigshort",
+     "hashtags": [
+      "quantfinance",
+      "finance",
+      "janestreet",
+      "wallstreet",
+      "thebigshort"
+     ],
+     "sound": {
+      "title": "original sound - econpill",
+      "author": "econpill",
+      "original": true,
+      "id": "7627103868144339729"
+     },
+     "fetched_at": "2026-11-28T04:05:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7617725364218907926",
+     "id": "7617725364218907926",
+     "handle": "aahilnj",
+     "posted": "2026-03-16",
+     "duration_s": 34,
+     "views": 104200,
+     "likes": 9690,
+     "comments": 90,
+     "shares": 2184,
+     "saves": 937,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 13.14,
+     "caption": "we are all doing project Jane street in the big ‘26 #fyp #xyzabc #quant #larp #projectjanestreet ",
+     "hashtags": [
+      "fyp",
+      "xyzabc",
+      "quant",
+      "larp",
+      "projectjanestreet"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "aahil",
+      "original": true,
+      "id": "7617725406258400022"
+     },
+     "fetched_at": "2026-11-28T04:28:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7612656763778632983",
+     "id": "7612656763778632983",
+     "handle": "aahilnj",
+     "posted": "2026-03-02",
+     "duration_s": 89,
+     "views": 49500,
+     "likes": 2746,
+     "comments": 44,
+     "shares": 111,
+     "saves": 461,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 6.24,
+     "caption": "Jane Street Quant Trading Internship 2026 | Better luck in my next life ig #fyp #quant #swe #internship #interview ",
+     "hashtags": [
+      "fyp",
+      "quant",
+      "swe",
+      "internship",
+      "interview"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "aahil",
+      "original": true,
+      "id": "7612656779194125078"
+     },
+     "fetched_at": "2026-11-28T04:28:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@wall.street.world/video/7383308728944086318",
+     "id": "7383308728944086318",
+     "handle": "wall.street.world",
+     "posted": "2024-06-22",
+     "duration_s": 100,
+     "views": 3698,
+     "likes": 92,
+     "comments": 0,
+     "shares": 29,
+     "saves": 17,
+     "author_followers": 24000,
+     "author_videos": 438,
+     "author_verified": false,
+     "views_per_follower": 0.15,
+     "caption": "Margin Call (2011) “Be first, be smarter, or cheat.” Follow for more finance content",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound",
+      "author": "Wall Street World",
+      "original": true,
+      "id": "7383308766516693802"
+     },
+     "fetched_at": "2026-11-28T04:28:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - econpill",
+     "author": "econpill",
+     "seen_on": [
+      "https://www.tiktok.com/@econpill/video/7627103813479976200"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "aahil",
+     "seen_on": [
+      "https://www.tiktok.com/@aahilnj/video/7617725364218907926",
+      "https://www.tiktok.com/@aahilnj/video/7612656763778632983"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Wall Street World",
+     "seen_on": [
+      "https://www.tiktok.com/@wall.street.world/video/7383308728944086318"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Jane Street edit draws on The Big Short 'that's my quant' scene style; firm has little public footage of its own.",
+     "evidence": "observed",
+     "source": "WebSearch snippets for 'jane street edit' describing https://www.tiktok.com/@econpill/video/7627103813479976200"
+    },
+    {
+     "aspect": "text",
+     "claim": "Larp format: self-aware captions ('we are all doing project Jane street in the big 26', #larp #quant).",
+     "evidence": "verified",
+     "source": "caption of https://www.tiktok.com/@aahilnj/video/7617725364218907926"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original sounds on all probed Jane Street videos.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Jane Street's own YouTube (tech talks, recruiting)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "corporate copyright",
+     "notes": "No URL verified this pass."
+    },
+    {
+     "name": "Film clips (The Big Short, Margin Call)",
+     "url": "https://www.tiktok.com/@wall.street.world/video/7383308728944086318",
+     "permission": "restricted",
+     "licence": "studio copyright",
+     "notes": "Fan edits use them at claim risk."
+    }
+   ],
+   "hashtags": [
+    "quantfinance",
+    "finance",
+    "janestreet",
+    "wallstreet",
+    "thebigshort",
+    "fyp",
+    "xyzabc",
+    "quant",
+    "larp",
+    "projectjanestreet",
+    "swe",
+    "internship",
+    "interview"
+   ],
+   "competition": "Observed: econpill is the only edit account found; rest is recruiting/day-in-the-life/brainteaser content (QuantBrainteasers, milksandmatcha) and larp memes. Hypothesis: niche too thin to sustain a dedicated account; better as one subject inside a broader finance-aura account (already in DB).",
+   "risks": [
+    "Very little licensable footage of the firm",
+    "Viral unverified claims (e.g. '$15B loss in 30 days') circulate; avoid",
+    "Brand/trademark use of firm name"
+   ],
+   "concept_seeds": [
+    "Jane Street interview puzzle on screen -> solution reveal on the drop, OCaml code b-roll",
+    "'That's my quant' Big Short beat -> trading-floor montage (licensed stock)",
+    "Larp ironic: student opens Green Book, cut to Wall Street skyline at night"
+   ],
+   "queries_used": [
+    "jane street edit",
+    "jane street quant aura edit trader",
+    "\"jane street\" tiktok #janestreet quant",
+    "jane street larp",
+    "quant edit \"the big short\" \"margin call\" trader aura"
+   ],
+   "notes": "econpill is already in the database (finance); included here only because Jane Street specifically was requested."
+  },
+  {
+   "id": "lee_kuan_yew_singapore",
+   "name": "Lee Kuan Yew / Singapore founding aura",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "lee kuan yew",
+    "singapore",
+    "'whoever governs singapore must have that iron in him'",
+    "1965 independence",
+    "marina bay"
+   ],
+   "summary": "Edits around the 1980 'Whoever governs Singapore must have that iron in him' rally quote and the 1965 tearful independence speech. A 709-follower account hit 737K and a 23.9K account hit 3M; Singapore skyline clips also over-perform (weix7n 1.5M Singapore sunset walk).",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "matthype_editz",
+     "role": "small_outperformer",
+     "niche_share": "one video (general movie edits; LKY is top)",
+     "probe": {
+      "followers": 709,
+      "n": 10,
+      "median_views": 1891,
+      "median_views_per_follower": 2.67,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.9,
+      "posts_per_week": 0.1,
+      "window": [
+       "2025-04-05",
+       "2026-09-27"
+      ],
+      "fetched_at": "2026-11-28T04:29:07Z"
+     }
+    },
+    {
+     "handle": "palizum",
+     "role": "small_outperformer",
+     "niche_share": "some (drama edits; LKY 'Aura.' 3M)",
+     "probe": {
+      "followers": 23900,
+      "n": 30,
+      "median_views": 2852,
+      "median_views_per_follower": 0.12,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.23,
+      "posts_per_week": 0.3,
+      "window": [
+       "2023-10-14",
+       "2026-01-08"
+      ],
+      "fetched_at": "2026-11-28T04:29:23Z"
+     }
+    },
+    {
+     "handle": "historyogi",
+     "role": "established",
+     "niche_share": "most (Singapore history)",
+     "probe": {
+      "followers": 128000,
+      "n": 30,
+      "median_views": 5531,
+      "median_views_per_follower": 0.04,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.0,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-06-25",
+       "2026-10-14"
+      ],
+      "fetched_at": "2026-11-28T04:29:30Z"
+     }
+    },
+    {
+     "handle": "weix7n",
+     "role": "small_outperformer",
+     "niche_share": "some (Singapore skyline 1.5M)",
+     "probe": {
+      "followers": 13200,
+      "n": 22,
+      "median_views": 43300,
+      "median_views_per_follower": 3.28,
+      "share_over_100k": 0.27,
+      "share_over_followers": 0.91,
+      "posts_per_week": 4.1,
+      "window": [
+       "2024-01-01",
+       "2024-02-08"
+      ],
+      "fetched_at": "2026-11-28T04:25:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@matthype_editz/video/7559876191184850183",
+     "id": "7559876191184850183",
+     "handle": "matthype_editz",
+     "posted": "2025-10-11",
+     "duration_s": 29,
+     "views": 737200,
+     "likes": 51200,
+     "comments": 518,
+     "shares": 6010,
+     "saves": 7136,
+     "author_followers": 709,
+     "author_videos": 10,
+     "author_verified": false,
+     "views_per_follower": 1039.77,
+     "caption": "Lee Kuan Yew Edit | Singapore  - - - “Whoever governs Singapore must have that iron in him” Song: BLAH! - Nomi XD (Slowed + Reverbed) hope you enjoyed this fun, satisfying, trending viral edit. (Transition, Transformation) 2 Phut Hon #edit #singapore #leekuanyew #patriots #blah                              ",
+     "hashtags": [
+      "edit",
+      "singapore",
+      "leekuanyew",
+      "patriots",
+      "blah"
+     ],
+     "sound": {
+      "title": "original sound - MattHypeEditz",
+      "author": "MattHypeEditz",
+      "original": true,
+      "id": "7559876219236403985"
+     },
+     "fetched_at": "2026-11-28T04:29:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@palizum/video/7406621312992464146",
+     "id": "7406621312992464146",
+     "handle": "palizum",
+     "posted": "2024-08-24",
+     "duration_s": 46,
+     "views": 3000000,
+     "likes": 288500,
+     "comments": 2148,
+     "shares": 22500,
+     "saves": 44465,
+     "author_followers": 23900,
+     "author_videos": 415,
+     "author_verified": false,
+     "views_per_follower": 125.52,
+     "caption": "Aura. #leekuanyew #singapore #sg #edit #palizum #fyp #foryou #aura ",
+     "hashtags": [
+      "leekuanyew",
+      "singapore",
+      "sg",
+      "edit",
+      "palizum",
+      "fyp",
+      "foryou",
+      "aura"
+     ],
+     "sound": {
+      "title": "original sound - Palizum",
+      "author": "Palizum",
+      "original": true,
+      "id": "7406621391661910785"
+     },
+     "fetched_at": "2026-11-28T04:29:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@historyogi/video/7401402113873562898",
+     "id": "7401402113873562898",
+     "handle": "historyogi",
+     "posted": "2024-08-10",
+     "duration_s": 120,
+     "views": 495300,
+     "likes": 20000,
+     "comments": 515,
+     "shares": 2768,
+     "saves": 3228,
+     "author_followers": 128000,
+     "author_videos": 645,
+     "author_verified": false,
+     "views_per_follower": 3.87,
+     "caption": "Extended original footage of what LKY said in 1965. #Singapore #history #tiktoksg #LearnOnTikTok #NDP2024 #leekuanyew ",
+     "hashtags": [
+      "singapore",
+      "history",
+      "tiktoksg",
+      "learnontiktok",
+      "ndp2024",
+      "leekuanyew"
+     ],
+     "sound": {
+      "title": "original sound - Historyogi | Singapore History",
+      "author": "Historyogi | Singapore History",
+      "original": true,
+      "id": "7401402154080094977"
+     },
+     "fetched_at": "2026-11-28T04:29:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@weix7n/video/7324788543132421409",
+     "id": "7324788543132421409",
+     "handle": "weix7n",
+     "posted": "2024-01-16",
+     "duration_s": 6,
+     "views": 1500000,
+     "likes": 133500,
+     "comments": 576,
+     "shares": 9763,
+     "saves": 24429,
+     "author_followers": 13200,
+     "author_videos": 22,
+     "author_verified": false,
+     "views_per_follower": 113.64,
+     "caption": "Sunset walk in Downtown Singapore. #fyp #aesthetic #singapore #新加坡 #sunset #skyline ",
+     "hashtags": [
+      "fyp",
+      "aesthetic",
+      "singapore",
+      "新加坡",
+      "sunset",
+      "skyline"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "⃝⃝",
+      "original": true,
+      "id": "7231531801557109546"
+     },
+     "fetched_at": "2026-11-28T04:26:20Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@channelnewsasia/video/7278876482519272711",
+     "id": "7278876482519272711",
+     "handle": "channelnewsasia",
+     "posted": "2023-09-15",
+     "duration_s": 80,
+     "views": 3800000,
+     "likes": 145800,
+     "comments": 2562,
+     "shares": 17700,
+     "saves": 21507,
+     "author_followers": 3900000,
+     "author_videos": 7845,
+     "author_verified": true,
+     "views_per_follower": 0.97,
+     "caption": "From our archives: In 1980, Mr Lee Kuan Yew delivered one of his most iconic quotes in a fiery speech during a lunch-time PAP elections rally at Fullerton Square, describing how he ended unrest at Singapore Airlines. \"Whoever governs Singapore must have that iron in him. Or give it up. This is not a game of cards,\" he said. #sgnews #singapore #leekuanyew",
+     "hashtags": [
+      "sgnews",
+      "singapore",
+      "leekuanyew"
+     ],
+     "sound": {
+      "title": "original sound - CNA",
+      "author": "CNA",
+      "original": true,
+      "id": "7278876544658541314"
+     },
+     "fetched_at": "2026-11-28T04:30:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@boblet21/video/7478325250975976722",
+     "id": "7478325250975976722",
+     "handle": "boblet21",
+     "posted": "2025-03-05",
+     "duration_s": 13,
+     "views": 34800,
+     "likes": 2731,
+     "comments": 37,
+     "shares": 283,
+     "saves": 103,
+     "author_followers": 72100,
+     "author_videos": 2504,
+     "author_verified": false,
+     "views_per_follower": 0.48,
+     "caption": "WHOEVER GOVERNS SINGAPORE MUST HAVE THAT IRON IN HIM ",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound - Boblet Lee Pichay",
+      "author": "Boblet Lee Pichay",
+      "original": true,
+      "id": "7478325280432491265"
+     },
+     "fetched_at": "2026-11-28T04:30:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - MattHypeEditz",
+     "author": "MattHypeEditz",
+     "seen_on": [
+      "https://www.tiktok.com/@matthype_editz/video/7559876191184850183"
+     ]
+    },
+    {
+     "title": "original sound - Palizum",
+     "author": "Palizum",
+     "seen_on": [
+      "https://www.tiktok.com/@palizum/video/7406621312992464146"
+     ]
+    },
+    {
+     "title": "original sound - Historyogi | Singapore History",
+     "author": "Historyogi | Singapore History",
+     "seen_on": [
+      "https://www.tiktok.com/@historyogi/video/7401402113873562898"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "⃝⃝",
+     "seen_on": [
+      "https://www.tiktok.com/@weix7n/video/7324788543132421409"
+     ]
+    },
+    {
+     "title": "original sound - CNA",
+     "author": "CNA",
+     "seen_on": [
+      "https://www.tiktok.com/@channelnewsasia/video/7278876482519272711"
+     ]
+    },
+    {
+     "title": "original sound - Boblet Lee Pichay",
+     "author": "Boblet Lee Pichay",
+     "seen_on": [
+      "https://www.tiktok.com/@boblet21/video/7478325250975976722"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Open on the 1980 quote 'Whoever governs Singapore must have that iron in him. Or give it up. This is not a game of cards.'",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@matthype_editz/video/7559876191184850183 and CNA archive https://www.tiktok.com/@channelnewsasia/video/7278876482519272711"
+    },
+    {
+     "aspect": "text",
+     "claim": "Caption is just 'Aura.' plus #leekuanyew #singapore #edit.",
+     "evidence": "verified",
+     "source": "caption of https://www.tiktok.com/@palizum/video/7406621312992464146"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original/edited sounds (creator-owned audio names) on both hits; meme variants use a track called 'BLAH!'.",
+     "evidence": "observed",
+     "source": "probe sound fields; 'BLAH!' from WebSearch snippet"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Archival speech audio -> modern Singapore skyline (then-vs-now) is the implied arc (hypothesis).",
+     "evidence": "hypothesis",
+     "source": "historyogi 1965 footage + weix7n Singapore skyline performance"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "National Archives of Singapore (audiovisual)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "NAS terms (not fetched)",
+     "notes": "Official archive of LKY speeches; no URL verified this pass."
+    },
+    {
+     "name": "CNA / Mediacorp archive clips",
+     "url": "https://www.tiktok.com/@channelnewsasia/video/7278876482519272711",
+     "permission": "restricted",
+     "licence": "Mediacorp copyright",
+     "notes": "Source of the 1980 quote clip (3.8M views on CNA)."
+    },
+    {
+     "name": "Singapore Tourism Board / Visit Singapore media",
+     "url": "https://www.tiktok.com/@visit_singapore/video/7506092839474924818",
+     "permission": "unclear",
+     "licence": "STB media library terms not checked",
+     "notes": "Skyline b-roll."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "singapore",
+    "leekuanyew",
+    "patriots",
+    "blah",
+    "sg",
+    "palizum",
+    "fyp",
+    "foryou",
+    "aura",
+    "history",
+    "tiktoksg",
+    "learnontiktok",
+    "ndp2024",
+    "aesthetic",
+    "新加坡",
+    "sunset",
+    "skyline",
+    "sgnews"
+   ],
+   "competition": "Observed: no dedicated LKY edit account; hits come from general edit accounts and Singapore history accounts. Several different small accounts repeat the same quote format, which suggests durable demand (each National Day / SG60 spike).",
+   "risks": [
+    "Political figure: Singapore audiences sensitive to mockery; keep tribute tone",
+    "Mediacorp footage rights",
+    "Meme variants (e.g. Malaysia breakup jokes) can offend"
+   ],
+   "concept_seeds": [
+    "1980 'iron in him' audio over 1965 black-and-white -> Marina Bay drone at the drop",
+    "1965 tearful independence speech -> 2026 skyline, 'from third world to first'",
+    "Changi / HDB / port timelapses as the 'built brick by brick' montage",
+    "Founders trio: LKY, Goh Keng Swee, S. Rajaratnam title cards on bar lines"
+   ],
+   "queries_used": [
+    "lee kuan yew edit",
+    "\"whoever governs singapore\" edit lee kuan yew iron",
+    "lee kuan yew aura edit singapore 2026",
+    "singapore edit night skyline fyp",
+    "singapore edit cinematic marina bay \"#singaporeedit\""
+   ],
+   "notes": "Dubai/NEOM/The Line was also searched (4 queries); only thesaudiboom (9.5K, NEOM explainer 31.4K = 3.3x) turned up, so it was not made a niche. NEOM's The Line was reported scaled back/paused (search results), which weakens it as an aura subject."
+  },
+  {
+   "id": "corporate_dystopia_tv",
+   "name": "Severance / Succession corporate-dystopia TV edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "severance",
+    "lumon",
+    "mr milchick",
+    "succession",
+    "logan roy",
+    "kendall roy"
+   ],
+   "summary": "Character and scene edits from Severance (Lumon, Milchick dance) and Succession (Logan/Kendall). Tiny accounts went far past their size: 2.1K followers -> 899K (Severance finale), 1.7K -> 986K (Milchick), 10.5K -> 640K (Logan Roy). Spikes follow season drops (hypothesis).",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "theoffcutau",
+     "role": "small_outperformer",
+     "niche_share": "some (film/TV edits; Severance top)",
+     "probe": {
+      "followers": 2139,
+      "n": 30,
+      "median_views": 12438,
+      "median_views_per_follower": 5.82,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.67,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-03-21",
+       "2026-03-19"
+      ],
+      "fetched_at": "2026-11-28T04:30:44Z"
+     }
+    },
+    {
+     "handle": "realitytvfan1",
+     "role": "small_outperformer",
+     "niche_share": "one video (mixed meme account)",
+     "probe": {
+      "followers": 1734,
+      "n": 30,
+      "median_views": 4946,
+      "median_views_per_follower": 2.85,
+      "share_over_100k": 0.3,
+      "share_over_followers": 0.7,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-10-27",
+       "2026-10-31"
+      ],
+      "fetched_at": "2026-11-28T04:30:48Z"
+     }
+    },
+    {
+     "handle": "cc.stxrk",
+     "role": "small_outperformer",
+     "niche_share": "some (TV/F1 edits; Succession 640K)",
+     "probe": {
+      "followers": 10500,
+      "n": 6,
+      "median_views": 1300000,
+      "median_views_per_follower": 123.81,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.0,
+      "window": [
+       "2022-09-17",
+       "2025-03-29"
+      ],
+      "fetched_at": "2026-11-28T04:30:59Z"
+     }
+    },
+    {
+     "handle": "romulusedits",
+     "role": "small_outperformer",
+     "niche_share": "some (Nathan Fielder/Succession character edits)",
+     "probe": {
+      "followers": 43200,
+      "n": 30,
+      "median_views": 112950,
+      "median_views_per_follower": 2.61,
+      "share_over_100k": 0.53,
+      "share_over_followers": 0.7,
+      "posts_per_week": 2.7,
+      "window": [
+       "2026-09-08",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T04:32:33Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@theoffcutau/video/7484132508376845586",
+     "id": "7484132508376845586",
+     "handle": "theoffcutau",
+     "posted": "2025-03-21",
+     "duration_s": 17,
+     "views": 899200,
+     "likes": 76900,
+     "comments": 1137,
+     "shares": 8923,
+     "saves": 4715,
+     "author_followers": 2139,
+     "author_videos": 58,
+     "author_verified": false,
+     "views_per_follower": 420.38,
+     "caption": "The Severance S2 finale wrecked me 😭 #severance #severanceedit #lumon #kier #apple #appletv #gemma #severancetvshow #adamscott @Lumon Industries @Apple TV ",
+     "hashtags": [
+      "severance",
+      "severanceedit",
+      "lumon",
+      "kier",
+      "apple",
+      "appletv",
+      "gemma",
+      "severancetvshow",
+      "adamscott"
+     ],
+     "sound": {
+      "title": "DIM",
+      "author": "Yves",
+      "original": false,
+      "id": "7470229359559822113"
+     },
+     "fetched_at": "2026-11-28T04:31:49Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@realitytvfan1/video/7463617793393577262",
+     "id": "7463617793393577262",
+     "handle": "realitytvfan1",
+     "posted": "2025-01-24",
+     "duration_s": 18,
+     "views": 986300,
+     "likes": 118200,
+     "comments": 638,
+     "shares": 23100,
+     "saves": 11844,
+     "author_followers": 1734,
+     "author_videos": 39,
+     "author_verified": false,
+     "views_per_follower": 568.8,
+     "caption": "MR MILKSHAKE #mrmilchick #severance #severanceedit ",
+     "hashtags": [
+      "mrmilchick",
+      "severance",
+      "severanceedit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "realitytvfan1",
+      "original": true,
+      "id": "7463617906685774634"
+     },
+     "fetched_at": "2026-11-28T04:31:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@cc.stxrk/video/7238758119529073921",
+     "id": "7238758119529073921",
+     "handle": "cc.stxrk",
+     "posted": "2023-05-29",
+     "duration_s": 45,
+     "views": 639500,
+     "likes": 52900,
+     "comments": 305,
+     "shares": 4007,
+     "saves": 8945,
+     "author_followers": 10500,
+     "author_videos": 10,
+     "author_verified": false,
+     "views_per_follower": 60.9,
+     "caption": "L to the OG | #fyp #succession #hbo #loganroy #kendallroy #romanroy #greghirsch #gregroy #tomwambsgans #hbomax #4k ",
+     "hashtags": [
+      "fyp",
+      "succession",
+      "hbo",
+      "loganroy",
+      "kendallroy",
+      "romanroy",
+      "greghirsch",
+      "gregroy",
+      "tomwambsgans",
+      "hbomax",
+      "4k"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sns",
+      "original": true,
+      "id": "7238758243193867009"
+     },
+     "fetched_at": "2026-11-28T04:31:53Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@romulusedits/video/7514416031683677470",
+     "id": "7514416031683677470",
+     "handle": "romulusedits",
+     "posted": "2025-06-10",
+     "duration_s": 19,
+     "views": 160200,
+     "likes": 20300,
+     "comments": 81,
+     "shares": 2263,
+     "saves": 3126,
+     "author_followers": 43200,
+     "author_videos": 458,
+     "author_verified": false,
+     "views_per_follower": 3.71,
+     "caption": "i worry about him #foryou #fyp #foryoupage #kendallroy #succession #successionedit #kendallroyedit #hbo #addisonrae #addisonraeedit #jeremystrong #laurapalmer ",
+     "hashtags": [
+      "foryou",
+      "fyp",
+      "foryoupage",
+      "kendallroy",
+      "succession",
+      "successionedit",
+      "kendallroyedit",
+      "hbo",
+      "addisonrae",
+      "addisonraeedit",
+      "jeremystrong",
+      "laurapalmer"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "carolineisediting",
+      "original": true,
+      "id": "7514416065548487455"
+     },
+     "fetched_at": "2026-11-28T04:32:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bryansanon/video/7484348722793467182",
+     "id": "7484348722793467182",
+     "handle": "bryansanon",
+     "posted": "2025-03-21",
+     "duration_s": 15,
+     "views": 44300,
+     "likes": 1692,
+     "comments": 18,
+     "shares": 418,
+     "saves": 426,
+     "author_followers": 646700,
+     "author_videos": 1160,
+     "author_verified": false,
+     "views_per_follower": 0.07,
+     "caption": "CAN WE GET SOME MORE MILCHICK DANCE🕺EDITS TO THIS AUDIO PLS - Bryansanon #edit #severance #milchick ",
+     "hashtags": [
+      "edit",
+      "severance",
+      "milchick"
+     ],
+     "sound": {
+      "title": "HYPED",
+      "author": "Coolio",
+      "original": true,
+      "id": "7478583562501933855"
+     },
+     "fetched_at": "2026-11-28T04:31:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "DIM",
+     "author": "Yves",
+     "seen_on": [
+      "https://www.tiktok.com/@theoffcutau/video/7484132508376845586"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "realitytvfan1",
+     "seen_on": [
+      "https://www.tiktok.com/@realitytvfan1/video/7463617793393577262"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "sns",
+     "seen_on": [
+      "https://www.tiktok.com/@cc.stxrk/video/7238758119529073921"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "carolineisediting",
+     "seen_on": [
+      "https://www.tiktok.com/@romulusedits/video/7514416031683677470"
+     ]
+    },
+    {
+     "title": "HYPED",
+     "author": "Coolio",
+     "seen_on": [
+      "https://www.tiktok.com/@bryansanon/video/7484348722793467182"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Severance finale edit on 'DIM'; Milchick dance edits on 'HYPED' and Robyn 'Dancing On My Own' (the latter observed in search).",
+     "evidence": "verified",
+     "source": "probe sound fields; Robyn from WebSearch snippet for 'milchick edit severance'"
+    },
+    {
+     "aspect": "text",
+     "claim": "Character-name captions ('MR MILKSHAKE', 'L to the OG') with show hashtags.",
+     "evidence": "verified",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Lumon office corridors (filmed at Bell Works, Holmdel NJ) are the visual signature.",
+     "evidence": "observed",
+     "source": "https://www.tiktok.com/@cnbcmakeit/video/7484320082261314858 (search snippet)"
+    },
+    {
+     "aspect": "music",
+     "claim": "ODESZA's 'Entering Lumon' remix of Theodore Shapiro's score exists as an official sound.",
+     "evidence": "observed",
+     "source": "https://www.tiktok.com/@odesza/video/7486900175965883678 (search snippet)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Apple TV+ (Severance) and HBO (Succession) episodes/trailers",
+     "url": "",
+     "permission": "restricted",
+     "licence": "studio copyright",
+     "notes": "Fan edits are tolerated but claimable; no licence."
+    },
+    {
+     "name": "Bell Works (real Lumon building) own-shot b-roll",
+     "url": "https://www.tiktok.com/@nashvillewithcaitlin/video/7488705359184432426",
+     "permission": "unclear",
+     "licence": "private property; public exterior shots",
+     "notes": "Hypothesis: own footage of the building avoids studio clips."
+    }
+   ],
+   "hashtags": [
+    "severance",
+    "severanceedit",
+    "lumon",
+    "kier",
+    "apple",
+    "appletv",
+    "gemma",
+    "severancetvshow",
+    "adamscott",
+    "mrmilchick",
+    "fyp",
+    "succession",
+    "hbo",
+    "loganroy",
+    "kendallroy",
+    "romanroy",
+    "greghirsch",
+    "gregroy",
+    "tomwambsgans",
+    "hbomax",
+    "4k",
+    "foryou",
+    "foryoupage",
+    "successionedit",
+    "kendallroyedit",
+    "addisonrae",
+    "addisonraeedit",
+    "jeremystrong",
+    "laurapalmer",
+    "edit",
+    "milchick"
+   ],
+   "competition": "Observed: lots of one-off fan edits; no dominant big Severance edit account found. Succession edits are older (2023 peak). Both are season-dependent (Severance S3 awaited).",
+   "risks": [
+    "Studio copyright claims (Apple, HBO)",
+    "Audience spikes only around season releases",
+    "Overlaps with 'mastermind TV characters' already in DB (Logan Roy)"
+   ],
+   "concept_seeds": [
+    "Lumon corridor walk -> MDR screen numbers 'scary' -> drop on the elevator doors",
+    "Milchick 'music dance experience' cut exactly on a phonk beat",
+    "Logan Roy 'I love you, but you're not serious people' -> Waystar boardroom montage",
+    "Corporate-dystopia triad: Lumon, Waystar Royco, Wallace Corp (Blade Runner) title cards"
+   ],
+   "queries_used": [
+    "severance edit lumon",
+    "milchick edit severance",
+    "logan roy edit succession aura",
+    "succession edit kendall roy fyp"
+   ],
+   "notes": "Succession characters may already be covered under 'mastermind TV characters'; Severance is the new part."
+  },
+  {
+   "id": "blade_runner_2049_cyberpunk",
+   "name": "Blade Runner 2049 / cyberpunk 'literally me' edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "blade runner 2049",
+    "officer k (ryan gosling)",
+    "joi",
+    "cyberpunk 2077",
+    "cyberpsychosis"
+   ],
+   "summary": "Gosling-as-K 'literally me' / 'real' edits and cyberpunk schizowave edits. A 1.9K-follower dedicated BR2049 account has three videos at 222K-1M; a 3.1K account hit 150K; a 10.7K military/cyberpunk edit account hit 134K on a Cyberpsychosis edit.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "ryan.gosling193",
+     "role": "small_outperformer",
+     "niche_share": "most (Blade Runner 2049 'real' edits)",
+     "probe": {
+      "followers": 1908,
+      "n": 8,
+      "median_views": 5843,
+      "median_views_per_follower": 3.06,
+      "share_over_100k": 0.38,
+      "share_over_followers": 0.75,
+      "posts_per_week": 0.1,
+      "window": [
+       "2024-11-11",
+       "2025-11-23"
+      ],
+      "fetched_at": "2026-11-28T04:31:16Z"
+     }
+    },
+    {
+     "handle": "jaidenfed",
+     "role": "small_outperformer",
+     "niche_share": "some (After Effects schizowave edits)",
+     "probe": {
+      "followers": 3120,
+      "n": 30,
+      "median_views": 13950,
+      "median_views_per_follower": 4.47,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.9,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-10",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T04:31:40Z"
+     }
+    },
+    {
+     "handle": "oldmanbuh",
+     "role": "small_outperformer",
+     "niche_share": "some (military + Cyberpunk edits)",
+     "probe": {
+      "followers": 10700,
+      "n": 30,
+      "median_views": 8495,
+      "median_views_per_follower": 0.79,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.43,
+      "posts_per_week": 2.1,
+      "window": [
+       "2026-08-14",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T04:33:03Z"
+     }
+    },
+    {
+     "handle": "yaniksksks",
+     "role": "established",
+     "niche_share": "some (movie character edits)",
+     "probe": {
+      "followers": 305900,
+      "n": 30,
+      "median_views": 13950,
+      "median_views_per_follower": 0.05,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.13,
+      "posts_per_week": 2.2,
+      "window": [
+       "2026-08-05",
+       "2026-11-10"
+      ],
+      "fetched_at": "2026-11-28T04:31:32Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ryan.gosling193/video/7575886165925039362",
+     "id": "7575886165925039362",
+     "handle": "ryan.gosling193",
+     "posted": "2025-11-23",
+     "duration_s": 19,
+     "views": 1000000,
+     "likes": 143700,
+     "comments": 728,
+     "shares": 15200,
+     "saves": 23582,
+     "author_followers": 1908,
+     "author_videos": 8,
+     "author_verified": false,
+     "views_per_follower": 524.11,
+     "caption": "Real #real #ryangosling #bladerunner2049 #fy #edit ",
+     "hashtags": [
+      "real",
+      "ryangosling",
+      "bladerunner2049",
+      "fy",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ryan gosling",
+      "original": true,
+      "id": "7575886177132219158"
+     },
+     "fetched_at": "2026-11-28T04:31:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ryan.gosling193/video/7477745136365997335",
+     "id": "7477745136365997335",
+     "handle": "ryan.gosling193",
+     "posted": "2025-03-04",
+     "duration_s": 18,
+     "views": 497300,
+     "likes": 56100,
+     "comments": 445,
+     "shares": 5944,
+     "saves": 11939,
+     "author_followers": 1908,
+     "author_videos": 8,
+     "author_verified": false,
+     "views_per_follower": 260.64,
+     "caption": "real #ryangosling #bladerunner2049 #real ",
+     "hashtags": [
+      "ryangosling",
+      "bladerunner2049",
+      "real"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ryan gosling",
+      "original": true,
+      "id": "7477745161956182806"
+     },
+     "fetched_at": "2026-11-28T04:32:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ryan.gosling193/video/7440271981057936662",
+     "id": "7440271981057936662",
+     "handle": "ryan.gosling193",
+     "posted": "2024-11-23",
+     "duration_s": 37,
+     "views": 222000,
+     "likes": 30000,
+     "comments": 340,
+     "shares": 2404,
+     "saves": 6025,
+     "author_followers": 1908,
+     "author_videos": 8,
+     "author_verified": false,
+     "views_per_follower": 116.35,
+     "caption": "crazy caption #fy #bladerunner2049 #real #ryangosling #edit ",
+     "hashtags": [
+      "fy",
+      "bladerunner2049",
+      "real",
+      "ryangosling",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ryan gosling",
+      "original": true,
+      "id": "7440271934773791510"
+     },
+     "fetched_at": "2026-11-28T04:32:39Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jaidenfed/video/7685994157885754637",
+     "id": "7685994157885754637",
+     "handle": "jaidenfed",
+     "posted": "2026-09-16",
+     "duration_s": 34,
+     "views": 149900,
+     "likes": 20000,
+     "comments": 184,
+     "shares": 5929,
+     "saves": 4306,
+     "author_followers": 3120,
+     "author_videos": 53,
+     "author_verified": false,
+     "views_per_follower": 48.04,
+     "caption": "theres something inside you, its hard to explain.. blade runner edit   #aftereffects #fyp #fypシ #viral #vrol #pls #fashwa #wave #surf #vaporwave #synthwave #esoteric #yuo #edit",
+     "hashtags": [
+      "aftereffects",
+      "fyp",
+      "fypシ",
+      "viral",
+      "vrol",
+      "pls",
+      "fashwa",
+      "wave",
+      "surf",
+      "vaporwave",
+      "synthwave",
+      "esoteric",
+      "yuo",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound - 6'2jaiden",
+      "author": "6'2jaiden",
+      "original": true,
+      "id": "7685994181588355853"
+     },
+     "fetched_at": "2026-11-28T04:37:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jaidenfed/video/7675306534984862990",
+     "id": "7675306534984862990",
+     "handle": "jaidenfed",
+     "posted": "2026-08-18",
+     "duration_s": 27,
+     "views": 24600,
+     "likes": 2660,
+     "comments": 35,
+     "shares": 564,
+     "saves": 698,
+     "author_followers": 3120,
+     "author_videos": 53,
+     "author_verified": false,
+     "views_per_follower": 7.88,
+     "caption": "blade runner 2049 themed schizowave edit #bladerunner #bladerunner2049 #aftereffects #edit #fyp #fypシ #viral  Blade Runner 2049 is a 2017 American science fiction film directed by Denis Villeneuve from a screenplay by Hampton Fancher and Michael Green, based on a story by Fancher.[10][11] A sequel to Blade Runner (1982), the film stars Ryan Gosling and Harrison Ford, with Ana de Armas, Sylvia Hoeks, Robin Wright, Mackenzie Davis, Dave Bautista, and Jared Leto in supporting roles. Ford and Edward James Olmos reprise their roles from the previous film as Rick Deckard and Gaff, respectively. Gosling plays K, a \"blade runner\" who uncovers a secret that threatens to destabilize society and the course of civilization.",
+     "hashtags": [
+      "bladerunner",
+      "bladerunner2049",
+      "aftereffects",
+      "edit",
+      "fyp",
+      "fypシ",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound - 6'2jaiden",
+      "author": "6'2jaiden",
+      "original": true,
+      "id": "7675306883305229069"
+     },
+     "fetched_at": "2026-11-28T04:31:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@oldmanbuh/video/7698600975472348446",
+     "id": "7698600975472348446",
+     "handle": "oldmanbuh",
+     "posted": "2026-10-20",
+     "duration_s": 22,
+     "views": 134100,
+     "likes": 18100,
+     "comments": 51,
+     "shares": 1363,
+     "saves": 4321,
+     "author_followers": 10700,
+     "author_videos": 275,
+     "author_verified": false,
+     "views_per_follower": 12.53,
+     "caption": "Cyberpsychosis // I'm Never Looking Back // #edit #fyp #trending #xyzbca #cyberpunk #cyberpunk2077 #cyberpunkedgerunners",
+     "hashtags": [
+      "edit",
+      "fyp",
+      "trending",
+      "xyzbca",
+      "cyberpunk",
+      "cyberpunk2077",
+      "cyberpunkedgerunners"
+     ],
+     "sound": {
+      "title": "original sound - omb",
+      "author": "omb",
+      "original": true,
+      "id": "7698601098961013535"
+     },
+     "fetched_at": "2026-11-28T04:37:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yaniksksks/video/7484262573307612422",
+     "id": "7484262573307612422",
+     "handle": "yaniksksks",
+     "posted": "2025-03-21",
+     "duration_s": 26,
+     "views": 1400000,
+     "likes": 111700,
+     "comments": 796,
+     "shares": 11900,
+     "saves": 23737,
+     "author_followers": 305900,
+     "author_videos": 436,
+     "author_verified": false,
+     "views_per_follower": 4.58,
+     "caption": "Literally me... | Blade Runner 2049 Edit | Narvent - Her Eyes #bladerunner #bladerunner2049 #joi #officerk #anadearmas #ryangosling #love #girl #edit #edits #aftereffects #4k #literallyme",
+     "hashtags": [
+      "bladerunner",
+      "bladerunner2049",
+      "joi",
+      "officerk",
+      "anadearmas",
+      "ryangosling",
+      "love",
+      "girl",
+      "edit",
+      "edits",
+      "4k",
+      "literallyme"
+     ],
+     "sound": {
+      "title": "оригинальный звук - yaniksksks",
+      "author": "yaniksksks",
+      "original": true,
+      "id": "7484262586730105605"
+     },
+     "fetched_at": "2026-11-28T04:31:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "ryan gosling",
+     "seen_on": [
+      "https://www.tiktok.com/@ryan.gosling193/video/7575886165925039362",
+      "https://www.tiktok.com/@ryan.gosling193/video/7477745136365997335",
+      "https://www.tiktok.com/@ryan.gosling193/video/7440271981057936662"
+     ]
+    },
+    {
+     "title": "original sound - 6'2jaiden",
+     "author": "6'2jaiden",
+     "seen_on": [
+      "https://www.tiktok.com/@jaidenfed/video/7685994157885754637",
+      "https://www.tiktok.com/@jaidenfed/video/7675306534984862990"
+     ]
+    },
+    {
+     "title": "original sound - omb",
+     "author": "omb",
+     "seen_on": [
+      "https://www.tiktok.com/@oldmanbuh/video/7698600975472348446"
+     ]
+    },
+    {
+     "title": "оригинальный звук - yaniksksks",
+     "author": "yaniksksks",
+     "seen_on": [
+      "https://www.tiktok.com/@yaniksksks/video/7484262573307612422"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "One-word ironic captions: 'Real', 'real', 'crazy caption'.",
+     "evidence": "verified",
+     "source": "captions of https://www.tiktok.com/@ryan.gosling193/video/7575886165925039362"
+    },
+    {
+     "aspect": "music",
+     "claim": "Narvent 'Her Eyes' (yaniksksks 1.4M, sound named in caption); VØJ x Narvent 'Memory Reboot (Slowed)' also common.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@yaniksksks/video/7484262573307612422; Memory Reboot from WebSearch snippet"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "Schizowave / After Effects heavy edits (#aftereffects).",
+     "evidence": "verified",
+     "source": "caption of https://www.tiktok.com/@jaidenfed/video/7675306534984862990"
+    },
+    {
+     "aspect": "grade",
+     "claim": "Orange-haze Las Vegas and teal-rain LA palettes from the film (hypothesis).",
+     "evidence": "hypothesis",
+     "source": "film knowledge, not measured"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Blade Runner 2049 (Warner Bros / Alcon) film clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "studio copyright",
+     "notes": "Fan edits common; claim risk."
+    },
+    {
+     "name": "Real cyberpunk cities (Chongqing etc.)",
+     "url": "https://www.tiktok.com/@cityviews888/video/7256777794187693338",
+     "permission": "restricted",
+     "licence": "creator footage",
+     "notes": "Cross-over with china_cyberpunk_megacity: cityviews888 tags #bladerunner2049 on Chongqing clips."
+    }
+   ],
+   "hashtags": [
+    "real",
+    "ryangosling",
+    "bladerunner2049",
+    "fy",
+    "edit",
+    "aftereffects",
+    "fyp",
+    "fypシ",
+    "viral",
+    "vrol",
+    "pls",
+    "fashwa",
+    "wave",
+    "surf",
+    "vaporwave",
+    "synthwave",
+    "esoteric",
+    "yuo",
+    "bladerunner",
+    "trending",
+    "xyzbca",
+    "cyberpunk",
+    "cyberpunk2077",
+    "cyberpunkedgerunners",
+    "joi",
+    "officerk",
+    "anadearmas",
+    "love",
+    "girl",
+    "edits",
+    "4k",
+    "literallyme"
+   ],
+   "competition": "Observed: many 'literally me' accounts; the BR2049-dedicated ones found are tiny but over-perform. Big general movie edit accounts (yaniksksks 306K) also do BR2049.",
+   "risks": [
+    "Studio copyright",
+    "'Literally me' / sigma framing can read as incel-coded; keep it aesthetic",
+    "Narvent/phonk music claims"
+   ],
+   "concept_seeds": [
+    "K walking through orange Las Vegas haze -> Chongqing neon night (real-world 2049) on the drop",
+    "Joi hologram 'you look lonely' line -> rain cityscape montage",
+    "Wallace Corp as the corporate-dystopia logo reveal (pairs with Severance niche)"
+   ],
+   "queries_used": [
+    "blade runner 2049 edit"
+   ],
+   "notes": "Only one search for this niche; evidence came from probing the handles it surfaced."
+  },
+  {
+   "id": "anduril_palmer_luckey",
+   "name": "Anduril / Palmer Luckey defense-founder aura",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "anduril",
+    "palmer luckey",
+    "fury yfq-44a",
+    "roadrunner",
+    "hawaiian shirt"
+   ],
+   "summary": "A 10.9K-follower Anduril fan account posted 5 videos at 229K-1.3M in Dec 2025 (median 25K, mvpf 2.31): Luckey interview clips ('real-life Tony Stark', 'Is the U.S. ready for war?') and an air-warfare montage. Only one small account found; LARP (Lockheed/Anduril/Raytheon/Palantir) meme suggests adjacent demand.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "anduril.appreciator",
+     "role": "small_outperformer",
+     "niche_share": "most (Anduril/Luckey)",
+     "probe": {
+      "followers": 10900,
+      "n": 30,
+      "median_views": 25150,
+      "median_views_per_follower": 2.31,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.8,
+      "posts_per_week": 5.4,
+      "window": [
+       "2025-12-03",
+       "2026-01-10"
+      ],
+      "fetched_at": "2026-11-28T04:32:28Z"
+     }
+    },
+    {
+     "handle": "technooptimist",
+     "role": "established",
+     "niche_share": "some (tech-founder clips; low views)",
+     "probe": {
+      "followers": 27300,
+      "n": 30,
+      "median_views": 259,
+      "median_views_per_follower": 0.01,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.0,
+      "posts_per_week": 54.9,
+      "window": [
+       "2026-11-23",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:32:59Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anduril.appreciator/video/7583411464359136525",
+     "id": "7583411464359136525",
+     "handle": "anduril.appreciator",
+     "posted": "2025-12-13",
+     "duration_s": 20,
+     "views": 1300000,
+     "likes": 139200,
+     "comments": 767,
+     "shares": 4660,
+     "saves": 17366,
+     "author_followers": 10900,
+     "author_videos": 77,
+     "author_verified": false,
+     "views_per_follower": 119.27,
+     "caption": "The Future of Air Warfare 🇺🇸🦅 #anduril #military #palmerluckey ",
+     "hashtags": [
+      "anduril",
+      "military",
+      "palmerluckey"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anduril Appreciator",
+      "original": true,
+      "id": "7583411482407996174"
+     },
+     "fetched_at": "2026-11-28T04:33:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anduril.appreciator/video/7584999767004974349",
+     "id": "7584999767004974349",
+     "handle": "anduril.appreciator",
+     "posted": "2025-12-18",
+     "duration_s": 32,
+     "views": 781600,
+     "likes": 97700,
+     "comments": 898,
+     "shares": 3489,
+     "saves": 10461,
+     "author_followers": 10900,
+     "author_videos": 77,
+     "author_verified": false,
+     "views_per_follower": 71.71,
+     "caption": "Anduril Founder Palmer Luckey - Is the U.S. Ready For War? #anduril #military #palmerluckey ",
+     "hashtags": [
+      "anduril",
+      "military",
+      "palmerluckey"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anduril Appreciator",
+      "original": true,
+      "id": "7584999858340104973"
+     },
+     "fetched_at": "2026-11-28T04:33:11Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anduril.appreciator/video/7589782479691730231",
+     "id": "7589782479691730231",
+     "handle": "anduril.appreciator",
+     "posted": "2025-12-30",
+     "duration_s": 35,
+     "views": 257300,
+     "likes": 26800,
+     "comments": 92,
+     "shares": 830,
+     "saves": 2342,
+     "author_followers": 10900,
+     "author_videos": 77,
+     "author_verified": false,
+     "views_per_follower": 23.61,
+     "caption": "Palmer Luckey, the Real-Life Tony Stark. 🇺🇸 #anduril #military #palmerluckey ",
+     "hashtags": [
+      "anduril",
+      "military",
+      "palmerluckey"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anduril Appreciator",
+      "original": true,
+      "id": "7589782432857983757"
+     },
+     "fetched_at": "2026-11-28T04:33:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@anduril.appreciator/video/7581804383361387831",
+     "id": "7581804383361387831",
+     "handle": "anduril.appreciator",
+     "posted": "2025-12-09",
+     "duration_s": 58,
+     "views": 228800,
+     "likes": 15400,
+     "comments": 131,
+     "shares": 1000,
+     "saves": 1437,
+     "author_followers": 10900,
+     "author_videos": 77,
+     "author_verified": false,
+     "views_per_follower": 20.99,
+     "caption": "Why Does Palmer Luckey Always Wear Hawaiian Shirts? #anduril #military #palmerluckey ",
+     "hashtags": [
+      "anduril",
+      "military",
+      "palmerluckey"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Anduril Appreciator",
+      "original": true,
+      "id": "7581804877991496461"
+     },
+     "fetched_at": "2026-11-28T04:32:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Anduril Appreciator",
+     "seen_on": [
+      "https://www.tiktok.com/@anduril.appreciator/video/7583411464359136525",
+      "https://www.tiktok.com/@anduril.appreciator/video/7584999767004974349",
+      "https://www.tiktok.com/@anduril.appreciator/video/7589782479691730231",
+      "https://www.tiktok.com/@anduril.appreciator/video/7581804383361387831"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Persona hooks: 'Why does Palmer Luckey always wear Hawaiian shirts?', 'the Real-Life Tony Stark'.",
+     "evidence": "verified",
+     "source": "captions of https://www.tiktok.com/@anduril.appreciator/video/7581804383361387831 and .../7589782479691730231"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Interview clips (60 Minutes, podcasts) plus Anduril product footage (Fury, Roadrunner).",
+     "evidence": "observed",
+     "source": "60 Minutes TikTok https://www.tiktok.com/@60minutes/video/7505941527517023531 (search result)"
+    },
+    {
+     "aspect": "music",
+     "claim": "All probed videos use original sound (interview audio).",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Anduril official product videos / press",
+     "url": "",
+     "permission": "unclear",
+     "licence": "corporate copyright; press use",
+     "notes": "No media-kit URL verified this pass."
+    },
+    {
+     "name": "DVIDS (US military footage of programs Anduril supplies)",
+     "url": "",
+     "permission": "permitted",
+     "licence": "US government works generally public domain (check each asset)",
+     "notes": "No URL from search this pass; licence claim is general knowledge (hypothesis), verify."
+    },
+    {
+     "name": "60 Minutes / CNBC / Bloomberg interviews",
+     "url": "https://www.tiktok.com/@60minutes/video/7505941527517023531",
+     "permission": "restricted",
+     "licence": "broadcaster copyright",
+     "notes": "Main source of Luckey quotes."
+    }
+   ],
+   "hashtags": [
+    "anduril",
+    "military",
+    "palmerluckey"
+   ],
+   "competition": "Observed: one fan account (posting window only Dec 2025 - Jan 2026); otherwise news outlets. Overlaps the existing defense-tech montage niche.",
+   "risks": [
+    "Weapons/war content: platform sensitivity, polarised comments",
+    "Broadcaster footage claims",
+    "Overlap with defense-tech montage niche already in DB"
+   ],
+   "concept_seeds": [
+    "'world police -> world gun store' Luckey quote -> Fury drone flight on the drop",
+    "Hawaiian shirt origin story -> Oculus -> Anduril timeline montage",
+    "Roadrunner interceptor launch slow-mo, cut on each beat"
+   ],
+   "queries_used": [
+    "anduril edit palmer luckey",
+    "palmer luckey aura edit hawaiian shirt",
+    "\"anduril\" edit fury roadrunner fyp",
+    "palmer luckey edit tony stark"
+   ],
+   "notes": "ASML/TSMC/chips: 2 searches found no edit accounts at all (only explainers, stock news); not made a niche."
+  }
+ ]
+}

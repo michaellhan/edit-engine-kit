@@ -1,0 +1,93 @@
+{
+  "name": "ajm_movie",
+  "description": "Movie dialogue into a drop (from ajm_films, 2-13M views, posted 16:9 landscape): a famous scene plays with its own sound and word-timed captions beside the speaker in a franchise-flavoured font, the song's intro creeping underneath; on the frame after the last line the drop hits with a white flash and a short montage of the character's iconic moments cuts every beat or two; a title stamp on the last shot. Natural film colour, light contrast.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.12,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.85,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 8,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.08,
+    "saturate": 1.04,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#1b2a38",
+    "tintOpacity": 0.05,
+    "tintBlend": "soft-light",
+    "vignette": 0.22,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f0",
+        "weight": 600,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": true,
+        "emphasis": "color",
+        "emph_color": "#F2D21B",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 2.0,
+    "target_lufs": -9.0
+  }
+}

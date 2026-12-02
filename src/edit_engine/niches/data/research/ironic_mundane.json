@@ -1,0 +1,3621 @@
+{
+ "slice": "ironic_mundane",
+ "niches": [
+  {
+   "id": "napoleon_bonaparte_edits",
+   "name": "Napoleon Bonaparte history edits (Napoleon, Josephine, Waterloo)",
+   "category": "ironic",
+   "subjects": [
+    "napoleon bonaparte",
+    "josephine de beauharnais",
+    "waterloo",
+    "napoleonic wars"
+   ],
+   "summary": "Fan edits that give Napoleon (and Josephine) the full aura/romance-edit treatment: film stills, paintings and animation cut to trending sounds. Observed: three tiny accounts (131 to 8K followers) get roughly 100x-450x their follower count on their top Napoleon posts, and a fourth (hdcbonaparte, 23.7K) gets about 5x. Hypothesis: the joke-sincere tension (a 19th-century emperor edited like a K-pop idol) plus a large school-age history audience makes it travel.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "xuanswens",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 6239,
+      "n": 21,
+      "median_views": 147600,
+      "median_views_per_follower": 23.66,
+      "share_over_100k": 0.52,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-01-28",
+       "2026-06-16"
+      ],
+      "fetched_at": "2026-11-28T03:52:05Z"
+     }
+    },
+    {
+     "handle": "literallynapoleon324",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 8065,
+      "n": 16,
+      "median_views": 274650,
+      "median_views_per_follower": 34.05,
+      "share_over_100k": 0.69,
+      "share_over_followers": 0.88,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-10-18",
+       "2026-07-19"
+      ],
+      "fetched_at": "2026-11-28T03:49:31Z"
+     }
+    },
+    {
+     "handle": "luffewafte",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 131,
+      "n": 11,
+      "median_views": 13300,
+      "median_views_per_follower": 101.53,
+      "share_over_100k": 0.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.7,
+      "window": [
+       "2026-06-16",
+       "2026-07-31"
+      ],
+      "fetched_at": "2026-11-28T03:52:42Z"
+     }
+    },
+    {
+     "handle": "hdcbonaparte",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 23700,
+      "n": 30,
+      "median_views": 14750,
+      "median_views_per_follower": 0.62,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.37,
+      "posts_per_week": 5.4,
+      "window": [
+       "2026-10-19",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:52:21Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xuanswens/video/7610722186575301908",
+     "id": "7610722186575301908",
+     "handle": "xuanswens",
+     "posted": "2026-02-25",
+     "duration_s": 9,
+     "views": 1300000,
+     "likes": 168900,
+     "comments": 371,
+     "shares": 11600,
+     "saves": 29782,
+     "author_followers": 6239,
+     "author_videos": 21,
+     "author_verified": false,
+     "views_per_follower": 208.37,
+     "caption": "#NAPOLEONBONAPARTE & #JOSEPHINEDEBEAUHARNAIS || im josephine guys ✌🏻✌🏻😛 #napoleon #napoleonedit #napophine  napoleon , napoleon bonaparte , napoleon edit , napoleon bonaparte edit , josephine , napoleon and josephine , napoleon and josephine edit , history , napoleonic wars , napophine , napophine edit",
+     "hashtags": [
+      "napoleonbonaparte",
+      "josephinedebeauharnais",
+      "napoleon",
+      "napoleonedit",
+      "napophine"
+     ],
+     "sound": {
+      "title": "original sound - 𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+      "author": "𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+      "original": true,
+      "id": "7610722255270005505"
+     },
+     "fetched_at": "2026-11-28T03:56:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xuanswens/video/7623410958903528724",
+     "id": "7623410958903528724",
+     "handle": "xuanswens",
+     "posted": "2026-03-31",
+     "duration_s": 13,
+     "views": 673800,
+     "likes": 103200,
+     "comments": 271,
+     "shares": 8388,
+     "saves": 18602,
+     "author_followers": 6239,
+     "author_videos": 21,
+     "author_verified": false,
+     "views_per_follower": 108.0,
+     "caption": "#NAPOLEONBONAPARTE || new user new watermark 🥹  #napoleon #napoleonedit #napoleonicwars #History  napoleon , napoleon bonaparte , napoleon edit , napoleon bonaparte edit , napoleonic wars , napoleonic wars edit , history , history edit , worry , worry edit ",
+     "hashtags": [
+      "napoleonbonaparte",
+      "napoleon",
+      "napoleonedit",
+      "napoleonicwars",
+      "history"
+     ],
+     "sound": {
+      "title": "original sound - 𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+      "author": "𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+      "original": true,
+      "id": "7623410982664063765"
+     },
+     "fetched_at": "2026-11-28T03:56:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@literallynapoleon324/video/7567850335960714526",
+     "id": "7567850335960714526",
+     "handle": "literallynapoleon324",
+     "posted": "2025-11-01",
+     "duration_s": 14,
+     "views": 3600000,
+     "likes": 394100,
+     "comments": 3240,
+     "shares": 34800,
+     "saves": 78249,
+     "author_followers": 8065,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 446.37,
+     "caption": "Napoleon edit || trying to learn how to animate || #napoleon #napoleonbonaparte #napoleonedit #edit #fyp ",
+     "hashtags": [
+      "napoleon",
+      "napoleonbonaparte",
+      "napoleonedit",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝓓𝓪𝓻𝓴𝓸",
+      "original": true,
+      "id": "7567850270774364958"
+     },
+     "fetched_at": "2026-11-28T03:56:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@literallynapoleon324/video/7575587538530749727",
+     "id": "7575587538530749727",
+     "handle": "literallynapoleon324",
+     "posted": "2025-11-22",
+     "duration_s": 23,
+     "views": 1200000,
+     "likes": 141500,
+     "comments": 516,
+     "shares": 6337,
+     "saves": 25344,
+     "author_followers": 8065,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 148.79,
+     "caption": "Filler || napoleon edit || #napoleon #napoleonbonaparte #napoleonedit #fyp #edit ",
+     "hashtags": [
+      "napoleon",
+      "napoleonbonaparte",
+      "napoleonedit",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝓓𝓪𝓻𝓴𝓸",
+      "original": true,
+      "id": "7575587503671872286"
+     },
+     "fetched_at": "2026-11-28T03:57:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hdcbonaparte/video/7702797250665319682",
+     "id": "7702797250665319682",
+     "handle": "hdcbonaparte",
+     "posted": "2026-10-31",
+     "duration_s": 0,
+     "views": 129000,
+     "likes": 6812,
+     "comments": 311,
+     "shares": 417,
+     "saves": 1106,
+     "author_followers": 23700,
+     "author_videos": 358,
+     "author_verified": false,
+     "views_per_follower": 5.44,
+     "caption": "lmk what you think! #napoleon #waterloo #general #balondor #ballondor ",
+     "hashtags": [
+      "napoleon",
+      "waterloo",
+      "general",
+      "balondor",
+      "ballondor"
+     ],
+     "sound": {
+      "title": "6 Little Eggs (Super Slowed)",
+      "author": "FEARZ & GHSTRD",
+      "original": false,
+      "id": "7693354287163574324"
+     },
+     "fetched_at": "2026-11-28T03:57:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@luffewafte/video/7652650258031283469",
+     "id": "7652650258031283469",
+     "handle": "luffewafte",
+     "posted": "2026-06-18",
+     "duration_s": 33,
+     "views": 19200,
+     "likes": 1372,
+     "comments": 46,
+     "shares": 96,
+     "saves": 371,
+     "author_followers": 131,
+     "author_videos": 11,
+     "author_verified": false,
+     "views_per_follower": 146.56,
+     "caption": "W edit? 😌 || Napoleon Edit || song: lmitadora x falling in love || #france #napoleon #fyp #edit #viral ",
+     "hashtags": [
+      "france",
+      "napoleon",
+      "fyp",
+      "edit",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🇫🇷Napoleon🇺🇸",
+      "original": true,
+      "id": "7652650298921585421"
+     },
+     "fetched_at": "2026-11-28T03:57:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - 𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+     "author": "𝒿𝑜𝓈𝑒𝓅𝒽𝒾𝓃𝑒",
+     "seen_on": [
+      "https://www.tiktok.com/@xuanswens/video/7610722186575301908",
+      "https://www.tiktok.com/@xuanswens/video/7623410958903528724"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝓓𝓪𝓻𝓴𝓸",
+     "seen_on": [
+      "https://www.tiktok.com/@literallynapoleon324/video/7567850335960714526",
+      "https://www.tiktok.com/@literallynapoleon324/video/7575587538530749727"
+     ]
+    },
+    {
+     "title": "6 Little Eggs (Super Slowed)",
+     "author": "FEARZ & GHSTRD",
+     "seen_on": [
+      "https://www.tiktok.com/@hdcbonaparte/video/7702797250665319682"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "🇫🇷Napoleon🇺🇸",
+     "seen_on": [
+      "https://www.tiktok.com/@luffewafte/video/7652650258031283469"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Captions follow a fixed '<subject> edit || <note> || #tags' pattern; many posts are labelled 'Filler edit', i.e. short, low-effort cuts still perform.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@literallynapoleon324/video/7575587538530749727"
+    },
+    {
+     "aspect": "music",
+     "claim": "Mostly 'original sound' (the editor's own remix/cut of a song) rather than a named trending sound; one hdcbonaparte hit uses '6 Little Eggs (Super Slowed)'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "footage",
+     "claim": "hdcbonaparte labels posts '[4K]' and cuts Waterloo/Redcoat film footage; literallynapoleon324 says it is 'trying to learn how to animate', so some edits are self-animated.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@hdcbonaparte/video/7699068545744915734 and https://www.tiktok.com/@literallynapoleon324/video/7567850335960714526"
+    },
+    {
+     "aspect": "text",
+     "claim": "xuanswens frames edits as romance (Napoleon & Josephine) with a fixed watermark; romance framing outperforms battle framing on that account.",
+     "evidence": "hypothesis",
+     "source": "caption of https://www.tiktok.com/@xuanswens/video/7610722186575301908"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "19th-century paintings of Napoleon (David, Delaroche, Gros etc.)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Very likely public domain (artists died >150 years ago); reproduction photos on Wikimedia Commons are usually tagged PD. No licence URL gathered (search budget ran out).",
+     "notes": "Best safe raw material: slow pushes/zooms on paintings."
+    },
+    {
+     "name": "Feature films (Napoleon 2023, Waterloo 1970, War and Peace)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Studio copyright; fan edits use it at claim/takedown risk.",
+     "notes": "What hdcbonaparte appears to use ('[4K]' Waterloo footage)."
+    },
+    {
+     "name": "OverSimplified animation",
+     "url": "https://www.tiktok.com/@oversimplfed/video/7326029003985292550",
+     "permission": "restricted",
+     "licence": "Creator copyright; reposted by fan accounts.",
+     "notes": "Hashtag #oversimplified recurs on history edits."
+    }
+   ],
+   "hashtags": [
+    "napoleonbonaparte",
+    "josephinedebeauharnais",
+    "napoleon",
+    "napoleonedit",
+    "napophine",
+    "napoleonicwars",
+    "history",
+    "edit",
+    "fyp",
+    "waterloo",
+    "general",
+    "balondor",
+    "ballondor",
+    "france",
+    "viral"
+   ],
+   "competition": "Observed: at least four small accounts posting mostly Napoleon/history edits with high views per follower; no dominant large account found in this slice (the large 'edits' accounts post it occasionally). Hypothesis: the niche is fed by many teen editors with short lifespans (xuanswens changed username; luffewafte has 131 followers).",
+   "risks": [
+    "Film footage claims if using movie clips",
+    "Low political risk; Napoleon is not a live political figure in most markets",
+    "Teen-dominated audience: comments/parasocial 'I love him' framing; keep it affectionate"
+   ],
+   "concept_seeds": [
+    "Delaroche 'Napoleon crossing the Alps' slow push-in -> drop on the 'Vive l'Empereur' cavalry charge montage of paintings",
+    "'Rise and fall' in 30 s: Toulon -> Austerlitz -> Moscow retreat -> Waterloo -> St Helena, beat-cut per bar with dates as title cards",
+    "Napoleon x Josephine letters (public-domain text) as on-screen captions over romance-edit pacing",
+    "Napoleon vs Wellington split-screen 'aura' face-off"
+   ],
+   "queries_used": [
+    "roman emperor edit phonk",
+    "napoleon edit history edit #historyedit"
+   ],
+   "notes": "literallynapoleon324 window is 2025-10 to 2026-07 with only 0.4 posts/week; its biggest hits are late 2025. xuanswens is all 2026."
+  },
+  {
+   "id": "ancient_rome_caesar_edits",
+   "name": "Ancient Rome / Julius Caesar / Hannibal edits (HBO Rome, SPQR)",
+   "category": "ironic",
+   "subjects": [
+    "julius caesar",
+    "roman empire",
+    "mark antony",
+    "augustus",
+    "hannibal barca",
+    "hbo rome"
+   ],
+   "summary": "Aura edits of Roman figures (Caesar, Antony, Augustus, Hannibal), largely cut from HBO's Rome series and history animation. Observed: lander.ae (569 followers) has a median of tens of thousands of views; literallynapoleon324 gets hundreds of thousands on Rome/Hannibal edits. Hypothesis: rides the 'how often do you think about the Roman Empire' meme.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "lander.ae",
+     "role": "small_outperformer",
+     "niche_share": "some (multifandom AE editor; Rome is its best performer)",
+     "probe": {
+      "followers": 569,
+      "n": 20,
+      "median_views": 33700,
+      "median_views_per_follower": 59.23,
+      "share_over_100k": 0.05,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-01-13",
+       "2026-09-14"
+      ],
+      "fetched_at": "2026-11-28T03:54:02Z"
+     }
+    },
+    {
+     "handle": "literallynapoleon324",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 8065,
+      "n": 16,
+      "median_views": 274650,
+      "median_views_per_follower": 34.05,
+      "share_over_100k": 0.69,
+      "share_over_followers": 0.88,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-10-18",
+       "2026-07-19"
+      ],
+      "fetched_at": "2026-11-28T03:49:31Z"
+     }
+    },
+    {
+     "handle": "oversimplfed",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 131200,
+      "n": 30,
+      "median_views": 61550,
+      "median_views_per_follower": 0.47,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.27,
+      "posts_per_week": 0.1,
+      "window": [
+       "2022-10-21",
+       "2026-09-12"
+      ],
+      "fetched_at": "2026-11-28T03:56:11Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lander.ae/video/7601647366260690197",
+     "id": "7601647366260690197",
+     "handle": "lander.ae",
+     "posted": "2026-01-31",
+     "duration_s": 40,
+     "views": 223800,
+     "likes": 11800,
+     "comments": 126,
+     "shares": 288,
+     "saves": 2358,
+     "author_followers": 569,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 393.32,
+     "caption": "Gaius Julius Caesar edit || Rome HBO || old edit but who cares || #rome #romeedit #romehbo #romanempire #caesar #juliuscaesar #augustus #edit #ae #fyp",
+     "hashtags": [
+      "rome",
+      "romeedit",
+      "romehbo",
+      "romanempire",
+      "caesar",
+      "juliuscaesar",
+      "augustus",
+      "edit",
+      "ae",
+      "fyp"
+     ],
+     "sound": {
+      "title": "оригінальний аудіозапис – Lander",
+      "author": "Lander",
+      "original": true,
+      "id": "7601647423304108818"
+     },
+     "fetched_at": "2026-11-28T03:58:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lander.ae/video/7631601428339117332",
+     "id": "7631601428339117332",
+     "handle": "lander.ae",
+     "posted": "2026-04-22",
+     "duration_s": 26,
+     "views": 74400,
+     "likes": 5210,
+     "comments": 60,
+     "shares": 350,
+     "saves": 1031,
+     "author_followers": 569,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 130.76,
+     "caption": "Gaius Julius Caesar edit || Rome HBO || #rome#romanempire#romeedit#caesar#juliuscaesar#augustus#ancientrome#history#markanthony #spqr #edit#ae#fyp",
+     "hashtags": [
+      "rome",
+      "romanempire",
+      "romeedit",
+      "caesar",
+      "juliuscaesar",
+      "augustus",
+      "ancientrome",
+      "history",
+      "markanthony",
+      "spqr",
+      "edit",
+      "ae",
+      "fyp"
+     ],
+     "sound": {
+      "title": "оригінальний аудіозапис – Lander",
+      "author": "Lander",
+      "original": true,
+      "id": "7631601470021929729"
+     },
+     "fetched_at": "2026-11-28T03:58:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lander.ae/video/7606370478361677076",
+     "id": "7606370478361677076",
+     "handle": "lander.ae",
+     "posted": "2026-02-13",
+     "duration_s": 23,
+     "views": 91800,
+     "likes": 8757,
+     "comments": 47,
+     "shares": 323,
+     "saves": 1348,
+     "author_followers": 569,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 161.34,
+     "caption": "Mark Antony edit || Rome HBO ||@echoiz_ @romanmentalityy || #rome #romeedit #romanempire #caesar #juliuscaesar #augustus #markantony #ancientrome #edit #ae #fyp #romehbo #history",
+     "hashtags": [
+      "rome",
+      "romeedit",
+      "romanempire",
+      "caesar",
+      "juliuscaesar",
+      "augustus",
+      "markantony",
+      "ancientrome",
+      "edit",
+      "ae",
+      "fyp",
+      "romehbo",
+      "history"
+     ],
+     "sound": {
+      "title": "оригінальний аудіозапис – Lander",
+      "author": "Lander",
+      "original": true,
+      "id": "7606370506543008520"
+     },
+     "fetched_at": "2026-11-28T03:58:48Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@literallynapoleon324/video/7581578326230306078",
+     "id": "7581578326230306078",
+     "handle": "literallynapoleon324",
+     "posted": "2025-12-08",
+     "duration_s": 22,
+     "views": 466400,
+     "likes": 34400,
+     "comments": 309,
+     "shares": 2367,
+     "saves": 7125,
+     "author_followers": 8065,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 57.83,
+     "caption": "Rome edit || #rome #romanempire #historyedit #history #fyp ",
+     "hashtags": [
+      "rome",
+      "romanempire",
+      "historyedit",
+      "history",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝓓𝓪𝓻𝓴𝓸",
+      "original": true,
+      "id": "7581578306752187166"
+     },
+     "fetched_at": "2026-11-28T03:59:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@literallynapoleon324/video/7577831928464805151",
+     "id": "7577831928464805151",
+     "handle": "literallynapoleon324",
+     "posted": "2025-11-28",
+     "duration_s": 21,
+     "views": 688800,
+     "likes": 43600,
+     "comments": 439,
+     "shares": 3029,
+     "saves": 9391,
+     "author_followers": 8065,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 85.41,
+     "caption": "Hannibal Barca edit || #hannibalbarca #fyp #punicwars #oversimplified #edit ",
+     "hashtags": [
+      "hannibalbarca",
+      "fyp",
+      "punicwars",
+      "oversimplified",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝓓𝓪𝓻𝓴𝓸",
+      "original": true,
+      "id": "7577831910382013215"
+     },
+     "fetched_at": "2026-11-28T03:59:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "оригінальний аудіозапис – Lander",
+     "author": "Lander",
+     "seen_on": [
+      "https://www.tiktok.com/@lander.ae/video/7601647366260690197",
+      "https://www.tiktok.com/@lander.ae/video/7631601428339117332",
+      "https://www.tiktok.com/@lander.ae/video/7606370478361677076"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝓓𝓪𝓻𝓴𝓸",
+     "seen_on": [
+      "https://www.tiktok.com/@literallynapoleon324/video/7581578326230306078",
+      "https://www.tiktok.com/@literallynapoleon324/video/7577831928464805151"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "lander.ae cuts HBO Rome (2005) footage and labels the source in every caption ('|| Rome HBO ||').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@lander.ae/video/7601647366260690197"
+    },
+    {
+     "aspect": "music",
+     "claim": "Edits use the editor's own uploaded audio ('original audio - Lander' in Ukrainian), not trending sounds.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "Bio 'AE 2023' suggests After Effects work (velocity ramps, shakes) rather than CapCut templates.",
+     "evidence": "hypothesis",
+     "source": "probe bio of @lander.ae"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "HBO Rome (2005-2007)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "HBO copyright.",
+     "notes": "Main source for the top small account."
+    },
+    {
+     "name": "Classical sculpture/painting photos (Wikimedia Commons)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Artworks are public domain; photographs on Commons are typically CC BY-SA or PD. No URL gathered.",
+     "notes": "Safe-ish base for a non-film Rome edit: busts, Colosseum, maps."
+    },
+    {
+     "name": "OverSimplified Punic Wars animation",
+     "url": "https://www.tiktok.com/@oversimplfed/video/7326029003985292550",
+     "permission": "restricted",
+     "licence": "Creator copyright.",
+     "notes": "Used by Hannibal edits."
+    }
+   ],
+   "hashtags": [
+    "rome",
+    "romeedit",
+    "romehbo",
+    "romanempire",
+    "caesar",
+    "juliuscaesar",
+    "augustus",
+    "edit",
+    "ae",
+    "fyp",
+    "ancientrome",
+    "history",
+    "markanthony",
+    "spqr",
+    "markantony",
+    "historyedit",
+    "hannibalbarca",
+    "punicwars",
+    "oversimplified"
+   ],
+   "competition": "Observed: lander.ae and literallynapoleon324 small and outperforming; oversimplfed (131K followers) is an established repost account. Hypothesis: moderately crowded but still dominated by small editors.",
+   "risks": [
+    "HBO footage claims",
+    "Some 'Rome is civilization' / 'save Europe' history edits drift into nationalist politics; avoid that framing (seen in search: an 'I am European / Save Europe Act' history edit)"
+   ],
+   "concept_seeds": [
+    "'Veni, vidi, vici' text slam on three downbeats over Rubicon crossing",
+    "Ides of March: build on 'Et tu, Brute' to a hard cut to black on the drop",
+    "Hannibal crossing the Alps: elephants + map animation, drop on Cannae",
+    "Augustus 'found Rome brick, left it marble' before/after reconstruction renders"
+   ],
+   "queries_used": [
+    "julius caesar edit rome edit #romeedit",
+    "hannibal barca edit history edit",
+    "roman emperor edit phonk"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "early_modern_military_edits",
+   "name": "Frederick the Great / winged hussars / redcoats military-history edits",
+   "category": "ironic",
+   "subjects": [
+    "frederick the great",
+    "prussia",
+    "winged hussars",
+    "polish-lithuanian commonwealth",
+    "british redcoats",
+    "alexander the great"
+   ],
+   "summary": "Same history-edit format applied to lesser-known armies and kings (Prussia, Polish winged hussars, Redcoats, Alexander). Observed: luffewafte (131 followers) gets 13K-39K per post; hdcbonaparte gets ~50K-130K. Hypothesis: national-pride audiences (Polish, German, British, Macedonian/Greek comment wars) drive shares.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "luffewafte",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 131,
+      "n": 11,
+      "median_views": 13300,
+      "median_views_per_follower": 101.53,
+      "share_over_100k": 0.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.7,
+      "window": [
+       "2026-06-16",
+       "2026-07-31"
+      ],
+      "fetched_at": "2026-11-28T03:52:42Z"
+     }
+    },
+    {
+     "handle": "hdcbonaparte",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 23700,
+      "n": 30,
+      "median_views": 14750,
+      "median_views_per_follower": 0.62,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.37,
+      "posts_per_week": 5.4,
+      "window": [
+       "2026-10-19",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:52:21Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@luffewafte/video/7666872921297620238",
+     "id": "7666872921297620238",
+     "handle": "luffewafte",
+     "posted": "2026-07-26",
+     "duration_s": 18,
+     "views": 39300,
+     "likes": 1525,
+     "comments": 27,
+     "shares": 126,
+     "saves": 342,
+     "author_followers": 131,
+     "author_videos": 11,
+     "author_verified": false,
+     "views_per_follower": 300.0,
+     "caption": "Federick the great || seven years war || Prussia edit || #prussia #historytok #history #historyedit #edit ",
+     "hashtags": [
+      "prussia",
+      "historytok",
+      "history",
+      "historyedit",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🇫🇷Napoleon🇺🇸",
+      "original": true,
+      "id": "7666873080869833485"
+     },
+     "fetched_at": "2026-11-28T03:59:49Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@luffewafte/video/7659139065744215310",
+     "id": "7659139065744215310",
+     "handle": "luffewafte",
+     "posted": "2026-07-05",
+     "duration_s": 14,
+     "views": 22600,
+     "likes": 1519,
+     "comments": 45,
+     "shares": 125,
+     "saves": 333,
+     "author_followers": 131,
+     "author_videos": 11,
+     "author_verified": false,
+     "views_per_follower": 172.52,
+     "caption": "The winged hussars || Angels of death || polish Lithuanian commonwealth || #wingedhussars #poland #historytok #historyedit #edit ",
+     "hashtags": [
+      "wingedhussars",
+      "poland",
+      "historytok",
+      "historyedit",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🇫🇷Napoleon🇺🇸",
+      "original": true,
+      "id": "7659139141250059021"
+     },
+     "fetched_at": "2026-11-28T04:00:11Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@luffewafte/video/7662082376188628254",
+     "id": "7662082376188628254",
+     "handle": "luffewafte",
+     "posted": "2026-07-13",
+     "duration_s": 20,
+     "views": 13300,
+     "likes": 2250,
+     "comments": 48,
+     "shares": 54,
+     "saves": 298,
+     "author_followers": 131,
+     "author_videos": 11,
+     "author_verified": false,
+     "views_per_follower": 101.53,
+     "caption": "The one who started it all || Alexander the Great || Macedonia 🇲🇰 || #alexanderthegreat #history #macedonia #historytok #edit ",
+     "hashtags": [
+      "alexanderthegreat",
+      "history",
+      "macedonia",
+      "historytok",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🇫🇷Napoleon🇺🇸",
+      "original": true,
+      "id": "7662082373646961438"
+     },
+     "fetched_at": "2026-11-28T04:00:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hdcbonaparte/video/7708309665360153878",
+     "id": "7708309665360153878",
+     "handle": "hdcbonaparte",
+     "posted": "2026-11-15",
+     "duration_s": 16,
+     "views": 93300,
+     "likes": 14800,
+     "comments": 113,
+     "shares": 711,
+     "saves": 1984,
+     "author_followers": 23700,
+     "author_videos": 358,
+     "author_verified": false,
+     "views_per_follower": 3.94,
+     "caption": "Rule Britannia🇬🇧⚔️ #rulebritannia #historical #british #viral #scottish ",
+     "hashtags": [
+      "rulebritannia",
+      "historical",
+      "british",
+      "viral",
+      "scottish"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🏴󠁧󠁢󠁳󠁣󠁴󠁿hdc🇪🇺",
+      "original": true,
+      "id": "7708309706737011478"
+     },
+     "fetched_at": "2026-11-28T04:00:53Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "🇫🇷Napoleon🇺🇸",
+     "seen_on": [
+      "https://www.tiktok.com/@luffewafte/video/7666872921297620238",
+      "https://www.tiktok.com/@luffewafte/video/7659139065744215310",
+      "https://www.tiktok.com/@luffewafte/video/7662082376188628254"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "🏴󠁧󠁢󠁳󠁣󠁴󠁿hdc🇪🇺",
+     "seen_on": [
+      "https://www.tiktok.com/@hdcbonaparte/video/7708309665360153878"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Winged-hussar edits commonly use Sabaton's 'Winged Hussars' (TikTok sound page found).",
+     "evidence": "observed",
+     "source": "https://www.tiktok.com/music/Winged-Hussars-6709405155525134338?lang=en"
+    },
+    {
+     "aspect": "text",
+     "claim": "Captions use epithet-style hooks ('Angels of death', 'The goats of history', 'The one who started it all').",
+     "evidence": "observed",
+     "source": "captions of luffewafte videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Period paintings (Menzel's Frederick, Battle of Vienna paintings)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Likely public domain artworks; no URL gathered.",
+     "notes": ""
+    },
+    {
+     "name": "Films/series (Waterloo, Sharpe, 'Barry Lyndon')",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Studio copyright.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "prussia",
+    "historytok",
+    "history",
+    "historyedit",
+    "edit",
+    "wingedhussars",
+    "poland",
+    "alexanderthegreat",
+    "macedonia",
+    "rulebritannia",
+    "historical",
+    "british",
+    "viral",
+    "scottish"
+   ],
+   "competition": "Observed: two small accounts; luffewafte's window is only mid-2026 and it is tiny, so repeatability is thin. Hypothesis: lower competition than Napoleon/Rome.",
+   "risks": [
+    "Nationalist comment wars (Macedonia vs Greece on Alexander, Poland/Germany/Russia)",
+    "Prussian/German militarism can attract far-right audiences; keep it historical"
+   ],
+   "concept_seeds": [
+    "Vienna 1683: hussar charge, drop exactly when 'the winged hussars arrived' title hits",
+    "Frederick 'hats off, gentlemen' Napoleon-at-the-tomb story as a two-act edit",
+    "Leuthen oblique-order map animation cut on the beat"
+   ],
+   "queries_used": [
+    "frederick the great edit prussia edit",
+    "winged hussars edit",
+    "alexander the great edit #alexanderthegreat #historyedit"
+   ],
+   "notes": "Could be merged with napoleon_bonaparte_edits into one 'history aura edits' account."
+  },
+  {
+   "id": "italian_brainrot_meme_funk",
+   "name": "Italian brainrot / meme-character funk & aura edits (Tung Tung Sahur, Tralalero, Yara Yara)",
+   "category": "ironic",
+   "subjects": [
+    "tung tung tung sahur",
+    "tralalero tralala",
+    "ballerina cappuccina",
+    "italian brainrot",
+    "meme characters"
+   ],
+   "summary": "Absurd AI-born meme characters given phonk/funk aura edits or 'funk' songs made from meme audio. Observed: modfypfreaky (11K followers) has a median of ~250K views with several 1M+ posts; 4kuwatchdog's 'Tung Tung Tung Sahur Aura' did 734K on a 3.8K-follower account. Hypothesis: very young audience, the characters are memetic and self-renewing, so the format survives each character's decline.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "modfypfreaky",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 11300,
+      "n": 21,
+      "median_views": 250100,
+      "median_views_per_follower": 22.13,
+      "share_over_100k": 0.71,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.3,
+      "window": [
+       "2025-06-28",
+       "2026-10-06"
+      ],
+      "fetched_at": "2026-11-28T03:52:44Z"
+     }
+    },
+    {
+     "handle": "4kuwatchdog",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 3808,
+      "n": 30,
+      "median_views": 2106,
+      "median_views_per_follower": 0.55,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.27,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-11-24",
+       "2026-11-01"
+      ],
+      "fetched_at": "2026-11-28T03:52:24Z"
+     }
+    },
+    {
+     "handle": "allendo051",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 269900,
+      "n": 30,
+      "median_views": 38800,
+      "median_views_per_follower": 0.14,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.07,
+      "posts_per_week": 2.0,
+      "window": [
+       "2026-08-10",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T03:51:24Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@modfypfreaky/video/7639722186693037332",
+     "id": "7639722186693037332",
+     "handle": "modfypfreaky",
+     "posted": "2026-05-14",
+     "duration_s": 18,
+     "views": 3800000,
+     "likes": 369600,
+     "comments": 8755,
+     "shares": 158400,
+     "saves": 61394,
+     "author_followers": 11300,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 336.28,
+     "caption": "Mi Pan x Yara Yara ☠️☠️☠️👌👌👌 #mipanzuzuzu #yarayara #meme #fyp #modfypfreaky mi pan zu zu zu yara yara phonk meme",
+     "hashtags": [
+      "mipanzuzuzu",
+      "yarayara",
+      "meme",
+      "fyp",
+      "modfypfreaky"
+     ],
+     "sound": {
+      "title": "Mi Pan x Yara Yara",
+      "author": "modfypfreaky",
+      "original": true,
+      "id": "7639722211116419857"
+     },
+     "fetched_at": "2026-11-28T04:01:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@modfypfreaky/video/7666796982194818324",
+     "id": "7666796982194818324",
+     "handle": "modfypfreaky",
+     "posted": "2026-07-26",
+     "duration_s": 31,
+     "views": 1700000,
+     "likes": 94600,
+     "comments": 5556,
+     "shares": 34400,
+     "saves": 32340,
+     "author_followers": 11300,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 150.44,
+     "caption": "Goobydingus Funk FULL (Inspired by @brodie) #gooby #anderdingus #funk #meme #modfypfreaky gooby this gooby that funk lucky charms marshmallow and charms anderdingus funk",
+     "hashtags": [
+      "gooby",
+      "anderdingus",
+      "funk",
+      "meme",
+      "modfypfreaky"
+     ],
+     "sound": {
+      "title": "original sound - modfypfreaky",
+      "author": "modfypfreaky",
+      "original": true,
+      "id": "7666797016444521237"
+     },
+     "fetched_at": "2026-11-28T04:01:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@modfypfreaky/video/7668375980985142548",
+     "id": "7668375980985142548",
+     "handle": "modfypfreaky",
+     "posted": "2026-07-30",
+     "duration_s": 36,
+     "views": 928700,
+     "likes": 136700,
+     "comments": 3973,
+     "shares": 55600,
+     "saves": 25366,
+     "author_followers": 11300,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 82.19,
+     "caption": "YUMEPHONKER ☠️☠️☠️🥶🥶🥶🥭🥭🥭 #yumeship #phonk #gavinzbeats #meme #modfypfreaky yumeshipping song phonk gavinzbeats yumeship vocaloid song",
+     "hashtags": [
+      "yumeship",
+      "phonk",
+      "gavinzbeats",
+      "meme",
+      "modfypfreaky"
+     ],
+     "sound": {
+      "title": "yumeshipper PHONK",
+      "author": "modfypfreaky",
+      "original": true,
+      "id": "7668376011574217473"
+     },
+     "fetched_at": "2026-11-28T04:01:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@4kuwatchdog/video/7634954790644026655",
+     "id": "7634954790644026655",
+     "handle": "4kuwatchdog",
+     "posted": "2026-05-01",
+     "duration_s": 59,
+     "views": 734200,
+     "likes": 88700,
+     "comments": 1539,
+     "shares": 85300,
+     "saves": 12308,
+     "author_followers": 3808,
+     "author_videos": 153,
+     "author_verified": false,
+     "views_per_follower": 192.8,
+     "caption": "Tung Tung Tung Sahur Aura 💀 #fyp #tungtungtungsahur #aura #edit #satire ",
+     "hashtags": [
+      "fyp",
+      "tungtungtungsahur",
+      "aura",
+      "edit",
+      "satire"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝘽 𝙉 𝙂",
+      "original": true,
+      "id": "7622621146021710614"
+     },
+     "fetched_at": "2026-11-28T04:02:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@allendo051/video/7682894458257427732",
+     "id": "7682894458257427732",
+     "handle": "allendo051",
+     "posted": "2026-09-07",
+     "duration_s": 13,
+     "views": 166800,
+     "likes": 17600,
+     "comments": 369,
+     "shares": 6693,
+     "saves": 1673,
+     "author_followers": 269900,
+     "author_videos": 379,
+     "author_verified": false,
+     "views_per_follower": 0.62,
+     "caption": "roubaram o meu tralala tralala #aura #brainrot #xxxtentacion #2025 ",
+     "hashtags": [
+      "aura",
+      "brainrot",
+      "xxxtentacion",
+      "2025"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "allen",
+      "original": true,
+      "id": "7545222534204689158"
+     },
+     "fetched_at": "2026-11-28T03:59:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Mi Pan x Yara Yara",
+     "author": "modfypfreaky",
+     "seen_on": [
+      "https://www.tiktok.com/@modfypfreaky/video/7639722186693037332"
+     ]
+    },
+    {
+     "title": "original sound - modfypfreaky",
+     "author": "modfypfreaky",
+     "seen_on": [
+      "https://www.tiktok.com/@modfypfreaky/video/7666796982194818324"
+     ]
+    },
+    {
+     "title": "yumeshipper PHONK",
+     "author": "modfypfreaky",
+     "seen_on": [
+      "https://www.tiktok.com/@modfypfreaky/video/7668375980985142548"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝘽 𝙉 𝙂",
+     "seen_on": [
+      "https://www.tiktok.com/@4kuwatchdog/video/7634954790644026655"
+     ]
+    },
+    {
+     "title": "som original",
+     "author": "allen",
+     "seen_on": [
+      "https://www.tiktok.com/@allendo051/video/7682894458257427732"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "modfypfreaky's hits are its own meme-funk tracks ('Mi Pan x Yara Yara', 'Goobydingus Funk', 'YUMEPHONKER'); the edit is the song.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "text",
+     "claim": "Caption style is emoji-stacked (skulls, cold faces) plus character names as hashtags.",
+     "evidence": "observed",
+     "source": "captions of modfypfreaky videos"
+    },
+    {
+     "aspect": "hook",
+     "claim": "'<character> Aura' title format with #satire tag (4kuwatchdog).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@4kuwatchdog/video/7634954790644026655"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Italian brainrot character images/clips (AI-generated by various creators)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Authorship and rights unclear (AI images by anonymous creators; some characters have since been claimed/trademarked by individuals per news reports, not verified here).",
+     "notes": "Engine could generate its own absurd characters instead of reusing others'."
+    }
+   ],
+   "hashtags": [
+    "mipanzuzuzu",
+    "yarayara",
+    "meme",
+    "fyp",
+    "modfypfreaky",
+    "gooby",
+    "anderdingus",
+    "funk",
+    "yumeship",
+    "phonk",
+    "gavinzbeats",
+    "tungtungtungsahur",
+    "aura",
+    "edit",
+    "satire",
+    "brainrot",
+    "xxxtentacion",
+    "2025"
+   ],
+   "competition": "Observed: huge volume of posts on discover pages; big music accounts (allendo051, 270K) and reaction channels (trihoof, 7M) also ride it. Small accounts still break out. Hypothesis: very saturated and fast-decaying; timing matters more than craft.",
+   "risks": [
+    "Trend decay: individual characters burn out in weeks",
+    "Rights to specific AI characters are disputed",
+    "Audience skews very young (brand-safety)"
+   ],
+   "concept_seeds": [
+    "'The aura of Tung Tung Tung Sahur': slow-mo walk-in with a phonk drop and freeze-frame title",
+    "Brainrot character tier list where each tier change lands on a downbeat",
+    "Original absurd mascot generated in-engine, given a full cinematic aura intro"
+   ],
+   "queries_used": [
+    "tung tung sahur aura edit",
+    "italian brainrot edit phonk ballerina cappuccina aura"
+   ],
+   "notes": "This niche is less 'edit' craft and more meme-music; fits the engine only if the engine can produce the audio side or uses existing funk tracks."
+  },
+  {
+   "id": "shark_tank_absurd_hardest_edit",
+   "name": "'Hardest ___ edit ever?' on absurd subjects (Shark Tank pitches: Ring, Scrub Daddy; King Charles)",
+   "category": "ironic",
+   "subjects": [
+    "shark tank",
+    "ring doorbell pitch",
+    "scrub daddy",
+    "king charles",
+    "mantis shrimp"
+   ],
+   "summary": "An After Effects editor applies full anime-style aura editing (velocity ramps, slowed Brazilian phonk) to things nobody edits: a Shark Tank pitch, Scrub Daddy, King Charles with a dog. Observed: noinu.ae (31K followers) got 51M on the Ring pitch and 3.1M on Scrub Daddy. Hypothesis: the 'Hardest X edit ever?' question invites argument in comments, and the incongruity is the hook.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "noinu.ae",
+     "role": "small_outperformer",
+     "niche_share": "some (multifandom; absurd-subject edits are its biggest hits)",
+     "probe": {
+      "followers": 31000,
+      "n": 29,
+      "median_views": 10300,
+      "median_views_per_follower": 0.33,
+      "share_over_100k": 0.28,
+      "share_over_followers": 0.31,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-05-06",
+       "2026-05-18"
+      ],
+      "fetched_at": "2026-11-28T03:54:58Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@noinu.ae/video/7502436479004708118",
+     "id": "7502436479004708118",
+     "handle": "noinu.ae",
+     "posted": "2025-05-09",
+     "duration_s": 47,
+     "views": 51000000,
+     "likes": 6900000,
+     "comments": 8359,
+     "shares": 215100,
+     "saves": 471211,
+     "author_followers": 31000,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 1645.16,
+     "caption": "Hardest ring edit ever? #sharktank #aeedit ",
+     "hashtags": [
+      "sharktank",
+      "aeedit"
+     ],
+     "sound": {
+      "title": "PASSO BEM SOLTO - Slowed",
+      "author": "ATLXS",
+      "original": false,
+      "id": "7428967399708346369"
+     },
+     "fetched_at": "2026-11-28T04:02:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@noinu.ae/video/7503131803700464898",
+     "id": "7503131803700464898",
+     "handle": "noinu.ae",
+     "posted": "2025-05-11",
+     "duration_s": 48,
+     "views": 3100000,
+     "likes": 500600,
+     "comments": 979,
+     "shares": 8061,
+     "saves": 39730,
+     "author_followers": 31000,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 100.0,
+     "caption": "Hardest scrub daddy edit? #sharktank #edit #scrubdaddy",
+     "hashtags": [
+      "sharktank",
+      "edit",
+      "scrubdaddy"
+     ],
+     "sound": {
+      "title": "LOS VOLTAJE",
+      "author": "Sayfalse & Yb Wasg'ood & Ariis",
+      "original": false,
+      "id": "7492085967088994320"
+     },
+     "fetched_at": "2026-11-28T04:02:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@noinu.ae/video/7509857504801656086",
+     "id": "7509857504801656086",
+     "handle": "noinu.ae",
+     "posted": "2025-05-29",
+     "duration_s": 51,
+     "views": 1200000,
+     "likes": 83100,
+     "comments": 295,
+     "shares": 1974,
+     "saves": 5440,
+     "author_followers": 31000,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 38.71,
+     "caption": "Hardest King Charles edit ever? #kingcharles #dog #edit ",
+     "hashtags": [
+      "kingcharles",
+      "dog",
+      "edit"
+     ],
+     "sound": {
+      "title": "MUNDO VEM (Slowed)",
+      "author": "ARXF",
+      "original": false,
+      "id": "7503481827946186753"
+     },
+     "fetched_at": "2026-11-28T04:03:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "PASSO BEM SOLTO - Slowed",
+     "author": "ATLXS",
+     "seen_on": [
+      "https://www.tiktok.com/@noinu.ae/video/7502436479004708118"
+     ]
+    },
+    {
+     "title": "LOS VOLTAJE",
+     "author": "Sayfalse & Yb Wasg'ood & Ariis",
+     "seen_on": [
+      "https://www.tiktok.com/@noinu.ae/video/7503131803700464898"
+     ]
+    },
+    {
+     "title": "MUNDO VEM (Slowed)",
+     "author": "ARXF",
+     "seen_on": [
+      "https://www.tiktok.com/@noinu.ae/video/7509857504801656086"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Slowed Brazilian phonk/montagem tracks: 'PASSO BEM SOLTO - Slowed', 'LOS VOLTAJE', 'MUNDO VEM (Slowed)'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Caption is a question ('Hardest ring edit ever?') rather than a statement.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@noinu.ae/video/7502436479004708118"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "Hashtag #aeedit: After Effects edit style (hypothesis: ramps, shakes, flashes as in anime edits).",
+     "evidence": "hypothesis",
+     "source": "caption of https://www.tiktok.com/@noinu.ae/video/7502436479004708118"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Shark Tank (ABC / Sony Pictures Television)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Broadcast copyright.",
+     "notes": "Very short clips used; claim risk."
+    },
+    {
+     "name": "Royal family press footage",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Broadcaster/agency copyright.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "sharktank",
+    "aeedit",
+    "edit",
+    "scrubdaddy",
+    "kingcharles",
+    "dog"
+   ],
+   "competition": "Observed: only one account evidenced; it did not keep posting the format (later posts are anime/TV). Hypothesis: open lane for a dedicated 'business pitch aura edits' account.",
+   "risks": [
+    "Single-account evidence; the 51M hit is from 2025-05",
+    "Founders are real people: edit should glorify, not mock",
+    "Broadcast footage claims"
+   ],
+   "concept_seeds": [
+    "Dragons' Den / Shark Tank 'I'm out' moments as villain arcs, drop on the deal handshake",
+    "Scrub Daddy founder pitch -> slowed phonk -> sales-figure title card on the drop",
+    "Ring doorbell founder rejected on Shark Tank -> Amazon $1B acquisition as the payoff",
+    "Mundane household product (sponge, stapler) gets the full anime aura intro"
+   ],
+   "queries_used": [
+    "pope leo edit aura"
+   ],
+   "notes": "Found via snowball from the 'Brainrot Pope Edit' search result; the account's full 30-video list came from probe --full."
+  },
+  {
+   "id": "pope_leo_xiv_edits",
+   "name": "Pope Leo XIV aura edits",
+   "category": "ironic",
+   "subjects": [
+    "pope leo xiv",
+    "vatican",
+    "papal conclave"
+   ],
+   "summary": "Edits giving the new pope (elected May 2025) sports-star or rapper-style aura: walkout shots, Easter Mass, set to phonk or rap. Observed: noinu.ae's 'brainrot pope' edit got 16.6M (31K followers); baldsbizarreadventure (336 followers) got 1M editing Easter Mass to a Megan Thee Stallion song. Hypothesis: incongruity plus genuine affection from Catholic viewers.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "noinu.ae",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 31000,
+      "n": 29,
+      "median_views": 10300,
+      "median_views_per_follower": 0.33,
+      "share_over_100k": 0.28,
+      "share_over_followers": 0.31,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-05-06",
+       "2026-05-18"
+      ],
+      "fetched_at": "2026-11-28T03:54:58Z"
+     }
+    },
+    {
+     "handle": "baldsbizarreadventure",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 336,
+      "n": 20,
+      "median_views": 1785,
+      "median_views_per_follower": 5.31,
+      "share_over_100k": 0.15,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-07-27",
+       "2026-07-12"
+      ],
+      "fetched_at": "2026-11-28T03:55:36Z"
+     }
+    },
+    {
+     "handle": "icyfrvst",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 332500,
+      "n": 30,
+      "median_views": 48550,
+      "median_views_per_follower": 0.15,
+      "share_over_100k": 0.43,
+      "share_over_followers": 0.17,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-02-20",
+       "2026-11-18"
+      ],
+      "fetched_at": "2026-11-28T03:54:16Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@noinu.ae/video/7502884679876496662",
+     "id": "7502884679876496662",
+     "handle": "noinu.ae",
+     "posted": "2025-05-10",
+     "duration_s": 23,
+     "views": 16600000,
+     "likes": 892700,
+     "comments": 10800,
+     "shares": 185800,
+     "saves": 79657,
+     "author_followers": 31000,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 535.48,
+     "caption": "We got brainrot pope before GTA 6 💀 #pope #edit ",
+     "hashtags": [
+      "pope",
+      "edit"
+     ],
+     "sound": {
+      "title": "LOS VOLTAJE",
+      "author": "Sayfalse & Yb Wasg'ood & Ariis",
+      "original": false,
+      "id": "7492085967088994320"
+     },
+     "fetched_at": "2026-11-28T04:02:53Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@baldsbizarreadventure/video/7628299014403837214",
+     "id": "7628299014403837214",
+     "handle": "baldsbizarreadventure",
+     "posted": "2026-04-13",
+     "duration_s": 23,
+     "views": 1000000,
+     "likes": 202100,
+     "comments": 598,
+     "shares": 22700,
+     "saves": 17960,
+     "author_followers": 336,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 2976.19,
+     "caption": "“your hands are full of blood” cleared… (editing easter mass to megan was wild) #popeleo #pope #popeleoxiv #fyp ",
+     "hashtags": [
+      "popeleo",
+      "pope",
+      "popeleoxiv",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Bald",
+      "original": true,
+      "id": "7628299102194862879"
+     },
+     "fetched_at": "2026-11-28T03:58:24Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "LOS VOLTAJE",
+     "author": "Sayfalse & Yb Wasg'ood & Ariis",
+     "seen_on": [
+      "https://www.tiktok.com/@noinu.ae/video/7502884679876496662"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Bald",
+     "seen_on": [
+      "https://www.tiktok.com/@baldsbizarreadventure/video/7628299014403837214"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "'LOS VOLTAJE' (Brazilian phonk) on the 16.6M edit.",
+     "evidence": "verified",
+     "source": "probe sound of https://www.tiktok.com/@noinu.ae/video/7502884679876496662"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Easter Mass broadcast footage re-cut to a rap song (title says the edit was 'cleared', i.e. passed copyright).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@baldsbizarreadventure/video/7628299014403837214"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Vatican Media broadcast footage",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Vatican Media holds rights; terms not checked (search budget ran out).",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "pope",
+    "edit",
+    "popeleo",
+    "popeleoxiv",
+    "fyp"
+   ],
+   "competition": "Observed: event-driven spikes (election May 2025, Easter 2026). Hypothesis: works around papal events, not as a standalone account.",
+   "risks": [
+    "Religious sensitivity: must be affectionate, never mocking",
+    "Event-driven: little evergreen demand",
+    "Two small-account hits only, both from accounts that post other fandoms"
+   ],
+   "concept_seeds": [
+    "Conclave white smoke as the build, balcony reveal on the drop",
+    "Popemobile entrance edited like an F1 driver walkout",
+    "Pope Leo's Chicago roots: White Sox cap moment as the hook"
+   ],
+   "queries_used": [
+    "pope leo edit aura"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "ronald_mcdonald_edits",
+   "name": "Ronald McDonald 'tuff' aura edits (RackaRacka Ronald)",
+   "category": "ironic",
+   "subjects": [
+    "ronald mcdonald",
+    "mcdonald's",
+    "rackaracka",
+    "grimace"
+   ],
+   "summary": "Fast-food mascot Ronald McDonald edited as an action hero/villain, mostly using RackaRacka's YouTube horror-comedy Ronald videos. Observed: adzey.films (20K) got 502.8K on 'Ronald aura'; 2005can0 (51.8K) got 658.8K on a Ronald RackaRacka edit. Hypothesis: childhood-nostalgia mascot treated with dead-serious action grading is the joke.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "adzey.films",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 20200,
+      "n": 30,
+      "median_views": 1991,
+      "median_views_per_follower": 0.1,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.13,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-09",
+       "2026-11-17"
+      ],
+      "fetched_at": "2026-11-28T03:53:41Z"
+     }
+    },
+    {
+     "handle": "2005can0",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 51800,
+      "n": 30,
+      "median_views": 25050,
+      "median_views_per_follower": 0.48,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.33,
+      "posts_per_week": 11.8,
+      "window": [
+       "2025-06-15",
+       "2025-07-03"
+      ],
+      "fetched_at": "2026-11-28T03:54:56Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@adzey.films/video/7670240938291137814",
+     "id": "7670240938291137814",
+     "handle": "adzey.films",
+     "posted": "2026-08-04",
+     "duration_s": 56,
+     "views": 502800,
+     "likes": 42900,
+     "comments": 136,
+     "shares": 3559,
+     "saves": 8796,
+     "author_followers": 20200,
+     "author_videos": 256,
+     "author_verified": false,
+     "views_per_follower": 24.89,
+     "caption": "Ronald aura. #ronaldmcdonald #rackaracka #ronaldmcdonaldedit #edit #fyp ",
+     "hashtags": [
+      "ronaldmcdonald",
+      "rackaracka",
+      "ronaldmcdonaldedit",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Adzey.Films",
+      "original": true,
+      "id": "7670240976925625110"
+     },
+     "fetched_at": "2026-11-28T03:59:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@adzey.films/video/7679111390027599126",
+     "id": "7679111390027599126",
+     "handle": "adzey.films",
+     "posted": "2026-08-28",
+     "duration_s": 35,
+     "views": 15800,
+     "likes": 810,
+     "comments": 12,
+     "shares": 95,
+     "saves": 209,
+     "author_followers": 20200,
+     "author_videos": 256,
+     "author_verified": false,
+     "views_per_follower": 0.78,
+     "caption": "Ronald the hero. #ronaldmcdonald #rackaracka #ronaldmcdonaldedit #edit #fyp ",
+     "hashtags": [
+      "ronaldmcdonald",
+      "rackaracka",
+      "ronaldmcdonaldedit",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Adzey.Films",
+      "original": true,
+      "id": "7679111412296272662"
+     },
+     "fetched_at": "2026-11-28T04:00:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@2005can0/video/7516523090130570518",
+     "id": "7516523090130570518",
+     "handle": "2005can0",
+     "posted": "2025-06-16",
+     "duration_s": 32,
+     "views": 658800,
+     "likes": 74300,
+     "comments": 638,
+     "shares": 7256,
+     "saves": 18575,
+     "author_followers": 51800,
+     "author_videos": 376,
+     "author_verified": false,
+     "views_per_follower": 12.72,
+     "caption": "I loved watching them when i was kid ronald mcdonald tuff af ll #rackaracka #ronaldmcdonald #fyp #foryoupage❤️❤️ #foryoupagе #viralvideos #aftereffect #edit ",
+     "hashtags": [
+      "rackaracka",
+      "ronaldmcdonald",
+      "fyp",
+      "foryoupage❤️❤️",
+      "foryoupagе",
+      "viralvideos",
+      "aftereffect",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound - can.ae🇹🇷🇦🇹",
+      "author": "can.ae🇹🇷🇦🇹",
+      "original": false,
+      "id": "7516523088256060182"
+     },
+     "fetched_at": "2026-11-28T03:58:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Adzey.Films",
+     "seen_on": [
+      "https://www.tiktok.com/@adzey.films/video/7670240938291137814",
+      "https://www.tiktok.com/@adzey.films/video/7679111390027599126"
+     ]
+    },
+    {
+     "title": "original sound - can.ae🇹🇷🇦🇹",
+     "author": "can.ae🇹🇷🇦🇹",
+     "seen_on": [
+      "https://www.tiktok.com/@2005can0/video/7516523090130570518"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Edits are cut from RackaRacka's Ronald McDonald videos (tagged #rackaracka).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@adzey.films/video/7670240938291137814"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Same editors also do movie-character edits (Extraction, Dexter, Joker); Ronald is treated as one more 'character'.",
+     "evidence": "observed",
+     "source": "probe top videos of @adzey.films and @2005can0"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "RackaRacka Ronald McDonald videos",
+     "url": "https://www.tiktok.com/@rackaracka9",
+     "permission": "restricted",
+     "licence": "RackaRacka copyright; McDonald's trademarks.",
+     "notes": "Fan edits use it at claim risk."
+    },
+    {
+     "name": "Vintage McDonald's commercials (McDonaldland)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "McDonald's copyright.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "ronaldmcdonald",
+    "rackaracka",
+    "ronaldmcdonaldedit",
+    "edit",
+    "fyp",
+    "foryoupage❤️❤️",
+    "foryoupagе",
+    "viralvideos",
+    "aftereffect"
+   ],
+   "competition": "Observed: two small editors with one-off hits; no dedicated Ronald account found. Hypothesis: thin, novelty-driven.",
+   "risks": [
+    "Trademark/brand (McDonald's) and RackaRacka copyright",
+    "Mostly one-hit evidence"
+   ],
+   "concept_seeds": [
+    "Ronald vs Grimace boss fight, drop on the first punch",
+    "Ronald 'walk out' through a McDonald's kitchen like a UFC entrance",
+    "'Mascot aura tier list' (Ronald, Grimace, Wendy, Burger King) with beat-cut rankings"
+   ],
+   "queries_used": [
+    "mcdonalds aura edit grimace ronald",
+    "ronald mcdonald edit rackaracka #ronaldmcdonaldedit"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "railfan_train_edits",
+   "name": "Railfan train edits (Czech ČD / Polish locomotives; metro and TfL adjacent)",
+   "category": "ironic",
+   "subjects": [
+    "czech railways",
+    "ceske drahy class 151 / 371",
+    "polish trains",
+    "london underground / tfl",
+    "amsterdam metro"
+   ],
+   "summary": "Trainspotters edit their own locomotive footage with Brazilian funk/phonk and 'orbiting' camera effects. Observed: vlakoveyy (19.5K followers, a train conductor who 'makes trains look cooler') has median views close to its follower count with 160K-177K peaks. Adjacent observed hits: aahilnj's TfL strikes video (178.8K on 7.9K followers) and Meester_edits' Amsterdam Centraal metro station edit (1.2M). Hypothesis: transit is a mundane subject with a passionate, pan-European railfan audience.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "vlakoveyy",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 19500,
+      "n": 30,
+      "median_views": 19100,
+      "median_views_per_follower": 0.98,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.47,
+      "posts_per_week": 0.3,
+      "window": [
+       "2025-02-26",
+       "2026-11-11"
+      ],
+      "fetched_at": "2026-11-28T03:52:46Z"
+     }
+    },
+    {
+     "handle": "aahilnj",
+     "role": "small_outperformer",
+     "niche_share": "one video (TfL)",
+     "probe": {
+      "followers": 7931,
+      "n": 30,
+      "median_views": 5695,
+      "median_views_per_follower": 0.72,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.3,
+      "posts_per_week": 3.5,
+      "window": [
+       "2026-09-28",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:45:30Z"
+     }
+    },
+    {
+     "handle": "chielmeester",
+     "role": "established",
+     "niche_share": "one video (metro station)",
+     "probe": {
+      "followers": 684300,
+      "n": 30,
+      "median_views": 101400,
+      "median_views_per_follower": 0.15,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.13,
+      "posts_per_week": 2.6,
+      "window": [
+       "2026-09-05",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:53:04Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vlakoveyy/video/7507673921295093014",
+     "id": "7507673921295093014",
+     "handle": "vlakoveyy",
+     "posted": "2025-05-23",
+     "duration_s": 14,
+     "views": 176700,
+     "likes": 8565,
+     "comments": 263,
+     "shares": 983,
+     "saves": 1727,
+     "author_followers": 19500,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 9.06,
+     "caption": "edit of some polish trains for my polish fans🇵🇱🤩 . #vlak #train #zug #vlaky #vlaky #train #züge #pociąg #pociągi #pkpic #pkp #poland #polskiepociągi #vlakoveyy #fy #fyp #railway #polishtrains #trainspotting #trainspotter ",
+     "hashtags": [
+      "vlak",
+      "train",
+      "zug",
+      "vlaky",
+      "züge",
+      "pociąg",
+      "pociągi",
+      "pkpic",
+      "pkp",
+      "poland",
+      "polskiepociągi",
+      "vlakoveyy",
+      "fy",
+      "fyp",
+      "railway",
+      "polishtrains",
+      "trainspotting",
+      "trainspotter"
+     ],
+     "sound": {
+      "title": "SHAKE IT TO THE MAX (FLY) [REMIX]",
+      "author": "MOLIY & Shenseea & Skillibeng & Silent Addy",
+      "original": false,
+      "id": "7468711641658525713"
+     },
+     "fetched_at": "2026-11-28T03:56:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vlakoveyy/video/7497978182562319638",
+     "id": "7497978182562319638",
+     "handle": "vlakoveyy",
+     "posted": "2025-04-27",
+     "duration_s": 19,
+     "views": 160500,
+     "likes": 8717,
+     "comments": 271,
+     "shares": 2264,
+     "saves": 1246,
+     "author_followers": 19500,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 8.23,
+     "caption": "𝘰𝘳𝘣𝘪𝘵𝘪𝘯𝘨 𝘢𝘳𝘰𝘶𝘯𝘥 𝘤𝘭𝘢𝘴𝘴 151🛰️😎 . #vlak #train #zug #vlaky #trains #züge #pociag #vlakoveyy #151 #krysa #banan #class151 #railway #czechrailways #skoda #skodaplzen #trainspotter #trainspotting #trainspottingedit ",
+     "hashtags": [
+      "vlak",
+      "train",
+      "zug",
+      "vlaky",
+      "trains",
+      "züge",
+      "pociag",
+      "vlakoveyy",
+      "151",
+      "krysa",
+      "banan",
+      "class151",
+      "railway",
+      "czechrailways",
+      "skoda",
+      "skodaplzen",
+      "trainspotter",
+      "trainspotting",
+      "trainspottingedit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝙫𝙡𝙖𝙠𝙤𝙫𝙚𝙮𝙮🦅",
+      "original": true,
+      "id": "7497978183216646934"
+     },
+     "fetched_at": "2026-11-28T03:56:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vlakoveyy/video/7565968386182909206",
+     "id": "7565968386182909206",
+     "handle": "vlakoveyy",
+     "posted": "2025-10-27",
+     "duration_s": 13,
+     "views": 90300,
+     "likes": 6704,
+     "comments": 118,
+     "shares": 1524,
+     "saves": 835,
+     "author_followers": 19500,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 4.63,
+     "caption": "The beast is back😲 ČD class 371 back on R15 line🔥 Knödelpresse👑  X-Man Bastik #vlakoveyy #krusnohor #trainedit #vlak #train ",
+     "hashtags": [
+      "vlakoveyy",
+      "krusnohor",
+      "trainedit",
+      "vlak",
+      "train"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝙫𝙡𝙖𝙠𝙤𝙫𝙚𝙮𝙮🦅",
+      "original": true,
+      "id": "7565968383691246339"
+     },
+     "fetched_at": "2026-11-28T03:57:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7712597855864622358",
+     "id": "7712597855864622358",
+     "handle": "aahilnj",
+     "posted": "2026-11-26",
+     "duration_s": 6,
+     "views": 178800,
+     "likes": 36400,
+     "comments": 128,
+     "shares": 2637,
+     "saves": 942,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 22.54,
+     "caption": "strikes so bad I had to take the yellow font out #tfl #strikes #underground #london #aahilnj ",
+     "hashtags": [
+      "tfl",
+      "strikes",
+      "underground",
+      "london"
+     ],
+     "sound": {
+      "title": "suara asli - andi opi",
+      "author": "andi opi",
+      "original": true,
+      "id": "7675617829965548304"
+     },
+     "fetched_at": "2026-11-28T03:54:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chielmeester/video/7682127610154863904",
+     "id": "7682127610154863904",
+     "handle": "chielmeester",
+     "posted": "2026-09-05",
+     "duration_s": 12,
+     "views": 1200000,
+     "likes": 141500,
+     "comments": 3015,
+     "shares": 11700,
+     "saves": 24213,
+     "author_followers": 684300,
+     "author_videos": 396,
+     "author_verified": false,
+     "views_per_follower": 1.75,
+     "caption": "Amsterdam Centraal metrostation editⓂ️ #amsterdam #metrostation #edit #aftereffects #adobeaftereffects",
+     "hashtags": [
+      "amsterdam",
+      "metrostation",
+      "edit",
+      "aftereffects",
+      "adobeaftereffects"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "Meester_edits",
+      "original": true,
+      "id": "7682127631394818848"
+     },
+     "fetched_at": "2026-11-28T03:57:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "SHAKE IT TO THE MAX (FLY) [REMIX]",
+     "author": "MOLIY & Shenseea & Skillibeng & Silent Addy",
+     "seen_on": [
+      "https://www.tiktok.com/@vlakoveyy/video/7507673921295093014"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝙫𝙡𝙖𝙠𝙤𝙫𝙚𝙮𝙮🦅",
+     "seen_on": [
+      "https://www.tiktok.com/@vlakoveyy/video/7497978182562319638",
+      "https://www.tiktok.com/@vlakoveyy/video/7565968386182909206"
+     ]
+    },
+    {
+     "title": "suara asli - andi opi",
+     "author": "andi opi",
+     "seen_on": [
+      "https://www.tiktok.com/@aahilnj/video/7712597855864622358"
+     ]
+    },
+    {
+     "title": "origineel geluid",
+     "author": "Meester_edits",
+     "seen_on": [
+      "https://www.tiktok.com/@chielmeester/video/7682127610154863904"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Brazilian funk / phonk (caption: 'train edit x brazilian funk'; top sound 'SHAKE IT TO THE MAX (FLY) [REMIX]').",
+     "evidence": "verified",
+     "source": "probe sound of https://www.tiktok.com/@vlakoveyy/video/7507673921295093014"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "'Orbiting around class 151' implies a 3D orbit/rotation effect around the locomotive.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@vlakoveyy/video/7497978182562319638"
+    },
+    {
+     "aspect": "text",
+     "claim": "Locomotive class numbers and line names as captions (class 151, class 371, R15) for the railfan in-group.",
+     "evidence": "observed",
+     "source": "captions of vlakoveyy videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Self-shot trackside footage",
+     "url": "",
+     "permission": "permitted",
+     "licence": "Own footage (filming from public places).",
+     "notes": "What vlakoveyy does; the engine would need the user to supply or license such footage."
+    },
+    {
+     "name": "Wikimedia Commons railway videos",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Mostly CC BY / CC BY-SA, varies per file; no URL gathered.",
+     "notes": ""
+    },
+    {
+     "name": "Railway operators' press/media libraries (ČD, PKP, TfL)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Not checked.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "vlak",
+    "train",
+    "zug",
+    "vlaky",
+    "züge",
+    "pociąg",
+    "pociągi",
+    "pkpic",
+    "pkp",
+    "poland",
+    "polskiepociągi",
+    "vlakoveyy",
+    "fy",
+    "fyp",
+    "railway",
+    "polishtrains",
+    "trainspotting",
+    "trainspotter",
+    "trains",
+    "pociag"
+   ],
+   "competition": "Observed: #trainedit and #railfan tags are active; vlakoveyy posts rarely (0.3/week) yet holds ~1x median. Hypothesis: low competition for high-craft train edits; the audience is loyal.",
+   "risks": [
+    "Footage supply: needs real train footage (stock libraries are thin for specific classes)",
+    "Low risk otherwise"
+   ],
+   "concept_seeds": [
+    "Class 151 'orbit' intro -> phonk drop on the horn blast",
+    "Night freight passing at speed, cuts locked to wagon joints",
+    "Shinkansen vs ČD Pendolino 'aura battle' split-screen",
+    "Metro station hyperlapse edited like a heist intro"
+   ],
+   "queries_used": [
+    "train edit trainspotting phonk #trainedit",
+    "\"i make trains look cooler\" OR \"train edit\" railfan edit tiktok",
+    "japanese train edit aura"
+   ],
+   "notes": "Japanese-train-specific searches returned anime 'Zantetsu bullet train aura' content, not railfan edits; no Japanese railfan editor was evidenced."
+  },
+  {
+   "id": "ocean_liner_edits",
+   "name": "Ocean liner edits (SS United States, Britannic, Olympic class)",
+   "category": "ironic",
+   "subjects": [
+    "ss united states",
+    "hmhs britannic",
+    "rms olympic",
+    "olympic class",
+    "ss edmund fitzgerald"
+   ],
+   "summary": "Teen 'shiptok' editors make tribute/aura edits of historic ocean liners (not the Titanic film). Observed: hi._001_ (5K followers, median above follower count) and oceanlinerfan3 (3K, median ~0.9x). The SS United States farewell (the ship was being prepared for scuttling as a reef) drove a 61K-view hit. Titanic film edits (titncs, 677K) are a separate, crowded romance niche. Hypothesis: liners are a mundane-to-most subject with an intense micro-fandom.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "hi._001_",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 4996,
+      "n": 30,
+      "median_views": 5952,
+      "median_views_per_follower": 1.19,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.63,
+      "posts_per_week": 4.0,
+      "window": [
+       "2026-09-29",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T03:55:11Z"
+     }
+    },
+    {
+     "handle": "oceanlinerfan3",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 3065,
+      "n": 30,
+      "median_views": 2766,
+      "median_views_per_follower": 0.9,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.43,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-02-15",
+       "2026-08-24"
+      ],
+      "fetched_at": "2026-11-28T03:53:09Z"
+     }
+    },
+    {
+     "handle": "olympictitanicbritannic",
+     "role": "small_outperformer",
+     "niche_share": "most (inactive since 2024-04)",
+     "probe": {
+      "followers": 9533,
+      "n": 30,
+      "median_views": 19000,
+      "median_views_per_follower": 1.99,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.73,
+      "posts_per_week": 0.2,
+      "window": [
+       "2021-11-21",
+       "2024-04-15"
+      ],
+      "fetched_at": "2026-11-28T03:57:35Z"
+     }
+    },
+    {
+     "handle": "titncs",
+     "role": "established",
+     "niche_share": "most (Titanic film romance edits)",
+     "probe": {
+      "followers": 677200,
+      "n": 30,
+      "median_views": 313150,
+      "median_views_per_follower": 0.46,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.37,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-05-04",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:53:46Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hi._001_/video/7707125995995811102",
+     "id": "7707125995995811102",
+     "handle": "hi._001_",
+     "posted": "2026-11-12",
+     "duration_s": 16,
+     "views": 61300,
+     "likes": 5305,
+     "comments": 244,
+     "shares": 403,
+     "saves": 1398,
+     "author_followers": 4996,
+     "author_videos": 212,
+     "author_verified": false,
+     "views_per_follower": 12.27,
+     "caption": "Goodbye, SS United States. I was your biggest fan, I’ll miss you, you deserved so, so much better. #shiptok #fyp #ships #oceanliner #ssunitedstates ",
+     "hashtags": [
+      "shiptok",
+      "fyp",
+      "ships",
+      "oceanliner",
+      "ssunitedstates"
+     ],
+     "sound": {
+      "title": "sonido original",
+      "author": "hi",
+      "original": true,
+      "id": "7707126053700979486"
+     },
+     "fetched_at": "2026-11-28T03:57:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hi._001_/video/7695631479228976415",
+     "id": "7695631479228976415",
+     "handle": "hi._001_",
+     "posted": "2026-10-12",
+     "duration_s": 34,
+     "views": 42400,
+     "likes": 5967,
+     "comments": 91,
+     "shares": 395,
+     "saves": 1455,
+     "author_followers": 4996,
+     "author_videos": 212,
+     "author_verified": false,
+     "views_per_follower": 8.49,
+     "caption": "I swear the quality looked better in CapCut but sigh another mid edit again, gonna try just doing edits when I feel motivated and have good idea. . . . #shiptok #fyp #oceanliners #ship #titanic ",
+     "hashtags": [
+      "shiptok",
+      "fyp",
+      "oceanliners",
+      "ship",
+      "titanic"
+     ],
+     "sound": {
+      "title": "original sound - hi",
+      "author": "hi",
+      "original": false,
+      "id": "7695631553854147359"
+     },
+     "fetched_at": "2026-11-28T03:57:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@oceanlinerfan3/video/7612083201682509076",
+     "id": "7612083201682509076",
+     "handle": "oceanlinerfan3",
+     "posted": "2026-03-01",
+     "duration_s": 148,
+     "views": 22800,
+     "likes": 706,
+     "comments": 102,
+     "shares": 70,
+     "saves": 265,
+     "author_followers": 3065,
+     "author_videos": 170,
+     "author_verified": false,
+     "views_per_follower": 7.44,
+     "caption": "I know I'm a little late, but here's the animation | Special HMHS Britannic Birthday Animation | By: Oceanic.Edits | DIRECTED BY MIKE BRADY 🥹✌️❤️‍🩹🌹🔥🔥 | Characters: RMS Olympic, RMS Titanic, HMHS Britannic (Olympic Class), RMS Lusitania, RMS Mauretania, RMS Aquitania (Lusitania Class, or The Greyhounds) | Made in Brazil, ok? | Hashtags: #fyp #foryoupage #Ship #titanic #oceanliners ",
+     "hashtags": [
+      "fyp",
+      "foryoupage",
+      "ship",
+      "titanic",
+      "oceanliners"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "𝑶𝒄𝒆𝒂𝒏𝒊𝒄 ☆",
+      "original": true,
+      "id": "7612083275427367688"
+     },
+     "fetched_at": "2026-11-28T03:58:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@oceanlinerfan3/video/7613813435234618644",
+     "id": "7613813435234618644",
+     "handle": "oceanlinerfan3",
+     "posted": "2026-03-05",
+     "duration_s": 19,
+     "views": 19900,
+     "likes": 1278,
+     "comments": 38,
+     "shares": 101,
+     "saves": 408,
+     "author_followers": 3065,
+     "author_videos": 170,
+     "author_verified": false,
+     "views_per_follower": 6.49,
+     "caption": "SS America Edit | Song: I Like The Way You Kiss Me | By: Oceanic.Edits | Made in Brazil, ok? | 12:43 | HashTags: #Ship #foryoupage #fyp #edit #creatorsearchinsight ",
+     "hashtags": [
+      "ship",
+      "foryoupage",
+      "fyp",
+      "edit",
+      "creatorsearchinsight"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "𝑶𝒄𝒆𝒂𝒏𝒊𝒄 ☆",
+      "original": true,
+      "id": "7613813546190654216"
+     },
+     "fetched_at": "2026-11-28T03:58:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "sonido original",
+     "author": "hi",
+     "seen_on": [
+      "https://www.tiktok.com/@hi._001_/video/7707125995995811102"
+     ]
+    },
+    {
+     "title": "original sound - hi",
+     "author": "hi",
+     "seen_on": [
+      "https://www.tiktok.com/@hi._001_/video/7695631479228976415"
+     ]
+    },
+    {
+     "title": "som original",
+     "author": "𝑶𝒄𝒆𝒂𝒏𝒊𝒄 ☆",
+     "seen_on": [
+      "https://www.tiktok.com/@oceanlinerfan3/video/7612083201682509076",
+      "https://www.tiktok.com/@oceanlinerfan3/video/7613813435234618644"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Mix of 3D animations/simulations (e.g. Britannic sinking animation) and archival photos; made in CapCut.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@oceanlinerfan3/video/7612083201682509076 and https://www.tiktok.com/@hi._001_/video/7695631479228976415"
+    },
+    {
+     "aspect": "music",
+     "claim": "Pop/romantic songs (e.g. 'I Like The Way You Kiss Me') rather than phonk; tribute/emotional tone.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@oceanlinerfan3/video/7613813435234618644"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Archival photographs of pre-1930 liners",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Many pre-1930 photos are public domain in the US; check each (no URL gathered).",
+     "notes": ""
+    },
+    {
+     "name": "Titanic (1997) / Britannic (2000) films",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Studio copyright.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "shiptok",
+    "fyp",
+    "ships",
+    "oceanliner",
+    "ssunitedstates",
+    "oceanliners",
+    "ship",
+    "titanic",
+    "foryoupage",
+    "edit",
+    "creatorsearchinsight"
+   ],
+   "competition": "Observed: several small accounts, mutual tagging ('By: Oceanic.Edits'); no big account except Titanic-film editors. Hypothesis: small total audience ceiling.",
+   "risks": [
+    "Maritime disasters involve real deaths; avoid gleeful sinking edits",
+    "Small audience ceiling"
+   ],
+   "concept_seeds": [
+    "SS United States: 1952 Blue Riband record speed -> decades rusting -> final tow, drop on the record title card",
+    "Olympic-class sisters 'aura ranking' (Olympic, Titanic, Britannic)",
+    "Edmund Fitzgerald with a Lightfoot-free original score, storm build to the drop"
+   ],
+   "queries_used": [
+    "titanic edit #titanicedit #shipedit",
+    "ocean liner edit lusitania britannic edit"
+   ],
+   "notes": "olympictitanicbritannic shows the niche has held up since 2021 (Britannic sinking anniversary posts), but it has been inactive since 2024."
+  },
+  {
+   "id": "everyday_object_cinematic_edits",
+   "name": "Everyday objects edited like supercars (hammer, garbage bins, ducks, goats: Meester_edits style)",
+   "category": "ironic",
+   "subjects": [
+    "hammer",
+    "garbage bins",
+    "duck",
+    "goat",
+    "tractor",
+    "pancake",
+    "amsterdam metro station"
+   ],
+   "summary": "Hyper-cinematic After Effects edits (speed ramps, 3D camera, flares) of completely mundane things. Observed: Meester_edits (684K followers, Dutch) gets 0.6M-2.6M on a hammer, a duck, a goat, an ice cream. No small imitator was evidenced. Hypothesis: the format is portable and subject-agnostic, ideal for an engine, but this slice only shows one established account.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "chielmeester",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 684300,
+      "n": 30,
+      "median_views": 101400,
+      "median_views_per_follower": 0.15,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.13,
+      "posts_per_week": 2.6,
+      "window": [
+       "2026-09-05",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:53:04Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chielmeester/video/7701100170850716961",
+     "id": "7701100170850716961",
+     "handle": "chielmeester",
+     "posted": "2026-10-26",
+     "duration_s": 13,
+     "views": 2600000,
+     "likes": 370300,
+     "comments": 6702,
+     "shares": 32600,
+     "saves": 39539,
+     "author_followers": 684300,
+     "author_videos": 396,
+     "author_verified": false,
+     "views_per_follower": 3.8,
+     "caption": "Hammer edit🛠️ #hammer #edit #aftereffects #adobeaftereffects",
+     "hashtags": [
+      "hammer",
+      "edit",
+      "aftereffects",
+      "adobeaftereffects"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "Meester_edits",
+      "original": true,
+      "id": "7701100172855511841"
+     },
+     "fetched_at": "2026-11-28T03:58:54Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chielmeester/video/7685816220469284128",
+     "id": "7685816220469284128",
+     "handle": "chielmeester",
+     "posted": "2026-09-15",
+     "duration_s": 9,
+     "views": 783800,
+     "likes": 84500,
+     "comments": 959,
+     "shares": 26900,
+     "saves": 8719,
+     "author_followers": 684300,
+     "author_videos": 396,
+     "author_verified": false,
+     "views_per_follower": 1.15,
+     "caption": "Goat edit🐐 #goat #edit #aftereffects #adobeaftereffects",
+     "hashtags": [
+      "goat",
+      "edit",
+      "aftereffects",
+      "adobeaftereffects"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "Meester_edits",
+      "original": true,
+      "id": "7685816235192306464"
+     },
+     "fetched_at": "2026-11-28T03:59:11Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chielmeester/video/7692093765418290464",
+     "id": "7692093765418290464",
+     "handle": "chielmeester",
+     "posted": "2026-10-02",
+     "duration_s": 11,
+     "views": 721100,
+     "likes": 107000,
+     "comments": 1251,
+     "shares": 46900,
+     "saves": 12178,
+     "author_followers": 684300,
+     "author_videos": 396,
+     "author_verified": false,
+     "views_per_follower": 1.05,
+     "caption": "Duck edit🦆 #duck #edit #aftereffects #adobeaftereffects ",
+     "hashtags": [
+      "duck",
+      "edit",
+      "aftereffects",
+      "adobeaftereffects"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "Meester_edits",
+      "original": true,
+      "id": "7692093776390605600"
+     },
+     "fetched_at": "2026-11-28T03:59:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "origineel geluid",
+     "author": "Meester_edits",
+     "seen_on": [
+      "https://www.tiktok.com/@chielmeester/video/7701100170850716961",
+      "https://www.tiktok.com/@chielmeester/video/7685816220469284128",
+      "https://www.tiktok.com/@chielmeester/video/7692093765418290464"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Self-shot footage of a single object per video; the object is the only subject.",
+     "evidence": "observed",
+     "source": "captions of chielmeester videos ('Hammer edit', 'Duck edit', 'Garbage bins edit')"
+    },
+    {
+     "aspect": "music",
+     "claim": "Uses 'origineel geluid' (own audio), not trending sounds.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Caption is just '<object> edit<emoji> #object #edit #aftereffects': the subject alone is the hook.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@chielmeester/video/7701100170850716961"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Self-shot object footage",
+     "url": "",
+     "permission": "permitted",
+     "licence": "Own footage.",
+     "notes": "Cheapest niche to supply legally."
+    },
+    {
+     "name": "Free stock (Pexels/Pixabay)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Pexels/Pixabay licences generally allow reuse; not verified here.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "hammer",
+    "edit",
+    "aftereffects",
+    "adobeaftereffects",
+    "goat",
+    "duck"
+   ],
+   "competition": "Observed: one dominant established creator (who also sells an editing course). Hypothesis: copycats exist but none surfaced in search.",
+   "risks": [
+    "Dominant creator; format could be seen as a copy",
+    "Weak small-account evidence"
+   ],
+   "concept_seeds": [
+    "Office stapler edited like a Bugatti reveal",
+    "Shopping trolley drift edit in an empty car park",
+    "Dutch storm-surge barrier (Maeslantkering) closing, edited as a mecha transformation"
+   ],
+   "queries_used": [
+    "construction excavator edit phonk",
+    "excavator edit meester_edits",
+    "hammer edit after effects chielmeester style object edit"
+   ],
+   "notes": "Kept because it is the purest example of the slice's concept and the engine can produce it from self-shot or stock footage."
+  },
+  {
+   "id": "bird_aura_tuff_edits",
+   "name": "'Tuffest bird' seagull / razorbill / pigeon aura edits",
+   "category": "ironic",
+   "subjects": [
+    "seagull",
+    "razorbill",
+    "pigeon",
+    "shoebill"
+   ],
+   "summary": "Birds given 'tuff' aura treatment (slow-mo stare, rap/phonk drop). Observed: daking069 (4.5K followers) got 14.3M on 'tuffest bird' (seagull + razorbill); txg_euw (6.5K, a League of Legends montage account) got 232K on 'Tuff pigeon doctor aura farming'. Two different small accounts, one hit each. Hypothesis: animals with menacing faces read as 'aura' without context, so the format is cheap and universal.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "daking069",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 4536,
+      "n": 5,
+      "median_views": 746400,
+      "median_views_per_follower": 164.55,
+      "share_over_100k": 0.6,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.1,
+      "window": [
+       "2025-04-24",
+       "2026-07-16"
+      ],
+      "fetched_at": "2026-11-28T03:55:20Z"
+     }
+    },
+    {
+     "handle": "txg_euw",
+     "role": "one_hit",
+     "niche_share": "one video (account is mostly League of Legends Yone montages)",
+     "probe": {
+      "followers": 6539,
+      "n": 30,
+      "median_views": 92650,
+      "median_views_per_follower": 14.17,
+      "share_over_100k": 0.43,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-06-08",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:58:24Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@daking069/video/7501514243334868267",
+     "id": "7501514243334868267",
+     "handle": "daking069",
+     "posted": "2025-05-07",
+     "duration_s": 12,
+     "views": 14300000,
+     "likes": 1400000,
+     "comments": 4510,
+     "shares": 223000,
+     "saves": 150418,
+     "author_followers": 4536,
+     "author_videos": 3,
+     "author_verified": false,
+     "views_per_follower": 3152.56,
+     "caption": "tuffest bird #fyp#viral#seagull #razorbill #tuff #unexpectededit #seagulls #tuffedit #yeat  #creatorsearchinsights #massfollowing🔥🔥 ",
+     "hashtags": [
+      "fyp",
+      "viral",
+      "seagull",
+      "razorbill",
+      "tuff",
+      "unexpectededit",
+      "seagulls",
+      "tuffedit",
+      "yeat",
+      "creatorsearchinsights",
+      "massfollowing🔥🔥"
+     ],
+     "sound": {
+      "title": "original sound - wang.audios",
+      "author": "wang.audios",
+      "original": false,
+      "id": "7474236715306126102"
+     },
+     "fetched_at": "2026-11-28T03:58:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@txg_euw/video/7613450322236722454",
+     "id": "7613450322236722454",
+     "handle": "txg_euw",
+     "posted": "2026-03-04",
+     "duration_s": 8,
+     "views": 232200,
+     "likes": 22500,
+     "comments": 32,
+     "shares": 2175,
+     "saves": 1112,
+     "author_followers": 6539,
+     "author_videos": 69,
+     "author_verified": false,
+     "views_per_follower": 35.51,
+     "caption": "Tuff pigeon doctor aura farming #pigeon #pigeondoctor#meme#yone #leagueoflegends #yoneedit #edit #yoneloledit",
+     "hashtags": [
+      "pigeon",
+      "pigeondoctor",
+      "meme",
+      "yone",
+      "leagueoflegends",
+      "yoneedit",
+      "edit",
+      "yoneloledit"
+     ],
+     "sound": {
+      "title": "son original - Tug",
+      "author": "Tug",
+      "original": true,
+      "id": "7613450346077096726"
+     },
+     "fetched_at": "2026-11-28T04:00:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - wang.audios",
+     "author": "wang.audios",
+     "seen_on": [
+      "https://www.tiktok.com/@daking069/video/7501514243334868267"
+     ]
+    },
+    {
+     "title": "son original - Tug",
+     "author": "Tug",
+     "seen_on": [
+      "https://www.tiktok.com/@txg_euw/video/7613450322236722454"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Caption tags #unexpectededit #tuff; audio from an audio-supplier account ('original sound - wang.audios').",
+     "evidence": "verified",
+     "source": "probe of https://www.tiktok.com/@daking069/video/7501514243334868267"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wildlife footage on Wikimedia Commons / own footage",
+     "url": "",
+     "permission": "unclear",
+     "licence": "CC licences vary per file; not checked.",
+     "notes": "Wildlife is easy to source legally compared with film footage."
+    }
+   ],
+   "hashtags": [
+    "fyp",
+    "viral",
+    "seagull",
+    "razorbill",
+    "tuff",
+    "unexpectededit",
+    "seagulls",
+    "tuffedit",
+    "yeat",
+    "creatorsearchinsights",
+    "massfollowing🔥🔥",
+    "pigeon",
+    "pigeondoctor",
+    "meme",
+    "yone",
+    "leagueoflegends",
+    "yoneedit",
+    "edit",
+    "yoneloledit"
+   ],
+   "competition": "Observed (search results): many 'bird aura' / 'rating birds by aura' discover pages; two small accounts with one-off hits probed. Hypothesis: crowded with one-off posts; no dedicated small bird-aura account evidenced.",
+   "risks": [
+    "One-hit evidence per account (daking069 hit is from 2025-05; txg_euw's from 2026-03)",
+    "Low risk otherwise"
+   ],
+   "concept_seeds": [
+    "Shoebill stork stare-down with bass drop on the bill clack",
+    "'Birds ranked by aura' with beat-cut tiers",
+    "Seagull stealing chips edited as a heist"
+   ],
+   "queries_used": [
+    "\"tuff\" edit pigeon OR seagull OR goose #edit #aura",
+    "seagull edit tuffest bird"
+   ],
+   "notes": "Capybara ('aura farming' capybara) checked too: mr.capybara81 (2.3K followers) median 0.4 views/follower in 2025, too weak to list separately."
+  },
+  {
+   "id": "aura_of_letter_template",
+   "name": "'The Aura of Letter X' template (characters sharing an initial)",
+   "category": "ironic",
+   "subjects": [
+    "aura of letter m",
+    "aura of letter v",
+    "aura of letter e",
+    "aura of letter t"
+   ],
+   "summary": "A subject-agnostic ironic template: every character whose name starts with one letter gets an aura shot, set to Brazilian 'montagem'. Observed: xeditz74 (84K followers) has median 272K views and 10.3M on letter M. Others copy it (e.g. 'Aura of Letter O' with Obama, 'Aura of Letter T' with Tung Tung Sahur). Hypothesis: the list format plus 'who's missing?' comments drive replays and engagement.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "xeditz74",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 84000,
+      "n": 30,
+      "median_views": 272400,
+      "median_views_per_follower": 3.24,
+      "share_over_100k": 0.6,
+      "share_over_followers": 0.6,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-11-09",
+       "2026-10-06"
+      ],
+      "fetched_at": "2026-11-28T03:53:35Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xeditz74/video/7572694025812053270",
+     "id": "7572694025812053270",
+     "handle": "xeditz74",
+     "posted": "2025-11-14",
+     "duration_s": 24,
+     "views": 10300000,
+     "likes": 699200,
+     "comments": 9341,
+     "shares": 21800,
+     "saves": 64820,
+     "author_followers": 84000,
+     "author_videos": 74,
+     "author_verified": false,
+     "views_per_follower": 122.62,
+     "caption": "The Aura Of Letter \"M\" ☠️🔥 Pt.2 #LetterM #PhonkEdit #AuraEdit #SigmaVibes #ViralEdit ",
+     "hashtags": [
+      "letterm",
+      "phonkedit",
+      "auraedit",
+      "sigmavibes",
+      "viraledit"
+     ],
+     "sound": {
+      "title": "MONTAGEM RUGADA. Unreleased",
+      "author": "cape.",
+      "original": true,
+      "id": "7538178893551897350"
+     },
+     "fetched_at": "2026-11-28T04:00:38Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@xeditz74/video/7573062529279085846",
+     "id": "7573062529279085846",
+     "handle": "xeditz74",
+     "posted": "2025-11-15",
+     "duration_s": 25,
+     "views": 4300000,
+     "likes": 274000,
+     "comments": 3904,
+     "shares": 5828,
+     "saves": 21608,
+     "author_followers": 84000,
+     "author_videos": 74,
+     "author_verified": false,
+     "views_per_follower": 51.19,
+     "caption": "The Aura Of Letter \"V\" ☠️🔥 #LetterV #PhonkEdit #AuraEdit #SigmaVibes #ViralEdit ",
+     "hashtags": [
+      "letterv",
+      "phonkedit",
+      "auraedit",
+      "sigmavibes",
+      "viraledit"
+     ],
+     "sound": {
+      "title": "MONTAGEM RUGADA. Unreleased",
+      "author": "cape.",
+      "original": true,
+      "id": "7538178893551897350"
+     },
+     "fetched_at": "2026-11-28T04:00:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "MONTAGEM RUGADA. Unreleased",
+     "author": "cape.",
+     "seen_on": [
+      "https://www.tiktok.com/@xeditz74/video/7572694025812053270",
+      "https://www.tiktok.com/@xeditz74/video/7573062529279085846"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "One sound across the series: 'MONTAGEM RUGADA. Unreleased'.",
+     "evidence": "verified",
+     "source": "probe sound fields of xeditz74 videos"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Numbered parts per letter (Pt.2, Pt.3) and a fixed hashtag set (#PhonkEdit #AuraEdit #SigmaVibes).",
+     "evidence": "observed",
+     "source": "captions of xeditz74 videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Cartoon/anime/film characters",
+     "url": "",
+     "permission": "restricted",
+     "licence": "Studio copyright.",
+     "notes": "Could be re-skinned with public-domain subjects (historical figures by initial) to avoid IP."
+    }
+   ],
+   "hashtags": [
+    "letterm",
+    "phonkedit",
+    "auraedit",
+    "sigmavibes",
+    "viraledit",
+    "letterv"
+   ],
+   "competition": "Observed: the creator account plus copycats (xsielas.edits 'Aura of Letter O', modfypfreaky 'Aura of Letter T' found in search). Hypothesis: template peaked late 2025.",
+   "risks": [
+    "Heavy use of copyrighted characters",
+    "Template may be past peak (top hits 2025-11/12)"
+   ],
+   "concept_seeds": [
+    "'Aura of letter N' with only historical figures (Napoleon, Nelson, Nero, Newton): public-domain portraits",
+    "'Aura of letter C' for companies/mascots (Costco, Clippy, Colonel Sanders)",
+    "Letter series as a recurring weekly format for an ironic account"
+   ],
+   "queries_used": [
+    "capybara aura edit phonk",
+    "moo deng edit aura phonk",
+    "obama aura edit",
+    "tung tung sahur aura edit"
+   ],
+   "notes": "It is a format, not a subject; listed because it is the most transferable ironic template found."
+  },
+  {
+   "id": "uk_student_internship_larp",
+   "name": "UK student / internship 'larp' edits (Koxbridge, LSE, Google SWE, TfL strikes)",
+   "category": "ironic",
+   "subjects": [
+    "aahilnj",
+    "lse",
+    "kcl",
+    "oxbridge",
+    "swe internships",
+    "tfl"
+   ],
+   "summary": "Self-aware 'certified larp' student creator giving aura treatment to internship offers, university rivalries and London commuting. Observed: aahilnj (7.9K followers) median 5.7K views (0.72 per follower), one 178.8K TfL strikes hit. Hypothesis: works as personality-driven content; hard for an automated account to replicate without a face.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "aahilnj",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 7931,
+      "n": 30,
+      "median_views": 5695,
+      "median_views_per_follower": 0.72,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.3,
+      "posts_per_week": 3.5,
+      "window": [
+       "2026-09-28",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:45:30Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7712597855864622358",
+     "id": "7712597855864622358",
+     "handle": "aahilnj",
+     "posted": "2026-11-26",
+     "duration_s": 6,
+     "views": 178800,
+     "likes": 36400,
+     "comments": 128,
+     "shares": 2637,
+     "saves": 942,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 22.54,
+     "caption": "strikes so bad I had to take the yellow font out #tfl #strikes #underground #london #aahilnj ",
+     "hashtags": [
+      "tfl",
+      "strikes",
+      "underground",
+      "london"
+     ],
+     "sound": {
+      "title": "suara asli - andi opi",
+      "author": "andi opi",
+      "original": true,
+      "id": "7675617829965548304"
+     },
+     "fetched_at": "2026-11-28T03:54:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7693561307991411991",
+     "id": "7693561307991411991",
+     "handle": "aahilnj",
+     "posted": "2026-10-06",
+     "duration_s": 106,
+     "views": 42300,
+     "likes": 4606,
+     "comments": 77,
+     "shares": 182,
+     "saves": 740,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 5.33,
+     "caption": "Larped a bit too hard #swe #internship #returnoffer #google #kcl",
+     "hashtags": [
+      "swe",
+      "internship",
+      "returnoffer",
+      "google",
+      "kcl"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "aahil",
+      "original": true,
+      "id": "7693561337665882902"
+     },
+     "fetched_at": "2026-11-28T04:01:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aahilnj/video/7709128614725324054",
+     "id": "7709128614725324054",
+     "handle": "aahilnj",
+     "posted": "2026-11-17",
+     "duration_s": 61,
+     "views": 15800,
+     "likes": 1738,
+     "comments": 26,
+     "shares": 273,
+     "saves": 150,
+     "author_followers": 7931,
+     "author_videos": 296,
+     "author_verified": false,
+     "views_per_follower": 1.99,
+     "caption": "Lore accurate LSE student #lse #londonsocialexperiment #university #kcl #aahilnj",
+     "hashtags": [
+      "lse",
+      "londonsocialexperiment",
+      "university",
+      "kcl"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "aahil",
+      "original": true,
+      "id": "7709128816530246422"
+     },
+     "fetched_at": "2026-11-28T04:01:35Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "suara asli - andi opi",
+     "author": "andi opi",
+     "seen_on": [
+      "https://www.tiktok.com/@aahilnj/video/7712597855864622358"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "aahil",
+     "seen_on": [
+      "https://www.tiktok.com/@aahilnj/video/7693561307991411991",
+      "https://www.tiktok.com/@aahilnj/video/7709128614725324054"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Self-deprecating captions ('Larped a bit too hard', 'Lore accurate LSE student') and an in-joke university nickname system (Koxbridge, Woxbridge, NJ1).",
+     "evidence": "observed",
+     "source": "probe captions of @aahilnj"
+    },
+    {
+     "aspect": "music",
+     "claim": "Mostly 'original sound'; the TfL hit uses 'suara asli - andi opi'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Creator's own footage",
+     "url": "",
+     "permission": "permitted",
+     "licence": "Own footage.",
+     "notes": "Not available to the engine."
+    }
+   ],
+   "hashtags": [
+    "tfl",
+    "strikes",
+    "underground",
+    "london",
+    "swe",
+    "internship",
+    "returnoffer",
+    "google",
+    "kcl",
+    "lse",
+    "londonsocialexperiment",
+    "university"
+   ],
+   "competition": "Observed: only this account probed (brief's starting example). Hypothesis: many student larp creators exist but are face-led.",
+   "risks": [
+    "Personality-driven, poor fit for faceless automation",
+    "Must not mock real private students"
+   ],
+   "concept_seeds": [
+    "'Return offer secured' edit: Canary Wharf night shots, drop on the offer email",
+    "TfL strike commute edited as a survival film",
+    "Uni league table as an aura ranking"
+   ],
+   "queries_used": [
+    "\"larp\" edit finance bro quant student aura",
+    "consultant mckinsey edit larp"
+   ],
+   "notes": "McKinsey/consulting searches returned an econpill corporate edit (other slice) and meme skits, not small ironic-edit accounts."
+  },
+  {
+   "id": "farm_machinery_edits",
+   "name": "Farm machinery edits (John Deere / Fendt, Hungarian socialist-era 'TSZ' machines)",
+   "category": "ironic",
+   "subjects": [
+    "john deere",
+    "fendt",
+    "tractors",
+    "combine harvesters",
+    "hungarian tsz era machinery"
+   ],
+   "summary": "Farm machinery edits with phonk or folk songs; a Hungarian account posts nostalgic edits of collective-farm (TSZ) era machines. Observed: lorinc_234 (36.9K) gets 110K-180K on its top posts but median 0.4 views per follower; fendtpower (209K) is established and inactive since 2025-01. Hypothesis: steady farmer audience, low virality.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "lorinc_234",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 36900,
+      "n": 30,
+      "median_views": 14850,
+      "median_views_per_follower": 0.4,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.43,
+      "posts_per_week": 0.9,
+      "window": [
+       "2025-12-19",
+       "2026-08-13"
+      ],
+      "fetched_at": "2026-11-28T03:57:06Z"
+     }
+    },
+    {
+     "handle": ".fendtpower",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 208700,
+      "n": 30,
+      "median_views": 16850,
+      "median_views_per_follower": 0.08,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.1,
+      "posts_per_week": 0.9,
+      "window": [
+       "2024-05-15",
+       "2025-01-11"
+      ],
+      "fetched_at": "2026-11-28T03:56:30Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lorinc_234/video/7640512576178146582",
+     "id": "7640512576178146582",
+     "handle": "lorinc_234",
+     "posted": "2026-05-16",
+     "duration_s": 60,
+     "views": 179700,
+     "likes": 10400,
+     "comments": 105,
+     "shares": 1377,
+     "saves": 1276,
+     "author_followers": 36900,
+     "author_videos": 186,
+     "author_verified": false,
+     "views_per_follower": 4.87,
+     "caption": "#tsz #tszidők #régiidőkgépei #mezőgazdaság #foryou ",
+     "hashtags": [
+      "tsz",
+      "tszidők",
+      "régiidőkgépei",
+      "mezőgazdaság",
+      "foryou"
+     ],
+     "sound": {
+      "title": "Sárgul Már A Kukoricaszár",
+      "author": "3+2+Zoli Bugyi",
+      "original": false,
+      "id": "6973831073973962753"
+     },
+     "fetched_at": "2026-11-28T03:59:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Sárgul Már A Kukoricaszár",
+     "author": "3+2+Zoli Bugyi",
+     "seen_on": [
+      "https://www.tiktok.com/@lorinc_234/video/7640512576178146582"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "lorinc_234 uses one Hungarian song on every top post ('Sárgul Már A Kukoricaszár').",
+     "evidence": "verified",
+     "source": "probe sound fields of @lorinc_234"
+    },
+    {
+     "aspect": "music",
+     "claim": "Phonk + trollface tractor edits exist (John Deere 6830).",
+     "evidence": "observed",
+     "source": "search snippet for 'john deere edit #farmedit' (TikTok discover pages)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Own farm footage / manufacturer press kits",
+     "url": "",
+     "permission": "unclear",
+     "licence": "Manufacturer media terms not checked.",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "tsz",
+    "tszidők",
+    "régiidőkgépei",
+    "mezőgazdaság",
+    "foryou"
+   ],
+   "competition": "Observed: #farmedit tag promoted by dealers (heritagetractor); several mid-size accounts. Hypothesis: niche but loyal; not a breakout niche.",
+   "risks": [
+    "Low virality evidence",
+    "Manufacturer trademarks"
+   ],
+   "concept_seeds": [
+    "Harvest at golden hour: combine reveal with a drop on the header engaging",
+    "Socialist-era tractor nostalgia with archival photos and a folk-song build",
+    "Tractor vs supercar 'aura battle'"
+   ],
+   "queries_used": [
+    "tractor edit phonk farm edit #farmedit",
+    "fendt edit tractor #fendtedit",
+    "john deere edit #farmedit #agriculture edit tractor phonk"
+   ],
+   "notes": ""
+  }
+ ]
+}

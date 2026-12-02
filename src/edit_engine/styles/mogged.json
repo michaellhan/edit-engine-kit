@@ -1,0 +1,104 @@
+{
+  "name": "mogged",
+  "description": "Mogged edit (user reference: bradpitt_fire, 8.5M views, assets/references/mogged/): photos of the subject next to other famous men; on a hit a black bar with red MOGGED pops onto the other man's eyes (edit_engine.mog). Then a montage of the subject alone. Natural colour, no grade, no flashes or titles; the meme sound carries it.",
+  "keywords": [
+    "mogged",
+    "mog",
+    "looksmaxxing",
+    "comparison",
+    "meme"
+  ],
+  "motion": {
+    "kenburns": 0.0,
+    "punch_scale": 1.0,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 0.0,
+    "flash_frames": 2,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 6,
+    "max_per_second": 0.0
+  },
+  "grade": {
+    "contrast": 1.04,
+    "saturate": 1.04,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.12,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Inter",
+        "color": "#f2f2f0",
+        "weight": 600,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": true,
+        "emphasis": "bright",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.14,
+        "shadow": "glow"
+      },
+      "title": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "tracking": 0.04,
+        "shadow": "glow"
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#f2f2f0",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 0.0,
+    "target_lufs": -10.0
+  }
+}

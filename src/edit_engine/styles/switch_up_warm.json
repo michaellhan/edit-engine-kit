@@ -1,0 +1,92 @@
+{
+  "name": "switch_up_warm",
+  "description": "The switch-up (bait song cut dead, the taunt line on black, the drop) for warm, low-key footage: Whiplash's amber stage, sunlit sand and firelight. Same cut, impacts and text as switch_up, but the grade keeps the film's own warmth and lifts exposure instead of crushing it (the batch A critic's 'under-exposed footage' note): brightness 1.16, near-neutral contrast, light amber tint, softer vignette.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.12,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.95,
+    "flash_frames": 3,
+    "flash_color": "#fff6ea",
+    "shake_px": 8,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.03,
+    "saturate": 0.92,
+    "brightness": 1.16,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#3a2614",
+    "tintOpacity": 0.1,
+    "tintBlend": "soft-light",
+    "vignette": 0.2,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Bebas Neue",
+        "color": "#ffffff",
+        "weight": 400,
+        "size": 110,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "none",
+        "shadow": "glow"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 2.0,
+    "target_lufs": -9.0
+  }
+}

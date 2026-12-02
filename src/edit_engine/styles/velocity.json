@@ -1,0 +1,110 @@
+{
+  "name": "velocity",
+  "description": "Velocity look (any topic): pure speed and impact. A one-line hook (a commentator call, a quote cut short, or straight in on the music), then a relentless beat-locked montage: one beat per cut on instant shots, half-beat double hits in the last bar before the drop and at the payoff, motion in every frame (a player in flight, a jet passing, a blade swing, a crowd erupting), each shot's motion peak on the beat. One speed ramp on the edit's best action shot, a white flash on the drop and at 1-2 chapter turns, axial punch-ins on hits. Bright, punchy, saturated grade, full 9:16 frame. Fast energetic music (phonk, drill, trap, hard EDM) and the cut follows its hits. Bold condensed type: a single word slammed on a hit, or none.",
+  "keywords": [
+    "velocity",
+    "speed",
+    "hype",
+    "fast",
+    "highlights"
+  ],
+  "cut": {
+    "beats_per_cut": {
+      "low": 2,
+      "mid": 1,
+      "high": 1
+    },
+    "intro_hold_beats": 2,
+    "min_clip_s": 0.25,
+    "max_clip_s": 2.0
+  },
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.14,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 0.9,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 10,
+    "shake_frames": 5,
+    "max_per_second": 1.0
+  },
+  "grade": {
+    "contrast": 1.22,
+    "saturate": 1.3,
+    "brightness": 1.02,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#ff5a1f",
+    "tintOpacity": 0.06,
+    "tintBlend": "soft-light",
+    "vignette": 0.28,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": true,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f0",
+        "weight": 600,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": true,
+        "emphasis": "color",
+        "emph_color": "#F2D21B",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 3.0,
+    "target_lufs": -9.0
+  }
+}

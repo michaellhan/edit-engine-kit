@@ -1,0 +1,204 @@
+{
+ "version": 1,
+ "updated": "2026-11-29",
+ "about": "The user's artistic taste as principles with evidence, not a list of ratings. Curated by hand from the user's words and verdicts; `python -m edit_engine.taste ingest` attaches new ratings to items and recomputes the technique / form / lane statistics; `report` writes docs/TASTE.md; `brief` prints the block every director prompt and spec author reads; `check` runs the measurable principles on a finished edit. A principle's confidence moves with evidence: each verdict that fits it supports it, each that contradicts it is listed under `against`.",
+ "principles": [
+  {
+   "id": "meaning-before-effect",
+   "statement": "A technique is only good when it says something about this subject. The premise picks the technique, never the reverse.",
+   "why": "Every loved avant form was a metaphor for its subject (memory double-exposed over Trinity; a mathematician made of his words; a portal into NVIDIA). Every rejected one was decoration the user could not connect to the subject.",
+   "confidence": 0.9,
+   "evidence": [
+    {"item": "jensen-terms-of-service", "verdict": "no", "quote": "dont get the idea here why does the style redaction bars and tos fit jensen"},
+    {"item": "magnus-editor-watching", "verdict": "no", "quote": "concept is weird dont like it"},
+    {"item": "oppenheimer-double-exposure", "verdict": "love", "quote": "the double exposure thing is good"},
+    {"item": "alpoge-words-become-face", "verdict": "love"},
+    {"item": "nvidia-portal", "verdict": "love", "quote": "solid"}
+   ],
+   "against": [],
+   "prompt": "State in one sentence why this technique belongs to THIS subject's story. If the sentence is weak, drop the technique and cut clean.",
+   "checks": ["premise"]
+  },
+  {
+   "id": "legible-and-on-subject",
+   "statement": "The viewer always knows what they are looking at and that it belongs to the subject. Fast cuts only on shots that read instantly.",
+   "why": "Confusion is the most repeated complaint after audio: unclear clips, clips that do not fit, montage shots the user did not get.",
+   "confidence": 0.9,
+   "evidence": [
+    {"item": "lelouch-kaleidoscope", "verdict": "no", "quote": "unclear what the clips in the actual edit are"},
+    {"item": "gukesh-blueprint", "verdict": "no", "quote": "some clips dont really fit"},
+    {"item": "palantir-run-1127", "verdict": "note", "quote": "you can do 1 cut per beat if the shots are easy to understand; busy or ambiguous shots need 2+ beats"},
+    {"item": "nvidia-portal", "verdict": "love", "quote": "maybe a clip of jensen would make it more convincing"}
+   ],
+   "against": [],
+   "prompt": "Every shot must be about the subject and readable at its length: one beat for a simple, centred, high-contrast shot; two or more for anything busy. Put the subject's own face in the montage, not only things around them.",
+   "checks": []
+  },
+  {
+   "id": "person-first",
+   "statement": "Open on the person, at a readable size, before any treatment. The effect earns its place after we know who this is.",
+   "why": "Effects on an opening without a face read as weird; the hook should not start on an extreme close-up either.",
+   "confidence": 0.85,
+   "evidence": [
+    {"item": "gukesh-blueprint", "verdict": "no", "quote": "when doing these fancy effects you should start with teh person otherwise looks weird"},
+    {"item": "caleb-detroit-ghost-protocol", "verdict": "ok", "quote": "ghost for start is weird"},
+    {"item": "asta-black-clover-slitscan", "verdict": "ok", "quote": "dont love the slit scan start it's quite weird"},
+    {"item": "alpoge-words-become-face", "verdict": "love", "quote": "start with tao"},
+    {"item": "palantir-run-1127", "verdict": "note", "quote": "the hook started zoomed in on Karp's face"}
+   ],
+   "against": [],
+   "prompt": "Shot one shows the person (face 10-50% of frame height), untreated or barely treated.",
+   "checks": ["person_first"]
+  },
+  {
+   "id": "audio-is-sacred",
+   "statement": "Sound is half the edit and the most frequent failure: speech only from the person on screen and in sync, no foreign music bed under an intro, no level jumps, and after silence the drop is the loudest moment of the edit.",
+   "why": "Five of fourteen avant notes and two of the first Palantir notes are about audio. The user hears problems the judge cannot (Gemini called a 233 ms A/V offset identical).",
+   "confidence": 0.95,
+   "evidence": [
+    {"item": "lelouch-kaleidoscope", "verdict": "no", "quote": "music in background from intro clip to music for rest of edit doesn't fit"},
+    {"item": "light-datamosh", "verdict": "ok", "quote": "the music from the intro clip doesnt fit with the music from the rest of the edit"},
+    {"item": "palantir-hardware-luxury-catalogue", "verdict": "ok", "quote": "feels like a weird cut around 10 or 11s when music jumps/changes volume"},
+    {"item": "palantir-silence-drop", "verdict": "love", "quote": "need a bigger and much louder beat drop after the silence"},
+    {"item": "palantir-run-1127", "verdict": "note", "quote": "music audio with someone talking in it that doesn't match the picture is very weird, never do that"}
+   ],
+   "against": [],
+   "prompt": "Intro speech is voice-only (stems separated); the song never changes level except on purpose; a silence is followed by the loudest hit in the edit.",
+   "checks": ["intro_music", "level_jumps", "drop_lift"]
+  },
+  {
+   "id": "clean-craft-effects-as-seasoning",
+   "statement": "Clean and subtle beats spectacular. One idea, woven through about half the edit at most, never spammed, never messy.",
+   "why": "Loved edits are described as clean and solid; rejections say messy, spamming, gimmicky. Even the loved chronophotograph was 'maybe overusing it'.",
+   "confidence": 0.85,
+   "evidence": [
+    {"item": "wemby-chronophotograph", "verdict": "love", "quote": "pretty clean edit but maybe overusing it mix in some other efffects the motion blur could be good for like 50% of the time"},
+    {"item": "caleb-detroit-turntablism", "verdict": "no", "quote": "maybe a very occasional scratch but spamming it isn't good"},
+    {"item": "jensen-terms-of-service", "verdict": "no", "quote": "just messy now"},
+    {"item": "asta-black-clover-slitscan", "verdict": "ok", "quote": "no need for fancy effects if rest is clean"},
+    {"item": "caleb-detroit-ghost-protocol", "verdict": "ok", "quote": "if you want to use it occasionaslly uinterwoven is better"}
+   ],
+   "against": [],
+   "prompt": "The technique covers at most half the runtime, interleaved with clean shots; no overlays that do not belong to the picture.",
+   "checks": ["effects_share"]
+  },
+  {
+   "id": "clean-frame",
+   "statement": "Full 9:16 picture, no channel watermarks, no foreign burned-in subtitles; English captions on non-English speech; nothing written over the outro.",
+   "why": "Repeated notes on STORMEY / Crunchyroll marks, Japanese intros without captions, captions on the outro, and 'why in a square not full vertical'.",
+   "confidence": 0.95,
+   "evidence": [
+    {"item": "lelouch-kaleidoscope", "verdict": "no", "quote": "get rid of stormey on the intro clip"},
+    {"item": "asta-black-clover-slitscan", "verdict": "ok", "quote": "need to fix crunchyroll watermark and intro is japanese so need english captions"},
+    {"item": "gukesh-blueprint", "verdict": "no", "quote": "captions on the outro"},
+    {"item": "full-screen-rule", "verdict": "note", "quote": "why in a square not full vertical ... want to use up full screen"}
+   ],
+   "against": [],
+   "prompt": "Fill 9:16 with picture; crop out logos; English captions for foreign speech; the last shot carries no captions.",
+   "checks": ["full_frame", "outro_captions"]
+  },
+  {
+   "id": "one-clear-idea-with-a-story",
+   "statement": "An edit is an idea with a setup, a turn and a payoff, ideally tied to something real and current. Give the climax time.",
+   "why": "References the user praised are praised for the idea and story first ('clear idea (Jensen back as CEO)', 'storytelling, great transition from the long intro'). On Alpoge they asked for more time on the moment he says he solved it.",
+   "confidence": 0.85,
+   "evidence": [
+    {"item": "ref-anuk-jensen", "verdict": "love", "quote": "solid relevant current events, clear idea (Jensen back as CEO)"},
+    {"item": "ref-ca-editz-chris-paul", "verdict": "love", "quote": "great model edit with text over music, storytelling, great transition from the long intro to the edit"},
+    {"item": "alpoge-words-become-face", "verdict": "love", "quote": "focus more on riemann when it happens like more time on the photo where alpoge says he solved it"},
+    {"item": "palantir-run-1127", "verdict": "note", "quote": "a clear idea set up by on-camera dialogue, then a tight beat-cut payoff montage"}
+   ],
+   "against": [],
+   "prompt": "Write the premise as setup / turn / payoff in three short lines before choosing a single shot. The payoff gets the longest hold.",
+   "checks": ["premise"]
+  },
+  {
+   "id": "music-fits-the-edit-type",
+   "statement": "The song is chosen for the edit type (rage, aura, sad, triumph ...) and is usually what makes a reference work. UK rap is the strongest lane; loud and fast for hype.",
+   "why": "The user loved the two references mainly for their music, rated 91 songs by ear, and stated the pairing rule.",
+   "confidence": 0.9,
+   "evidence": [
+    {"item": "pairing-rule", "verdict": "note", "quote": "some sad cinematic could work also Hardtekk is fine just needs to be with the right type of edit ... pair music type w edit type"},
+    {"item": "ref-emc-honnold", "verdict": "love", "quote": "great music"},
+    {"item": "ref-darko", "verdict": "love", "quote": "great music"}
+   ],
+   "against": [],
+   "prompt": "Decide the edit type, then pick from `musiccatalog suggest --type T --fresh`; never a song rated no by ear.",
+   "checks": []
+  },
+  {
+   "id": "end-on-footage-loop-back",
+   "statement": "End on picture, not a text card, with a clean final transition, ideally flowing back into the first frame.",
+   "why": "Text-only end cards were rejected; the loved Oppenheimer edit lost points on its ending transition.",
+   "confidence": 0.75,
+   "evidence": [
+    {"item": "palantir-run-1127", "verdict": "note", "quote": "Don't like the end screen with just text ... End on footage, ideally looping back to the start."},
+    {"item": "oppenheimer-double-exposure", "verdict": "love", "quote": "ending could be bit better cleaner transition"}
+   ],
+   "against": [],
+   "prompt": "The last shot is footage of the subject and rhymes with the first (pose, framing or line) so the loop restarts cleanly.",
+   "checks": ["ending"]
+  },
+  {
+   "id": "words-as-said",
+   "statement": "Captions, lyrics and quotes are shown exactly as said or sung; nothing is censored.",
+   "why": "Standing user rule.",
+   "confidence": 0.95,
+   "evidence": [{"item": "no-profanity-masking", "verdict": "note"}],
+   "against": [],
+   "prompt": "Never mask or bleep words.",
+   "checks": []
+  },
+  {
+   "id": "every-edit-unique",
+   "statement": "Variety across the body of work: a different subject, intro, song and clips each time; mix techniques instead of repeating one.",
+   "why": "The user asked for 'diff animes clips intros audios' and to 'mix in some other effects'.",
+   "confidence": 0.8,
+   "evidence": [
+    {"item": "anime-variety", "verdict": "note", "quote": "make each edit unique"},
+    {"item": "wemby-chronophotograph", "verdict": "love", "quote": "mix in some other efffects"}
+   ],
+   "against": [],
+   "prompt": "Check `musiccatalog suggest --fresh` and the gallery before choosing subject, song and technique.",
+   "checks": []
+  }
+ ],
+ "hypotheses": [
+  {"id": "real-over-fiction", "claim": "Real people with real stakes (Oppenheimer remembering, Isaiah Thomas, Chris Paul's grandfather, Alpoge's claim) move the user more than fiction-only edits.", "test": "Rate a real-subject and an anime edit made with the same technique side by side."},
+  {"id": "mixed-media-welcome", "claim": "Screenshots, tweets and documents are welcome when they ARE the story (Alpoge's tweets were loved), but not as decoration (terms-of-service card rejected).", "test": "Watch the next mixed-media edit's rating and note."},
+  {"id": "subtle-composites", "claim": "Compositing techniques that keep the person recognisable (double exposure, portal, chronophotograph) beat techniques that destroy the image (kaleidoscope, slit-scan, blueprint).", "test": "Afterimage and silhouette-window edits keep the face intact; expect love/ok."},
+  {"id": "short-and-dense", "claim": "15-20 s edits with one idea beat 40-55 s edits unless a strong story carries the length.", "test": "Render one premise at two lengths."}
+ ],
+ "items": {
+  "lelouch-kaleidoscope": {"features": ["technique:kaleidoscope", "subject:lelouch", "form:avant-overlay", "issue:intro-music-clash", "issue:watermark"]},
+  "palantir-hardware-luxury-catalogue": {"features": ["technique:catalogue", "subject:palantir", "form:avant-overlay", "issue:level-jump"]},
+  "jensen-terms-of-service": {"features": ["technique:terms-of-service", "subject:jensen", "form:avant-overlay", "issue:unmotivated"]},
+  "gukesh-blueprint": {"features": ["technique:blueprint", "subject:gukesh", "form:avant-overlay", "issue:effect-before-person", "issue:outro-captions"]},
+  "light-datamosh": {"features": ["technique:datamosh", "subject:light", "form:avant-overlay", "issue:intro-music-clash"]},
+  "wemby-chronophotograph": {"features": ["technique:chronophotograph", "subject:wemby", "form:avant-overlay", "quality:clean"]},
+  "magnus-editor-watching": {"features": ["technique:editor-watching", "subject:magnus", "form:avant-overlay", "issue:unmotivated"]},
+  "oppenheimer-double-exposure": {"features": ["technique:double-exposure", "subject:oppenheimer", "form:avant-overlay", "theme:memory", "real-person"]},
+  "alpoge-words-become-face": {"features": ["technique:words-become-face", "subject:alpoge", "form:avant-overlay", "mixed-media", "real-person"]},
+  "caleb-detroit-ghost-protocol": {"features": ["technique:ghost", "subject:caleb-detroit", "form:avant-overlay", "issue:effect-before-person"]},
+  "palantir-silence-drop": {"features": ["technique:silence-drop", "subject:palantir", "form:avant-overlay", "issue:weak-drop"]},
+  "nvidia-portal": {"features": ["technique:portal", "subject:jensen", "form:avant-overlay", "quality:clean"]},
+  "asta-black-clover-slitscan": {"features": ["technique:slit-scan", "subject:asta", "form:avant-overlay", "issue:watermark", "issue:effect-before-person"]},
+  "caleb-detroit-turntablism": {"features": ["technique:turntablism", "subject:caleb-detroit", "form:avant-overlay", "issue:effect-spam"]}
+ },
+ "aliases": {
+  "lelouch-kaleidoscope.mp4": "lelouch-kaleidoscope",
+  "palantir-hardware-luxury-catalogue.mp4": "palantir-hardware-luxury-catalogue",
+  "jensen-terms-of-service.mp4": "jensen-terms-of-service",
+  "gukesh-blueprint.mp4": "gukesh-blueprint",
+  "light-datamosh.mp4": "light-datamosh",
+  "wemby-chronophotograph.mp4": "wemby-chronophotograph",
+  "magnus-editor-watching.mp4": "magnus-editor-watching",
+  "oppenheimer-double-exposure.mp4": "oppenheimer-double-exposure",
+  "alpoge-words-become-face.mp4": "alpoge-words-become-face",
+  "caleb-detroit-ghost-protocol.mp4": "caleb-detroit-ghost-protocol",
+  "palantir-silence-drop.mp4": "palantir-silence-drop",
+  "nvidia-portal.mp4": "nvidia-portal",
+  "asta-black-clover-slitscan.mp4": "asta-black-clover-slitscan",
+  "caleb-detroit-turntablism.mp4": "caleb-detroit-turntablism"
+ }
+}

@@ -1,0 +1,140 @@
+{
+  "name": "silhouette_red",
+  "description": "Crushed silhouette rage edit (inbox-1129 reference, 4.vfxxx's Kirishima 'unbreakable' edit: phonk loud from bar 1 under the character's voice). The picture is crushed until mostly silhouettes and highlights read: near-mono, hard contrast, a dark red cast so blood, eyes and fire stay red. Small centred whisper captions on the spoken line, then the drop: one-beat cuts, white blow-out frames falling into negatives on the hits (about 14 in the second half), shake on the kicks. Full frame.",
+  "keywords": [
+    "rage",
+    "silhouette",
+    "crushed",
+    "red",
+    "anime edit",
+    "phonk"
+  ],
+  "instructions": "Open with the spoken line on camera, captions on, nothing else on screen; the music sits low under it. The drop lands on the frame after the last word, on the strongest close-up of the subject. From the drop, cut every half beat to one beat. Cut together RUNS of near-identical shots: the same face, pose or motif from slightly different angles, crops or moments, so it reads as one rapid stutter of a single idea and not a slideshow. Alternate dark frames with bright ones so the flashes hit hard. Use a glitch transition on a few drop cuts (about one in five, never two in a row), the rest hard cuts. Just before the end, a stutter burst: 3-5 near-identical shots at the shortest length, then the final close-up held on a downbeat. Faces and eyes in tight close-up, nothing wide or busy. Cards and screenshots get at most one beat each, and only if one big word reads at a glance. No impact text, no titles.",
+  "cut": {
+    "beats_per_cut": {
+      "low": 1,
+      "mid": 1,
+      "high": 1
+    },
+    "intro_hold_beats": 4,
+    "min_clip_s": 0.13,
+    "max_clip_s": 1.2,
+    "pacing": {
+      "intro": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "groove": {
+        "beats_per_cut": 1
+      },
+      "build": {
+        "beats_per_cut": 1,
+        "accelerate_to": 0.25
+      },
+      "drop": {
+        "pattern": [
+          1,
+          0.5,
+          0.5
+        ],
+        "hold_first": 1
+      },
+      "breakdown": {
+        "beats_per_cut": 1
+      },
+      "outro": {
+        "beats_per_cut": 2
+      }
+    }
+  },
+  "motion": {
+    "kenburns": 0.06,
+    "punch_scale": 1.12,
+    "punch_frames": 5,
+    "punch_on": [
+      "mid",
+      "high"
+    ],
+    "punch_every": 2,
+    "slowmo": null
+  },
+  "impacts": {
+    "onset_percentile": 82,
+    "flash_opacity": 1.0,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "flash_mode": "mixed",
+    "shake_px": 16,
+    "shake_frames": 5,
+    "max_per_second": 3.0,
+    "flash_every_bars": 1,
+    "shake_sections": [
+      "drop",
+      "build"
+    ]
+  },
+  "audio": {
+    "bass_db": 6.0,
+    "target_lufs": -9.0
+  },
+  "grade": {
+    "contrast": 1.5,
+    "saturate": 0.42,
+    "brightness": 0.86,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#7a0008",
+    "tintOpacity": 0.16,
+    "tintBlend": "soft-light",
+    "vignette": 0.45,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": true,
+    "color": "#f2f2f2",
+    "letterSpacing": 0.04,
+    "weight": 500,
+    "fontFamily": "Montserrat, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 500,
+        "size": 44,
+        "reveal": true,
+        "emphasis": "bright",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Montserrat",
+        "color": "#e8e8e8",
+        "weight": 400,
+        "size": 40
+      },
+      "impact": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 300
+      },
+      "title": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 400
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#f2f2f2",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Montserrat",
+        "color": "#e8e8e8",
+        "weight": 400
+      }
+    }
+  }
+}

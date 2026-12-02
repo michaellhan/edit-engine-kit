@@ -1,0 +1,93 @@
+{
+  "name": "sakuga_cut",
+  "description": "Sakuga cut (p4pulya, 1432 posts, median 132K views, 38 over 5M; the user's reference 2026-11-29, The Summit of the Gods 6.1M): 12-16 s of ONE beautifully animated work (anime film, game cinematic, trailer) in true 16:9, cut on every beat of one slow heavy sound (phonk / slowed hardstyle, 86-97 bpm) from the first frame; a two-beat black breath on the song's gap, then the drop; sub-beat flicker bursts (2-5 frames) a couple of times; no flashes, zooms, shakes, grade or text; the work's own colour. Variant: a spoken line stutters over 3-4 quick shots, plays word by word in white Times caps on black (first words red), then the drop montage.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.0,
+    "punch_scale": 1.0,
+    "punch_frames": 0
+  },
+  "impacts": {
+    "flash_opacity": 0.0,
+    "flash_frames": 5,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.03,
+    "saturate": 1.03,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.0,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "color",
+        "emph_color": "#c1121f",
+        "shadow": "none"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 1.5,
+    "target_lufs": -9.0
+  }
+}

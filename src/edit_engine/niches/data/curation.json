@@ -1,0 +1,1507 @@
+{
+ "niches": {
+  "alex_karp_palantir": {
+   "low_competition": [
+    6,
+    "six small accounts active but no dominant one; the scene rotates between the same editors"
+   ],
+   "automation_fit": [
+    9,
+    "the engine's palantir style was built on these references: Karp soundbite then montage"
+   ],
+   "style": "palantir",
+   "alt_styles": [
+    "corporate_dystopia",
+    "techno_renaissance"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "alex karp interview",
+    "palantir AIP demo",
+    "palantir aipcon",
+    "DVIDS command center"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "peter_thiel": {
+   "low_competition": [
+    6,
+    "3-4 dedicated micro accounts, no large one"
+   ],
+   "automation_fit": [
+    8,
+    "quote-led spine from interviews/talks, archive stills"
+   ],
+   "style": "palantir",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "peter thiel interview",
+    "peter thiel lecture zero to one",
+    "paypal mafia photo"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "american_defense_tech_stack": {
+   "merge": [
+    "anduril_palmer_luckey"
+   ],
+   "name": "American defense-tech montage (Palantir, Anduril/Palmer Luckey, SpaceX)",
+   "low_competition": [
+    8,
+    "only one-off hits from multifandom editors; no dedicated account"
+   ],
+   "automation_fit": [
+    9,
+    "montage of interchangeable hardware/launch footage; public-domain DVIDS/NASA/SpaceX"
+   ],
+   "footage_availability": [
+    9,
+    "DVIDS and NASA are public domain, SpaceX media on Commons is CC0: abundant"
+   ],
+   "style": "corporate_dystopia",
+   "alt_styles": [
+    "palantir"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "DVIDS drone",
+    "DVIDS command center",
+    "spacex launch",
+    "anduril"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "elon_tesla_roadster": {
+   "low_competition": [
+    4,
+    "Elon is a mass topic with many big edit accounts; small ones win only on event spikes"
+   ],
+   "automation_fit": [
+    7,
+    "event-bound: needs the latest unveiling footage fast"
+   ],
+   "style": "ai",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "spacex starship",
+    "tesla roadster unveil",
+    "elon musk interview"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "ai_labs_agi": {
+   "merge": [
+    "sam_altman_openai",
+    "jensen_huang_nvidia"
+   ],
+   "name": "AI leaders & labs aura (Jensen Huang/Nvidia, Sam Altman/OpenAI, Anthropic)",
+   "low_competition": [
+    7,
+    "no dedicated small account found for labs or Altman"
+   ],
+   "automation_fit": [
+    8,
+    "quote-led spine (CEO lines) over product/robot montage"
+   ],
+   "style": "ai",
+   "alt_styles": [
+    "genius"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "sam altman interview",
+    "openai event",
+    "anthropic claude",
+    "robot demo"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "wall_street_banks": {
+   "merge": [
+    "private_equity_blackstone",
+    "consulting_biglaw"
+   ],
+   "name": "Wall Street prestige firms (JP Morgan, Goldman, Blackstone, McKinsey)",
+   "low_competition": [
+    7,
+    "one brand account (econpill) wins repeatedly; few others"
+   ],
+   "automation_fit": [
+    7,
+    "skyline/trading-floor B-roll + logos + one line; film clips are restricted"
+   ],
+   "style": "corporate_dystopia",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "high_finance",
+   "footage_queries": [
+    "manhattan skyline night",
+    "trading floor",
+    "wall street"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "hedge_fund_quant": {
+   "merge": [
+    "jane_street_quant"
+   ],
+   "name": "Quant / hedge fund aura (Jane Street, Citadel, Renaissance)",
+   "low_competition": [
+    8,
+    "no other small edit account found; Jane Street TikTok is recruiting content"
+   ],
+   "automation_fit": [
+    7,
+    "abstract data visuals + founder soundbites; little licensed footage"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "high_finance",
+   "footage_queries": [
+    "jane street",
+    "ken griffin interview",
+    "jim simons",
+    "stock ticker"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "bobby_fischer_aura": {
+   "low_competition": [
+    6,
+    "many one-off small editors, no Fischer-only account"
+   ],
+   "automation_fit": [
+    8,
+    "archive photos + newsreels + rendered boards from CC0 Lichess games"
+   ],
+   "style": "chess",
+   "alt_styles": [
+    "genius"
+   ],
+   "account": "grandmasters",
+   "footage_queries": [
+    "bobby fischer 1972",
+    "fischer spassky",
+    "bobby fischer interview"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "magnus_carlsen_gm_aura": {
+   "merge": [
+    "chess_brilliant_move_viz"
+   ],
+   "name": "Chess aura (Magnus Carlsen, Hikaru, Kasparov; brilliant-move board renders)",
+   "low_competition": [
+    6,
+    "big chess accounts do boards, not personality aura; scattered small editors"
+   ],
+   "automation_fit": [
+    8,
+    "the engine's chess style: quote + reactions + board renders"
+   ],
+   "style": "chess",
+   "alt_styles": [
+    "genius"
+   ],
+   "account": "grandmasters",
+   "footage_queries": [
+    "magnus carlsen interview",
+    "hikaru reaction",
+    "norway chess"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "napoleon_bonaparte_aura": {
+   "merge": [
+    "napoleon_bonaparte_edits"
+   ],
+   "name": "Napoleon Bonaparte history aura",
+   "low_competition": [
+    4,
+    "several active small accounts plus established movie-edit accounts"
+   ],
+   "automation_fit": [
+    8,
+    "public-domain paintings as stills cards + film clips; montage-led"
+   ],
+   "footage_availability": [
+    7,
+    "David/Gros/Delaroche paintings are public domain on Commons; films restricted"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "china_cinematic",
+    "techno_renaissance"
+   ],
+   "account": "empire_history",
+   "footage_queries": [
+    "napoleon painting",
+    "napoleon 2023 film",
+    "battle of austerlitz"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "ancient_commanders_aura": {
+   "merge": [
+    "ancient_rome_caesar_edits"
+   ],
+   "name": "Ancient Rome & commanders (Caesar, Hannibal, Alexander)",
+   "low_competition": [
+    5,
+    "fewer dedicated accounts than Napoleon; the same editors rotate subjects"
+   ],
+   "automation_fit": [
+    8,
+    "statues, coins, maps and paintings as stills + series clips"
+   ],
+   "footage_availability": [
+    7,
+    "classical statues/coins/paintings are public domain on Commons; HBO Rome restricted"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "empire_history",
+   "footage_queries": [
+    "julius caesar statue",
+    "hannibal alps painting",
+    "hbo rome"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "nation_empire_edits": {
+   "merge": [
+    "early_modern_military_edits"
+   ],
+   "name": "Empire & military history (Prussia, winged hussars, redcoats, nations)",
+   "low_competition": [
+    7,
+    "two or three small accounts; lower competition than Napoleon/Rome"
+   ],
+   "automation_fit": [
+    8,
+    "period paintings, maps and flags as stills; montage-led"
+   ],
+   "footage_availability": [
+    7,
+    "period paintings and maps are public domain; films/series restricted"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "empire_history",
+   "footage_queries": [
+    "frederick the great painting",
+    "winged hussars painting",
+    "prussian army"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "victor_gao_china_statecraft": {
+   "name": "China statecraft speech edits (Victor Gao, Xi Jinping)",
+   "low_competition": [
+    5,
+    "new small accounts riding a news-driven trend; one big adjacent account"
+   ],
+   "automation_fit": [
+    7,
+    "one spoken line then montage (the user's own Xi reference is this format)"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "statecraft",
+   "footage_queries": [
+    "victor gao interview",
+    "xi jinping speech",
+    "china military parade"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "china_cyberpunk_megacity": {
+   "merge": [
+    "china_megaprojects"
+   ],
+   "name": "China futurist megacities & megaprojects (Chongqing night, Shenzhen, bridges, high-speed rail)",
+   "low_competition": [
+    5,
+    "several small accounts win on night-city edits; one big established account; megaproject (bridge/rail/dam) aura edits have no small account at all"
+   ],
+   "automation_fit": [
+    9,
+    "interchangeable city/infrastructure footage, montage-led; the china_cinematic style exists"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "statecraft",
+   "footage_queries": [
+    "chongqing night drone",
+    "shenzhen skyline",
+    "beipanjiang bridge",
+    "china high speed rail"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "lee_kuan_yew_singapore": {
+   "low_competition": [
+    7,
+    "a few small accounts, one mid-size history account"
+   ],
+   "automation_fit": [
+    8,
+    "one famous spoken line ('iron in him') then skyline/archive montage: interview_drop format"
+   ],
+   "style": "interview_drop",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "statecraft",
+   "footage_queries": [
+    "lee kuan yew 1980 speech",
+    "singapore skyline night",
+    "singapore 1965"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "physics_genius_edits": {
+   "name": "Physics & math geniuses (Einstein, Tesla, Feynman, equations)",
+   "low_competition": [
+    8,
+    "few dedicated accounts and they post rarely"
+   ],
+   "automation_fit": [
+    9,
+    "archive photos + equation renders + NASA visuals; the genius style exists"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "grandmasters",
+   "footage_queries": [
+    "einstein photo",
+    "feynman lecture",
+    "nikola tesla",
+    "equation"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "nasa_artemis_space": {
+   "merge": [
+    "spacex_starship_nasa"
+   ],
+   "name": "Space launches aura (NASA Artemis, SpaceX Starship, Shuttle)",
+   "low_competition": [
+    6,
+    "not well researched (search budget); launch-day news accounts are big"
+   ],
+   "automation_fit": [
+    9,
+    "public-domain launch footage, montage-led"
+   ],
+   "footage_availability": [
+    10,
+    "NASA footage is public domain; SpaceX media on Commons CC0"
+   ],
+   "style": "corporate_dystopia",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "technocapital",
+   "footage_queries": [
+    "artemis launch",
+    "starship launch",
+    "nasa sls"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "blade_runner_2049_cyberpunk": {
+   "low_competition": [
+    5,
+    "a dedicated small account plus scattered film editors"
+   ],
+   "automation_fit": [
+    7,
+    "film-clip montage with a strong look; footage restricted"
+   ],
+   "style": "corporate_dystopia",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "",
+   "footage_queries": [
+    "blade runner 2049",
+    "cyberpunk city"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "corporate_dystopia_tv": {
+   "name": "Corporate-dystopia TV (Severance, Succession: Mr Milchick, Logan Roy)",
+   "low_competition": [
+    5,
+    "small accounts land single hits around finales; romulusedits mid-size"
+   ],
+   "automation_fit": [
+    6,
+    "needs the right scenes and lines; series footage restricted"
+   ],
+   "style": "corporate_dystopia",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "",
+   "footage_queries": [
+    "severance milchick",
+    "succession logan roy"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "dune_paul_atreides": {
+   "low_competition": [
+    2,
+    "big film-edit accounts dominate around releases"
+   ],
+   "automation_fit": [
+    7,
+    "film-clip montage; strong look; footage fully restricted"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "",
+   "footage_queries": [
+    "dune part two",
+    "dune part three trailer"
+   ],
+   "category": "corporate_intellectual"
+  },
+  "max_verstappen": {
+   "footage_availability": [
+    4,
+    "FOM broadcast footage is rights-managed (F1 guidelines forbid copying); the permitted Commons F1 video category is tiny"
+   ],
+   "low_competition": [
+    3,
+    "crowded: f1edits.ae (511K) and many small editors, though small ones still break out"
+   ],
+   "automation_fit": [
+    6,
+    "needs race moments (overtakes, onboard) from broadcasts within days of each GP"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "f1",
+   "footage_queries": [
+    "verstappen onboard",
+    "verstappen radio",
+    "red bull racing"
+   ],
+   "category": "sports"
+  },
+  "lewis_hamilton": {
+   "footage_availability": [
+    4,
+    "FOM broadcast footage is rights-managed (F1 guidelines forbid copying); the permitted Commons F1 video category is tiny"
+   ],
+   "low_competition": [
+    4,
+    "many fan editors; the same multi-driver accounts"
+   ],
+   "automation_fit": [
+    6,
+    "race and interview moments from restricted broadcasts"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "f1",
+   "footage_queries": [
+    "hamilton ferrari",
+    "hamilton radio",
+    "hamilton interview"
+   ],
+   "category": "sports"
+  },
+  "charles_leclerc": {
+   "low_competition": [
+    3,
+    "big fan-girl edit community"
+   ],
+   "automation_fit": [
+    5,
+    "fan-girl edits lean on specific candid moments and face shots"
+   ],
+   "style": "anime",
+   "alt_styles": [
+    "nba"
+   ],
+   "account": "f1",
+   "footage_queries": [
+    "leclerc ferrari",
+    "leclerc monaco"
+   ],
+   "category": "sports"
+  },
+  "kimi_antonelli": {
+   "low_competition": [
+    7,
+    "no dedicated small Antonelli editor found (early-mover room)"
+   ],
+   "automation_fit": [
+    6,
+    "race moments from restricted broadcasts"
+   ],
+   "style": "nba",
+   "account": "f1",
+   "footage_queries": [
+    "antonelli mercedes",
+    "antonelli win"
+   ],
+   "category": "sports"
+  },
+  "gervonta_davis": {
+   "footage_availability": [
+    4,
+    "fights are DAZN/PBC rights-managed; permitted Commons boxing films are 1891-1910 only"
+   ],
+   "low_competition": [
+    5,
+    "many small editors; one posts Tank 4x a week with a 15x median"
+   ],
+   "automation_fit": [
+    6,
+    "needs knockout moments; slow-mo + flash on the punch; user liked this reference"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "combat",
+   "footage_queries": [
+    "gervonta davis knockout",
+    "tank davis training"
+   ],
+   "category": "sports"
+  },
+  "ilia_topuria": {
+   "low_competition": [
+    6,
+    "several small weekly editors, no dominant one"
+   ],
+   "automation_fit": [
+    6,
+    "knockout moments + walkouts + press lines"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "combat",
+   "footage_queries": [
+    "topuria knockout",
+    "topuria press conference"
+   ],
+   "category": "sports"
+  },
+  "oleksandr_usyk": {
+   "low_competition": [
+    6,
+    "one dominant small editor, Russian/Ukrainian-language audience"
+   ],
+   "automation_fit": [
+    6,
+    "fight moments + interview lines"
+   ],
+   "style": "nba",
+   "account": "combat",
+   "footage_queries": [
+    "usyk fury",
+    "usyk training"
+   ],
+   "category": "sports"
+  },
+  "alex_honnold_free_solo": {
+   "low_competition": [
+    8,
+    "thin: few dedicated edit accounts"
+   ],
+   "automation_fit": [
+    8,
+    "interview_drop style exists from the user's emc.cc reference; NPS Yosemite B-roll is public domain"
+   ],
+   "footage_availability": [
+    6,
+    "NPS Yosemite B-roll public domain for scenery; Free Solo footage restricted"
+   ],
+   "style": "interview_drop",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "extreme",
+   "footage_queries": [
+    "alex honnold interview",
+    "el capitan",
+    "yosemite b-roll"
+   ],
+   "category": "sports"
+  },
+  "isle_of_man_tt": {
+   "low_competition": [
+    7,
+    "few dedicated accounts"
+   ],
+   "automation_fit": [
+    8,
+    "onboard speed footage is interchangeable: montage-led"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "extreme",
+   "footage_queries": [
+    "isle of man tt onboard",
+    "tt flyby"
+   ],
+   "category": "sports"
+  },
+  "classic_rally_legends": {
+   "low_competition": [
+    6,
+    "one dominant small account; generic car-edit accounts overlap"
+   ],
+   "automation_fit": [
+    8,
+    "archive rally footage is interchangeable: montage-led"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "extreme",
+   "footage_queries": [
+    "group b rally",
+    "colin mcrae",
+    "michele mouton"
+   ],
+   "category": "sports"
+  },
+  "victor_wembanyama_alien": {
+   "low_competition": [
+    4,
+    "4+ small/mid editors plus big NBA aura accounts"
+   ],
+   "automation_fit": [
+    6,
+    "needs highlight moments (blocks, threes) from restricted broadcasts"
+   ],
+   "style": "nba",
+   "account": "hoops",
+   "footage_queries": [
+    "wembanyama block",
+    "wembanyama highlights"
+   ],
+   "category": "sports"
+  },
+  "lebron_james_legacy": {
+   "merge": [
+    "michael_jordan_kobe_legacy"
+   ],
+   "name": "NBA GOAT legacy (LeBron, Michael Jordan, Kobe)",
+   "low_competition": [
+    3,
+    "among the most-edited NBA subjects; tiny accounts still land 1M"
+   ],
+   "automation_fit": [
+    7,
+    "evergreen archive highlights; GOAT-debate framing; montage-led"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "hoops",
+   "footage_queries": [
+    "lebron 2016 block",
+    "michael jordan last shot",
+    "kobe 81"
+   ],
+   "category": "sports"
+  },
+  "new_york_knicks_title_era": {
+   "low_competition": [
+    5,
+    "one big generalist; small editors keep hitting 100K"
+   ],
+   "automation_fit": [
+    6,
+    "needs game moments within days"
+   ],
+   "style": "nba",
+   "account": "hoops",
+   "footage_queries": [
+    "knicks highlights",
+    "brunson",
+    "msg crowd"
+   ],
+   "category": "sports"
+  },
+  "anthony_edwards_ant": {
+   "low_competition": [
+    5,
+    "a regular subject for small NBA editors"
+   ],
+   "automation_fit": [
+    6,
+    "dunk/quote moments from restricted broadcasts"
+   ],
+   "style": "nba",
+   "account": "hoops",
+   "footage_queries": [
+    "anthony edwards dunk",
+    "ant edwards interview"
+   ],
+   "category": "sports"
+  },
+  "lamine_yamal_barcelona": {
+   "low_competition": [
+    2,
+    "very crowded at the top (accounts with 300-640K followers)"
+   ],
+   "automation_fit": [
+    6,
+    "skill moments from restricted broadcasts"
+   ],
+   "style": "anime",
+   "alt_styles": [
+    "nba"
+   ],
+   "account": "football",
+   "footage_queries": [
+    "lamine yamal skills"
+   ],
+   "category": "sports"
+  },
+  "neymar_skills_aep": {
+   "footage_availability": [
+    5,
+    "match footage restricted; a few CC-BY 2018 World Cup clips (kremlin.ru via Commons)"
+   ],
+   "low_competition": [
+    3,
+    "crowded with big After Effects editors"
+   ],
+   "automation_fit": [
+    5,
+    "the 'style' is After Effects transitions the engine doesn't have yet"
+   ],
+   "style": "anime",
+   "alt_styles": [
+    "nba"
+   ],
+   "account": "football",
+   "footage_queries": [
+    "neymar skills"
+   ],
+   "category": "sports"
+  },
+  "champions_league_coach_rivalries": {
+   "name": "Coach rivalry nostalgia (Mourinho, Klopp, Guardiola)",
+   "low_competition": [
+    7,
+    "one dedicated small account; otherwise one-offs"
+   ],
+   "automation_fit": [
+    7,
+    "press-conference lines + touchline reactions: quote-led"
+   ],
+   "style": "interview_drop",
+   "alt_styles": [
+    "nba"
+   ],
+   "account": "football",
+   "footage_queries": [
+    "mourinho press conference",
+    "klopp celebration",
+    "guardiola"
+   ],
+   "category": "sports"
+  },
+  "detroit_lions": {
+   "footage_availability": [
+    4,
+    "only broadcasts show the players; the DVIDS source covers flyovers and anthems, not the game"
+   ],
+   "low_competition": [
+    6,
+    "two small Lions-dedicated accounts; no big Lions editor surfaced"
+   ],
+   "automation_fit": [
+    6,
+    "game moments + Dan Campbell press lines"
+   ],
+   "style": "nfl",
+   "account": "gridiron_ice",
+   "footage_queries": [
+    "detroit lions highlights",
+    "dan campbell press"
+   ],
+   "category": "sports"
+  },
+  "patrick_mahomes_chiefs": {
+   "footage_availability": [
+    4,
+    "only broadcasts show the players; the DVIDS source covers flyovers and anthems, not the game"
+   ],
+   "low_competition": [
+    5,
+    "several small NFL editors"
+   ],
+   "automation_fit": [
+    6,
+    "highlight moments from restricted broadcasts"
+   ],
+   "style": "nfl",
+   "account": "gridiron_ice",
+   "footage_queries": [
+    "mahomes highlights",
+    "mahomes no look"
+   ],
+   "category": "sports"
+  },
+  "nhl_young_stars_celebrini_bedard": {
+   "footage_availability": [
+    4,
+    "only broadcasts show the players; the DVIDS source covers flyovers and anthems, not the game"
+   ],
+   "low_competition": [
+    7,
+    "small accounts dominate results; only the official NHL is big"
+   ],
+   "automation_fit": [
+    6,
+    "highlight moments from restricted broadcasts"
+   ],
+   "style": "nfl",
+   "alt_styles": [
+    "nba"
+   ],
+   "account": "gridiron_ice",
+   "footage_queries": [
+    "celebrini goal",
+    "bedard goal"
+   ],
+   "category": "sports"
+  },
+  "italian_brainrot_meme_funk": {
+   "footage_availability": [
+    3,
+    "AI-generated meme characters with disputed rights; no licence source"
+   ],
+   "low_competition": [
+    2,
+    "huge volume, big music and reaction accounts; fast decay"
+   ],
+   "automation_fit": [
+    7,
+    "character images + funk audio: stills-led montage"
+   ],
+   "style": "cultural_mashup",
+   "alt_styles": [
+    "anime"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "tung tung tung sahur",
+    "tralalero tralala"
+   ],
+   "category": "ironic"
+  },
+  "shark_tank_absurd_hardest_edit": {
+   "name": "'Hardest ___ edit ever?' on absurd subjects (Shark Tank pitches)",
+   "low_competition": [
+    8,
+    "one account evidenced and it stopped posting the format"
+   ],
+   "automation_fit": [
+    5,
+    "the joke needs a well-chosen absurd subject and pitch line"
+   ],
+   "style": "interview_drop",
+   "alt_styles": [
+    "palantir"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "shark tank ring pitch",
+    "scrub daddy shark tank"
+   ],
+   "category": "ironic"
+  },
+  "pope_leo_xiv_edits": {
+   "footage_availability": [
+    3,
+    "Vatican Media footage terms not verified; event coverage is broadcaster-owned"
+   ],
+   "low_competition": [
+    5,
+    "event-driven; one big hit account"
+   ],
+   "automation_fit": [
+    6,
+    "event-bound (papal events); respectful framing required"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "genius"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "pope leo xiv",
+    "vatican balcony"
+   ],
+   "category": "ironic"
+  },
+  "ronald_mcdonald_edits": {
+   "low_competition": [
+    8,
+    "two small editors with one-off hits"
+   ],
+   "automation_fit": [
+    5,
+    "depends on RackaRacka clips (restricted); novelty"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "rackaracka ronald mcdonald"
+   ],
+   "category": "ironic"
+  },
+  "railfan_train_edits": {
+   "merge": [
+    "japanese_train_funk_edits"
+   ],
+   "name": "Railfan train edits (Czech/Polish locomotives, Japanese trains, metros)",
+   "low_competition": [
+    7,
+    "active tags but few high-craft editors"
+   ],
+   "automation_fit": [
+    8,
+    "interchangeable trackside footage, montage-led; self-shot is permitted"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "corporate_dystopia"
+   ],
+   "account": "machines",
+   "footage_queries": [
+    "locomotive trackside",
+    "train passing"
+   ],
+   "category": "ironic"
+  },
+  "ocean_liner_edits": {
+   "low_competition": [
+    7,
+    "several small accounts tagging each other"
+   ],
+   "automation_fit": [
+    8,
+    "archival photos as stills + film clips"
+   ],
+   "footage_availability": [
+    6,
+    "pre-1930 liner photographs are largely public domain; films restricted"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "machines",
+   "footage_queries": [
+    "ss united states",
+    "rms olympic photo"
+   ],
+   "category": "ironic"
+  },
+  "bird_aura_tuff_edits": {
+   "footage_availability": [
+    5,
+    "abundant wildlife clips; CC-licensed ones exist on Commons but licences are per file (not cited)"
+   ],
+   "low_competition": [
+    4,
+    "many one-off 'bird aura' posts"
+   ],
+   "automation_fit": [
+    8,
+    "wildlife clips are interchangeable: montage-led"
+   ],
+   "style": "nba",
+   "alt_styles": [
+    "cultural_mashup"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "seagull",
+    "razorbill",
+    "pigeon slow motion"
+   ],
+   "category": "ironic"
+  },
+  "aura_of_letter_template": {
+   "low_competition": [
+    4,
+    "the creator plus copycats; template peaked late 2025"
+   ],
+   "automation_fit": [
+    6,
+    "needs a character set per letter; restricted character footage"
+   ],
+   "style": "anime",
+   "account": "absurd_aura",
+   "footage_queries": [
+    "characters starting with letter"
+   ],
+   "category": "ironic"
+  },
+  "farm_machinery_edits": {
+   "low_competition": [
+    6,
+    "dealer-promoted tag, mid-size accounts"
+   ],
+   "automation_fit": [
+    8,
+    "interchangeable machinery footage"
+   ],
+   "style": "nba",
+   "account": "machines",
+   "footage_queries": [
+    "fendt tractor",
+    "combine harvester"
+   ],
+   "category": "ironic"
+  },
+  "lezginka_caucasus_dance": {
+   "low_competition": [
+    6,
+    "one established compilation account; top clips are dancers' own posts"
+   ],
+   "automation_fit": [
+    4,
+    "dance timing must be kept; footage is performers' own (restricted)"
+   ],
+   "style": "cultural_mashup",
+   "account": "folk_beats",
+   "footage_queries": [
+    "lezginka dance"
+   ],
+   "category": "ironic"
+  },
+  "ottoman_mehter_edits": {
+   "name": "Ottoman / Mehmed II aura on the mehter march",
+   "low_competition": [
+    4,
+    "crowded on the Turkish side, thinner in English"
+   ],
+   "automation_fit": [
+    7,
+    "paintings + series clips over a traditional march; stills-led"
+   ],
+   "footage_availability": [
+    6,
+    "Ottoman-era paintings public domain; Mehter videos on Commons; series restricted"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "genius"
+   ],
+   "account": "empire_history",
+   "footage_queries": [
+    "mehter band",
+    "fall of constantinople painting"
+   ],
+   "category": "ironic"
+  },
+  "hasidic_jewish_dance_techno": {
+   "name": "Hasidic wedding dance x techno / hardstyle mashups",
+   "low_competition": [
+    7,
+    "no dedicated small edit account; scattered one-offs"
+   ],
+   "automation_fit": [
+    4,
+    "dance timing must be kept; community footage restricted; framing must be affectionate"
+   ],
+   "style": "cultural_mashup",
+   "account": "folk_beats",
+   "footage_queries": [
+    "hasidic wedding dance"
+   ],
+   "category": "ironic"
+  },
+  "christian_orthodox_jesus_edits": {
+   "low_competition": [
+    3,
+    "large edit accounts and many small ones"
+   ],
+   "automation_fit": [
+    7,
+    "public-domain icons and paintings as stills; chant x phonk"
+   ],
+   "footage_availability": [
+    7,
+    "icons and Renaissance religious art are public domain"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "techno_renaissance"
+   ],
+   "account": "folk_beats",
+   "footage_queries": [
+    "orthodox icon",
+    "byzantine chant"
+   ],
+   "category": "ironic"
+  },
+  "mongolian_throat_singing": {
+   "low_competition": [
+    7,
+    "performers dominate; no small edit account found"
+   ],
+   "automation_fit": [
+    6,
+    "steppe/horse footage + throat-singing tracks; performance footage restricted"
+   ],
+   "style": "china_cinematic",
+   "alt_styles": [
+    "cultural_mashup"
+   ],
+   "account": "folk_beats",
+   "footage_queries": [
+    "mongolian steppe horses",
+    "throat singing"
+   ],
+   "category": "ironic"
+  },
+  "byzantine_constantinople_chant": {
+   "low_competition": [
+    7,
+    "small; rides the broader Roman meme"
+   ],
+   "automation_fit": [
+    7,
+    "paintings/maps + chant; stills-led"
+   ],
+   "footage_availability": [
+    6,
+    "Byzantine art public domain; Commons chant audio; game footage unclear"
+   ],
+   "style": "genius",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "empire_history",
+   "footage_queries": [
+    "hagia sophia",
+    "byzantine mosaic"
+   ],
+   "category": "ironic"
+  },
+  "dabke_zaffe_arab_wedding": {
+   "low_competition": [
+    7,
+    "wedding-vendor content, few edit accounts"
+   ],
+   "automation_fit": [
+    4,
+    "dance timing must be kept; private wedding footage"
+   ],
+   "style": "cultural_mashup",
+   "account": "folk_beats",
+   "footage_queries": [
+    "dabke"
+   ],
+   "category": "ironic"
+  },
+  "monk_chant_techno": {
+   "low_competition": [
+    8,
+    "music-producer content rather than an edit niche"
+   ],
+   "automation_fit": [
+    7,
+    "monastery/landscape footage + chant x techno"
+   ],
+   "style": "china_cinematic",
+   "account": "folk_beats",
+   "footage_queries": [
+    "monks chanting",
+    "monastery"
+   ],
+   "category": "ironic"
+  },
+  "pacific_haka_war_dance_edits": {
+   "name": "Haka & Pacific war dances (All Blacks, Tonga sipi tau, Samoa siva tau)",
+   "low_competition": [
+    6,
+    "four small accounts beating their follower counts, no dominant edit account"
+   ],
+   "automation_fit": [
+    5,
+    "the dance's own timing and chant must be kept; rugby footage is broadcaster-owned"
+   ],
+   "style": "cultural_mashup",
+   "alt_styles": [
+    "interview_drop"
+   ],
+   "account": "folk_beats",
+   "footage_queries": [
+    "all blacks haka",
+    "tonga sipi tau",
+    "samoa siva tau"
+   ],
+   "category": "ironic"
+  },
+  "chinese_viral_cats_toletole_unclebao": {
+   "name": "Chinese internet cats aura (Tole Tole, Uncle Bao) incl. ironic 'epic war' edits",
+   "low_competition": [
+    5,
+    "several small fan editors; trend peaked 2024-25"
+   ],
+   "automation_fit": [
+    6,
+    "clips are the owners' Douyin footage (restricted); the war-epic framing is montage-led"
+   ],
+   "footage_availability": [
+    3,
+    "all footage is the cat owners' own Douyin posts"
+   ],
+   "style": "cultural_mashup",
+   "alt_styles": [
+    "china_cinematic"
+   ],
+   "account": "absurd_aura",
+   "footage_queries": [
+    "tole tole cat",
+    "uncle bao cat"
+   ],
+   "category": "ironic"
+  },
+  "tom_cat_yara_yara_aura": {
+   "name": "Tom cat 'Yara Yara' aura meme (Tom & Jerry template)",
+   "low_competition": [
+    4,
+    "meme template with copycats"
+   ],
+   "automation_fit": [
+    6,
+    "template-driven; Warner Bros footage restricted"
+   ],
+   "footage_availability": [
+    2,
+    "Tom & Jerry is Warner Bros property"
+   ],
+   "style": "anime",
+   "account": "absurd_aura",
+   "footage_queries": [
+    "tom and jerry tom angry"
+   ],
+   "category": "ironic"
+  }
+ },
+ "accounts": [
+  {
+   "id": "technocapital",
+   "name": "Techno-capital aura (Palantir, Thiel, defense tech, AI, space)",
+   "category": "corporate_intellectual",
+   "rationale": "The strongest corporate cluster: many tiny accounts win on Karp/Thiel/defense-tech; DVIDS, NASA and SpaceX give permitted footage; the engine's palantir/ai styles already target it.",
+   "niches": [
+    "alex_karp_palantir",
+    "peter_thiel",
+    "american_defense_tech_stack",
+    "elon_tesla_roadster",
+    "ai_labs_agi",
+    "nasa_artemis_space"
+   ]
+  },
+  {
+   "id": "high_finance",
+   "name": "High finance prestige (banks, PE, quant)",
+   "category": "corporate_intellectual",
+   "rationale": "econpill shows brand-new prestige-firm edits median >1M views; one account evidenced, so a test.",
+   "niches": [
+    "wall_street_banks",
+    "hedge_fund_quant"
+   ]
+  },
+  {
+   "id": "grandmasters",
+   "name": "Geniuses & grandmasters (chess, physics)",
+   "category": "corporate_intellectual",
+   "rationale": "Fischer/Magnus/physics edits: archive photos + CC0 chess renders = high automation and permitted footage.",
+   "niches": [
+    "bobby_fischer_aura",
+    "magnus_carlsen_gm_aura",
+    "physics_genius_edits"
+   ]
+  },
+  {
+   "id": "empire_history",
+   "name": "Empire history aura (Napoleon, Rome, Prussia, Ottoman, Byzantium)",
+   "category": "corporate_intellectual",
+   "rationale": "The deepest bench of repeatable tiny accounts; public-domain paintings make it the safest footage story.",
+   "niches": [
+    "napoleon_bonaparte_aura",
+    "ancient_commanders_aura",
+    "nation_empire_edits",
+    "ottoman_mehter_edits",
+    "byzantine_constantinople_chant"
+   ]
+  },
+  {
+   "id": "statecraft",
+   "name": "Statecraft & megacities (China, Singapore)",
+   "category": "corporate_intellectual",
+   "rationale": "Statecraft speech edits are news-driven with very high views but politically sensitive; night-megacity and Singapore edits are the safer, evergreen side of the same audience.",
+   "niches": [
+    "victor_gao_china_statecraft",
+    "china_cyberpunk_megacity",
+    "lee_kuan_yew_singapore"
+   ]
+  },
+  {
+   "id": "f1",
+   "name": "F1 drivers",
+   "category": "sports",
+   "rationale": "Several small multi-driver accounts break out every GP; footage is FOM-restricted (claim risk).",
+   "niches": [
+    "max_verstappen",
+    "lewis_hamilton",
+    "charles_leclerc",
+    "kimi_antonelli"
+   ]
+  },
+  {
+   "id": "combat",
+   "name": "Combat sports (Tank, Topuria, Usyk)",
+   "category": "sports",
+   "rationale": "Knockout edits: dedicated tiny accounts with 15-20x medians.",
+   "niches": [
+    "gervonta_davis",
+    "ilia_topuria",
+    "oleksandr_usyk"
+   ]
+  },
+  {
+   "id": "extreme",
+   "name": "Extreme & speed (Honnold, TT, rally)",
+   "category": "sports",
+   "rationale": "Low competition; interchangeable footage suits automation; Yosemite B-roll is public domain.",
+   "niches": [
+    "alex_honnold_free_solo",
+    "isle_of_man_tt",
+    "classic_rally_legends"
+   ]
+  },
+  {
+   "id": "hoops",
+   "name": "NBA aura",
+   "category": "sports",
+   "rationale": "Wemby/GOAT/Knicks: steady small-account hits; restricted footage.",
+   "niches": [
+    "victor_wembanyama_alien",
+    "lebron_james_legacy",
+    "new_york_knicks_title_era",
+    "anthony_edwards_ant"
+   ]
+  },
+  {
+   "id": "football",
+   "name": "Football (soccer) aura",
+   "category": "sports",
+   "rationale": "Biggest views but most crowded; coach rivalries are the open lane.",
+   "niches": [
+    "lamine_yamal_barcelona",
+    "neymar_skills_aep",
+    "champions_league_coach_rivalries"
+   ]
+  },
+  {
+   "id": "gridiron_ice",
+   "name": "NFL & NHL",
+   "category": "sports",
+   "rationale": "Lions/NHL: low competition, loyal fanbases.",
+   "niches": [
+    "detroit_lions",
+    "patrick_mahomes_chiefs",
+    "nhl_young_stars_celebrini_bedard"
+   ]
+  },
+  {
+   "id": "absurd_aura",
+   "name": "Absurd aura (brainrot, birds, Shark Tank, Ronald)",
+   "category": "ironic",
+   "rationale": "Ironic one-off formats with huge ceilings; needs fast trend-timing.",
+   "niches": [
+    "italian_brainrot_meme_funk",
+    "shark_tank_absurd_hardest_edit",
+    "pope_leo_xiv_edits",
+    "ronald_mcdonald_edits",
+    "bird_aura_tuff_edits",
+    "aura_of_letter_template",
+    "chinese_viral_cats_toletole_unclebao",
+    "tom_cat_yara_yara_aura"
+   ]
+  },
+  {
+   "id": "folk_beats",
+   "name": "Folk beats (lezginka, Hasidic, throat singing, chant)",
+   "category": "ironic",
+   "rationale": "Cultural mashups: high views, low edit competition; ethics and dance-timing constraints.",
+   "niches": [
+    "lezginka_caucasus_dance",
+    "hasidic_jewish_dance_techno",
+    "christian_orthodox_jesus_edits",
+    "mongolian_throat_singing",
+    "dabke_zaffe_arab_wedding",
+    "monk_chant_techno",
+    "pacific_haka_war_dance_edits"
+   ]
+  },
+  {
+   "id": "machines",
+   "name": "Machines & liners (trains, ocean liners, farm machines)",
+   "category": "ironic",
+   "rationale": "Loyal hobby audiences, self-shot or archival footage, low competition, lower ceiling.",
+   "niches": [
+    "railfan_train_edits",
+    "ocean_liner_edits",
+    "farm_machinery_edits"
+   ]
+  }
+ ]
+}

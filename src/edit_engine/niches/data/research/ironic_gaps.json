@@ -1,0 +1,1976 @@
+{
+ "slice": "ironic_gaps",
+ "niches": [
+  {
+   "id": "pacific_haka_war_dance_edits",
+   "name": "Haka / sipi tau / siva tau edits (All Blacks, Tonga MMT, Samoa, Kahuku): Pacific war dances as the hero moment",
+   "category": "ironic",
+   "subjects": [
+    "haka",
+    "ka mate",
+    "sipi tau",
+    "siva tau",
+    "all blacks",
+    "mate ma'a tonga",
+    "toa samoa",
+    "kahuku red raiders",
+    "polynesian culture"
+   ],
+   "summary": "Short edits built around a team's pre-match war dance (All Blacks haka, Tonga's sipi tau, Samoa's siva tau, Kahuku High's haka), often with the opposing side's response ('Haka vs Welsh Dragon'), then big hits. Several different small accounts get 5-120x their followers on these posts. Hypothesis: the dance gives a built-in hook and crescendo (call, stamp, stare-down), and Pacific diaspora audiences share it as identity content. The 2026 Rugby League World Cup and Nations Series keep the subject in the news.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "braze_edit",
+     "role": "small_outperformer",
+     "niche_share": "some (2 haka edits in 30; rest rugby/football edits)",
+     "probe": {
+      "followers": 13500,
+      "n": 30,
+      "median_views": 7210,
+      "median_views_per_follower": 0.53,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.37,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-06-06",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T04:25:42Z"
+     }
+    },
+    {
+     "handle": "deesky_2003",
+     "role": "small_outperformer",
+     "niche_share": "most (Tongan / Polynesian rugby and culture edits)",
+     "probe": {
+      "followers": 7198,
+      "n": 30,
+      "median_views": 6211,
+      "median_views_per_follower": 0.86,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.4,
+      "posts_per_week": 1.0,
+      "window": [
+       "2026-04-30",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T04:25:32Z"
+     }
+    },
+    {
+     "handle": "tuaxtlg",
+     "role": "small_outperformer",
+     "niche_share": "most (Polynesian rugby league / Kahuku football edits)",
+     "probe": {
+      "followers": 15100,
+      "n": 24,
+      "median_views": 46950,
+      "median_views_per_follower": 3.11,
+      "share_over_100k": 0.38,
+      "share_over_followers": 0.67,
+      "posts_per_week": 0.3,
+      "window": [
+       "2023-06-01",
+       "2025-02-08"
+      ],
+      "fetched_at": "2026-11-28T04:24:06Z"
+     }
+    },
+    {
+     "handle": "multi_update_official",
+     "role": "small_outperformer",
+     "niche_share": "most (Tongan rugby league RLWC 2026 tributes)",
+     "probe": {
+      "followers": 9274,
+      "n": 30,
+      "median_views": 39050,
+      "median_views_per_follower": 4.21,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.8,
+      "posts_per_week": 3.2,
+      "window": [
+       "2026-09-20",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T04:26:08Z"
+     }
+    },
+    {
+     "handle": "allblacks",
+     "role": "official",
+     "niche_share": "some (official All Blacks; posts haka clips)",
+     "probe": {
+      "followers": 2500000,
+      "n": 30,
+      "median_views": 134550,
+      "median_views_per_follower": 0.05,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.0,
+      "posts_per_week": 13.5,
+      "window": [
+       "2026-11-12",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:33:50Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@braze_edit/video/7668728921134730529",
+     "id": "7668728921134730529",
+     "handle": "braze_edit",
+     "posted": "2026-07-31",
+     "duration_s": 32,
+     "views": 1600000,
+     "likes": 188100,
+     "comments": 1637,
+     "shares": 3754,
+     "saves": 18027,
+     "author_followers": 13500,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 118.52,
+     "caption": "We never forget the haka || #edit #rugby #allblacks #haka #newzealand ",
+     "hashtags": [
+      "edit",
+      "rugby",
+      "allblacks",
+      "haka",
+      "newzealand"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "CAPYBARA",
+      "original": true,
+      "id": "7623054076107852564"
+     },
+     "fetched_at": "2026-11-28T04:27:23Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@braze_edit/video/7710985062010965281",
+     "id": "7710985062010965281",
+     "handle": "braze_edit",
+     "posted": "2026-11-22",
+     "duration_s": 25,
+     "views": 307200,
+     "likes": 68800,
+     "comments": 208,
+     "shares": 2975,
+     "saves": 5227,
+     "author_followers": 13500,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 22.76,
+     "caption": "Haka VS Welsh Dragon || #edit #rugby #newzealand #haka #nationseries2026 ",
+     "hashtags": [
+      "edit",
+      "rugby",
+      "newzealand",
+      "haka",
+      "nationseries2026"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "⃟",
+      "original": true,
+      "id": "7682756195953691424"
+     },
+     "fetched_at": "2026-11-28T04:27:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@deesky_2003/video/7650720015888420116",
+     "id": "7650720015888420116",
+     "handle": "deesky_2003",
+     "posted": "2026-06-13",
+     "duration_s": 27,
+     "views": 443400,
+     "likes": 51900,
+     "comments": 1307,
+     "shares": 6237,
+     "saves": 10141,
+     "author_followers": 7199,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 61.59,
+     "caption": "Polynesian Cultures 🔥 #fyp #polyedit #nz #maori #tongantiktoks🇹🇴 ",
+     "hashtags": [
+      "fyp",
+      "polyedit",
+      "nz",
+      "maori",
+      "tongantiktoks🇹🇴"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+      "original": true,
+      "id": "7650720048037890832"
+     },
+     "fetched_at": "2026-11-28T04:27:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tuaxtlg/video/7268797627003817217",
+     "id": "7268797627003817217",
+     "handle": "tuaxtlg",
+     "posted": "2023-08-18",
+     "duration_s": 22,
+     "views": 881900,
+     "likes": 80700,
+     "comments": 408,
+     "shares": 2357,
+     "saves": 19084,
+     "author_followers": 15100,
+     "author_videos": 25,
+     "author_verified": false,
+     "views_per_follower": 58.4,
+     "caption": "Kahuku>>>>// #nfl #football #haka #kahuku #america #polynesia #australia #hawaii #edit ",
+     "hashtags": [
+      "nfl",
+      "football",
+      "haka",
+      "kahuku",
+      "america",
+      "polynesia",
+      "australia",
+      "hawaii",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐓🇹🇴🇼🇸",
+      "original": true,
+      "id": "7268797666765605633"
+     },
+     "fetched_at": "2026-11-28T04:23:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@multi_update_official/video/7697964163615902996",
+     "id": "7697964163615902996",
+     "handle": "multi_update_official",
+     "posted": "2026-10-18",
+     "duration_s": 28,
+     "views": 159800,
+     "likes": 19100,
+     "comments": 157,
+     "shares": 277,
+     "saves": 1382,
+     "author_followers": 9274,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 17.23,
+     "caption": "A proud Tongan/Maōri who decided to represent his Tongan side. Welcome home DWZ it was absolutely fantastic to watched you performing the Sipitau on the Red jersey.  #dallinwatenezelezniak #dwz #nzwarriors #matemaatonga #tonga ",
+     "hashtags": [
+      "dallinwatenezelezniak",
+      "dwz",
+      "nzwarriors",
+      "matemaatonga",
+      "tonga"
+     ],
+     "sound": {
+      "title": "The One That Got Away",
+      "author": "Katy Perry",
+      "original": false,
+      "id": "7608527302834146056"
+     },
+     "fetched_at": "2026-11-28T04:26:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@deesky_2003/video/7701555954462002450",
+     "id": "7701555954462002450",
+     "handle": "deesky_2003",
+     "posted": "2026-10-28",
+     "duration_s": 17,
+     "views": 39000,
+     "likes": 6022,
+     "comments": 135,
+     "shares": 389,
+     "saves": 799,
+     "author_followers": 7199,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 5.42,
+     "caption": "MMT 🇹🇴 #foryou #viral #mmt #edit #tongantiktok #tongantiktoks🇹🇴🔥💯 #deesky  #polytiktok #polyedit #tonganeditor",
+     "hashtags": [
+      "foryou",
+      "viral",
+      "mmt",
+      "edit",
+      "tongantiktok",
+      "tongantiktoks🇹🇴🔥💯",
+      "deesky",
+      "polytiktok",
+      "polyedit",
+      "tonganeditor"
+     ],
+     "sound": {
+      "title": "original sound - ꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+      "author": "꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+      "original": true,
+      "id": "7701555997197781767"
+     },
+     "fetched_at": "2026-11-28T04:27:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@americantrendstarter/video/7507936119632284958",
+     "id": "7507936119632284958",
+     "handle": "americantrendstarter",
+     "posted": "2025-05-24",
+     "duration_s": 65,
+     "views": 72700,
+     "likes": 2580,
+     "comments": 30,
+     "shares": 205,
+     "saves": 397,
+     "author_followers": 37900,
+     "author_videos": 723,
+     "author_verified": false,
+     "views_per_follower": 1.92,
+     "caption": "Polynesian Men Cultural Dance Māori (New Zealand) Haka vs Samoa Samoan Siva Fire Knife Dance showcasing different indigenous dance from Polynesia 🇹🇴🇼🇸🇦🇸🇳🇿 #tongan #tonga #maoritiktok #hawaii #samoa #americantrendstarter #polytiktok🇦🇸🇼🇸 ",
+     "hashtags": [
+      "tongan",
+      "tonga",
+      "maoritiktok",
+      "hawaii",
+      "samoa",
+      "americantrendstarter",
+      "polytiktok🇦🇸🇼🇸"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "American Trend Starter",
+      "original": true,
+      "id": "7507936241892002591"
+     },
+     "fetched_at": "2026-11-28T04:24:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "оригинальный звук",
+     "author": "CAPYBARA",
+     "seen_on": [
+      "https://www.tiktok.com/@braze_edit/video/7668728921134730529"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "⃟",
+     "seen_on": [
+      "https://www.tiktok.com/@braze_edit/video/7710985062010965281"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+     "seen_on": [
+      "https://www.tiktok.com/@deesky_2003/video/7650720015888420116"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝐓🇹🇴🇼🇸",
+     "seen_on": [
+      "https://www.tiktok.com/@tuaxtlg/video/7268797627003817217"
+     ]
+    },
+    {
+     "title": "The One That Got Away",
+     "author": "Katy Perry",
+     "seen_on": [
+      "https://www.tiktok.com/@multi_update_official/video/7697964163615902996"
+     ]
+    },
+    {
+     "title": "original sound - ꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+     "author": "꧁★𝗗𝗘𝗘𝗦𝗞𝗬★꧂",
+     "seen_on": [
+      "https://www.tiktok.com/@deesky_2003/video/7701555954462002450"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "American Trend Starter",
+     "seen_on": [
+      "https://www.tiktok.com/@americantrendstarter/video/7507936119632284958"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Opens on the war dance or a face-off with the opposing team's response ('Haka VS Welsh Dragon').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@braze_edit/video/7710985062010965281"
+    },
+    {
+     "aspect": "music",
+     "claim": "Top haka edits use uploaded 'original sound' audio (no licensed library track); the dance chant itself is likely kept as the audio bed (hypothesis).",
+     "evidence": "verified",
+     "source": "sound fields of the probed videos"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Diaspora-identity framing in captions ('Polynesian Cultures', 'MMT', 'proud Tongan/Maori who decided to represent his Tongan side') rather than plain highlights.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@deesky_2003/video/7650720015888420116 and https://www.tiktok.com/@multi_update_official/video/7697964163615902996"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "The dance's own rhythm (stamps, slaps, shouted calls) gives natural beat points; cutting on those instead of on the music beat is likely the craft lever.",
+     "evidence": "hypothesis",
+     "source": ""
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "All Blacks / NZ Rugby official TikTok and broadcast footage",
+     "url": "https://www.tiktok.com/@allblacks",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage",
+     "notes": "Fan edits use it widely; takedown risk from broadcasters (Sky NZ, Stan Sport, TNT etc.)."
+    },
+    {
+     "name": "NRL / RLWC 2026 official clips (Toa Samoa siva tau)",
+     "url": "https://www.tiktok.com/@nrl/video/7697155020780948757",
+     "permission": "restricted",
+     "licence": "league media rights",
+     "notes": "Official clip found in search; reuse is at claim/takedown risk."
+    },
+    {
+     "name": "Haka Ka Mate Attribution Act 2014 (NZ)",
+     "url": "https://www.legislation.govt.nz/act/public/2014/18/en/latest/",
+     "permission": "unclear",
+     "licence": "not copyright: a statutory right of attribution for Ngāti Toa",
+     "notes": "Search summary of the Act and MBIE guidelines (https://www.mbie.govt.nz/business-and-employment/business/intellectual-property/haka-ka-mate-attribution-act-guidelines): commercial publication / public communication / films including Ka Mate must credit Te Rauparaha as composer and chief of Ngāti Toa. Applies to the Ka Mate haka specifically, not to Kapa o Pango or sipi tau."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "rugby",
+    "allblacks",
+    "haka",
+    "newzealand",
+    "nationseries2026",
+    "polyedit",
+    "nz",
+    "maori",
+    "tongantiktoks🇹🇴",
+    "nfl",
+    "football",
+    "kahuku",
+    "america",
+    "polynesia",
+    "australia",
+    "hawaii",
+    "dallinwatenezelezniak",
+    "dwz",
+    "nzwarriors",
+    "matemaatonga",
+    "tonga",
+    "mmt",
+    "tongantiktok",
+    "tongantiktoks🇹🇴🔥💯",
+    "deesky",
+    "polytiktok",
+    "tonganeditor",
+    "tongan",
+    "maoritiktok",
+    "samoa",
+    "americantrendstarter",
+    "polytiktok🇦🇸🇼🇸"
+   ],
+   "competition": "Observed: at least 4 small accounts (5K-25K followers) posting haka / Pacific rugby edits with 5x+ outliers in 2026, plus official All Blacks (2.5M) and NRL accounts posting raw clips. Big general rugby-edit accounts exist (e.g. 7ek.com, 23.3K, NRL edits with median 10.5 views/follower, not haka-specific). Hypothesis: no dominant haka-specific edit account.",
+   "risks": [
+    "Cultural sensitivity: the haka is a taonga. Edits must be reverent (pride, mana), never parody or 'meme' the dance. Ironic register is wrong here; play it straight-epic.",
+    "Ka Mate attribution required by NZ law for public/commercial use (credit Te Rauparaha / Ngāti Toa).",
+    "Broadcast footage takedowns (rugby broadcasters are active rights holders).",
+    "Do not use private individuals' haka clips (graduations, funerals): e.g. @i5a14h._'s graduation haka (10.9M views on a 5.5K account) is a personal family moment, not edit material."
+   ],
+   "concept_seeds": [
+    "Haka call-and-response cut so each stamp lands on a beat, final stare-down -> hard cut to black -> first big tackle on the drop (hypothesis)",
+    "'Haka vs Welsh Dragon / Cibi vs Sipi Tau' face-off split screen: both sides' war cries, drop on kickoff",
+    "RLWC 2026 Tonga MMT: sipi tau -> crowd in red -> slow-mo try, captioned in Tongan",
+    "Kahuku High haka -> college/NFL alumni tackles (Polynesian pipeline story)"
+   ],
+   "queries_used": [
+    "haka edit aura",
+    "haka edit all blacks",
+    "haka edit #polynesian #edit",
+    "#polyedit haka rugby edit",
+    "tonga mate ma'a tonga sipi tau edit",
+    "siva tau samoa edit rugby league world cup 2026",
+    "kahuku haka edit football",
+    "\"haka\" edit nations series 2026 rugby tiktok"
+   ],
+   "notes": "Overlaps the sports slice (rugby edits); kept here because the war dance, not the player, is the subject. Also probed: @americantrendstarter (37.9K, median vpf 0.21; Polynesian culture/RLWC news, haka-vs-siva video 72.7K), @hamiora.art (89.2K, Maori artist, not an edit account). The 1.8M top video of tuaxtlg (7406644263414533383) is a Kahuku American-football tackles edit, not a haka edit, so it is not listed."
+  },
+  {
+   "id": "chinese_viral_cats_toletole_unclebao",
+   "name": "Chinese viral cats fan edits (Tole Tole / Mei Mei 'Vro', Uncle Bao, Rigby), including epic-war 'Vro' edits",
+   "category": "ironic",
+   "subjects": [
+    "tole tole cat",
+    "mei mei",
+    "vro cat",
+    "uncle bao",
+    "uncle baobao",
+    "rigby cat"
+   ],
+   "summary": "Fan edits of a small set of named Chinese internet cats (Tole Tole/Mei Mei aka 'Vro', her brother Uncle Bao, Rigby), which first went viral on Douyin. Two registers: cute-to-music edits (liqhtr28, mioumioumioumiaou) and ironic epic edits that cast the cats in medieval-war or horror framing ('INCH BY INCH THE SIEGE TOWER CRAWLS...', 'Fear of Vro #medieval'; toletolefan99). Many very small accounts get 50-560x followers. Hypothesis: a recurring cast of 'characters' with names and lore lets the audience follow storylines, like a fandom.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "liqhtr28",
+     "role": "small_outperformer",
+     "niche_share": "most (Tole Tole / Uncle Bao / Rigby edits)",
+     "probe": {
+      "followers": 2859,
+      "n": 24,
+      "median_views": 36050,
+      "median_views_per_follower": 12.61,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.96,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-09-21",
+       "2026-07-07"
+      ],
+      "fetched_at": "2026-11-28T04:31:30Z"
+     }
+    },
+    {
+     "handle": "saint_edits42",
+     "role": "small_outperformer",
+     "niche_share": "some (2 Tole Tole edits are its top videos)",
+     "probe": {
+      "followers": 685,
+      "n": 15,
+      "median_views": 1960,
+      "median_views_per_follower": 2.86,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.87,
+      "posts_per_week": 0.3,
+      "window": [
+       "2025-11-09",
+       "2026-09-08"
+      ],
+      "fetched_at": "2026-11-28T04:31:16Z"
+     }
+    },
+    {
+     "handle": "toletolefan99",
+     "role": "small_outperformer",
+     "niche_share": "most (Vro / Tole Tole epic and meme edits, 2024)",
+     "probe": {
+      "followers": 77700,
+      "n": 30,
+      "median_views": 173650,
+      "median_views_per_follower": 2.23,
+      "share_over_100k": 0.67,
+      "share_over_followers": 0.77,
+      "posts_per_week": 2.2,
+      "window": [
+       "2024-06-13",
+       "2024-09-17"
+      ],
+      "fetched_at": "2026-11-28T04:30:29Z"
+     }
+    },
+    {
+     "handle": "mioumioumioumiaou",
+     "role": "small_outperformer",
+     "niche_share": "most (Uncle Bao edits)",
+     "probe": {
+      "followers": 37800,
+      "n": 30,
+      "median_views": 34700,
+      "median_views_per_follower": 0.92,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.47,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-05-07",
+       "2026-06-20"
+      ],
+      "fetched_at": "2026-11-28T04:33:44Z"
+     }
+    },
+    {
+     "handle": "bvbblyrics",
+     "role": "small_outperformer",
+     "niche_share": "some (Mei Mei edit among general meme edits)",
+     "probe": {
+      "followers": 17100,
+      "n": 30,
+      "median_views": 15850,
+      "median_views_per_follower": 0.93,
+      "share_over_100k": 0.3,
+      "share_over_followers": 0.47,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-04-01",
+       "2026-07-14"
+      ],
+      "fetched_at": "2026-11-28T04:32:19Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@liqhtr28/video/7527797062717459734",
+     "id": "7527797062717459734",
+     "handle": "liqhtr28",
+     "posted": "2025-07-16",
+     "duration_s": 19,
+     "views": 1600000,
+     "likes": 309800,
+     "comments": 1370,
+     "shares": 58700,
+     "saves": 37282,
+     "author_followers": 2859,
+     "author_videos": 24,
+     "author_verified": false,
+     "views_per_follower": 559.64,
+     "caption": "First rigby edit kinda nervous😼 she’s so silly I love her sm🫶🏼 #rigby #rigbycat #toletole #fyp #unclebao #toletolecat #cat #viral #vro #baobao @iamrigbycat ",
+     "hashtags": [
+      "rigby",
+      "rigbycat",
+      "toletole",
+      "fyp",
+      "unclebao",
+      "toletolecat",
+      "cat",
+      "viral",
+      "vro",
+      "baobao"
+     ],
+     "sound": {
+      "title": "",
+      "author": null,
+      "original": false,
+      "id": "7522534322784471824"
+     },
+     "fetched_at": "2026-11-28T04:32:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@liqhtr28/video/7523589976538287382",
+     "id": "7523589976538287382",
+     "handle": "liqhtr28",
+     "posted": "2025-07-05",
+     "duration_s": 19,
+     "views": 737300,
+     "likes": 132200,
+     "comments": 411,
+     "shares": 29700,
+     "saves": 13918,
+     "author_followers": 2859,
+     "author_videos": 24,
+     "author_verified": false,
+     "views_per_follower": 257.89,
+     "caption": "First ever uncle bao edit kinda nervous😋 this song matches with him so well😭😭 #toletole #unclebao #fyp #toletolecat #cat #rydraynpetsworld #viral #vro #baobao #molemole ",
+     "hashtags": [
+      "toletole",
+      "unclebao",
+      "fyp",
+      "toletolecat",
+      "cat",
+      "rydraynpetsworld",
+      "viral",
+      "vro",
+      "baobao",
+      "molemole"
+     ],
+     "sound": {
+      "title": "",
+      "author": null,
+      "original": false,
+      "id": "7522534322784471824"
+     },
+     "fetched_at": "2026-11-28T04:32:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@liqhtr28/video/7525819593995128086",
+     "id": "7525819593995128086",
+     "handle": "liqhtr28",
+     "posted": "2025-07-11",
+     "duration_s": 19,
+     "views": 174500,
+     "likes": 28200,
+     "comments": 127,
+     "shares": 5945,
+     "saves": 3381,
+     "author_followers": 2859,
+     "author_videos": 24,
+     "author_verified": false,
+     "views_per_follower": 61.04,
+     "caption": "Tole Tole (Sister Mei Mei) Version this time😻 thank you for 1k followers and enjoying these silly little Chinese cats as much as me🫶🏼🫶🏼 #toletole #fyp #unclebao #toletolecat #cat #rydraynpetsworld #viral #vro #baobao #molemole ",
+     "hashtags": [
+      "toletole",
+      "fyp",
+      "unclebao",
+      "toletolecat",
+      "cat",
+      "rydraynpetsworld",
+      "viral",
+      "vro",
+      "baobao",
+      "molemole"
+     ],
+     "sound": {
+      "title": "",
+      "author": null,
+      "original": false,
+      "id": "7522534322784471824"
+     },
+     "fetched_at": "2026-11-28T04:31:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@liqhtr28/video/7519844986821692694",
+     "id": "7519844986821692694",
+     "handle": "liqhtr28",
+     "posted": "2025-06-25",
+     "duration_s": 8,
+     "views": 337700,
+     "likes": 38000,
+     "comments": 92,
+     "shares": 8677,
+     "saves": 4888,
+     "author_followers": 2859,
+     "author_videos": 24,
+     "author_verified": false,
+     "views_per_follower": 118.12,
+     "caption": "I love her tail in the last clip 😭 tole tole might not be innocent🙀 #toletole #toletolecat #fyp #unclebao #unclebao #cat #rydraynpetsworld #viral #vro #chestnut #molemole ",
+     "hashtags": [
+      "toletole",
+      "toletolecat",
+      "fyp",
+      "unclebao",
+      "cat",
+      "rydraynpetsworld",
+      "viral",
+      "vro",
+      "chestnut",
+      "molemole"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "⭐️",
+      "original": true,
+      "id": "7517347115002121015"
+     },
+     "fetched_at": "2026-11-28T04:34:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@saint_edits42/video/7663112338312072478",
+     "id": "7663112338312072478",
+     "handle": "saint_edits42",
+     "posted": "2026-07-16",
+     "duration_s": 17,
+     "views": 232800,
+     "likes": 23800,
+     "comments": 878,
+     "shares": 5586,
+     "saves": 4517,
+     "author_followers": 685,
+     "author_videos": 15,
+     "author_verified": false,
+     "views_per_follower": 339.85,
+     "caption": "The \"Tole Tole\" cat, often known by her real name Mei Mei or the \"Vro\" cat, is a popular feline internet personality. She originally went viral in late 2023 on TikTok and Douyin when her owner, username tangtang_656, posted videos of her being playfully squeezed and held to the viral sound \"Moka Chan Oshiete Kureta Irona Mita\".  #creatorsearchinsights #xycba #fyp #catsoftiktok #makethisviral ",
+     "hashtags": [
+      "creatorsearchinsights",
+      "xycba",
+      "fyp",
+      "catsoftiktok",
+      "makethisviral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "saint",
+      "original": true,
+      "id": "7663112335657782046"
+     },
+     "fetched_at": "2026-11-28T04:32:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@toletolefan99/video/7388178402009812257",
+     "id": "7388178402009812257",
+     "handle": "toletolefan99",
+     "posted": "2024-07-05",
+     "duration_s": 63,
+     "views": 3400000,
+     "likes": 457900,
+     "comments": 2238,
+     "shares": 81200,
+     "saves": 84502,
+     "author_followers": 77700,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 43.76,
+     "caption": "INCH BY INCH INCH BY INCH THE SIEGE TOWER CRAWLS ACROSS THE BATTLEFIELD Maxwell and orange chungus cat by bean(alwayshasbean) on sketchfab. #toletole #vro #maxwellthecat #catsoftiktok #kittycat #blackmetal #котята #метал #blender3d #aftereffects #fyp",
+     "hashtags": [
+      "toletole",
+      "vro",
+      "maxwellthecat",
+      "catsoftiktok",
+      "kittycat",
+      "blackmetal",
+      "котята",
+      "метал",
+      "blender3d",
+      "aftereffects",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - Vro......",
+      "author": "Vro......",
+      "original": true,
+      "id": "7388179031131163424"
+     },
+     "fetched_at": "2026-11-28T04:31:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@toletolefan99/video/7382646365463072032",
+     "id": "7382646365463072032",
+     "handle": "toletolefan99",
+     "posted": "2024-06-20",
+     "duration_s": 26,
+     "views": 1800000,
+     "likes": 212300,
+     "comments": 1206,
+     "shares": 44100,
+     "saves": 41557,
+     "author_followers": 77700,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 23.17,
+     "caption": "Fear of Vro #toletole #vro #musicedit #fyp #cats #kittycat #fearofgod #medieval#memestiktok",
+     "hashtags": [
+      "toletole",
+      "vro",
+      "musicedit",
+      "fyp",
+      "cats",
+      "kittycat",
+      "fearofgod",
+      "medieval",
+      "memestiktok"
+     ],
+     "sound": {
+      "title": "original sound - Vro......",
+      "author": "Vro......",
+      "original": true,
+      "id": "7382647020613389089"
+     },
+     "fetched_at": "2026-11-28T04:31:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bvbblyrics/video/7531791338325445910",
+     "id": "7531791338325445910",
+     "handle": "bvbblyrics",
+     "posted": "2025-07-27",
+     "duration_s": 28,
+     "views": 818900,
+     "likes": 136400,
+     "comments": 687,
+     "shares": 32700,
+     "saves": 16445,
+     "author_followers": 17100,
+     "author_videos": 59,
+     "author_verified": false,
+     "views_per_follower": 47.89,
+     "caption": "get to learn mei mei 🙀 #foryou #bvbblyrics #toletole #cat #catsoftiktok #meimei + turns out I am mistaken and she’s an aunt not a mother!",
+     "hashtags": [
+      "foryou",
+      "bvbblyrics",
+      "toletole",
+      "cat",
+      "catsoftiktok",
+      "meimei"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Tomodachilife",
+      "original": true,
+      "id": "7246198741953301291"
+     },
+     "fetched_at": "2026-11-28T04:33:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "",
+     "author": null,
+     "seen_on": [
+      "https://www.tiktok.com/@liqhtr28/video/7527797062717459734",
+      "https://www.tiktok.com/@liqhtr28/video/7523589976538287382",
+      "https://www.tiktok.com/@liqhtr28/video/7525819593995128086"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "⭐️",
+     "seen_on": [
+      "https://www.tiktok.com/@liqhtr28/video/7519844986821692694"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "saint",
+     "seen_on": [
+      "https://www.tiktok.com/@saint_edits42/video/7663112338312072478"
+     ]
+    },
+    {
+     "title": "original sound - Vro......",
+     "author": "Vro......",
+     "seen_on": [
+      "https://www.tiktok.com/@toletolefan99/video/7388178402009812257",
+      "https://www.tiktok.com/@toletolefan99/video/7382646365463072032"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Tomodachilife",
+     "seen_on": [
+      "https://www.tiktok.com/@bvbblyrics/video/7531791338325445910"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Epic-war framing of cats: all-caps narrative captions written like a war-film trailer, medieval tags.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@toletolefan99/video/7388178402009812257 and https://www.tiktok.com/@toletolefan99/video/7382646365463072032"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Some edits are 3D re-creations in Blender rather than the original clips ('Vro Cat Tole Tole Blender 3D Cat Edits').",
+     "evidence": "observed",
+     "source": "search result title for https://www.tiktok.com/@toletolefan99/video/7383394119290326304"
+    },
+    {
+     "aspect": "text",
+     "claim": "Captions teach the lore (the cat's real name, origin on Douyin, siblings), which may drive saves and shares.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@saint_edits42/video/7663112338312072478"
+    },
+    {
+     "aspect": "music",
+     "claim": "First-try edits by tiny accounts already break 700K-1.6M, so music choice seems to matter less than the cast (hypothesis).",
+     "evidence": "hypothesis",
+     "source": "captions 'First rigby edit kinda nervous' / 'First ever uncle bao edit' on liqhtr28 videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Original owners' Douyin / Xiaohongshu clips (Tole Tole owner named in a caption as tangtang_656)",
+     "url": "https://www.tiktok.com/@saint_edits42/video/7663112338312072478",
+     "permission": "restricted",
+     "licence": "owner's personal videos; no licence",
+     "notes": "The owner name is only from a fan caption (observed, not verified). Fan edits and repost accounts (@rydrayn 1.1M, @chiquitaxcorazon 198K) reuse it freely; an owner could file claims. Asking the owner for permission would be the clean route."
+    },
+    {
+     "name": "Original 3D re-creation (Blender) of the cat characters",
+     "url": "https://www.tiktok.com/@toletolefan99/video/7383775079420792096",
+     "permission": "unclear",
+     "licence": "self-made animation; likeness of a real pet",
+     "notes": "Avoids reusing owner footage but still trades on the cats' fame."
+    }
+   ],
+   "hashtags": [
+    "rigby",
+    "rigbycat",
+    "toletole",
+    "unclebao",
+    "toletolecat",
+    "cat",
+    "vro",
+    "baobao",
+    "rydraynpetsworld",
+    "molemole",
+    "chestnut",
+    "creatorsearchinsights",
+    "xycba",
+    "catsoftiktok",
+    "makethisviral",
+    "maxwellthecat",
+    "kittycat",
+    "blackmetal",
+    "котята",
+    "метал",
+    "blender3d",
+    "aftereffects",
+    "musicedit",
+    "cats",
+    "fearofgod",
+    "medieval",
+    "memestiktok",
+    "bvbblyrics",
+    "meimei"
+   ],
+   "competition": "Observed: many tiny fan accounts (685-77.7K followers) and big repost accounts (@rydrayn 1.1M followers, @chiquitaxcorazon 198K, @uncle_bao_ 43K fan page). Most top fan edits are from 2025; saint_edits42's July 2026 posts show it still works. Hypothesis: the cute register is crowded; the epic/war ironic register (toletolefan99 style) has fewer active makers since 2024.",
+   "risks": [
+    "Footage belongs to the cats' owners; claims possible. Prefer licensed owner clips or self-made 3D.",
+    "Trend decay: the cats peaked in 2024-25; check fresh 2026 performance before investing.",
+    "Animal welfare optics: the original clips show the cat being squeezed (per search snippets); avoid content that looks like handling stress."
+   ],
+   "concept_seeds": [
+    "Vro as a medieval warlord: siege-tower narration captions, war drums, cut on each paw slap (hypothesis)",
+    "Uncle Bao 'glow-up' aura edit: before/after, phonk drop on the glow-up shot",
+    "Tole Tole family tree lore edit: Mei Mei, Uncle Bao, Rigby introduced like a film's cast cards",
+    "Cats as a corporate-dystopian board meeting (Palantir-style grade) for cross-over with the engine's house style"
+   ],
+   "queries_used": [
+    "vro cat edit toletole",
+    "uncle bao cat edit",
+    "cat edit phonk #catedit real cat aura",
+    "Tole Tole cat Mei Mei owner Douyin viral Uncle Bao cat owner Xiaohongshu article"
+   ],
+   "notes": "The 'animals with phonk' target produced this as the strongest find; generic goose/raccoon/cat-phonk searches returned mostly discover pages with no small accounts to probe. Some liqhtr28 videos have an empty sound title in the probe output."
+  },
+  {
+   "id": "japanese_train_funk_edits",
+   "name": "Japanese train edits (Shinkansen E5 / 0 series, JR EF65 locomotives) on funk / phonk",
+   "category": "ironic",
+   "subjects": [
+    "shinkansen",
+    "e5 hayabusa",
+    "0 series",
+    "ef65",
+    "ef66",
+    "jr east",
+    "japanese railways"
+   ],
+   "summary": "Cinematic railfan edits of Japanese trains (Shinkansen, JR freight locomotives), cut in After Effects/CapCut to funk. The makers found are tiny Southeast Asian railfan accounts (Indonesian and Vietnamese captions/sound names) whose best train edit reaches 75-150x their followers, but absolute views are small (17K). Evidence is thin: no small account with a 100K+ Japanese-train edit was found.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "ibrahim_d120",
+     "role": "small_outperformer",
+     "niche_share": "most (#japantrain #funk edits)",
+     "probe": {
+      "followers": 223,
+      "n": 8,
+      "median_views": 774,
+      "median_views_per_follower": 3.47,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.88,
+      "posts_per_week": 0.5,
+      "window": [
+       "2026-08-17",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T04:24:39Z"
+     }
+    },
+    {
+     "handle": "vngiabonguyn",
+     "role": "small_outperformer",
+     "niche_share": "some (Shinkansen and ocean-liner edits)",
+     "probe": {
+      "followers": 111,
+      "n": 30,
+      "median_views": 318,
+      "median_views_per_follower": 2.86,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-03-24",
+       "2026-11-19"
+      ],
+      "fetched_at": "2026-11-28T04:27:09Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ibrahim_d120/video/7676703360480726292",
+     "id": "7676703360480726292",
+     "handle": "ibrahim_d120",
+     "posted": "2026-08-22",
+     "duration_s": 24,
+     "views": 17100,
+     "likes": 256,
+     "comments": 29,
+     "shares": 21,
+     "saves": 96,
+     "author_followers": 223,
+     "author_videos": 7,
+     "author_verified": false,
+     "views_per_follower": 76.68,
+     "caption": "EF 65 edit #japantrain #fyp #4u #funk ",
+     "hashtags": [
+      "japantrain",
+      "fyp",
+      "4u",
+      "funk"
+     ],
+     "sound": {
+      "title": "suara asli - 𝐈𝐁𝐑𝟐 🦅",
+      "author": "𝐈𝐁𝐑𝟐 🦅",
+      "original": true,
+      "id": "7676703389606071058"
+     },
+     "fetched_at": "2026-11-28T04:26:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vngiabonguyn/video/7641423117109218567",
+     "id": "7641423117109218567",
+     "handle": "vngiabonguyn",
+     "posted": "2026-05-19",
+     "duration_s": 17,
+     "views": 16700,
+     "likes": 592,
+     "comments": 15,
+     "shares": 101,
+     "saves": 193,
+     "author_followers": 111,
+     "author_videos": 70,
+     "author_verified": false,
+     "views_per_follower": 150.45,
+     "caption": "silent speed  #shinkansen #e5 #hayabusa #bullettrain #japan #japanrail #jrEast #train #railfan #trainspotting #railway #tokyo #cinematic #edit #4kedit #velocity #speed #smooth #aesthetic #darkedit #capcut #fyp #viral #foryou #xuhuong #transport #highspeedrail #travel #japanese #viralvideo",
+     "hashtags": [],
+     "sound": {
+      "title": "âm thanh gốc - PAU",
+      "author": "PAU",
+      "original": true,
+      "id": "7641423211076602645"
+     },
+     "fetched_at": "2026-11-28T04:29:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "suara asli - 𝐈𝐁𝐑𝟐 🦅",
+     "author": "𝐈𝐁𝐑𝟐 🦅",
+     "seen_on": [
+      "https://www.tiktok.com/@ibrahim_d120/video/7676703360480726292"
+     ]
+    },
+    {
+     "title": "âm thanh gốc - PAU",
+     "author": "PAU",
+     "seen_on": [
+      "https://www.tiktok.com/@vngiabonguyn/video/7641423117109218567"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Funk tagged on Japanese locomotive edits (#japantrain #funk).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@ibrahim_d120/video/7676703360480726292"
+    },
+    {
+     "aspect": "structure",
+     "claim": "'silent speed' framing for the E5 Hayabusa (speed + quietness as the aura).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@vngiabonguyn/video/7641423117109218567"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "Search snippets describe this niche's edits with #ae #120fps #aeedit #shakes tags (After Effects, high frame rate, camera shakes).",
+     "evidence": "observed",
+     "source": "search snippet of https://www.tiktok.com/discover/japan-trains-edits (page itself did not render)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons Shinkansen categories",
+     "url": "https://commons.wikimedia.org/wiki/Category:Hokuriku_Shinkansen",
+     "permission": "permitted",
+     "licence": "per file (search summary saw CC BY 2.5, CC0 and CC BY-SA 4.0 files)",
+     "notes": "Mostly stills; little video. Check each file's licence; CC BY-SA needs share-alike."
+    },
+    {
+     "name": "Japanese railfan YouTube footage (cab views, passing shots)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "creator-owned",
+     "notes": "No specific source checked; likely what the edits use."
+    }
+   ],
+   "hashtags": [
+    "japantrain",
+    "funk"
+   ],
+   "competition": "Observed: very few edit-makers; most Shinkansen TikToks are travel content. Hypothesis: low competition but also unproven demand; Czech/Polish railfan edits (already in DB) show the railfan-edit format works, Japanese subject is untested at scale.",
+   "risks": [
+    "Thin evidence: only 17K-view outliers from sub-300-follower accounts.",
+    "Footage mostly from railfans' own videos (claims)."
+   ],
+   "concept_seeds": [
+    "E5 'silent speed': near-silence + wind hiss, then funk drop on the pass-by (hypothesis)",
+    "0 series -> N700S evolution timeline edit, each generation on a downbeat",
+    "Shinkansen 7-minute cleaning crew ('angel' turnaround) given aura treatment: municipal-competence angle",
+    "Japanese salaryman rush hour + Shinkansen precision, corporate-dystopian grade"
+   ],
+   "queries_used": [
+    "shinkansen edit phonk",
+    "japanese train edit tiktok shinkansen cinematic",
+    "#japantrain #funk edit",
+    "EF65 edit japanese locomotive funk",
+    "shinkansen edit 4k #japantrains #edits",
+    "#shinkansenedit",
+    "E5 hayabusa edit train edit funk tiktok railfan japan",
+    "N700 shinkansen edit funk railfan edit",
+    "Wikimedia Commons Shinkansen video category CC BY"
+   ],
+   "notes": "Japanese salaryman / konbini aura and Japanese municipal infrastructure (garbage trucks, dekotora decorated trucks, construction machinery) searches found no edit accounts to probe. Context only: @ogu_from_japan ('Shibuya Salaryman', 197.7K followers, median 174.5K views, median vpf 0.88) is a salaryman character creator, not an edit account."
+  },
+  {
+   "id": "tom_cat_yara_yara_aura",
+   "name": "Tom (Tom & Jerry) 'Yara Yara' phonk aura edits",
+   "category": "ironic",
+   "subjects": [
+    "tom and jerry",
+    "tom cat",
+    "yara yara phonk"
+   ],
+   "summary": "Aura-farming edits of Tom from Tom & Jerry (often in a Peaky-Blinders suit) on the 'Yara Yara' phonk track: a 2026 meme template. One 3.2K-follower account hit 1.2M (370x followers); a second 2.5K account got 9x. Hypothesis: a pure meme-template wave, likely short-lived.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "casprincedraculla",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 3241,
+      "n": 30,
+      "median_views": 610,
+      "median_views_per_follower": 0.19,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.03,
+      "posts_per_week": 2.9,
+      "window": [
+       "2026-09-16",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:26:03Z"
+     }
+    },
+    {
+     "handle": "theunlisteddash3",
+     "role": "small_outperformer",
+     "niche_share": "one video (general edit account)",
+     "probe": {
+      "followers": 2485,
+      "n": 7,
+      "median_views": 12100,
+      "median_views_per_follower": 4.87,
+      "share_over_100k": 0.14,
+      "share_over_followers": 0.57,
+      "posts_per_week": 0.3,
+      "window": [
+       "2026-04-17",
+       "2026-09-07"
+      ],
+      "fetched_at": "2026-11-28T04:30:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@casprincedraculla/video/7637735425938820373",
+     "id": "7637735425938820373",
+     "handle": "casprincedraculla",
+     "posted": "2026-05-09",
+     "duration_s": 60,
+     "views": 1200000,
+     "likes": 48800,
+     "comments": 1556,
+     "shares": 11100,
+     "saves": 8623,
+     "author_followers": 3241,
+     "author_videos": 73,
+     "author_verified": false,
+     "views_per_follower": 370.26,
+     "caption": "Tom & Jerry aura 🥶🥶. Phonk/song: Yara Yara ya phonk Tuff edit? #edit #tomandjerry #fyp #fypシ゚ #viral ",
+     "hashtags": [
+      "edit",
+      "tomandjerry",
+      "fyp",
+      "fypシ゚",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "We luv u 𝐂𝐀𝐒✩",
+      "original": true,
+      "id": "7637735482801130241"
+     },
+     "fetched_at": "2026-11-28T04:26:11Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@theunlisteddash3/video/7644149255086574855",
+     "id": "7644149255086574855",
+     "handle": "theunlisteddash3",
+     "posted": "2026-05-26",
+     "duration_s": 21,
+     "views": 22400,
+     "likes": 604,
+     "comments": 29,
+     "shares": 171,
+     "saves": 158,
+     "author_followers": 2485,
+     "author_videos": 45,
+     "author_verified": false,
+     "views_per_follower": 9.01,
+     "caption": "Tom Aura Moment🥶🔥 Ib@3editsfx//Song:Yara Yara phonk Slowed🥶 #tuff#edit#auramoment #Tom#fyp",
+     "hashtags": [
+      "tuff",
+      "edit",
+      "auramoment",
+      "tom",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - 𝐃𝐚𝐬𝐡🦇",
+      "author": "𝐃𝐚𝐬𝐡🦇",
+      "original": true,
+      "id": "7644149292428512020"
+     },
+     "fetched_at": "2026-11-28T04:29:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "We luv u 𝐂𝐀𝐒✩",
+     "seen_on": [
+      "https://www.tiktok.com/@casprincedraculla/video/7637735425938820373"
+     ]
+    },
+    {
+     "title": "original sound - 𝐃𝐚𝐬𝐡🦇",
+     "author": "𝐃𝐚𝐬𝐡🦇",
+     "seen_on": [
+      "https://www.tiktok.com/@theunlisteddash3/video/7644149255086574855"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Captions credit 'Yara Yara phonk' (slowed version on one), though the probe lists the audio as an original sound.",
+     "evidence": "observed",
+     "source": "captions of the two probed videos"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Search snippets describe a green-screen template of Tom walking in a suit, reused by many creators.",
+     "evidence": "observed",
+     "source": "search result https://www.tiktok.com/@greenscreens4memes/video/7645380792482319636"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Tom & Jerry cartoons (Warner Bros. Discovery)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "copyrighted animation",
+     "notes": "Not checked; known major studio IP."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "tomandjerry",
+    "tuff",
+    "auramoment",
+    "tom"
+   ],
+   "competition": "Observed: many template users (discover pages full of Tom aura variants). Hypothesis: saturated; low differentiation.",
+   "risks": [
+    "Studio IP (Warner Bros.) takedowns.",
+    "Meme half-life: probably weeks to months.",
+    "Weak fit for an automated engine that should build durable niche accounts."
+   ],
+   "concept_seeds": [
+    "Tom aura origin story: classic slapstick losses -> suit walk on the drop (hypothesis)",
+    "Cartoon underdog aura series (Tom, Wile E. Coyote) with the same template"
+   ],
+   "queries_used": [
+    "cat aura edit phonk tuff",
+    "Tom yara yara aura edit tom suit",
+    "fast food mascot aura edit wendy's burger king king edit phonk"
+   ],
+   "notes": "Kept because it is the only cat/'animal with phonk' meme wave with a verified 1M+ outlier on a tiny account; treat as a trend signal rather than a niche."
+  },
+  {
+   "id": "grandparent_drip_aura",
+   "name": "Grandma / grandpa 'drip' fashion aura edits",
+   "category": "ironic",
+   "subjects": [
+    "grandma aura",
+    "grandpa drip",
+    "elderly fashion",
+    "lolo drip"
+   ],
+   "summary": "Phonk 'aura' edits of a stylish grandparent in streetwear ('Grandma has infinite aura'). Only one small account was verified (sumwonold, 33.3K followers: 321K best, median 0.24 views/follower). Search snippets show a wider 'grandpa drip' / 'Lolo Drip' (a Filipino grandpa fashion creator) trend, but no other small edit account was probed.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "sumwonold",
+     "role": "small_outperformer",
+     "niche_share": "most (grandma fashion aura posts)",
+     "probe": {
+      "followers": 33300,
+      "n": 30,
+      "median_views": 8107,
+      "median_views_per_follower": 0.24,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.1,
+      "posts_per_week": 2.5,
+      "window": [
+       "2025-11-14",
+       "2026-02-05"
+      ],
+      "fetched_at": "2026-11-28T04:26:53Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sumwonold/video/7595663002871811336",
+     "id": "7595663002871811336",
+     "handle": "sumwonold",
+     "posted": "2026-01-15",
+     "duration_s": 15,
+     "views": 321300,
+     "likes": 17500,
+     "comments": 211,
+     "shares": 1770,
+     "saves": 2914,
+     "author_followers": 33300,
+     "author_videos": 51,
+     "author_verified": false,
+     "views_per_follower": 9.65,
+     "caption": "The aura is infinity 😤🔥 #trending #viral #aura #fashion #phonk ",
+     "hashtags": [
+      "trending",
+      "viral",
+      "aura",
+      "fashion",
+      "phonk"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sumwonold",
+      "original": true,
+      "id": "7595663043129445136"
+     },
+     "fetched_at": "2026-11-28T04:28:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sumwonold/video/7595299806302555410",
+     "id": "7595299806302555410",
+     "handle": "sumwonold",
+     "posted": "2026-01-14",
+     "duration_s": 20,
+     "views": 37600,
+     "likes": 1899,
+     "comments": 36,
+     "shares": 166,
+     "saves": 299,
+     "author_followers": 33300,
+     "author_videos": 51,
+     "author_verified": false,
+     "views_per_follower": 1.13,
+     "caption": "You wish that was your grandma 🫣 #trending #viral #aura #phonk #sumwon ",
+     "hashtags": [
+      "trending",
+      "viral",
+      "aura",
+      "phonk",
+      "sumwon"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sumwonold",
+      "original": true,
+      "id": "7595299834178472712"
+     },
+     "fetched_at": "2026-11-28T04:28:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "sumwonold",
+     "seen_on": [
+      "https://www.tiktok.com/@sumwonold/video/7595663002871811336",
+      "https://www.tiktok.com/@sumwonold/video/7595299806302555410"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Tagged #phonk with 'aura' captions; audio is original sound.",
+     "evidence": "verified",
+     "source": "probe sound/caption fields"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Caption hooks address the viewer ('You wish that was your grandma').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@sumwonold/video/7595299806302555410"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Own family / consenting subject filmed by the account",
+     "url": "",
+     "permission": "unclear",
+     "licence": "needs subject's consent",
+     "notes": "Hypothesis: the format depends on filming a real, consenting grandparent; not reproducible from stock footage."
+    }
+   ],
+   "hashtags": [
+    "aura",
+    "fashion",
+    "phonk",
+    "sumwon"
+   ],
+   "competition": "Observed: discover pages for 'old man aura', 'grandpa drip', 'aura of grandma'; an AI-generated 'drip don't retire' series also exists (search snippet). No dominant edit account found.",
+   "risks": [
+    "Ethics: only consenting subjects; never strangers filmed in public (the 'old man aura farming' street clips mock unaware elderly people).",
+    "Needs original footage the engine cannot source."
+   ],
+   "concept_seeds": [
+    "Licensed elderly-fashion creator collab: outfit reveal on the drop (hypothesis)",
+    "Archive photos of a grandparent at 20 -> today's fit, same pose, aura grade"
+   ],
+   "queries_used": [
+    "grandpa aura edit",
+    "grandma aura edit phonk",
+    "elderly fashion aura edit grandpa drip phonk",
+    "grandpa drip edit \"drip don't retire\"",
+    "lolo drip grandpa fashion tiktok",
+    "\"old man aura\" edit phonk #oldman #aura",
+    "grandma aura farming edit phonk #grandma #aura"
+   ],
+   "notes": "Toddler aura edits were searched once (AI-baby 'farmando aura' CapCut templates); not pursued because featuring real children raises consent and safety issues. @fishair_clark (2.5K followers, 5.5M views on a '#fyp' video) appeared in a 'grandpa aura' search, but its content could not be confirmed from the probe caption, so it is not used."
+  },
+  {
+   "id": "duolingo_owl_edits",
+   "name": "Duolingo owl (Duo) aura / villain edits on Brazilian phonk",
+   "category": "ironic",
+   "subjects": [
+    "duolingo",
+    "duo the owl",
+    "duolingo bird"
+   ],
+   "summary": "Edits casting the Duolingo owl as an aura or villain figure on 'montagem' Brazilian phonk. Duolingo's own Brazilian account posts aura-trend content (#aura #67) to 9.1M followers. Fan evidence is thin: a 155-follower account got 11.2K (72x), and an 85.8K account got 49K (0.57x).",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "wxrsage",
+     "role": "small_outperformer",
+     "niche_share": "one video (brazilian-phonk character edits)",
+     "probe": {
+      "followers": 155,
+      "n": 9,
+      "median_views": 11200,
+      "median_views_per_follower": 72.26,
+      "share_over_100k": 0.11,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-12-07",
+       "2026-04-29"
+      ],
+      "fetched_at": "2026-11-28T04:24:28Z"
+     }
+    },
+    {
+     "handle": "bomba.edits",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 85800,
+      "n": 30,
+      "median_views": 18050,
+      "median_views_per_follower": 0.21,
+      "share_over_100k": 0.3,
+      "share_over_followers": 0.3,
+      "posts_per_week": 1.4,
+      "window": [
+       "2025-03-20",
+       "2025-08-22"
+      ],
+      "fetched_at": "2026-11-28T03:49:44Z"
+     }
+    },
+    {
+     "handle": "duolingobrasil",
+     "role": "official",
+     "niche_share": "most (brand account)",
+     "probe": {
+      "followers": 9100000,
+      "n": 30,
+      "median_views": 92200,
+      "median_views_per_follower": 0.01,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.0,
+      "posts_per_week": 5.4,
+      "window": [
+       "2026-10-19",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:31:39Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@wxrsage/video/7604497944531701022",
+     "id": "7604497944531701022",
+     "handle": "wxrsage",
+     "posted": "2026-02-08",
+     "duration_s": 14,
+     "views": 11200,
+     "likes": 232,
+     "comments": 6,
+     "shares": 6,
+     "saves": 63,
+     "author_followers": 155,
+     "author_videos": 9,
+     "author_verified": false,
+     "views_per_follower": 72.26,
+     "caption": "duolingobird edit⭐ song: MONTAGEM DOMER🎶 #wxrsage #brazilianphonk #viral #duolingo #duolingobird ",
+     "hashtags": [
+      "wxrsage",
+      "brazilianphonk",
+      "viral",
+      "duolingo",
+      "duolingobird"
+     ],
+     "sound": {
+      "title": "MONTAGEM DOMER (Slowed)",
+      "author": "Paizo & DJ LXILL & DJ FallThox",
+      "original": false,
+      "id": "7598610600332265488"
+     },
+     "fetched_at": "2026-11-28T04:29:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bomba.edits/video/7475451077798759702",
+     "id": "7475451077798759702",
+     "handle": "bomba.edits",
+     "posted": "2025-02-25",
+     "duration_s": 41,
+     "views": 49000,
+     "likes": 1105,
+     "comments": 22,
+     "shares": 150,
+     "saves": 254,
+     "author_followers": 85800,
+     "author_videos": 105,
+     "author_verified": false,
+     "views_per_follower": 0.57,
+     "caption": "The Duolingo owl turns evil…☠️ | #duolingo #duolingoowl #animation #scary #funny #evil #villain #unexpected #trollface #troll #edit ",
+     "hashtags": [
+      "duolingo",
+      "duolingoowl",
+      "animation",
+      "scary",
+      "funny",
+      "evil",
+      "villain",
+      "unexpected",
+      "trollface",
+      "troll",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Bomba Edits",
+      "original": true,
+      "id": "7475451077320805142"
+     },
+     "fetched_at": "2026-11-28T04:24:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@duolingobrasil/video/7629093368844258568",
+     "id": "7629093368844258568",
+     "handle": "duolingobrasil",
+     "posted": "2026-04-15",
+     "duration_s": 13,
+     "views": 616900,
+     "likes": 53200,
+     "comments": 3403,
+     "shares": 12000,
+     "saves": 5225,
+     "author_followers": 9100000,
+     "author_videos": 589,
+     "author_verified": true,
+     "views_per_follower": 0.07,
+     "caption": "o que acontece na the choice fica na the choice #aura #67 #thechoice ",
+     "hashtags": [
+      "aura",
+      "67",
+      "thechoice"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "allen",
+      "original": true,
+      "id": "7621288109501647637"
+     },
+     "fetched_at": "2026-11-28T04:31:48Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "MONTAGEM DOMER (Slowed)",
+     "author": "Paizo & DJ LXILL & DJ FallThox",
+     "seen_on": [
+      "https://www.tiktok.com/@wxrsage/video/7604497944531701022"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Bomba Edits",
+     "seen_on": [
+      "https://www.tiktok.com/@bomba.edits/video/7475451077798759702"
+     ]
+    },
+    {
+     "title": "som original",
+     "author": "allen",
+     "seen_on": [
+      "https://www.tiktok.com/@duolingobrasil/video/7629093368844258568"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Brazilian 'montagem' phonk (MONTAGEM DOMER slowed).",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@wxrsage/video/7604497944531701022"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Duolingo brand animation / mascot",
+     "url": "https://www.tiktok.com/@duolingobrasil",
+     "permission": "restricted",
+     "licence": "brand IP / trademark",
+     "notes": "The brand plays along with the aura meme itself (observed), which lowers takedown risk in practice but grants no licence."
+    }
+   ],
+   "hashtags": [
+    "wxrsage",
+    "brazilianphonk",
+    "duolingo",
+    "duolingobird",
+    "duolingoowl",
+    "animation",
+    "scary",
+    "funny",
+    "evil",
+    "villain",
+    "unexpected",
+    "trollface",
+    "troll",
+    "edit",
+    "aura",
+    "67",
+    "thechoice"
+   ],
+   "competition": "Observed: the official brand accounts dominate the subject; fan edits are scattered.",
+   "risks": [
+    "Trademark/brand IP.",
+    "Competing with the brand's own meme output."
+   ],
+   "concept_seeds": [
+    "Duo as a corporate-dystopian overseer (streak notifications as surveillance), Palantir-style grade (hypothesis)",
+    "Streak-loss villain arc: green screen glow -> phonk drop"
+   ],
+   "queries_used": [
+    "duolingo owl edit phonk",
+    "duolingobird edit montagem",
+    "duolingo edit aura owl brazilian phonk #duolingo #edit"
+   ],
+   "notes": "Retail/brand aura (Costco, IKEA) searches found only product posts and the Aura photo-frame brand, no edit accounts. A 'Costco aura farming' skit by @moperks (184.8K followers, 14M views) is a live-action skit, not an edit."
+  },
+  {
+   "id": "gorilla_silverback_aura",
+   "name": "Silverback gorilla 'aura farming' edits",
+   "category": "ironic",
+   "subjects": [
+    "silverback gorilla",
+    "gorillas"
+   ],
+   "summary": "Wildlife clips of silverback gorillas framed as aura farming. One general edit account (19.1K followers, median vpf 2.1) got 70.8K (3.7x) on its gorilla edit. Search also shows 'Alpha GORILLA' King-Kong-style phonk edits and much unrelated Gorilla Tag (VR game) noise.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "915.evanthezilla",
+     "role": "small_outperformer",
+     "niche_share": "one video (general fight/character edits)",
+     "probe": {
+      "followers": 19100,
+      "n": 30,
+      "median_views": 40200,
+      "median_views_per_follower": 2.1,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.63,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-05-09",
+       "2026-11-19"
+      ],
+      "fetched_at": "2026-11-28T04:30:02Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@915.evanthezilla/video/7528212716868144397",
+     "id": "7528212716868144397",
+     "handle": "915.evanthezilla",
+     "posted": "2025-07-18",
+     "duration_s": 21,
+     "views": 70800,
+     "likes": 3174,
+     "comments": 20,
+     "shares": 272,
+     "saves": 678,
+     "author_followers": 19100,
+     "author_videos": 276,
+     "author_verified": false,
+     "views_per_follower": 3.71,
+     "caption": "Gorillas be aura farming 💀🦍#gorilla #silverback #silverbackgorilla #gorillaedit #for #foryou #foryoupage #foryourpage #foru #foryoupageofficiall #CapCut ",
+     "hashtags": [
+      "gorilla",
+      "silverback",
+      "silverbackgorilla",
+      "gorillaedit",
+      "for",
+      "foryou",
+      "foryoupage",
+      "foryourpage",
+      "foru",
+      "foryoupageofficiall",
+      "capcut"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "| ZILLA |",
+      "original": true,
+      "id": "7528212816386460430"
+     },
+     "fetched_at": "2026-11-28T04:30:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "| ZILLA |",
+     "seen_on": [
+      "https://www.tiktok.com/@915.evanthezilla/video/7528212716868144397"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Real wildlife clips with #silverback #gorillaedit tags, made in CapCut.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@915.evanthezilla/video/7528212716868144397"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wildlife documentary / zoo footage",
+     "url": "",
+     "permission": "unclear",
+     "licence": "varies",
+     "notes": "Not checked; Wikimedia Commons may hold CC wildlife video (unverified)."
+    }
+   ],
+   "hashtags": [
+    "gorilla",
+    "silverback",
+    "silverbackgorilla",
+    "gorillaedit",
+    "for",
+    "foryourpage",
+    "foru",
+    "foryoupageofficiall",
+    "capcut"
+   ],
+   "competition": "Hypothesis: low; the gorilla-edit tag is polluted by Gorilla Tag game edits.",
+   "risks": [
+    "Weak evidence (one 3.7x video).",
+    "Wildlife documentary footage claims (BBC/Nat Geo)."
+   ],
+   "concept_seeds": [
+    "Silverback chest-beat cut to the kick drum (hypothesis)",
+    "Gorilla troop as a corporate hierarchy, boardroom grade"
+   ],
+   "queries_used": [
+    "gorilla edit phonk silverback aura",
+    "gorilla edit #gorillaedit phonk"
+   ],
+   "notes": "Goose ('wiggle wiggle goose' is an SML/Baldi meme), raccoon ('hell nah cuh' meme; the probed 'dancing raccoon' video is a Corvette edit by a 916K car account) and hippo searches gave no small edit accounts to probe."
+  }
+ ]
+}

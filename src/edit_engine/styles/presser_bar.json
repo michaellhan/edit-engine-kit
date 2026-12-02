@@ -1,0 +1,93 @@
+{
+  "name": "presser_bar",
+  "description": "Presser bar into highlights (gth_editzz Kevin Durant 'Bar.', 1.1M views, the user's reference 2026-11-29): a postgame presser exchange plays first with its own sound and a quiet song under it; word captions low in the frame, the reporter's lines yellow behind a 'Reporter-' tag, the player's answer white, the bar in red; the song's drop hits on the frame after the last word, then ~23 s of the player's plays from this season, each a whole move (1.5-3 s), crisp broadcast colour, one white hit on the drop and nothing else, a close-up held at the end.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.0,
+    "punch_scale": 1.0,
+    "punch_frames": 0
+  },
+  "impacts": {
+    "flash_opacity": 0.85,
+    "flash_frames": 4,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.08,
+    "saturate": 1.06,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.12,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Poppins",
+        "color": "#f2f2f0",
+        "weight": 700,
+        "size": 48,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "color",
+        "emph_color": "#F2D21B",
+        "shadow": "outline"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 1.5,
+    "target_lufs": -9.0
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "name": "panopticon",
+ "title": "PANOPTICON",
+ "logline": "Everything, everywhere, watched.",
+ "rules": [
+  {
+   "technique": "panels",
+   "where": {
+    "bars_before_drop": 3
+   },
+   "params": {
+    "ladder": "2,3,4",
+    "sync": 1,
+    "gutter": 6
+   }
+  },
+  {
+   "technique": "hud",
+   "where": {
+    "bars_before_drop": 3
+   },
+   "params": {
+    "timecode": 1
+   }
+  },
+  {
+   "technique": "hud",
+   "where": {
+    "range": "post_drop",
+    "every": 3
+   },
+   "params": {
+    "lock": 6
+   }
+  }
+ ]
+}

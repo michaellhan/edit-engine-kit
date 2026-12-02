@@ -1,0 +1,57 @@
+{
+ "name": "blueprint",
+ "title": "BLUEPRINT",
+ "logline": "Everything is a schematic.",
+ "look": {
+  "grain": 0.04,
+  "grade": {
+   "tintOpacity": 0.0,
+   "vignette": 0.12,
+   "saturate": 1.0
+  }
+ },
+ "rules": [
+  {
+   "technique": "blueprint",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {}
+  },
+  {
+   "technique": "hud",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {
+    "labels": "measure",
+    "color": "#eef5ff",
+    "lock": 6
+   }
+  },
+  {
+   "technique": "blueprint",
+   "where": {
+    "range": "post_drop",
+    "every": 2,
+    "offset": 1
+   },
+   "params": {}
+  },
+  {
+   "technique": "hud",
+   "where": {
+    "range": "post_drop",
+    "every": 2,
+    "offset": 1
+   },
+   "params": {
+    "labels": "measure",
+    "color": "#eef5ff",
+    "lock": 4
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "kaleidoscope_state",
+ "title": "KALEIDOSCOPE STATE",
+ "logline": "Power as ornament.",
+ "rules": [
+  {
+   "technique": "mirror",
+   "where": {
+    "range": "post_drop",
+    "trim_end_bars": 0.5
+   },
+   "params": {
+    "ladder": "6,8,12,4",
+    "snapEase": 5
+   }
+  }
+ ]
+}

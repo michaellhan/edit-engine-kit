@@ -1,0 +1,64 @@
+{
+  "name": "clapback_politics",
+  "description": "Political clapback edit (from amusadagreat's Abdul El-Sayed vs Trump edits, 128K-3.8M views, both on 'vintage vuitton' by earfzilla): the attacker's line plays first with its own rally or debate sound and thin pale-yellow word captions mid-frame; then the answer, captioned the same way, with the crowd erupting and the song creeping in underneath; on the frame after the comeback lands the drop hits with a bloomy white flash and a montage of the winner (campaign-ad b-roll, archive photos, victory night) cuts every beat or two under a warm retro-TV grade; it can close on one more captioned line from the winner over the song. Warm, slightly faded colour, heavy vignette.",
+  "keywords": ["politics", "political", "election", "debate", "senate", "president", "mayor", "campaign"],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.1,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.9,
+    "flash_frames": 4,
+    "flash_color": "#fffaf0",
+    "shake_px": 6,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.06,
+    "saturate": 0.92,
+    "brightness": 1.02,
+    "sepia": 0.08,
+    "hueRotate": 0,
+    "tint": "#1f4a52",
+    "tintOpacity": 0.1,
+    "tintBlend": "soft-light",
+    "vignette": 0.42,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f4efa2",
+    "letterSpacing": 0.0,
+    "weight": 400,
+    "fontFamily": "Oswald, Arial Narrow, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Oswald",
+        "color": "#f4efa2",
+        "weight": 400,
+        "size": 66,
+        "phrase": true,
+        "case": "lower",
+        "emphasis": "color",
+        "emph_color": "#ffe14d",
+        "shadow": "lift"
+      },
+      "title": {
+        "fontFamily": "Anton",
+        "color": "#ffe14d",
+        "weight": 400
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 400
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 2.5,
+    "target_lufs": -9.0
+  }
+}

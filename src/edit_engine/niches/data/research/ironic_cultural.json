@@ -1,0 +1,3488 @@
+{
+ "slice": "ironic_cultural",
+ "niches": [
+  {
+   "id": "lezginka_caucasus_dance",
+   "name": "Lezginka (Chechen / Dagestani / Caucasus) dance clips and folk-trap remixes",
+   "subjects": [
+    "lezginka",
+    "chechen dance",
+    "kavkaz",
+    "caucasus folk",
+    "khamzat chimaev lezginka"
+   ],
+   "summary": "Short clips of lezginka dancing (weddings, street circles, diaspora dance groups in Germany/Austria) cut to Caucasus folk tracks or folk-x-trap / jersey remixes. Verified: a 30K-follower dancer (9aka5) gets a median 366K views with 87% of posts over 100K; a Vietnamese compilation account and a 1.4K-follower Vienna dance school also break out. Hypothesis: the dance itself is the hook (speed, eagle arms, knee drops), it reads as 'aura' without any added effects, and Chechen/Caucasus diaspora pride drives shares.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "9aka5",
+     "role": "small_outperformer",
+     "niche_share": "most (dancer posting his own lezginka clips)",
+     "probe": {
+      "followers": 30300,
+      "n": 30,
+      "median_views": 366150,
+      "median_views_per_follower": 12.08,
+      "share_over_100k": 0.87,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-04-12",
+       "2026-10-25"
+      ],
+      "fetched_at": "2026-11-28T03:56:43Z"
+     }
+    },
+    {
+     "handle": "ritm.kavkasa",
+     "role": "small_outperformer",
+     "niche_share": "most (Vienna lezginka dance school)",
+     "probe": {
+      "followers": 1380,
+      "n": 30,
+      "median_views": 8552,
+      "median_views_per_follower": 6.2,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.93,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-07-07",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T04:07:59Z"
+     }
+    },
+    {
+     "handle": "ufc.tng.hp",
+     "role": "small_outperformer",
+     "niche_share": "most recent posts (Vietnamese reupload/compilation of Chechen dance clips)",
+     "probe": {
+      "followers": 21800,
+      "n": 30,
+      "median_views": 1689,
+      "median_views_per_follower": 0.08,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.13,
+      "posts_per_week": 17.1,
+      "window": [
+       "2026-11-15",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:57:20Z"
+     }
+    },
+    {
+     "handle": "lezginka.kvkz",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 306600,
+      "n": 30,
+      "median_views": 320550,
+      "median_views_per_follower": 1.05,
+      "share_over_100k": 0.87,
+      "share_over_followers": 0.53,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-06-28",
+       "2026-11-20"
+      ],
+      "fetched_at": "2026-11-28T03:57:57Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@9aka5/video/7474934565216242966",
+     "id": "7474934565216242966",
+     "handle": "9aka5",
+     "posted": "2025-02-24",
+     "duration_s": 27,
+     "views": 3700000,
+     "likes": 295200,
+     "comments": 1499,
+     "shares": 16800,
+     "saves": 20182,
+     "author_followers": 30300,
+     "author_videos": 50,
+     "author_verified": false,
+     "views_per_follower": 122.11,
+     "caption": "#лезгинка #lezginka #kavkaz ",
+     "hashtags": [
+      "лезгинка",
+      "lezginka",
+      "kavkaz"
+     ],
+     "sound": {
+      "title": "Айъа той",
+      "author": "Макка Межиева",
+      "original": false,
+      "id": "6709397822342449154"
+     },
+     "fetched_at": "2026-11-28T04:03:54Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@9aka5/video/7356919537247259936",
+     "id": "7356919537247259936",
+     "handle": "9aka5",
+     "posted": "2024-04-12",
+     "duration_s": 26,
+     "views": 3400000,
+     "likes": 244800,
+     "comments": 1111,
+     "shares": 14500,
+     "saves": 27952,
+     "author_followers": 30300,
+     "author_videos": 50,
+     "author_verified": false,
+     "views_per_follower": 112.21,
+     "caption": "#lezginka #лезгинка ",
+     "hashtags": [
+      "lezginka",
+      "лезгинка"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "𝓖𝓐𝓑𝓑𝓐𝓝𝓐",
+      "original": true,
+      "id": "7306914201690229506"
+     },
+     "fetched_at": "2026-11-28T04:04:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@9aka5/video/7553245670434589955",
+     "id": "7553245670434589955",
+     "handle": "9aka5",
+     "posted": "2025-09-23",
+     "duration_s": 33,
+     "views": 1800000,
+     "likes": 61400,
+     "comments": 465,
+     "shares": 9419,
+     "saves": 8011,
+     "author_followers": 30300,
+     "author_videos": 50,
+     "author_verified": false,
+     "views_per_follower": 59.41,
+     "caption": "#lezginka #лезгинка #kavkaz #chechen #dance",
+     "hashtags": [
+      "lezginka",
+      "лезгинка",
+      "kavkaz",
+      "chechen",
+      "dance"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "ᴄᴀᴜᴄᴀꜱᴜꜱ ᴀᴇꜱᴛʜᴇᴛɪᴄꜱ",
+      "original": true,
+      "id": "7176735898632702725"
+     },
+     "fetched_at": "2026-11-28T04:09:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@9aka5/video/7659110128196668704",
+     "id": "7659110128196668704",
+     "handle": "9aka5",
+     "posted": "2026-07-05",
+     "duration_s": 24,
+     "views": 1500000,
+     "likes": 69200,
+     "comments": 538,
+     "shares": 7001,
+     "saves": 7910,
+     "author_followers": 30300,
+     "author_videos": 50,
+     "author_verified": false,
+     "views_per_follower": 49.5,
+     "caption": "#лезгинка #lezginka #kavkaz ",
+     "hashtags": [
+      "лезгинка",
+      "lezginka",
+      "kavkaz"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "ᴄᴀᴜᴄᴀꜱᴜꜱ ᴀᴇꜱᴛʜᴇᴛɪᴄꜱ",
+      "original": true,
+      "id": "7176735898632702725"
+     },
+     "fetched_at": "2026-11-28T04:04:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ufc.tng.hp/video/7708749061062577428",
+     "id": "7708749061062577428",
+     "handle": "ufc.tng.hp",
+     "posted": "2026-11-16",
+     "duration_s": 26,
+     "views": 584800,
+     "likes": 13600,
+     "comments": 229,
+     "shares": 39000,
+     "saves": 651,
+     "author_followers": 21800,
+     "author_videos": 193,
+     "author_verified": false,
+     "views_per_follower": 26.83,
+     "caption": "khách đứng con robot 🫃🫃#chechnya #dance #lezginka #trending ",
+     "hashtags": [
+      "chechnya",
+      "dance",
+      "lezginka",
+      "trending"
+     ],
+     "sound": {
+      "title": "âm thanh gốc - tiến dũngg",
+      "author": "Tiến Dũng",
+      "original": true,
+      "id": "7645398932494895889"
+     },
+     "fetched_at": "2026-11-28T04:04:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ufc.tng.hp/video/7692242779753286913",
+     "id": "7692242779753286913",
+     "handle": "ufc.tng.hp",
+     "posted": "2026-10-03",
+     "duration_s": 27,
+     "views": 765400,
+     "likes": 44000,
+     "comments": 289,
+     "shares": 6590,
+     "saves": 1527,
+     "author_followers": 21800,
+     "author_videos": 194,
+     "author_verified": false,
+     "views_per_follower": 35.11,
+     "caption": "Phụ nữ ở Chechnya rất nhẹ nhàng #chechnya #lezginka #dance #kavkaz #khamzatchimaev ",
+     "hashtags": [
+      "chechnya",
+      "lezginka",
+      "dance",
+      "kavkaz",
+      "khamzatchimaev"
+     ],
+     "sound": {
+      "title": "âm thanh gốc - Phố Nhạc Remix",
+      "author": "Phố Nhạc Remix",
+      "original": true,
+      "id": "7677803361358629650"
+     },
+     "fetched_at": "2026-11-28T03:52:54Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ritm.kavkasa/video/7698086004846005526",
+     "id": "7698086004846005526",
+     "handle": "ritm.kavkasa",
+     "posted": "2026-10-18",
+     "duration_s": 21,
+     "views": 64000,
+     "likes": 613,
+     "comments": 33,
+     "shares": 1940,
+     "saves": 120,
+     "author_followers": 1380,
+     "author_videos": 30,
+     "author_verified": false,
+     "views_per_follower": 46.38,
+     "caption": "🦅 NEUE MÄNNERGRUPPE – JETZT ANMELDEN! ⚔️ Keine Vorkenntnisse erforderlich! Egal, ob du Anfänger bist oder bereits Tanzerfahrung hast. Das Wichtigste ist deine Motivation! Die Plätze sind begrenzt! Sichere dir jetzt deinen Platz und werde Teil unserer Männergruppe! 📩 Interesse? Schreib uns eine DM für weitere Informationen und zur Anmeldung. #lezginka #лезгинка #kavkaz #кавказ #kavkazdance ",
+     "hashtags": [
+      "lezginka",
+      "лезгинка",
+      "kavkaz",
+      "кавказ",
+      "kavkazdance"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "ritm.kavkasa",
+      "original": true,
+      "id": "7698086018172029718"
+     },
+     "fetched_at": "2026-11-28T04:09:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lezginka.kvkz/video/7434964988772568353",
+     "id": "7434964988772568353",
+     "handle": "lezginka.kvkz",
+     "posted": "2024-11-08",
+     "duration_s": 62,
+     "views": 10000000,
+     "likes": 621900,
+     "comments": 5106,
+     "shares": 34100,
+     "saves": 72572,
+     "author_followers": 306600,
+     "author_videos": 183,
+     "author_verified": false,
+     "views_per_follower": 32.62,
+     "caption": "😍 #viral #foryou #fy #lezginka #dance #caucasian ",
+     "hashtags": [
+      "viral",
+      "foryou",
+      "fy",
+      "lezginka",
+      "dance",
+      "caucasian"
+     ],
+     "sound": {
+      "title": "Acharuli Gandagana - Trap Remix",
+      "author": "Georgian Folk & Cotneus & Kngmn",
+      "original": false,
+      "id": "7050516533944158210"
+     },
+     "fetched_at": "2026-11-28T03:52:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lezginka.kvkz/video/7452039540442746134",
+     "id": "7452039540442746134",
+     "handle": "lezginka.kvkz",
+     "posted": "2024-12-24",
+     "duration_s": 67,
+     "views": 2000000,
+     "likes": 130500,
+     "comments": 1013,
+     "shares": 9480,
+     "saves": 14802,
+     "author_followers": 306600,
+     "author_videos": 183,
+     "author_verified": false,
+     "views_per_follower": 6.52,
+     "caption": "Wow! #viral #foryou #fy #dance #caucasian #chechen #lezginka ",
+     "hashtags": [
+      "viral",
+      "foryou",
+      "fy",
+      "dance",
+      "caucasian",
+      "chechen",
+      "lezginka"
+     ],
+     "sound": {
+      "title": "Chubina",
+      "author": "East Duo",
+      "original": false,
+      "id": "7270248499337152514"
+     },
+     "fetched_at": "2026-11-28T04:04:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Acharuli Gandagana - Trap Remix",
+     "author": "Georgian Folk & Cotneus & Kngmn",
+     "seen_on": [
+      "https://www.tiktok.com/@lezginka.kvkz/video/7434964988772568353"
+     ]
+    },
+    {
+     "title": "Chechnya - Trap Remix",
+     "author": "GOLDEN TBILISI",
+     "seen_on": [
+      "https://www.tiktok.com/@lezginka.kvkz/video/7432352786022468896"
+     ]
+    },
+    {
+     "title": "Chubina",
+     "author": "East Duo",
+     "seen_on": [
+      "https://www.tiktok.com/@lezginka.kvkz/video/7452039540442746134"
+     ]
+    },
+    {
+     "title": "Айъа той",
+     "author": "Макка Межиева",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7474934565216242966"
+     ]
+    },
+    {
+     "title": "Ahiska Lezginka (Kavkaz Caucasus Traditional Dance Music)",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7700606347838065952"
+     ]
+    },
+    {
+     "title": "Maps jersey remix",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7435203173184294176"
+     ]
+    },
+    {
+     "title": "Eva Kavkaz Remix",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7512081469485976854"
+     ]
+    },
+    {
+     "title": "В белом самолёте - Лезгинка",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7504021064155008278"
+     ]
+    },
+    {
+     "title": "Время (Лезгинка)",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7517275758687948054"
+     ]
+    },
+    {
+     "title": "Что тут потеряла ты",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@9aka5/video/7456408786807311638",
+      "https://www.tiktok.com/@lezginka.kvkz/video/7407858594885930272"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Georgian/Chechen folk melodies re-produced as trap remixes ('Acharuli Gandagana - Trap Remix', 'Chechnya - Trap Remix') and even a jersey-club remix ('Maps jersey remix') are the mashup format: traditional melody, modern 808/kick.",
+     "evidence": "verified",
+     "source": "sound fields of https://www.tiktok.com/@lezginka.kvkz/video/7434964988772568353 and @9aka5 full probe"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Top performers are real dance footage, mostly one continuous phone shot of a circle at a party or rehearsal; little visible editing.",
+     "evidence": "hypothesis",
+     "source": "captions of @9aka5 videos (no edit tags, 'Heute mit @ritm.kavkasa')"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Comment-bait captions in German ('Wie findet ihr es', 'Bin fast hingefallen') and bare emoji; the dance carries the video.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@9aka5/video/7357268011012640032"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Cross-over angle: Vietnamese account frames Chechen dance with Khamzat Chimaev (UFC) hashtags.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@ufc.tng.hp/video/7692242779753286913"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Lezginka",
+     "url": "https://commons.wikimedia.org/wiki/Category:Lezginka",
+     "permission": "permitted",
+     "licence": "per-file free licences",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use. Only still images (28 files, no video) at fetch time."
+    },
+    {
+     "name": "Dancers' own TikTok/Instagram clips (9aka5, ritm.kavkasa)",
+     "url": "https://www.tiktok.com/@9aka5",
+     "permission": "restricted",
+     "licence": "creator-owned; reuse needs permission",
+     "notes": "Real people at private events; ask or license. Hypothesis: diaspora dance schools (ritm.kavkasa offers classes) might license footage for credit."
+    }
+   ],
+   "competition": "Observed: one established compilation account (lezginka.kvkz, 307K) plus several small ones; most top clips are performers' own footage rather than edits. Hypothesis: an edit account that adds beat-synced cutting and folk-trap remixes is under-supplied.",
+   "risks": [
+    "Real, identifiable private individuals (incl. women at weddings, filmed in a conservative culture): reposting without consent is an ethics and takedown risk.",
+    "Chechnya is politically sensitive (Kadyrov regime, war imagery); keep to dance and culture, avoid political symbols.",
+    "Remix tracks are commercial releases; music claims possible off-platform."
+   ],
+   "concept_seeds": [
+    "Folk-trap remix: hold on the circle forming for the intro, then cut on every kick when the 808 drops, landing knee-drop and spin moves on downbeats (apex in-points).",
+    "'Lezginka vs X' tempo battle: one dancer per bar, alternating Chechen, Dagestani, Georgian, Ahiska styles, with title cards.",
+    "Khamzat Chimaev's lezginka -> drop into a montage of wedding circles (fighters x folk).",
+    "Slow-burn: drum (doli) intro in black and white, colour on the accordion melody."
+   ],
+   "queries_used": [
+    "lezginka edit chechen dance (tiktok.com)"
+   ],
+   "notes": "9aka5 and ritm.kavkasa are dancers, not editors; the niche signal is demand for the dance. lezginka.kvkz 10M video is a reupload/compilation account (306.6K followers). The engine's job would be the editing layer on licensed or permitted dance footage.",
+   "category": "ironic",
+   "hashtags": [
+    "лезгинка",
+    "lezginka",
+    "kavkaz",
+    "chechen",
+    "dance",
+    "chechnya",
+    "trending",
+    "khamzatchimaev",
+    "кавказ",
+    "kavkazdance",
+    "viral",
+    "foryou",
+    "fy",
+    "caucasian"
+   ]
+  },
+  {
+   "id": "ottoman_mehter_edits",
+   "name": "Ottoman Empire / Mehmed II aura edits on the mehter march (Ceddin Deden)",
+   "subjects": [
+    "ottoman empire",
+    "mehter",
+    "ceddin deden",
+    "mehmed ii",
+    "fatih sultan mehmet",
+    "janissaries"
+   ],
+   "summary": "History aura edits of the Ottoman Empire (Mehmed II, janissaries, 1453) scored with the Ottoman military-band march 'Ceddin Deden' (often slowed + reverb) or phonk versions of it. Verified: a 3.5K-follower history account got 1M on an Ottoman edit with Ceddin Deden, and a 2.7K-follower Turkish account has a median of 46.7K views (17x followers). Hypothesis: Turkish national pride plus Greek/Balkan comment rivalry drives shares.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "b5rkpasha",
+     "role": "small_outperformer",
+     "niche_share": "most (Ottoman/Turkish history edits that also promote a Minecraft roleplay server)",
+     "probe": {
+      "followers": 2693,
+      "n": 30,
+      "median_views": 46650,
+      "median_views_per_follower": 17.32,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.97,
+      "posts_per_week": 1.1,
+      "window": [
+       "2026-05-07",
+       "2026-11-23"
+      ],
+      "fetched_at": "2026-11-28T03:53:18Z"
+     }
+    },
+    {
+     "handle": "imperator.caesar",
+     "role": "small_outperformer",
+     "niche_share": "some (Rome/Byzantium/Ottoman history edits)",
+     "probe": {
+      "followers": 3467,
+      "n": 30,
+      "median_views": 17850,
+      "median_views_per_follower": 5.15,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.8,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-09-05",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:51:52Z"
+     }
+    },
+    {
+     "handle": "halleyumm2",
+     "role": "one_hit",
+     "niche_share": "one video (Roblox clip on Ceddin Deden)",
+     "probe": {
+      "followers": 49,
+      "n": 6,
+      "median_views": 1119,
+      "median_views_per_follower": 22.84,
+      "share_over_100k": 0.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 8.2,
+      "window": [
+       "2024-07-16",
+       "2024-07-21"
+      ],
+      "fetched_at": "2026-11-28T03:59:15Z"
+     }
+    },
+    {
+     "handle": "surprisync",
+     "role": "established",
+     "niche_share": "one video (mehter march as a marble-machine ASMR music video)",
+     "probe": {
+      "followers": 126000,
+      "fetched_at": "2026-11-28T03:50:10Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    },
+    {
+     "handle": "mehmetfromturkiye",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 280000,
+      "fetched_at": "2026-11-28T03:56:01Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@imperator.caesar/video/7596040133510548758",
+     "id": "7596040133510548758",
+     "handle": "imperator.caesar",
+     "posted": "2026-01-16",
+     "duration_s": 47,
+     "views": 1000000,
+     "likes": 32500,
+     "comments": 518,
+     "shares": 3316,
+     "saves": 6678,
+     "author_followers": 3467,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 288.43,
+     "caption": "Imperium ottomanum / Ottoman empire 🇹🇷 || Song : Ceddin Deden (slowed & reverb) || #imperiumottomanum #tiktokhistory #constantinople #fatihsultanmehmet #ottomanempire ",
+     "hashtags": [
+      "imperiumottomanum",
+      "tiktokhistory",
+      "constantinople",
+      "fatihsultanmehmet",
+      "ottomanempire"
+     ],
+     "sound": {
+      "title": "suono originale",
+      "author": "Augustus II 🦅",
+      "original": true,
+      "id": "7596040163629779734"
+     },
+     "fetched_at": "2026-11-28T03:50:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@b5rkpasha/video/7646929577020837141",
+     "id": "7646929577020837141",
+     "handle": "b5rkpasha",
+     "posted": "2026-06-03",
+     "duration_s": 17,
+     "views": 585000,
+     "likes": 35400,
+     "comments": 751,
+     "shares": 5668,
+     "saves": 4474,
+     "author_followers": 2693,
+     "author_videos": 57,
+     "author_verified": false,
+     "views_per_follower": 217.23,
+     "caption": "last greek girl edit😂❤️ #türkiye #atatürk #ottomanempire #fatihsultanmehmet",
+     "hashtags": [
+      "türkiye",
+      "atatürk",
+      "ottomanempire",
+      "fatihsultanmehmet"
+     ],
+     "sound": {
+      "title": "B5rk - orijinal ses",
+      "author": "B5rk",
+      "original": true,
+      "id": "7646929641411808007"
+     },
+     "fetched_at": "2026-11-28T03:59:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@b5rkpasha/video/7641744376300981511",
+     "id": "7641744376300981511",
+     "handle": "b5rkpasha",
+     "posted": "2026-05-20",
+     "duration_s": 28,
+     "views": 576200,
+     "likes": 31500,
+     "comments": 833,
+     "shares": 9434,
+     "saves": 5234,
+     "author_followers": 2693,
+     "author_videos": 57,
+     "author_verified": false,
+     "views_per_follower": 213.96,
+     "caption": "Greek girl edit?! 😂#türkiye #atatürk #fatihsultanmehmet #ottomanempire",
+     "hashtags": [
+      "türkiye",
+      "atatürk",
+      "fatihsultanmehmet",
+      "ottomanempire"
+     ],
+     "sound": {
+      "title": "B5rk - orijinal ses",
+      "author": "B5rk",
+      "original": true,
+      "id": "7641744425961769748"
+     },
+     "fetched_at": "2026-11-28T04:09:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@b5rkpasha/video/7672532640917916944",
+     "id": "7672532640917916944",
+     "handle": "b5rkpasha",
+     "posted": "2026-08-11",
+     "duration_s": 18,
+     "views": 257800,
+     "likes": 18200,
+     "comments": 922,
+     "shares": 2380,
+     "saves": 2827,
+     "author_followers": 2693,
+     "author_videos": 57,
+     "author_verified": false,
+     "views_per_follower": 95.73,
+     "caption": "Thanks For 2000 🥳 #türkiye #ottomanempire #fatihsultanmehmet #atatürk",
+     "hashtags": [
+      "türkiye",
+      "ottomanempire",
+      "fatihsultanmehmet",
+      "atatürk"
+     ],
+     "sound": {
+      "title": "B5rk - orijinal ses",
+      "author": "B5rk",
+      "original": true,
+      "id": "7672532887095134997"
+     },
+     "fetched_at": "2026-11-28T03:59:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@b5rkpasha/video/7637231973613849863",
+     "id": "7637231973613849863",
+     "handle": "b5rkpasha",
+     "posted": "2026-05-07",
+     "duration_s": 17,
+     "views": 113500,
+     "likes": 6368,
+     "comments": 317,
+     "shares": 1212,
+     "saves": 1063,
+     "author_followers": 2693,
+     "author_videos": 57,
+     "author_verified": false,
+     "views_per_follower": 42.15,
+     "caption": "Thanks for 900 followers 🥳💖#türkiye #enverpaşa #ottomanempire #tsarnicholas",
+     "hashtags": [
+      "türkiye",
+      "enverpaşa",
+      "ottomanempire",
+      "tsarnicholas"
+     ],
+     "sound": {
+      "title": "B5rk - orijinal ses",
+      "author": "B5rk",
+      "original": true,
+      "id": "7637232011723950864"
+     },
+     "fetched_at": "2026-11-28T04:00:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@halleyumm2/video/7392182036171132166",
+     "id": "7392182036171132166",
+     "handle": "halleyumm2",
+     "posted": "2024-07-16",
+     "duration_s": 21,
+     "views": 57900,
+     "likes": 761,
+     "comments": 113,
+     "shares": 47,
+     "saves": 266,
+     "author_followers": 49,
+     "author_videos": 6,
+     "author_verified": false,
+     "views_per_follower": 1181.63,
+     "caption": "#mm2 #roblox #mehtermarşı #türkiye ",
+     "hashtags": [
+      "mm2",
+      "roblox",
+      "mehtermarşı",
+      "türkiye"
+     ],
+     "sound": {
+      "title": "Ceddin Deden",
+      "author": "Serdar Erbaşı",
+      "original": false,
+      "id": "7069681606214027266"
+     },
+     "fetched_at": "2026-11-28T03:51:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@surprisync/video/7310978291123375365",
+     "id": "7310978291123375365",
+     "handle": "surprisync",
+     "posted": "2023-12-10",
+     "duration_s": 50,
+     "views": 2200000,
+     "likes": 89100,
+     "comments": 1540,
+     "shares": 1278,
+     "saves": 14902,
+     "author_followers": 126000,
+     "author_videos": 138,
+     "author_verified": false,
+     "views_per_follower": 17.46,
+     "caption": "🌙 Ceddin Deden (Ottoman Military Band “Mehter” March) by SURPRISYNC! #ottoman #türk #türkiye #mehter #osmanlı #asmr #marble #music ",
+     "hashtags": [
+      "ottoman",
+      "türk",
+      "türkiye",
+      "mehter",
+      "osmanlı",
+      "asmr",
+      "marble",
+      "music"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Surprisync",
+      "original": true,
+      "id": "7310978316797807366"
+     },
+     "fetched_at": "2026-11-28T03:50:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mehmetfromturkiye/video/7447911367476104470",
+     "id": "7447911367476104470",
+     "handle": "mehmetfromturkiye",
+     "posted": "2024-12-13",
+     "duration_s": 26,
+     "views": 173000,
+     "likes": 9469,
+     "comments": 911,
+     "shares": 2768,
+     "saves": 1655,
+     "author_followers": 280000,
+     "author_videos": 196,
+     "author_verified": false,
+     "views_per_follower": 0.62,
+     "caption": "Replying to @Trainspottings BYZANTINE ?!?!?!?!?!?!?!?! #türkiye #turkish #mehmet #greek #byzantine #ottoman ",
+     "hashtags": [
+      "türkiye",
+      "turkish",
+      "mehmet",
+      "greek",
+      "byzantine",
+      "ottoman"
+     ],
+     "sound": {
+      "title": "Ceddin Deden",
+      "author": "Yıldıray Gürgen",
+      "original": false,
+      "id": "7153358734138443777"
+     },
+     "fetched_at": "2026-11-28T03:56:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Ceddin Deden",
+     "author": "Serdar Erbaşı",
+     "seen_on": [
+      "https://www.tiktok.com/@halleyumm2/video/7392182036171132166"
+     ]
+    },
+    {
+     "title": "Ceddin Deden",
+     "author": "Yıldıray Gürgen",
+     "seen_on": [
+      "https://www.tiktok.com/@mehmetfromturkiye/video/7447911367476104470"
+     ]
+    },
+    {
+     "title": "suono originale (caption: 'Song : Ceddin Deden (slowed & reverb)')",
+     "author": "Augustus II 🦅",
+     "seen_on": [
+      "https://www.tiktok.com/@imperator.caesar/video/7596040133510548758"
+     ]
+    },
+    {
+     "title": "B5rk - orijinal ses",
+     "author": "B5rk",
+     "seen_on": [
+      "https://www.tiktok.com/@b5rkpasha/video/7646929577020837141"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Ceddin Deden slowed & reverb is named as the soundtrack of the 1M Ottoman edit.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@imperator.caesar/video/7596040133510548758"
+    },
+    {
+     "aspect": "music",
+     "claim": "Phonk / bass-boosted remixes of mehter marches and 'Ottoman phonk' tracks are a recognised edit-audio category.",
+     "evidence": "observed",
+     "source": "search-result descriptions of tiktok.com/discover/turkish-march-phonk-remix and /mehter-marşı-bass-boosted-remix (no metrics)"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Footage comes from Turkish TV dramas (Kuruluş Osman, Mehmed: Fetihler Sultanı), the Netflix docudrama Rise of Empires: Ottoman, strategy games and Minecraft roleplay servers.",
+     "evidence": "observed",
+     "source": "search-result descriptions of tiktok.com/discover/rise-of-empires-ottoman-edit and mehmed-ll-edit; hashtags #minecraft #polarismc on @b5rkpasha full probe"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Rivalry framing ('Greek girl edit', 'Why you lost your power venizelos?', 'Crusader army trying to stop Bayezid?') gets the biggest numbers on b5rkpasha.",
+     "evidence": "verified",
+     "source": "captions of https://www.tiktok.com/@b5rkpasha/video/7646929577020837141 and 7641744376300981511"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Mehter (videos of the Mehteran band, Topkapı Palace and Istanbul Military Museum shows)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Mehter",
+     "permission": "permitted",
+     "licence": "per-file free licences",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use. 2 videos + 99 photos in subcategories at fetch time."
+    },
+    {
+     "name": "Ceddin Deden (march): melody traditional, likely 17th c.; specific recordings are copyrighted",
+     "url": "https://www.tiktok.com/@halleyumm2/video/7392182036171132166",
+     "permission": "unclear",
+     "licence": "composition public domain (hypothesis); each recording/remix has its own rights",
+     "notes": "Age claim from a TikTok description seen in search, not authoritative. Re-recording or MIDI arrangement would be safest (hypothesis)."
+    },
+    {
+     "name": "Turkish TV series / Netflix Rise of Empires: Ottoman",
+     "url": "",
+     "permission": "restricted",
+     "licence": "broadcaster/Netflix copyright",
+     "notes": "Fan edits use them widely; takedown risk."
+    }
+   ],
+   "competition": "Observed: several small history-edit accounts and Roblox/Minecraft-clip posters ride the same sound; big Turkish creators use it too. Hypothesis: crowded on the Turkish side, thinner in English.",
+   "risks": [
+    "Nationalism: Turkish-Greek-Armenian-Balkan rivalry dominates comments; 'Greek girl' bait and conquest glorification can read as hostile. Avoid mocking other nations, Armenian genocide-era figures (b5rkpasha posts Enver Pasha) and 1453 triumphalism aimed at Greeks.",
+    "Footage is mostly copyrighted TV drama; music recordings are claimable.",
+    "Overlaps the ironic_mundane slice's history-edit niches (Rome, early-modern armies); here the differentiator is the traditional mehter music."
+   ],
+   "concept_seeds": [
+    "Mehter davul hits as the cut grid: one cut per drum stroke during the march intro, then a phonk Ceddin Deden drop on the janissary charge.",
+    "Commons Mehteran band footage (permitted) intercut with Topkapı architecture: 'the world's oldest military band' aura edit.",
+    "Slowed Ceddin Deden over 1453 maps and cannons, title card 'The day Rome ended' (pair with the Byzantine niche for a two-sided series)."
+   ],
+   "queries_used": [
+    "ottoman mehter march edit",
+    "ceddin deden phonk edit ottoman",
+    "mehmed II edit ceddin deden",
+    "ottoman empire edit janissary phonk",
+    "ottoman empire edit slowed reverb (all tiktok.com)"
+   ],
+   "notes": "b5rkpasha's recent posts are mostly promos for a Minecraft Ottoman roleplay server (discord links); the outperformance is from mid-2026 rivalry edits. The probe crashed on @graslew (yt-dlp returned no playlist), an account named in search descriptions for Rise of Empires Ottoman edits.",
+   "category": "ironic",
+   "hashtags": [
+    "imperiumottomanum",
+    "tiktokhistory",
+    "constantinople",
+    "fatihsultanmehmet",
+    "ottomanempire",
+    "türkiye",
+    "atatürk",
+    "enverpaşa",
+    "tsarnicholas",
+    "mm2",
+    "roblox",
+    "mehtermarşı",
+    "ottoman",
+    "türk",
+    "mehter",
+    "osmanlı",
+    "asmr",
+    "marble",
+    "music",
+    "turkish",
+    "mehmet",
+    "greek",
+    "byzantine"
+   ]
+  },
+  {
+   "id": "byzantine_constantinople_chant",
+   "name": "Byzantine Empire / Fall of Constantinople edits with Byzantine chant",
+   "subjects": [
+    "byzantine empire",
+    "constantinople 1453",
+    "belisarius",
+    "orthodox byzantine chant"
+   ],
+   "summary": "Elegiac edits of Byzantium (fall of Constantinople, Belisarius) with Byzantine/Orthodox chant or neo-Byzantine compositions (Farya Faraji's 'Belisarius'). Verified: a 3.5K-follower account got 1.1M on a Fall of Constantinople edit. Evidence is mostly one account, so repeatability is not established.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "imperator.caesar",
+     "role": "small_outperformer",
+     "niche_share": "some (Byzantine is one of several empires it covers)",
+     "probe": {
+      "followers": 3467,
+      "n": 30,
+      "median_views": 17850,
+      "median_views_per_follower": 5.15,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.8,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-09-05",
+       "2026-10-18"
+      ],
+      "fetched_at": "2026-11-28T03:51:52Z"
+     }
+    },
+    {
+     "handle": "byzantine.orthodox",
+     "role": "established",
+     "niche_share": "most (chant reposts, not edits)",
+     "probe": {
+      "followers": 123300,
+      "fetched_at": "2026-11-28T03:54:07Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@imperator.caesar/video/7611614743886908694",
+     "id": "7611614743886908694",
+     "handle": "imperator.caesar",
+     "posted": "2026-02-27",
+     "duration_s": 54,
+     "views": 1100000,
+     "likes": 68900,
+     "comments": 1447,
+     "shares": 4225,
+     "saves": 9548,
+     "author_followers": 3467,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 317.28,
+     "caption": "The saddest day in entire history... Oh Constantinople, regna urbium 🇬🇷🦅 || #edit #constantinople #easternromanempire #byzantine #constantinexi ",
+     "hashtags": [
+      "edit",
+      "constantinople",
+      "easternromanempire",
+      "byzantine",
+      "constantinexi"
+     ],
+     "sound": {
+      "title": "audio originale",
+      "author": "Augustus II 🦅",
+      "original": true,
+      "id": "7611614781720169238"
+     },
+     "fetched_at": "2026-11-28T03:58:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@imperator.caesar/video/7559613948165688598",
+     "id": "7559613948165688598",
+     "handle": "imperator.caesar",
+     "posted": "2025-10-10",
+     "duration_s": 29,
+     "views": 402900,
+     "likes": 26100,
+     "comments": 915,
+     "shares": 1837,
+     "saves": 4951,
+     "author_followers": 3467,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 116.21,
+     "caption": "The greatest civilization in History 🇮🇹🇬🇷 (27 A.C. - 1453 P.C.) || #history #romanempire #byzantineempire #edit #mediterranea #ancienthistory",
+     "hashtags": [
+      "history",
+      "romanempire",
+      "byzantineempire",
+      "edit",
+      "mediterranea",
+      "ancienthistory"
+     ],
+     "sound": {
+      "title": "son original - Augustus II 🦅",
+      "author": "Augustus II 🦅",
+      "original": true,
+      "id": "7559613963514268438"
+     },
+     "fetched_at": "2026-11-28T03:59:15Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@imperator.caesar/video/7585203664814624003",
+     "id": "7585203664814624003",
+     "handle": "imperator.caesar",
+     "posted": "2025-12-18",
+     "duration_s": 17,
+     "views": 252400,
+     "likes": 15600,
+     "comments": 126,
+     "shares": 238,
+     "saves": 2275,
+     "author_followers": 3467,
+     "author_videos": 76,
+     "author_verified": false,
+     "views_per_follower": 72.8,
+     "caption": "Trully the greatest civilization of all time 🦅🚩 || Build your own roman empire in Anno 117, did you try the game ? || #fyp #romanempire #anno117 #annoprclip #history ",
+     "hashtags": [
+      "fyp",
+      "romanempire",
+      "anno117",
+      "annoprclip",
+      "history"
+     ],
+     "sound": {
+      "title": "suono originale",
+      "author": "Augustus II 🦅",
+      "original": true,
+      "id": "7585203664868985622"
+     },
+     "fetched_at": "2026-11-28T04:09:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@byzantine.orthodox/video/7297277560516365601",
+     "id": "7297277560516365601",
+     "handle": "byzantine.orthodox",
+     "posted": "2023-11-03",
+     "duration_s": 22,
+     "views": 52500,
+     "likes": 5956,
+     "comments": 67,
+     "shares": 172,
+     "saves": 778,
+     "author_followers": 123300,
+     "author_videos": 794,
+     "author_verified": false,
+     "views_per_follower": 0.43,
+     "caption": "☦️ Greek Orthodox Church - chanting by Russian Orthodox Byzantine Choir „Axion Estin“ #greekorthodox #jesus #russianorthodox #orthodoxchant #orthodoxchristian #jesuschristus #orthodoxy ",
+     "hashtags": [
+      "greekorthodox",
+      "jesus",
+      "russianorthodox",
+      "orthodoxchant",
+      "orthodoxchristian",
+      "jesuschristus",
+      "orthodoxy"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "Byzantine Orthodox",
+      "original": true,
+      "id": "7180656223347313413"
+     },
+     "fetched_at": "2026-11-28T03:54:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "audio originale",
+     "author": "Augustus II 🦅",
+     "seen_on": [
+      "https://www.tiktok.com/@imperator.caesar/video/7611614743886908694"
+     ]
+    },
+    {
+     "title": "Originalton",
+     "author": "Byzantine Orthodox",
+     "seen_on": [
+      "https://www.tiktok.com/@byzantine.orthodox/video/7297277560516365601"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "'Belisarius' by Farya Faraji (neo-Byzantine chant with modern instrumentation) is the recurring Byzantine edit song.",
+     "evidence": "observed",
+     "source": "search-result descriptions of tiktok.com/discover/belisarius-song and /belisarius-edit (no metrics)"
+    },
+    {
+     "aspect": "footage",
+     "claim": "imperator.caesar builds edits from game footage (Anno 117) and maps.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@imperator.caesar/video/7585203664814624003"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Mourning framing ('The saddest day in entire history... Oh Constantinople') outperformed triumphal framing on the same account.",
+     "evidence": "verified",
+     "source": "caption of https://www.tiktok.com/@imperator.caesar/video/7611614743886908694"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Anno 117 game footage",
+     "url": "https://www.tiktok.com/@imperator.caesar/video/7585203664814624003",
+     "permission": "unclear",
+     "licence": "publisher's video policy not checked",
+     "notes": "Game footage used by the edit itself."
+    },
+    {
+     "name": "Wikimedia Commons: Category:Gregorian_chant (Western chant audio; Byzantine chant not checked)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Gregorian_chant",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    }
+   ],
+   "competition": "Hypothesis: small; Byzantine edits ride the broader Roman-Empire meme, covered by the ironic_mundane slice (ancient_rome_caesar_edits).",
+   "risks": [
+    "Greek-Turkish rivalry in comments (mirror of the Ottoman niche).",
+    "Composer-owned music (Farya Faraji) is claimable."
+   ],
+   "concept_seeds": [
+    "Byzantine chant drone -> silence -> single cannon boom at the cut to the walls (1453).",
+    "Belisarius: a 'last of the Romans' arc in three acts, one per chant phrase.",
+    "Hagia Sophia through the ages (permitted Commons photos) with an Orthodox chant build."
+   ],
+   "queries_used": [
+    "byzantine empire edit belisarius song",
+    "orthodox church choir edit byzantine chant aura (tiktok.com)"
+   ],
+   "notes": "The video https://www.tiktok.com/@orthodox_caesar/video/7379302520444718342 (found in search) returned 'no item' (removed).",
+   "category": "ironic",
+   "hashtags": [
+    "edit",
+    "constantinople",
+    "easternromanempire",
+    "byzantine",
+    "constantinexi",
+    "history",
+    "romanempire",
+    "byzantineempire",
+    "mediterranea",
+    "ancienthistory",
+    "fyp",
+    "anno117",
+    "annoprclip",
+    "greekorthodox",
+    "jesus",
+    "russianorthodox",
+    "orthodoxchant",
+    "orthodoxchristian",
+    "jesuschristus",
+    "orthodoxy"
+   ]
+  },
+  {
+   "id": "hasidic_jewish_dance_techno",
+   "name": "Hasidic / Orthodox Jewish wedding dance x techno / hardstyle / rap",
+   "subjects": [
+    "hasidic wedding dance",
+    "jewish circle dance",
+    "hava nagila techno",
+    "orthodox jewish dancing"
+   ],
+   "summary": "Footage of Hasidic men dancing in circles at weddings or Simchat Torah, set to techno, hardstyle or rap ('When tradition meets techno!'). Verified: a 15.3K-follower account got 19.1M, 8.5M and 3.3M on three such videos in October 2023; a 58K Jewish-podcast account got 5.8M in February 2026 on one dance clip. Hypothesis: the ecstatic, synchronized jumping matches a 4/4 kick, so the incongruity looks intentional.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "hammer__78",
+     "role": "small_outperformer",
+     "niche_share": "some (3 viral dance videos promoting a t-shirt shop; rest unrelated)",
+     "probe": {
+      "followers": 15300,
+      "n": 14,
+      "median_views": 5514,
+      "median_views_per_follower": 0.36,
+      "share_over_100k": 0.36,
+      "share_over_followers": 0.36,
+      "posts_per_week": 0.1,
+      "window": [
+       "2023-10-04",
+       "2026-08-10"
+      ],
+      "fetched_at": "2026-11-28T03:48:33Z"
+     }
+    },
+    {
+     "handle": "livinglchaim",
+     "role": "one_hit",
+     "niche_share": "some (Jewish podcast clips; occasional dance videos)",
+     "probe": {
+      "followers": 58100,
+      "n": 30,
+      "median_views": 889,
+      "median_views_per_follower": 0.02,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.0,
+      "posts_per_week": 4.7,
+      "window": [
+       "2026-10-13",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:52:27Z"
+     }
+    },
+    {
+     "handle": "larpergod69",
+     "role": "small_outperformer",
+     "niche_share": "most (tiny account, Jewish dance x hardstyle memes)",
+     "probe": {
+      "followers": 105,
+      "n": 30,
+      "median_views": 811,
+      "median_views_per_follower": 7.72,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.97,
+      "posts_per_week": 12.2,
+      "window": [
+       "2026-08-26",
+       "2026-09-12"
+      ],
+      "fetched_at": "2026-11-28T04:05:34Z"
+     }
+    },
+    {
+     "handle": "friedavizel",
+     "role": "established",
+     "niche_share": "some (ex-Satmar insider explaining Hasidic life)",
+     "probe": {
+      "followers": 60700,
+      "n": 30,
+      "median_views": 20050,
+      "median_views_per_follower": 0.33,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.3,
+      "posts_per_week": 5.5,
+      "window": [
+       "2026-10-20",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:02:01Z"
+     }
+    },
+    {
+     "handle": "djwhookid",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 102900,
+      "fetched_at": "2026-11-28T04:06:50Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hammer__78/video/7287151369692237064",
+     "id": "7287151369692237064",
+     "handle": "hammer__78",
+     "posted": "2023-10-07",
+     "duration_s": 59,
+     "views": 19100000,
+     "likes": 1000000,
+     "comments": 19000,
+     "shares": 253600,
+     "saves": 128916,
+     "author_followers": 15300,
+     "author_videos": 15,
+     "author_verified": false,
+     "views_per_follower": 1248.37,
+     "caption": "\"When tradition meets techno! Check out the dance and get your tee on www.soundswaghub.com 🚀. #jewish #jewishtiktok #jewishdance #jewishdancing\"",
+     "hashtags": [
+      "jewish",
+      "jewishtiktok",
+      "jewishdance",
+      "jewishdancing"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Hammer 🔨",
+      "original": true,
+      "id": "7287151401373715201"
+     },
+     "fetched_at": "2026-11-28T03:48:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hammer__78/video/7286027683069267218",
+     "id": "7286027683069267218",
+     "handle": "hammer__78",
+     "posted": "2023-10-04",
+     "duration_s": 19,
+     "views": 8500000,
+     "likes": 269400,
+     "comments": 8731,
+     "shares": 64900,
+     "saves": 36179,
+     "author_followers": 15300,
+     "author_videos": 15,
+     "author_verified": false,
+     "views_per_follower": 555.56,
+     "caption": "\"When tradition meets techno! Check out the dance and get your tee on www.soundswaghub.com 🚀. Link in bio. #jewish #jewishtiktok #jewishdance #jewishdancing\"",
+     "hashtags": [
+      "jewish",
+      "jewishtiktok",
+      "jewishdance",
+      "jewishdancing"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Hammer 🔨",
+      "original": true,
+      "id": "7286027704322509570"
+     },
+     "fetched_at": "2026-11-28T03:58:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hammer__78/video/7289814021056892178",
+     "id": "7289814021056892178",
+     "handle": "hammer__78",
+     "posted": "2023-10-14",
+     "duration_s": 28,
+     "views": 3300000,
+     "likes": 233300,
+     "comments": 2512,
+     "shares": 26900,
+     "saves": 30405,
+     "author_followers": 15300,
+     "author_videos": 15,
+     "author_verified": false,
+     "views_per_follower": 215.69,
+     "caption": "Check out our dance tee on www.soundswaghub.com 🚀 #jewish #jewishtiktok     #jewishdance #jewishdancing ",
+     "hashtags": [
+      "jewish",
+      "jewishtiktok",
+      "jewishdance",
+      "jewishdancing"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Hammer 🔨",
+      "original": true,
+      "id": "7289814096752397057"
+     },
+     "fetched_at": "2026-11-28T03:58:39Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@livinglchaim/video/7609024932718120206",
+     "id": "7609024932718120206",
+     "handle": "livinglchaim",
+     "posted": "2026-02-20",
+     "duration_s": 13,
+     "views": 5800000,
+     "likes": 278700,
+     "comments": 2981,
+     "shares": 239900,
+     "saves": 25991,
+     "author_followers": 58100,
+     "author_videos": 853,
+     "author_verified": false,
+     "views_per_follower": 99.83,
+     "caption": "These Hasidic Jews Tear It Up On the Dance Floor",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound",
+      "author": "Living Lchaim",
+      "original": true,
+      "id": "7609025004323932941"
+     },
+     "fetched_at": "2026-11-28T03:49:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@livinglchaim/video/7185249355807329582",
+     "id": "7185249355807329582",
+     "handle": "livinglchaim",
+     "posted": "2023-01-05",
+     "duration_s": 25,
+     "views": 99600,
+     "likes": 1584,
+     "comments": 250,
+     "shares": 694,
+     "saves": 123,
+     "author_followers": 58100,
+     "author_videos": 853,
+     "author_verified": false,
+     "views_per_follower": 1.71,
+     "caption": "Hasidic Rabbi at Jewish Wedding dancing #hasidic #rabbi #jewishdance",
+     "hashtags": [
+      "hasidic",
+      "rabbi",
+      "jewishdance"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Living Lchaim",
+      "original": true,
+      "id": "7185249327013628718"
+     },
+     "fetched_at": "2026-11-28T04:07:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@larpergod69/video/7678520633868799253",
+     "id": "7678520633868799253",
+     "handle": "larpergod69",
+     "posted": "2026-08-27",
+     "duration_s": 25,
+     "views": 13100,
+     "likes": 329,
+     "comments": 7,
+     "shares": 241,
+     "saves": 82,
+     "author_followers": 105,
+     "author_videos": 39,
+     "author_verified": false,
+     "views_per_follower": 124.76,
+     "caption": "#party #fyp #dancing #jewish #trending ",
+     "hashtags": [
+      "party",
+      "fyp",
+      "dancing",
+      "jewish",
+      "trending"
+     ],
+     "sound": {
+      "title": "BROOKLYNBLOODJUMP!",
+      "author": "HARDX & dmitry.rx",
+      "original": false,
+      "id": "7563768147137005569"
+     },
+     "fetched_at": "2026-11-28T04:07:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@friedavizel/video/7383896267262348586",
+     "id": "7383896267262348586",
+     "handle": "friedavizel",
+     "posted": "2024-06-24",
+     "duration_s": 39,
+     "views": 133600,
+     "likes": 1068,
+     "comments": 84,
+     "shares": 527,
+     "saves": 220,
+     "author_followers": 60700,
+     "author_videos": 492,
+     "author_verified": false,
+     "views_per_follower": 2.2,
+     "caption": "Jewish wedding dance all men  #hasidic #hasidicwedding #jewishtiktok #judaism #weddingdance",
+     "hashtags": [
+      "hasidic",
+      "hasidicwedding",
+      "jewishtiktok",
+      "judaism",
+      "weddingdance"
+     ],
+     "sound": {
+      "title": "original sound - Frieda Vizel",
+      "author": "Frieda Vizel",
+      "original": true,
+      "id": "7383898922160327466"
+     },
+     "fetched_at": "2026-11-28T03:49:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@djwhookid/video/7109673386980314414",
+     "id": "7109673386980314414",
+     "handle": "djwhookid",
+     "posted": "2022-06-16",
+     "duration_s": 10,
+     "views": 212900,
+     "likes": 5172,
+     "comments": 82,
+     "shares": 2372,
+     "saves": 1114,
+     "author_followers": 102900,
+     "author_videos": 725,
+     "author_verified": true,
+     "views_per_follower": 2.07,
+     "caption": "#wakaflocka records turn up anywhere 😂😂😂 #jewish #dance #lit #djwhookid #bakin",
+     "hashtags": [
+      "wakaflocka",
+      "jewish",
+      "dance",
+      "lit",
+      "djwhookid",
+      "bakin"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "DJ WHOO KID",
+      "original": true,
+      "id": "7109673340410891051"
+     },
+     "fetched_at": "2026-11-28T04:06:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Hammer 🔨",
+     "seen_on": [
+      "https://www.tiktok.com/@hammer__78/video/7287151369692237064"
+     ]
+    },
+    {
+     "title": "BROOKLYNBLOODJUMP!",
+     "author": "HARDX & dmitry.rx",
+     "seen_on": [
+      "https://www.tiktok.com/@larpergod69/video/7678520633868799253"
+     ]
+    },
+    {
+     "title": "Brooklyn bloodpop",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@larpergod69/video/7678503489735052564"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Techno replaces the klezmer/wedding band audio; hammer__78 uses an original sound (re-dubbed track).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@hammer__78/video/7287151369692237064"
+    },
+    {
+     "aspect": "music",
+     "claim": "Small accounts pair the same footage with hardstyle/jumpstyle tracks ('BROOKLYNBLOODJUMP!').",
+     "evidence": "verified",
+     "source": "sound of https://www.tiktok.com/@larpergod69/video/7678520633868799253"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Search descriptions show a whole 'Jews dancing to X' meme family (Waka Flocka, Rammstein, King Von, techno).",
+     "evidence": "observed",
+     "source": "search-result titles of tiktok.com/discover/jews-dancing-to-rammstein, /jewish-people-dancing-to-waka-flocka"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Hasidic_Judaism",
+     "url": "https://commons.wikimedia.org/wiki/Category:Hasidic_Judaism",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use. No dance videos at fetch time; Category:Hasidic_dance does not exist (404)."
+    },
+    {
+     "name": "Wedding/community videos posted by insiders (friedavizel, yochevedgross, livinglchaim)",
+     "url": "https://www.tiktok.com/@friedavizel/video/7383896267262348586",
+     "permission": "restricted",
+     "licence": "creator-owned",
+     "notes": "Private religious events; consent and licensing needed."
+    }
+   ],
+   "competition": "Observed: no dedicated small edit account; hits are scattered one-offs on accounts that also post other things. Hypothesis: an affectionate, consistent series could own the niche.",
+   "risks": [
+    "Antisemitism risk is high: 'Jews dancing to X' memes attract hateful comments, and larpergod69's captions reference Netanyahu and money ('💵'), which reads as mocking. Only affectionate framing, credit the community, moderate comments.",
+    "Real identifiable people at religious events, often filmed without consent; Haredi communities are camera-averse.",
+    "Israel-Gaza politics spill into comments."
+   ],
+   "concept_seeds": [
+    "Simchat Torah circle: hold the slow niggun, then the techno kick lands as the circle starts jumping (apex on the jump).",
+    "'When tradition meets techno' with a Hava Nagila techno arrangement (public-domain melody, own production).",
+    "Insider-narrated version: a community member explains the mitzvah tantz, then the drop (collab, affectionate)."
+   ],
+   "queries_used": [
+    "hasidic wedding dance phonk edit",
+    "jewish dance techno remix tiktok",
+    "\"tradition meets techno\" jewish dance",
+    "hasidic jews dancing hardstyle (tiktok.com)"
+   ],
+   "notes": "Probe: @khamas returned an empty profile; @yochevedgross (52.9K, Jewish wedding traditions) profile summary failed and her searched video returned 'no item'. hammer__78's hits are from 2023; the 2026 evidence is livinglchaim's 5.8M one-off.",
+   "category": "ironic",
+   "hashtags": [
+    "jewish",
+    "jewishtiktok",
+    "jewishdance",
+    "jewishdancing",
+    "hasidic",
+    "rabbi",
+    "party",
+    "fyp",
+    "dancing",
+    "trending",
+    "hasidicwedding",
+    "judaism",
+    "weddingdance",
+    "wakaflocka",
+    "dance",
+    "lit",
+    "djwhookid",
+    "bakin"
+   ]
+  },
+  {
+   "id": "cossack_hopak_hardbass",
+   "name": "Hopak / Cossack squat-kick dancing on hardbass (gopnik)",
+   "subjects": [
+    "hopak",
+    "cossack squat kick",
+    "kazotsky kick",
+    "hardbass",
+    "kalinka",
+    "gopnik"
+   ],
+   "summary": "People in tracksuits doing the Cossack/Ukrainian hopak squat kick to hardbass or Kalinka, often tutorials or outdoor one-take clips. Verified: sovieticatheoriginal (104.5K) has a median of 776K views with 94% of posts over 100K (top 5.9M). Hypothesis: folk dance + gopnik meme + Team Fortress 2 'Kazotsky kick' nostalgia.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "sovieticatheoriginal",
+     "role": "small_outperformer",
+     "niche_share": "most (just above the 100K line; posts rarely, 2023-2024 peak)",
+     "probe": {
+      "followers": 104500,
+      "n": 16,
+      "median_views": 775800,
+      "median_views_per_follower": 7.42,
+      "share_over_100k": 0.94,
+      "share_over_followers": 0.94,
+      "posts_per_week": 0.1,
+      "window": [
+       "2023-12-30",
+       "2026-02-09"
+      ],
+      "fetched_at": "2026-11-28T04:08:35Z"
+     }
+    },
+    {
+     "handle": "_rusek_sw",
+     "role": "established",
+     "niche_share": "some (Polish hybrid athlete; hardbass dance clips)",
+     "probe": {
+      "followers": 383800,
+      "n": 30,
+      "median_views": 2388,
+      "median_views_per_follower": 0.01,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.0,
+      "posts_per_week": 2.1,
+      "window": [
+       "2026-08-14",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T04:02:39Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sovieticatheoriginal/video/7330219965116730629",
+     "id": "7330219965116730629",
+     "handle": "sovieticatheoriginal",
+     "posted": "2024-01-31",
+     "duration_s": 15,
+     "views": 5900000,
+     "likes": 666900,
+     "comments": 4299,
+     "shares": 20100,
+     "saves": 99789,
+     "author_followers": 104500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 56.46,
+     "caption": "#hopak #hardbass #squatkick #gopnik #kalinka ",
+     "hashtags": [
+      "hopak",
+      "hardbass",
+      "squatkick",
+      "gopnik",
+      "kalinka"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐀𝐧𝐚𝐬𝐭𝐚𝐬𝐢𝐚",
+      "original": true,
+      "id": "7188306338475281198"
+     },
+     "fetched_at": "2026-11-28T04:09:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sovieticatheoriginal/video/7329874245566074118",
+     "id": "7329874245566074118",
+     "handle": "sovieticatheoriginal",
+     "posted": "2024-01-30",
+     "duration_s": 14,
+     "views": 2000000,
+     "likes": 217500,
+     "comments": 1873,
+     "shares": 6031,
+     "saves": 37240,
+     "author_followers": 104500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 19.14,
+     "caption": "#gopnik #squatkick #hardbass #hopak ",
+     "hashtags": [
+      "gopnik",
+      "squatkick",
+      "hardbass",
+      "hopak"
+     ],
+     "sound": {
+      "title": "IV Damke Hard Bass",
+      "author": "Leon Smillie",
+      "original": false,
+      "id": "6907674100227917825"
+     },
+     "fetched_at": "2026-11-28T04:07:20Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sovieticatheoriginal/video/7318353226548432134",
+     "id": "7318353226548432134",
+     "handle": "sovieticatheoriginal",
+     "posted": "2023-12-30",
+     "duration_s": 33,
+     "views": 1200000,
+     "likes": 81500,
+     "comments": 714,
+     "shares": 2375,
+     "saves": 32874,
+     "author_followers": 104500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 11.48,
+     "caption": "Replying to @seeegaaaaa туториал за Squat kick #hardbass #tutorial #kazotsky #cossack #squatkick #gopnik ",
+     "hashtags": [
+      "hardbass",
+      "tutorial",
+      "kazotsky",
+      "cossack",
+      "squatkick",
+      "gopnik"
+     ],
+     "sound": {
+      "title": "original sound - Sovietica",
+      "author": "Sovietica",
+      "original": true,
+      "id": "7318353267217632005"
+     },
+     "fetched_at": "2026-11-28T04:07:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@_rusek_sw/video/7310207344254668065",
+     "id": "7310207344254668065",
+     "handle": "_rusek_sw",
+     "posted": "2023-12-08",
+     "duration_s": 21,
+     "views": 1800000,
+     "likes": 194000,
+     "comments": 1193,
+     "shares": 11000,
+     "saves": 22711,
+     "author_followers": 383800,
+     "author_videos": 725,
+     "author_verified": false,
+     "views_per_follower": 4.69,
+     "caption": "Keep dancing 🫡 #gopnik #fr #hardbass ",
+     "hashtags": [
+      "gopnik",
+      "fr",
+      "hardbass"
+     ],
+     "sound": {
+      "title": "Mention me if u use this",
+      "author": "Lucas_Ktm",
+      "original": true,
+      "id": "7209386311403604742"
+     },
+     "fetched_at": "2026-11-28T03:50:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "IV Damke Hard Bass",
+     "author": "Leon Smillie",
+     "seen_on": [
+      "https://www.tiktok.com/@sovieticatheoriginal/video/7329874245566074118"
+     ]
+    },
+    {
+     "title": "Mention me if u use this",
+     "author": "Lucas_Ktm",
+     "seen_on": [
+      "https://www.tiktok.com/@_rusek_sw/video/7310207344254668065"
+     ]
+    },
+    {
+     "title": "Russian Hardbass",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@_rusek_sw/video/7701732697474993441"
+     ]
+    },
+    {
+     "title": "Nash Gimn",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@_rusek_sw/video/7692706776801643809",
+      "https://www.tiktok.com/@_rusek_sw/video/7702947861587184928"
+     ]
+    },
+    {
+     "title": "Narkotik Kal",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@_rusek_sw/video/7703619732628409632"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Hardbass ('IV Damke Hard Bass', 'Russian Hardbass') and Kalinka are the beds; hashtags pair #hopak with #kalinka.",
+     "evidence": "verified",
+     "source": "sound/hashtags of https://www.tiktok.com/@sovieticatheoriginal/video/7330219965116730629"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Tutorial-reply format ('Replying to @... туториал за Squat kick') performs as well as straight dance clips.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@sovieticatheoriginal/video/7318353226548432134"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Alexandrov_Ensemble (incl. 1964 concert and 2018 anniversary files)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Alexandrov_Ensemble",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use. Includes a 2014 Crimea-annexation rally video; avoid it."
+    },
+    {
+     "name": "Creator dance clips",
+     "url": "https://www.tiktok.com/@sovieticatheoriginal",
+     "permission": "restricted",
+     "licence": "creator-owned",
+     "notes": ""
+    }
+   ],
+   "competition": "Observed: one dominant mid-size account; gopnik content is mostly 2023-2024. Hypothesis: the trend is past its peak.",
+   "risks": [
+    "Russia-Ukraine war: the hopak is Ukrainian/Cossack heritage while gopnik/hardbass is a Russian meme; mixing them, or Soviet symbols, can offend Ukrainians. Keep it about the dance.",
+    "Stereotyping Slavic working-class people (gopnik) is mild mockery."
+   ],
+   "concept_seeds": [
+    "Hopak squat kicks on every hardbass offbeat, speed ramp into the jump splits.",
+    "Ukrainian folk ensemble hopak (licensed) -> hardbass drop: tradition vs meme in one cut.",
+    "Kazotsky Kick: TF2 emote -> real Cossack dancers side-by-side."
+   ],
+   "queries_used": [
+    "cossack dance edit hardbass (tiktok.com)"
+   ],
+   "notes": "sovieticatheoriginal has 104.5K followers, slightly over the 100K 'small' line, but median views are 7.4x followers.",
+   "category": "ironic",
+   "hashtags": [
+    "hopak",
+    "hardbass",
+    "squatkick",
+    "gopnik",
+    "kalinka",
+    "tutorial",
+    "kazotsky",
+    "cossack",
+    "fr"
+   ]
+  },
+  {
+   "id": "christian_orthodox_jesus_edits",
+   "name": "Christian / Orthodox 'Jesus edits' with chant and slowed phonk",
+   "subjects": [
+    "jesus edit",
+    "orthodox christian edit",
+    "catholic edit",
+    "bible verse edit"
+   ],
+   "summary": "Aura edits of Christ, saints and Bible verses (Orthodox icons, film clips, scripture text) set to slowed songs, phonk or chant. Verified: jsher2u (7.8K) has a median of 23.4K views and 87% of posts beat its follower count; jude.thompson9 (41K) got 992K on a Jesus edit; the established tmuriiki (354K) has a median of 947K. Hypothesis: devout teens share them as identity posts.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "jsher2u",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 7792,
+      "n": 30,
+      "median_views": 23400,
+      "median_views_per_follower": 3.0,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.87,
+      "posts_per_week": 0.5,
+      "window": [
+       "2024-04-12",
+       "2025-05-10"
+      ],
+      "fetched_at": "2026-11-28T04:05:07Z"
+     }
+    },
+    {
+     "handle": "jude.thompson9",
+     "role": "one_hit",
+     "niche_share": "some (also action figures, Marvel)",
+     "probe": {
+      "followers": 41400,
+      "n": 30,
+      "median_views": 2150,
+      "median_views_per_follower": 0.05,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.1,
+      "posts_per_week": 2.1,
+      "window": [
+       "2026-08-21",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T04:00:00Z"
+     }
+    },
+    {
+     "handle": "tmuriiki",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 354300,
+      "n": 30,
+      "median_views": 947400,
+      "median_views_per_follower": 2.67,
+      "share_over_100k": 0.97,
+      "share_over_followers": 0.77,
+      "posts_per_week": 0.3,
+      "window": [
+       "2023-09-30",
+       "2025-10-22"
+      ],
+      "fetched_at": "2026-11-28T04:08:16Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jsher2u/video/7429312056240672017",
+     "id": "7429312056240672017",
+     "handle": "jsher2u",
+     "posted": "2024-10-24",
+     "duration_s": 19,
+     "views": 314400,
+     "likes": 11300,
+     "comments": 81,
+     "shares": 111,
+     "saves": 1159,
+     "author_followers": 7792,
+     "author_videos": 131,
+     "author_verified": false,
+     "views_per_follower": 40.35,
+     "caption": "matthew 4:10 #Catholic #Orthodox #christian #jesusedit #jesus #jesuslovesyou #jesuschrist #amen #history #foryoupage #fypシ #fyp #foryou #blowthisup #dontletthisflop #respect #wow #viral #edit #real #relatable ",
+     "hashtags": [
+      "catholic",
+      "orthodox",
+      "christian",
+      "jesusedit",
+      "jesus",
+      "jesuslovesyou",
+      "jesuschrist",
+      "amen",
+      "history",
+      "foryoupage",
+      "fypシ",
+      "fyp",
+      "foryou",
+      "blowthisup",
+      "dontletthisflop",
+      "respect",
+      "wow",
+      "viral",
+      "edit",
+      "real",
+      "relatable"
+     ],
+     "sound": {
+      "title": "original sound - ♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+      "author": "♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+      "original": true,
+      "id": "7429312107953097473"
+     },
+     "fetched_at": "2026-11-28T04:07:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jsher2u/video/7425053463027010824",
+     "id": "7425053463027010824",
+     "handle": "jsher2u",
+     "posted": "2024-10-13",
+     "duration_s": 19,
+     "views": 184400,
+     "likes": 3883,
+     "comments": 22,
+     "shares": 63,
+     "saves": 481,
+     "author_followers": 7792,
+     "author_videos": 131,
+     "author_verified": false,
+     "views_per_follower": 23.67,
+     "caption": "Jesus #catholic #orthodox #christian #Jesus #jesuslovesyou #edit #relatable #trending #viral #fyp #fypシ ",
+     "hashtags": [
+      "catholic",
+      "orthodox",
+      "christian",
+      "jesus",
+      "jesuslovesyou",
+      "edit",
+      "relatable",
+      "trending",
+      "viral",
+      "fyp",
+      "fypシ"
+     ],
+     "sound": {
+      "title": "original sound - ♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+      "author": "♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+      "original": true,
+      "id": "7425053555687459600"
+     },
+     "fetched_at": "2026-11-28T04:07:42Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jude.thompson9/video/7677576200612597005",
+     "id": "7677576200612597005",
+     "handle": "jude.thompson9",
+     "posted": "2026-08-24",
+     "duration_s": 15,
+     "views": 992400,
+     "likes": 104500,
+     "comments": 0,
+     "shares": 10800,
+     "saves": 25151,
+     "author_followers": 41400,
+     "author_videos": 642,
+     "author_verified": false,
+     "views_per_follower": 23.97,
+     "caption": "#fyp #edit #christiantiktok #jesus #edits ",
+     "hashtags": [
+      "fyp",
+      "edit",
+      "christiantiktok",
+      "jesus",
+      "edits"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "jude.thompson9",
+      "original": true,
+      "id": "7677585819430849294"
+     },
+     "fetched_at": "2026-11-28T04:05:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jude.thompson9/video/7484801466692160814",
+     "id": "7484801466692160814",
+     "handle": "jude.thompson9",
+     "posted": "2025-03-23",
+     "duration_s": 14,
+     "views": 241000,
+     "likes": 17700,
+     "comments": 690,
+     "shares": 985,
+     "saves": 3127,
+     "author_followers": 41400,
+     "author_videos": 642,
+     "author_verified": false,
+     "views_per_follower": 5.82,
+     "caption": "New Phonk 2025? 🔥🙏 #fyp #edit #christian #christiantiktok #jesus ",
+     "hashtags": [
+      "fyp",
+      "edit",
+      "christian",
+      "christiantiktok",
+      "jesus"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "jude.thompson9",
+      "original": true,
+      "id": "7484801498912705322"
+     },
+     "fetched_at": "2026-11-28T03:53:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tmuriiki/video/7332911778457783594",
+     "id": "7332911778457783594",
+     "handle": "tmuriiki",
+     "posted": "2024-02-07",
+     "duration_s": 61,
+     "views": 12700000,
+     "likes": 1900000,
+     "comments": 21300,
+     "shares": 46000,
+     "saves": 427363,
+     "author_followers": 354300,
+     "author_videos": 43,
+     "author_verified": false,
+     "views_per_follower": 35.85,
+     "caption": "Audio: Protection Charm (slowed) || ib: @German Christ Defender ✝️ #christian #edit #jesus #jesusedit #foryou ",
+     "hashtags": [
+      "christian",
+      "edit",
+      "jesus",
+      "jesusedit",
+      "foryou"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Millionairessteps",
+      "original": true,
+      "id": "6975634755891038977"
+     },
+     "fetched_at": "2026-11-28T04:09:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - ♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+     "author": "♱ 𝕵𝖘𝖍𝖊𝖗2𝖚 ♱",
+     "seen_on": [
+      "https://www.tiktok.com/@jsher2u/video/7429312056240672017"
+     ]
+    },
+    {
+     "title": "original sound (caption: 'Audio: Protection Charm (slowed)')",
+     "author": "Millionairessteps",
+     "seen_on": [
+      "https://www.tiktok.com/@tmuriiki/video/7332911778457783594"
+     ]
+    },
+    {
+     "title": "Little Dark Age",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@tmuriiki/video/7349243145324039470"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Slowed songs ('Little Dark Age (slowed)', 'Protection Charm (slowed)') and phonk ('New Phonk 2025?') dominate; chant-based Orthodox edits exist (an Arabic chant of John Chrysostom with phonk tags).",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@tmuriiki/video/7332911778457783594 and https://www.tiktok.com/@jude.thompson9/video/7484801466692160814; search description of jsher2u content"
+    },
+    {
+     "aspect": "text",
+     "claim": "Captions are scripture references ('matthew 4:10', 'Exodus 14'); verse text likely on screen.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@jsher2u/video/7429312056240672017"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Edit-community culture: 'ib:' (inspired by) credits between small editors.",
+     "evidence": "observed",
+     "source": "captions in @jsher2u full probe ('ib:@tmuriiki')"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Public-domain religious art (icons, Renaissance paintings) on Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/Category:Gregorian_chant",
+     "permission": "permitted",
+     "licence": "per-file (old artworks are mostly PD)",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use. The Gregorian chant category also holds chant audio (43+ files)."
+    },
+    {
+     "name": "Film clips (The Chosen, The Passion of the Christ)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "studio copyright",
+     "notes": "Hypothesis: commonly used in Jesus edits; takedown risk."
+    }
+   ],
+   "competition": "Observed: a few large edit accounts (tmuriiki) and many small ones crediting each other. Hypothesis: crowded, but Orthodox chant x phonk is a narrower sub-lane.",
+   "risks": [
+    "Religious sensitivity: 'aura farming' Jesus can be read as irreverent; keep it devotional, not ironic.",
+    "Pope Leo XIV edits are covered by the ironic_mundane slice."
+   ],
+   "concept_seeds": [
+    "Orthodox icon close-ups (PD) on a Byzantine chant build, phonk drop on 'Christ is risen' (Pascha).",
+    "Bible verse word-by-word on beats over a slowed hymn.",
+    "Desert Fathers / monastic life slow-burn with Gregorian chant, cut only on phrase ends."
+   ],
+   "queries_used": [
+    "orthodox christian edit chant phonk (tiktok.com)"
+   ],
+   "notes": "Probe crashed on @zentc (yt-dlp returned no playlist), named in search as posting an 'Orthodox Edit Phonk' with 83.6K likes. https://www.tiktok.com/@christos_anesti_/video/7190647348345801989 returned 'no item'. jsher2u's latest posts are from 2025 (inactive since May 2025).",
+   "category": "ironic",
+   "hashtags": [
+    "catholic",
+    "orthodox",
+    "christian",
+    "jesusedit",
+    "jesus",
+    "jesuslovesyou",
+    "jesuschrist",
+    "amen",
+    "history",
+    "foryoupage",
+    "fypシ",
+    "fyp",
+    "foryou",
+    "blowthisup",
+    "dontletthisflop",
+    "respect",
+    "wow",
+    "viral",
+    "edit",
+    "real",
+    "relatable",
+    "trending",
+    "christiantiktok",
+    "edits"
+   ]
+  },
+  {
+   "id": "mongolian_throat_singing",
+   "name": "Mongolian throat singing (khoomei, 'Praise of Chinggis Khaan') and its remixes / memes",
+   "subjects": [
+    "mongolian throat singing",
+    "khoomei",
+    "chinggis khaan magtaal",
+    "batzorig vaanchig",
+    "the hu"
+   ],
+   "summary": "Throat-singing performance clips (often at the Genghis Khan statue complex or on ridges), techno remixes (Ummet Ozcan's 'Mongolian Jingle Bells') and memes that dub throat singing over streamers ('Bobby Khan'). Verified: big performers get 6-22x their followers on top posts (erklen 5.4M on 241K, throatsinger 4.2M on 213K); a 46K clip account got 6.8M on a throat-singing meme. Small dedicated edit accounts were not found.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "4alldadawgs",
+     "role": "one_hit",
+     "niche_share": "one video (streamer clip account)",
+     "probe": {
+      "followers": 46100,
+      "n": 30,
+      "median_views": 174600,
+      "median_views_per_follower": 3.79,
+      "share_over_100k": 0.73,
+      "share_over_followers": 0.83,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-08-20",
+       "2026-07-14"
+      ],
+      "fetched_at": "2026-11-28T04:00:46Z"
+     }
+    },
+    {
+     "handle": "erklen",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 241300,
+      "n": 30,
+      "median_views": 7497,
+      "median_views_per_follower": 0.03,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.1,
+      "posts_per_week": 2.1,
+      "window": [
+       "2026-08-16",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T04:03:14Z"
+     }
+    },
+    {
+     "handle": "throatsinger",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 212600,
+      "n": 30,
+      "median_views": 12300,
+      "median_views_per_follower": 0.06,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.07,
+      "posts_per_week": 3.5,
+      "window": [
+       "2026-09-28",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:53:55Z"
+     }
+    },
+    {
+     "handle": "ummetozcantiktok",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 1700000,
+      "fetched_at": "2026-11-28T03:50:00Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@4alldadawgs/video/7543369679054867734",
+     "id": "7543369679054867734",
+     "handle": "4alldadawgs",
+     "posted": "2025-08-27",
+     "duration_s": 20,
+     "views": 6800000,
+     "likes": 854700,
+     "comments": 3160,
+     "shares": 186900,
+     "saves": 78269,
+     "author_followers": 46100,
+     "author_videos": 71,
+     "author_verified": false,
+     "views_per_follower": 147.51,
+     "caption": "Bobby Khan #bobbyokjuan #genghiskhan #throatsinging #viral #fyp ",
+     "hashtags": [
+      "bobbyokjuan",
+      "genghiskhan",
+      "throatsinging",
+      "viral",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Bro",
+      "original": true,
+      "id": "7543369687057468183"
+     },
+     "fetched_at": "2026-11-28T03:55:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@erklen/video/7591178935535160631",
+     "id": "7591178935535160631",
+     "handle": "erklen",
+     "posted": "2026-01-03",
+     "duration_s": 50,
+     "views": 5400000,
+     "likes": 538500,
+     "comments": 3598,
+     "shares": 68100,
+     "saves": 71552,
+     "author_followers": 241300,
+     "author_videos": 333,
+     "author_verified": false,
+     "views_per_follower": 22.38,
+     "caption": "throat singing at Genghis Khan complex #throatsinging #mongolia #genghiskhan #praiseofgenghiskhan #erklen ",
+     "hashtags": [
+      "throatsinging",
+      "mongolia",
+      "genghiskhan",
+      "praiseofgenghiskhan",
+      "erklen"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Erklen",
+      "original": true,
+      "id": "7591179436871994125"
+     },
+     "fetched_at": "2026-11-28T03:55:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@erklen/video/7690891846683348237",
+     "id": "7690891846683348237",
+     "handle": "erklen",
+     "posted": "2026-09-29",
+     "duration_s": 91,
+     "views": 1500000,
+     "likes": 77100,
+     "comments": 878,
+     "shares": 2718,
+     "saves": 11995,
+     "author_followers": 241300,
+     "author_videos": 333,
+     "author_verified": false,
+     "views_per_follower": 6.22,
+     "caption": "Delay Lama vs Throat singing - #throatsinging #erklen #berklee #delaylama #overtonesinging ",
+     "hashtags": [
+      "throatsinging",
+      "erklen",
+      "berklee",
+      "delaylama",
+      "overtonesinging"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Erklen",
+      "original": true,
+      "id": "7690892159163173645"
+     },
+     "fetched_at": "2026-11-28T04:05:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@throatsinger/video/7667314590019030294",
+     "id": "7667314590019030294",
+     "handle": "throatsinger",
+     "posted": "2026-07-27",
+     "duration_s": 42,
+     "views": 4200000,
+     "likes": 480200,
+     "comments": 4169,
+     "shares": 104900,
+     "saves": 55487,
+     "author_followers": 212600,
+     "author_videos": 437,
+     "author_verified": false,
+     "views_per_follower": 19.76,
+     "caption": "Genghis Khan ❌ Ezen Bogd Chinggis Khaan ✅ Next up: Ulan Bataar 😞 Then: Nadaam 😞 (IYKYK) #mongol #mongolia #mongolian #throatsinging",
+     "hashtags": [
+      "mongol",
+      "mongolia",
+      "mongolian",
+      "throatsinging"
+     ],
+     "sound": {
+      "title": "origineel geluid",
+      "author": "Rowan Lee Hartsuiker",
+      "original": true,
+      "id": "7667314570159065878"
+     },
+     "fetched_at": "2026-11-28T03:55:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@throatsinger/video/7608323318600437024",
+     "id": "7608323318600437024",
+     "handle": "throatsinger",
+     "posted": "2026-02-18",
+     "duration_s": 34,
+     "views": 2400000,
+     "likes": 225400,
+     "comments": 2200,
+     "shares": 162200,
+     "saves": 27550,
+     "author_followers": 212600,
+     "author_videos": 437,
+     "author_verified": false,
+     "views_per_follower": 11.29,
+     "caption": "This videoclip is a flashback to 2023 🔥 Batzorig Vaanchig blending traditional Mongolian throat singing with a modern vibe.   Soon in april and may, experience him live during his first European Solo Tour: Raw. Powerful. Don’t miss it! 🎟 Tickets & info: https://www.batzorigvaanchig.com/ #mongolianthroatsinging #batzorigvaanchig #worldmusic #throatsinging #mongolia",
+     "hashtags": [
+      "mongolianthroatsinging",
+      "batzorigvaanchig",
+      "worldmusic",
+      "throatsinging",
+      "mongolia"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Rowan Lee Hartsuiker",
+      "original": true,
+      "id": "7608323383561849633"
+     },
+     "fetched_at": "2026-11-28T03:51:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ummetozcantiktok/video/7584470892219010337",
+     "id": "7584470892219010337",
+     "handle": "ummetozcantiktok",
+     "posted": "2025-12-16",
+     "duration_s": 26,
+     "views": 17900000,
+     "likes": 1400000,
+     "comments": 33300,
+     "shares": 605700,
+     "saves": 190533,
+     "author_followers": 1700000,
+     "author_videos": 214,
+     "author_verified": false,
+     "views_per_follower": 10.53,
+     "caption": "Happy Holidays! 🎅🏽🎄☃️ #jinglebells #techno #throatsinging ",
+     "hashtags": [
+      "jinglebells",
+      "techno",
+      "throatsinging"
+     ],
+     "sound": {
+      "title": "Mongolian Jingle Bells",
+      "author": "Ummet Ozcan",
+      "original": true,
+      "id": "7584470972586085153"
+     },
+     "fetched_at": "2026-11-28T03:50:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Mongolian Jingle Bells",
+     "author": "Ummet Ozcan",
+     "seen_on": [
+      "https://www.tiktok.com/@ummetozcantiktok/video/7584470892219010337"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Erklen",
+     "seen_on": [
+      "https://www.tiktok.com/@erklen/video/7591178935535160631"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Rowan Lee Hartsuiker",
+     "seen_on": [
+      "https://www.tiktok.com/@throatsinger/video/7608323318600437024"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Location is part of the hook: Genghis Khan statue complex, windy ridges (Batzorig Vaanchig's famous Bayan-Ölgii clip).",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@erklen/video/7591178935535160631; search description of Batzorig clip"
+    },
+    {
+     "aspect": "music",
+     "claim": "Techno x throat singing works at scale (17.9M on a 4/4 remix).",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@ummetozcantiktok/video/7584470892219010337"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Novelty pairings ('Delay Lama vs Throat singing', 'throat singing chicken') carry the biggest erklen posts.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@erklen/video/7690891846683348237"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Throat_singing (Khoomei, Alash Ensemble, Yat-Kha, Turan Ensemble subcategories; Drepung monks chanting video)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Throat_singing",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    },
+    {
+     "name": "Performers' own videos (Batzorig Vaanchig, The HU official)",
+     "url": "https://www.tiktok.com/@throatsinger/video/7608323318600437024",
+     "permission": "restricted",
+     "licence": "artist-owned",
+     "notes": "The HU (thehuofficial) is a signed band; music is claimable."
+    }
+   ],
+   "competition": "Observed: dominated by performers themselves (throatsinger, erklen) and one big DJ remix; no small edit account found. Hypothesis: an edit account with Mongol-empire visuals and throat-singing x phonk is open.",
+   "risks": [
+    "Treating sacred/heritage song ('Praise of Chinggis Khaan') as a meme may offend Mongolians; keep it heroic, not comic.",
+    "Performer recordings are copyrighted."
+   ],
+   "concept_seeds": [
+    "Steppe horse charge on a throat-singing drone; the kick enters with the morin khuur riff.",
+    "Commons Tuvan/Mongolian ensemble clips + Naadam wrestling/archery: 'the empire still sings'.",
+    "Throat singing x phonk: cut each overtone whistle to a flash."
+   ],
+   "queries_used": [
+    "mongolian throat singing edit",
+    "the hu band edit mongolian",
+    "mongol empire edit genghis khan throat singing (tiktok.com)"
+   ],
+   "notes": "Search also surfaced https://www.tiktok.com/@memezlla/video/7617591766463843602 (12.1M views on 37.1K followers, caption only '#fypage #memes #targetaudience') under 'mongolian throat singing edit'; its content was not confirmed, so it is left out of the evidence.",
+   "category": "ironic",
+   "hashtags": [
+    "bobbyokjuan",
+    "genghiskhan",
+    "throatsinging",
+    "viral",
+    "fyp",
+    "mongolia",
+    "praiseofgenghiskhan",
+    "erklen",
+    "berklee",
+    "delaylama",
+    "overtonesinging",
+    "mongol",
+    "mongolian",
+    "mongolianthroatsinging",
+    "batzorigvaanchig",
+    "worldmusic",
+    "jinglebells",
+    "techno"
+   ]
+  },
+  {
+   "id": "dabke_zaffe_arab_wedding",
+   "name": "Dabke and zaffe (Levantine/Arab wedding drummers and line dance)",
+   "subjects": [
+    "dabke",
+    "zaffe",
+    "arab wedding drummers",
+    "palestinian dabke",
+    "lebanese zaffe"
+   ],
+   "summary": "Wedding-entrance drummers and dabke lines filmed at Arab weddings. Verified: a 18.2K wedding-drummer business got 8.3M (456x followers) on one dabke clip in March 2025, but its median is 883, so it is a one-off.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "mabrookentertainment",
+     "role": "one_hit",
+     "niche_share": "most (wedding drummer business)",
+     "probe": {
+      "followers": 18200,
+      "n": 30,
+      "median_views": 883,
+      "median_views_per_follower": 0.05,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.0,
+      "posts_per_week": 2.9,
+      "window": [
+       "2026-09-17",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:58:39Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mabrookentertainment/video/7480336416271125765",
+     "id": "7480336416271125765",
+     "handle": "mabrookentertainment",
+     "posted": "2025-03-11",
+     "duration_s": 26,
+     "views": 8300000,
+     "likes": 815100,
+     "comments": 5531,
+     "shares": 66100,
+     "saves": 54951,
+     "author_followers": 18200,
+     "author_videos": 336,
+     "author_verified": false,
+     "views_per_follower": 456.04,
+     "caption": "They make it look EASY😅 #dabke #arab #palestine  IB:@Khamas ",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound - The Wedding Drummers",
+      "author": "The Wedding Drummers",
+      "original": true,
+      "id": "7480336460330978054"
+     },
+     "fetched_at": "2026-11-28T03:54:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - The Wedding Drummers",
+     "author": "The Wedding Drummers",
+     "seen_on": [
+      "https://www.tiktok.com/@mabrookentertainment/video/7480336416271125765"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Caption frames skill ('They make it look EASY😅').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@mabrookentertainment/video/7480336416271125765"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Dabke (5 videos: Lebanon UNESCO theatre 2007, Manchester, Leeds, Palestinian dabke)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Dabke",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    }
+   ],
+   "competition": "Hypothesis: lots of wedding-vendor content, few edit accounts.",
+   "risks": [
+    "Palestinian dabke is politically charged since 2023; comments turn to the war.",
+    "Real wedding guests."
+   ],
+   "concept_seeds": [
+    "Tabl drum rolls as the cut grid; the line's stomp lands on the downbeat.",
+    "Dabke x drill/afro-house mashup, permitted Commons footage."
+   ],
+   "queries_used": [
+    "dabke edit arab dance aura (tiktok.com)"
+   ],
+   "notes": "Only one probed video; needs more search.",
+   "category": "ironic",
+   "hashtags": []
+  },
+  {
+   "id": "monk_chant_techno",
+   "name": "Monk chant x techno (Tibetan chordal chant, Gregorian chant)",
+   "subjects": [
+    "tibetan monk chant",
+    "gregorian chant techno",
+    "gregotechno",
+    "santo domingo de silos"
+   ],
+   "summary": "Producers lay Tibetan or Gregorian chant over techno. Verified: an 838-follower producer got 30.3K (36x) once. The format is old (1990s 'chant' boom, Spanish act Gregotechno), with no repeat small-account evidence.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "iamjassyang",
+     "role": "one_hit",
+     "niche_share": "some",
+     "probe": {
+      "followers": 838,
+      "n": 20,
+      "median_views": 795,
+      "median_views_per_follower": 0.95,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.45,
+      "posts_per_week": 0.2,
+      "window": [
+       "2022-07-28",
+       "2024-10-03"
+      ],
+      "fetched_at": "2026-11-28T03:52:47Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@iamjassyang/video/7346611407321910536",
+     "id": "7346611407321910536",
+     "handle": "iamjassyang",
+     "posted": "2024-03-15",
+     "duration_s": 53,
+     "views": 30300,
+     "likes": 1954,
+     "comments": 267,
+     "shares": 121,
+     "saves": 377,
+     "author_followers": 838,
+     "author_videos": 20,
+     "author_verified": false,
+     "views_per_follower": 36.16,
+     "caption": "Tibetan monk chordal chanting + Techno? #beatmaker #sounds #musicproducer #dancemusic #buddha #techno #livemusic ",
+     "hashtags": [
+      "beatmaker",
+      "sounds",
+      "musicproducer",
+      "dancemusic",
+      "buddha",
+      "techno",
+      "livemusic"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "楊威宇 JASS YANG",
+      "original": true,
+      "id": "7346611476012681985"
+     },
+     "fetched_at": "2026-11-28T03:49:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "楊威宇 JASS YANG",
+     "seen_on": [
+      "https://www.tiktok.com/@iamjassyang/video/7346611407321910536"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Gregotechno turns Gregorian chant into techno and performed in a 14th-century cathedral in Lleida.",
+     "evidence": "observed",
+     "source": "search-result description (Reuters-attributed TikTok clip, no URL captured)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Gregorian_chant (audio + 'Gregorian Chant - Salve Regina.webm')",
+     "url": "https://commons.wikimedia.org/wiki/Category:Gregorian_chant",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    },
+    {
+     "name": "Wikimedia Commons: Category:Throat_singing ('Monks chanting, Drepung monastery, Tibet.webm')",
+     "url": "https://commons.wikimedia.org/wiki/Category:Throat_singing",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    }
+   ],
+   "competition": "Hypothesis: niche music-producer content rather than an edit niche.",
+   "risks": [
+    "Tibetan Buddhist ritual is sacred and politically sensitive (China/Tibet)."
+   ],
+   "concept_seeds": [
+    "Monastery stills and chant drone, techno kick enters on the bell strike.",
+    "Gregorian 'Dies irae' over a dark corporate montage (crossover with the Palantir style)."
+   ],
+   "queries_used": [
+    "gregorian chant monks edit phonk",
+    "monks chanting techno edit video (tiktok.com)"
+   ],
+   "notes": "",
+   "category": "ironic",
+   "hashtags": [
+    "beatmaker",
+    "sounds",
+    "musicproducer",
+    "dancemusic",
+    "buddha",
+    "techno",
+    "livemusic"
+   ]
+  },
+  {
+   "id": "socialist_military_choir_music",
+   "name": "Soviet / North Korean military choirs and parades as edit music",
+   "subjects": [
+    "alexandrov red army choir",
+    "north korean parade",
+    "pochonbo electronic ensemble",
+    "soviet songs"
+   ],
+   "summary": "Reposts of Red Army Choir and North Korean propaganda music, and parade footage set to phonk or metal. Verified: socialist.music (47.5K) tops at 88.6K with a median of 21K (0.45x followers); the big parade hit is on a 1.1M account. Not a small-account outperformer niche on this evidence.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "socialist.music",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 47500,
+      "n": 30,
+      "median_views": 21250,
+      "median_views_per_follower": 0.45,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.07,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-06-17",
+       "2026-10-14"
+      ],
+      "fetched_at": "2026-11-28T04:01:25Z"
+     }
+    },
+    {
+     "handle": "vexrmedia",
+     "role": "established",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 1100000,
+      "fetched_at": "2026-11-28T03:50:43Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@socialist.music/video/7394833088787860769",
+     "id": "7394833088787860769",
+     "handle": "socialist.music",
+     "posted": "2024-07-23",
+     "duration_s": 54,
+     "views": 88600,
+     "likes": 2707,
+     "comments": 72,
+     "shares": 312,
+     "saves": 824,
+     "author_followers": 47500,
+     "author_videos": 234,
+     "author_verified": false,
+     "views_per_follower": 1.87,
+     "caption": "Pochonbo album - Chollima on the wing  #korea #northkorea #socialism #communism #socialism #music #fyp ",
+     "hashtags": [
+      "korea",
+      "northkorea",
+      "socialism",
+      "communism",
+      "music",
+      "fyp"
+     ],
+     "sound": {
+      "title": "Chollima on the wing",
+      "author": "Socialist Music",
+      "original": true,
+      "id": "7394833151808949025"
+     },
+     "fetched_at": "2026-11-28T04:05:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@socialist.music/video/7477998888956235031",
+     "id": "7477998888956235031",
+     "handle": "socialist.music",
+     "posted": "2025-03-04",
+     "duration_s": 56,
+     "views": 34000,
+     "likes": 1111,
+     "comments": 29,
+     "shares": 470,
+     "saves": 319,
+     "author_followers": 47500,
+     "author_videos": 234,
+     "author_verified": false,
+     "views_per_follower": 0.72,
+     "caption": "Russian army choir - Sigma boy  (yes this is real) #russia #ussr #socialism #communism #music #fyp ",
+     "hashtags": [
+      "russia",
+      "ussr",
+      "socialism",
+      "communism",
+      "music",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Socialist Music",
+      "original": true,
+      "id": "7477998914159823638"
+     },
+     "fetched_at": "2026-11-28T03:50:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@russia2348/video/7108106196258802949",
+     "id": "7108106196258802949",
+     "handle": "russia2348",
+     "posted": "2022-06-11",
+     "duration_s": 15,
+     "views": 153,
+     "likes": 3,
+     "comments": 2,
+     "shares": 0,
+     "saves": 0,
+     "author_followers": 200,
+     "author_videos": 25,
+     "author_verified": false,
+     "views_per_follower": 0.77,
+     "caption": "",
+     "hashtags": [],
+     "sound": {
+      "title": "Несокрушимая и легендарная (Песня о Советской Армии) [feat. Геннадий Саченюк]",
+      "author": "Академический Ансамбль песни и пляски Российской Армии имени А.В. Александрова",
+      "original": false,
+      "id": "7067256646942066690"
+     },
+     "fetched_at": "2026-11-28T03:50:29Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vexrmedia/video/7255443133838789893",
+     "id": "7255443133838789893",
+     "handle": "vexrmedia",
+     "posted": "2023-07-13",
+     "duration_s": 59,
+     "views": 3500000,
+     "likes": 313800,
+     "comments": 2710,
+     "shares": 3870,
+     "saves": 24087,
+     "author_followers": 1100000,
+     "author_videos": 1026,
+     "author_verified": false,
+     "views_per_follower": 3.18,
+     "caption": "North Korea's Insane But Funny Military Parade #army #military #navy #usarmy #usmilitary #usnavy #ukraine #militarytraining #veterans #marines #marinecorps #navyseals #specialforces #airforce #usairforce #geopolitics",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound - VEXR",
+      "author": "VEXR",
+      "original": true,
+      "id": "7255443775916722950"
+     },
+     "fetched_at": "2026-11-28T03:50:43Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Chollima on the wing",
+     "author": "Socialist Music",
+     "seen_on": [
+      "https://www.tiktok.com/@socialist.music/video/7394833088787860769"
+     ]
+    },
+    {
+     "title": "Несокрушимая и легендарная (Песня о Советской Армии) [feat. Геннадий Саченюк]",
+     "author": "Академический Ансамбль песни и пляски Российской Армии имени А.В. Александрова",
+     "seen_on": [
+      "https://www.tiktok.com/@russia2348/video/7108106196258802949"
+     ]
+    },
+    {
+     "title": "We Are Koreans",
+     "author": "",
+     "seen_on": [
+      "https://www.tiktok.com/@socialist.music/video/7457147058017881366"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Incongruity covers ('Russian army choir - Sigma boy (yes this is real)').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@socialist.music/video/7477998888956235031"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons: Category:Alexandrov_Ensemble",
+     "url": "https://commons.wikimedia.org/wiki/Category:Alexandrov_Ensemble",
+     "permission": "permitted",
+     "licence": "per-file",
+     "notes": "Category page fetched 2026-11-28 (observed). Wikimedia Commons hosts only freely licensed / public-domain files, but each file has its own licence (often CC BY-SA, which requires attribution and share-alike); check each file page before use."
+    }
+   ],
+   "competition": "Observed: a few mid-size music-repost accounts.",
+   "risks": [
+    "Glorifying authoritarian regimes (DPRK, USSR, current Russian army) during the Ukraine war: high reputational and platform risk. Not recommended."
+   ],
+   "concept_seeds": [
+    "Only as ironic contrast in other niches (e.g. a corporate-dystopia edit), not as its own account."
+   ],
+   "queries_used": [
+    "soviet army choir edit",
+    "north korea parade edit phonk (tiktok.com)"
+   ],
+   "notes": "Included for completeness; recommend dropping.",
+   "category": "ironic",
+   "hashtags": [
+    "korea",
+    "northkorea",
+    "socialism",
+    "communism",
+    "music",
+    "fyp",
+    "russia",
+    "ussr"
+   ]
+  },
+  {
+   "id": "indian_wedding_edits",
+   "name": "Indian / Punjabi wedding dance edits (bhangra, baraat)",
+   "subjects": [
+    "indian wedding",
+    "bhangra",
+    "baraat",
+    "punjabi wedding dance"
+   ],
+   "summary": "Comedic or hype edits of Indian wedding moments. Verified only on a 401K account (1.1M, 2.7x). No small-account evidence found before the search budget ran out.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "whoisharjit",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 401000,
+      "fetched_at": "2026-11-28T03:50:51Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@whoisharjit/video/7167024927386799406",
+     "id": "7167024927386799406",
+     "handle": "whoisharjit",
+     "posted": "2022-11-17",
+     "duration_s": 13,
+     "views": 1100000,
+     "likes": 90300,
+     "comments": 641,
+     "shares": 6349,
+     "saves": 5114,
+     "author_followers": 401000,
+     "author_videos": 233,
+     "author_verified": false,
+     "views_per_follower": 2.74,
+     "caption": "these edits are TOO good. turning this into a series. 💀 #wedding #indian #married ",
+     "hashtags": [
+      "wedding",
+      "indian",
+      "married"
+     ],
+     "sound": {
+      "title": "",
+      "author": null,
+      "original": false,
+      "id": "7078234198040988418"
+     },
+     "fetched_at": "2026-11-28T03:50:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Series format ('turning this into a series').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@whoisharjit/video/7167024927386799406"
+    }
+   ],
+   "footage_sources": [],
+   "competition": "Hypothesis: huge wedding-video industry; edit niche crowded by wedding videographers.",
+   "risks": [
+    "Private wedding footage."
+   ],
+   "concept_seeds": [
+    "Dhol intro -> phonk drop on the groom's horse entrance.",
+    "Bhangra x drill: cut on each 'hoi' shout."
+   ],
+   "queries_used": [
+    "indian wedding dance phonk edit",
+    "punjabi bhangra phonk edit aura (tiktok.com)"
+   ],
+   "notes": "The probe returned an empty sound for this video.",
+   "category": "ironic",
+   "hashtags": [
+    "wedding",
+    "indian",
+    "married"
+   ]
+  },
+  {
+   "id": "scottish_bagpipe_electronic",
+   "name": "Scottish bagpipes x drum and bass / electronic",
+   "subjects": [
+    "bagpipes",
+    "scotland the brave",
+    "pipe drum and bass"
+   ],
+   "summary": "Bagpipe tunes remixed into drum and bass. Verified: Valtos (19.4K) got 13.5K on a pipes-DnB remix (0.7x). No outperformance shown.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "valtosband",
+     "role": "official",
+     "niche_share": "most (the band itself)",
+     "probe": {
+      "followers": 19400,
+      "fetched_at": "2026-11-28T03:51:00Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@valtosband/video/7491399500964072726",
+     "id": "7491399500964072726",
+     "handle": "valtosband",
+     "posted": "2025-04-09",
+     "duration_s": 46,
+     "views": 13500,
+     "likes": 1022,
+     "comments": 29,
+     "shares": 56,
+     "saves": 69,
+     "author_followers": 19400,
+     "author_videos": 152,
+     "author_verified": false,
+     "views_per_follower": 0.7,
+     "caption": "Have you ever wondered what Drum and Bass would sound le if it came from Scotland? #drumandbass #scotland #electronicmusic #valtos ",
+     "hashtags": [
+      "drumandbass",
+      "scotland",
+      "electronicmusic",
+      "valtos"
+     ],
+     "sound": {
+      "title": "Ceitidh's - Valtos Remix",
+      "author": "Project Smok & Valtos",
+      "original": false,
+      "id": "6969420752223209473"
+     },
+     "fetched_at": "2026-11-28T03:51:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Ceitidh's - Valtos Remix",
+     "author": "Project Smok & Valtos",
+     "seen_on": [
+      "https://www.tiktok.com/@valtosband/video/7491399500964072726"
+     ]
+    }
+   ],
+   "craft": [],
+   "footage_sources": [],
+   "competition": "Hypothesis: small.",
+   "risks": [
+    "Music is the band's own release."
+   ],
+   "concept_seeds": [
+    "Highland games caber toss on a pipes-DnB drop."
+   ],
+   "queries_used": [
+    "bagpipes phonk edit scotland (tiktok.com)"
+   ],
+   "notes": "",
+   "category": "ironic",
+   "hashtags": [
+    "drumandbass",
+    "scotland",
+    "electronicmusic",
+    "valtos"
+   ]
+  },
+  {
+   "id": "viking_nordic_folk",
+   "name": "Viking / Norse edits on Nordic folk (Wardruna 'Helvegen')",
+   "subjects": [
+    "vikings",
+    "wardruna",
+    "helvegen",
+    "norse"
+   ],
+   "summary": "Viking edits (often from the TV series Vikings) on Wardruna's Nordic folk. Verified only one AI-art account at 0.22x followers. Weak evidence.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "mahiwairua2026",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 76100,
+      "fetched_at": "2026-11-28T03:54:25Z",
+      "note": "profile summary not probed; followers from the video probe"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mahiwairua2026/video/7402004120867015952",
+     "id": "7402004120867015952",
+     "handle": "mahiwairua2026",
+     "posted": "2024-08-11",
+     "duration_s": 14,
+     "views": 16500,
+     "likes": 404,
+     "comments": 6,
+     "shares": 46,
+     "saves": 63,
+     "author_followers": 76100,
+     "author_videos": 175,
+     "author_verified": false,
+     "views_per_follower": 0.22,
+     "caption": "#wardruna #vikings #vikingmusic #ai #digitalart ",
+     "hashtags": [
+      "wardruna",
+      "vikings",
+      "vikingmusic",
+      "ai",
+      "digitalart"
+     ],
+     "sound": {
+      "title": "Helvegen",
+      "author": "Wardruna",
+      "original": false,
+      "id": "6915603449509840898"
+     },
+     "fetched_at": "2026-11-28T03:54:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Helvegen",
+     "author": "Wardruna",
+     "seen_on": [
+      "https://www.tiktok.com/@mahiwairua2026/video/7402004120867015952"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "AI-generated digital art.",
+     "evidence": "observed",
+     "source": "hashtags #ai #digitalart on https://www.tiktok.com/@mahiwairua2026/video/7402004120867015952"
+    }
+   ],
+   "footage_sources": [],
+   "competition": "Hypothesis: large but owned by TV-series fan edits.",
+   "risks": [
+    "Norse imagery is used by white-supremacist groups; avoid runes/symbols with extremist use.",
+    "Wardruna music is claimable."
+   ],
+   "concept_seeds": [
+    "Longship + fjord drone footage on Helvegen's frame drum, cut on each drum hit."
+   ],
+   "queries_used": [
+    "viking edit nordic folk wardruna (tiktok.com)"
+   ],
+   "notes": "",
+   "category": "ironic",
+   "hashtags": [
+    "wardruna",
+    "vikings",
+    "vikingmusic",
+    "ai",
+    "digitalart"
+   ]
+  }
+ ]
+}

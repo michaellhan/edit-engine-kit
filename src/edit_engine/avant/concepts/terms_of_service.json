@@ -1,0 +1,50 @@
+{
+ "name": "terms_of_service",
+ "title": "TERMS OF SERVICE",
+ "logline": "By watching, you agreed.",
+ "rules": [
+  {
+   "technique": "subliminal",
+   "where": {
+    "range": "pre_drop"
+   },
+   "params": {
+    "words": "YOUR ATTENTION IS THE PRODUCT",
+    "mode": "text",
+    "fit": 0.8
+   }
+  },
+  {
+   "technique": "clauses",
+   "where": {
+    "range": "post_drop",
+    "trim_end_bars": 1.5
+   },
+   "params": {
+    "lines": "§1 You consent to being seen.|§2 Your attention is collected for quality purposes.|§3 Deterrence is provided as a subscription.|§4 Cancellation is not available in your region.|§5 Silence will be interpreted as agreement.",
+    "size": 44
+   }
+  },
+  {
+   "technique": "redact",
+   "where": {
+    "range": "post_drop",
+    "trim_end_bars": 1.5
+   },
+   "params": {
+    "div": 2,
+    "maxBars": 2
+   }
+  },
+  {
+   "technique": "consent",
+   "where": {
+    "last_bars": 1.5
+   },
+   "params": {
+    "text": "I have read and agree to the Terms of Service.",
+    "sub": "§7.1 By continuing to watch, you consent to being watched."
+   }
+  }
+ ]
+}

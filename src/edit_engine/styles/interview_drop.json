@@ -1,0 +1,65 @@
+{
+  "name": "interview_drop",
+  "description": "Documentary interview into a music montage (from the user's Honnold reference by emc.cc, 634K views): one long, honest on-camera interview line plays first, full 9:16 frame, with plain white condensed italic captions appearing word by word, while the song's quiet build rises under it; on the frame after the last word the chorus drops and a montage of the subject's world takes over: epic wide landscapes alternating with tight details (a hand on rock, an eye), a cut every two beats, natural cool colour, no flashes or shakes, and a fade to black at the end. The words carry the meaning; the montage is the feeling.",
+  "keywords": [],
+  "instructions": "Open on the interview line; never cut away from the speaker during it. On the drop, cut every 2 beats, alternate wide establishing shots with tight close-ups, keep the camera moves slow, no impact text, no flashes, end on a held wide shot fading to black.",
+  "cut": {
+    "beats_per_cut": {"low": 4, "mid": 2, "high": 2},
+    "intro_hold_beats": 8,
+    "min_clip_s": 0.6,
+    "max_clip_s": 3.0,
+    "pacing": {
+      "intro": {"beats_per_cut": 4, "snap": "downbeat"},
+      "groove": {"beats_per_cut": 2},
+      "build": {"beats_per_cut": 2},
+      "drop": {"beats_per_cut": 2, "hold_first": 2},
+      "breakdown": {"beats_per_cut": 4, "snap": "downbeat"},
+      "outro": {"beats_per_cut": 4, "snap": "downbeat"}
+    }
+  },
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.03,
+    "punch_frames": 8,
+    "punch_on": [],
+    "punch_every": 99
+  },
+  "impacts": {
+    "flash_opacity": 0.0,
+    "flash_frames": 2,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 4,
+    "max_per_second": 0.0,
+    "flash_every_bars": 0,
+    "shake_sections": []
+  },
+  "grade": {
+    "contrast": 1.1,
+    "saturate": 0.92,
+    "brightness": 0.98,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#1b2a38",
+    "tintOpacity": 0.1,
+    "tintBlend": "soft-light",
+    "vignette": 0.2,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#ffffff",
+    "letterSpacing": 0.0,
+    "weight": 500,
+    "fontFamily": "Oswald, Arial Narrow, sans-serif",
+    "presets": {
+      "caption": {"fontFamily": "Oswald", "color": "#ffffff", "weight": 400, "size": 66, "reveal": true, "italic": true, "case": "as_is", "shadow": "soft", "emphasis": "none"},
+      "subtitle": {"fontFamily": "Oswald", "color": "#f0f0f0", "weight": 400, "size": 44, "italic": true},
+      "impact": {"fontFamily": "Oswald", "color": "#ffffff", "weight": 500, "italic": true},
+      "title": {"fontFamily": "Oswald", "color": "#ffffff", "weight": 500, "italic": true},
+      "kinetic": {"fontFamily": "Oswald", "color": "#ffffff", "italic": true},
+      "typewriter": {"fontFamily": "Oswald", "color": "#f0f0f0", "weight": 400}
+    }
+  }
+}

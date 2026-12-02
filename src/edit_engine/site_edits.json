@@ -1,0 +1,42 @@
+{
+  "_doc": "Lineup for michael-han.com/edits (docs/SITE_GALLERY.md). 'top' is ranked, always exactly 10; 'contestants' is any number, best first. src is relative to output/. crop is an ffmpeg crop applied before scaling (used to fill 9:16 when a source has a band). poster = seconds into the edit for the still. Build: heavy .venv/bin/python -m edit_engine.sitegallery build",
+  "updated": "2026-11-29",
+  "top": [
+    {"id": "alpoge-words-become-face", "src": "avant/alpoge-words-become-face-tao-riemann.mp4", "title": "Levent Alpöge", "blurb": "Terence Tao calls the Riemann Hypothesis out of reach, then Alpöge goes after it. Words gather into his face.", "song": "Montagem Tenta (super slowed), Merunes", "poster": 8.5},
+    {"id": "oppenheimer-double-exposure", "src": "avant/oppenheimer-double-exposure-clear-fade.mp4", "title": "Oppenheimer", "blurb": "The real Oppenheimer in 1965, double-exposed over the Trinity test he is remembering.", "song": "Children (Dream Version), Robert Miles", "poster": 21.9},
+    {"id": "aot-ocean-intro-rumbling", "src": "aot/aot-ocean-intro-rumbling.mp4", "title": "Attack on Titan", "blurb": "A remake of a 2.7M-view Rumbling edit: same song, cuts and length, with a new intro at the ocean.", "song": "the reference edit's song", "poster": 5.5},
+    {"id": "neville-speech-shutdown-drop", "src": "unreviewed/neville-speech-shutdown-drop-preview.mp4", "title": "Neville Longbottom", "blurb": "His speech to Voldemort, word by word, then the drop.", "song": "Shutdown, Skepta", "poster": 4.0},
+    {"id": "palantir-all-eyes", "src": "palantir/palantir-all-eyes-outro-28s.mp4", "title": "Palantir", "blurb": "Karp on what the adversary should expect, then hardware in black and white to the B-2 over the clouds.", "song": "", "poster": 7.0},
+    {"id": "karp-sleep-at-night", "src": "cinematic/karp-sleep-at-night-slowed-drop.mp4", "title": "Alex Karp", "blurb": "Karp on sleeping at night, then a slowed drop into rockets, Apaches and orbit.", "song": "", "poster": 1.5},
+    {"id": "nvidia-portal", "src": "avant/nvidia-portal-jensen.mp4", "title": "NVIDIA", "blurb": "From headquarters to the chip fabs to Jensen Huang, each shot opening through a portal in the last.", "song": "Wake Up!, MoonDeity", "poster": 22.0},
+    {"id": "light-datamosh", "src": "avant/light-datamosh-clean-intro.mp4", "title": "Light Yagami", "blurb": "Light and L both claim to be justice. The drop answers who won, in violet, with frames melting into each other.", "song": "Montagem Sentar (slowed), sorrow", "poster": 8.0},
+    {"id": "bond-craig-silva-resurrection-drop", "src": "unreviewed/bond-craig-silva-resurrection-drop-preview.mp4", "title": "James Bond", "blurb": "Silva asks Bond his hobby. Bond answers, and the drop carries him back from the dead.", "song": "Sprinter, Dave and Central Cee", "poster": 2.6},
+    {"id": "wemby-chronophotograph", "src": "avant/wemby-chronophotograph-half-mixed.mp4", "title": "Victor Wembanyama", "blurb": "Close-ups against wide arena shots, with his movement left behind in trails of echoes.", "song": "Rapture, Interworld", "poster": 12.6, "crop": "820:1460:130:230"}
+  ],
+  "contestants": [
+    {"id": "isaiah-thomas-53-for-chyna", "src": "unreviewed/isaiah-thomas-53-for-chyna-preview.mp4", "title": "Isaiah Thomas", "blurb": "His sister died the day before a playoff game. He played anyway, then scored 53 on her birthday. Told in quotes.", "song": "Runaway (slowed), Kanye West"},
+    {"id": "wemby-luka-cup-comeback", "src": "unreviewed/wemby-luka-cup-spurs-comeback-storyline-preview.mp4", "title": "Spurs vs Lakers", "blurb": "Down 20 to Luka in the NBA Cup, then the comeback, as a storyline with stats.", "song": "Empire State of Mind, Pt. 2, Alicia Keys"},
+    {"id": "thorfinn-rage-stutter", "src": "unreviewed/anime/thorfinn-slit-your-throat-rage-stutter.mp4", "title": "Thorfinn", "blurb": "Vinland Saga rage edit with stutter cuts.", "song": "Phantom, EsDeeKid and Rico Ace"},
+    {"id": "asta-slitscan", "src": "avant/asta-slitscan-english-no-watermark.mp4", "title": "Asta", "blurb": "Black Clover: no human can beat a devil, and Asta is no longer fighting as one. Slit-scan wipes.", "song": "Mist, EsDeeKid and Rico Ace"},
+    {"id": "palantir-silence-drop", "src": "avant/palantir-silence-drop-loud-return.mp4", "title": "Palantir at Bilderberg", "blurb": "Thiel and Karp arrive at Bilderberg. The song cuts to silence, then comes back loud.", "song": "dying slowly, g0r3 ft. BOY FANTASY"},
+    {"id": "karp-burden-of-being-right", "src": "aura/karp-burden-of-being-right-air-tonight.mp4", "title": "Alex Karp", "blurb": "The burden of being right, with the words stamped on the beat.", "song": ""},
+    {"id": "alpoge-metamorphosis", "src": "alpoge/25s/alpoge-25s-metamorphosis-phonk.mp4", "title": "Levent Alpöge", "blurb": "The Riemann claim in 25 seconds of phonk.", "song": "Metamorphosis, Interworld"},
+    {"id": "alpoge-bw-strobe", "src": "alpoge/1128-five-versions/alpoge-bw-strobe-montage-no-text.mp4", "title": "Levent Alpöge", "blurb": "Black-and-white strobe montage, no text.", "song": ""},
+    {"id": "gukesh-vs-sindarov-mirror-cuts", "src": "aura/gukesh-vs-sindarov-mirror-cuts.mp4", "title": "Gukesh vs Sindarov", "blurb": "Two players cut as mirror images before the world championship.", "song": ""},
+    {"id": "wemby-relentless", "src": "aura/wemby-relentless-quote-then-drop.mp4", "title": "Victor Wembanyama", "blurb": "\"It was just relentlessness,\" then the drop.", "song": ""},
+    {"id": "caleb-detroit-routine", "src": "aura/caleb-detroit-routine-podium-to-comeback.mp4", "title": "Caleb Williams", "blurb": "He calls the Thanksgiving comeback in Detroit routine, then the comeback itself.", "song": "Killka, Ghostface Playa"},
+    {"id": "alpoge-rage-orbital", "src": "alpoge/alpoge-rage-orbital-face-stutter.mp4", "title": "Levent Alpöge", "blurb": "Rage cut: inverted faces and stutters.", "song": ""},
+    {"id": "palantir-deterrence", "src": "palantir/palantir-deterrence-outro-17s.mp4", "title": "Palantir", "blurb": "\"Screw with us\", then deterrence, ending on the satellite.", "song": ""},
+    {"id": "magnus-at-all", "src": "techno_renaissance/magnus-at-all-dismissal.mp4", "title": "Magnus Carlsen", "blurb": "\"I don't think about this match that way at all.\" Violet, cut on every beat.", "song": ""},
+    {"id": "lelouch-obey-me", "src": "techno_renaissance/lelouch-obey-me-roll-call.mp4", "title": "Lelouch", "blurb": "Code Geass: the imperial broadcast, then OBEY.", "song": ""},
+    {"id": "jensen-better-ceo", "src": "techno_renaissance/jensen-better-ceo-market-voted.mp4", "title": "Jensen Huang", "blurb": "\"A better CEO the second time around\", and the market's answer.", "song": ""},
+    {"id": "caleb-detroit-ghost", "src": "avant/caleb-detroit-ghost-interwoven.mp4", "title": "Caleb Williams", "blurb": "The Detroit comeback with ghosted frames woven through it.", "song": "Killka, Ghostface Playa"},
+    {"id": "caleb-detroit-nonstop", "src": "velocity/caleb-detroit-nonstop-beat-cuts.mp4", "title": "Caleb Williams", "blurb": "Nonstop beat cuts, no talking.", "song": ""},
+    {"id": "gukesh-vs-sindarov-procession", "src": "velocity/gukesh-vs-sindarov-beat-cut-procession.mp4", "title": "Gukesh vs Sindarov", "blurb": "Flags, boards and the trophy, cut on the beat.", "song": ""},
+    {"id": "jensen-fall-and-return", "src": "velocity/jensen-fall-and-return.mp4", "title": "Jensen Huang", "blurb": "The stock falls, he returns, the staff cheer.", "song": ""},
+    {"id": "palantir-military-hardware", "src": "velocity/palantir-military-hardware-no-talking.mp4", "title": "Palantir", "blurb": "Screen to stealth jet to satellite, no dialogue.", "song": "Odium, Lxst Cxntury"},
+    {"id": "wemby-blocks", "src": "velocity/wemby-blocks-commentator-cut-off.mp4", "title": "Victor Wembanyama", "blurb": "Blocks and dunks, the commentator cut off mid-call.", "song": ""},
+    {"id": "jensen-second-chance", "src": "previews-not-finalized/jensen-second-chance-cold-open.mp4", "title": "Jensen Huang", "blurb": "Cold open on the return to NVIDIA, then robots.", "song": ""},
+    {"id": "wemby-move-people", "src": "previews-not-finalized/wemby-move-people-revenge.mp4", "title": "Victor Wembanyama", "blurb": "The November revenge tour.", "song": ""}
+  ]
+}

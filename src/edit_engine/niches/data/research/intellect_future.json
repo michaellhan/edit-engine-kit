@@ -1,0 +1,4051 @@
+{
+ "slice": "intellect_future",
+ "niches": [
+  {
+   "id": "bobby_fischer_aura",
+   "name": "Bobby Fischer aura edits (1 man vs the Soviet chess machine)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "bobby fischer",
+    "fischer vs spassky 1972",
+    "chess"
+   ],
+   "summary": "Short phonk/funk-slowed montages of Bobby Fischer (archival photos, 1972 Reykjavik match, interviews) framed as 'one man vs one nation'. Several unrelated tiny accounts (2.6K-12K followers) got 1-4M views in 2024-2026, and nico69isbanned did it again in Nov 2026. Hypothesis: the lone-genius-vs-USSR story plus brazilian-funk audio is a reliable aura template, and the subject is evergreen.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "vvexeyy",
+     "role": "one_hit",
+     "niche_share": "one video (account is mixed: cars, games)",
+     "probe": {
+      "followers": 5063,
+      "n": 30,
+      "median_views": 2920,
+      "median_views_per_follower": 0.58,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.47,
+      "posts_per_week": 0.3,
+      "window": [
+       "2025-04-06",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:52:41Z"
+     }
+    },
+    {
+     "handle": "nico69isbanned",
+     "role": "small_outperformer",
+     "niche_share": "one video (mixed edits)",
+     "probe": {
+      "followers": 11900,
+      "n": 30,
+      "median_views": 5188,
+      "median_views_per_follower": 0.44,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.27,
+      "posts_per_week": 9.5,
+      "window": [
+       "2026-11-05",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:42Z"
+     }
+    },
+    {
+     "handle": "patis.editz.cc",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 2641,
+      "n": 7,
+      "median_views": 10900,
+      "median_views_per_follower": 4.13,
+      "share_over_100k": 0.29,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-11-07",
+       "2025-08-23"
+      ],
+      "fetched_at": "2026-11-28T04:02:07Z"
+     }
+    },
+    {
+     "handle": "kesha_based_edits",
+     "role": "small_outperformer",
+     "niche_share": "some (Fischer, villains, Breaking Bad)",
+     "probe": {
+      "followers": 673,
+      "n": 21,
+      "median_views": 3504,
+      "median_views_per_follower": 5.21,
+      "share_over_100k": 0.14,
+      "share_over_followers": 0.9,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-07-10",
+       "2026-03-22"
+      ],
+      "fetched_at": "2026-11-28T03:54:23Z"
+     }
+    },
+    {
+     "handle": "muhmandeod",
+     "role": "small_outperformer",
+     "niche_share": "most (animated chess-player edits; Fischer is a recurring subject)",
+     "probe": {
+      "followers": 46000,
+      "n": 30,
+      "median_views": 339350,
+      "median_views_per_follower": 7.38,
+      "share_over_100k": 0.93,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-22",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:58:13Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vvexeyy/video/7698873996753800450",
+     "id": "7698873996753800450",
+     "handle": "vvexeyy",
+     "posted": "2026-10-20",
+     "duration_s": 27,
+     "views": 4300000,
+     "likes": 449100,
+     "comments": 3708,
+     "shares": 14800,
+     "saves": 58748,
+     "author_followers": 5063,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 849.3,
+     "caption": "BOBBY FISCHER EDIT || SONG: FUNK DO EVIL - SLOWED || #chess #chessedit #fischer #edit #viral",
+     "hashtags": [
+      "chess",
+      "chessedit",
+      "fischer",
+      "edit",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound - Vvexeyy",
+      "author": "Vvexeyy",
+      "original": true,
+      "id": "7698874042345982742"
+     },
+     "fetched_at": "2026-11-28T03:50:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@patis.editz.cc/video/7434415883587538184",
+     "id": "7434415883587538184",
+     "handle": "patis.editz.cc",
+     "posted": "2024-11-07",
+     "duration_s": 19,
+     "views": 4000000,
+     "likes": 156700,
+     "comments": 1645,
+     "shares": 6895,
+     "saves": 24431,
+     "author_followers": 2641,
+     "author_videos": 7,
+     "author_verified": false,
+     "views_per_follower": 1514.58,
+     "caption": "bro dominated the USSR 🥶 | Bobby Fischer Edit #fyp #edit #chess #chesstok #gothamchess #fy #fyppppppppppppppppppppppp #xyzabc #bobbyfischer ",
+     "hashtags": [
+      "fyp",
+      "edit",
+      "chess",
+      "chesstok",
+      "gothamchess",
+      "fy",
+      "fyppppppppppppppppppppppp",
+      "xyzabc",
+      "bobbyfischer"
+     ],
+     "sound": {
+      "title": "DEATH RATTLE - SLOW VERSION",
+      "author": "Miguel Angeles",
+      "original": false,
+      "id": "7332720374995191810"
+     },
+     "fetched_at": "2026-11-28T03:59:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@nico69isbanned/video/7711782850517044488",
+     "id": "7711782850517044488",
+     "handle": "nico69isbanned",
+     "posted": "2026-11-24",
+     "duration_s": 14,
+     "views": 1500000,
+     "likes": 325600,
+     "comments": 5998,
+     "shares": 29200,
+     "saves": 38371,
+     "author_followers": 11900,
+     "author_videos": 166,
+     "author_verified": false,
+     "views_per_follower": 126.05,
+     "caption": "#bobbyfischer #chess #elo #fyp #xyzbca ",
+     "hashtags": [
+      "bobbyfischer",
+      "chess",
+      "elo",
+      "fyp",
+      "xyzbca"
+     ],
+     "sound": {
+      "title": "MONTAGEM POLYCHROME - Super Slowed",
+      "author": "NTLXSQ? & ?VLNS? & RONVXER & TRXSHBXY",
+      "original": false,
+      "id": "7699048124366604294"
+     },
+     "fetched_at": "2026-11-28T03:50:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@l1ve3z/video/7685861906464263446",
+     "id": "7685861906464263446",
+     "handle": "l1ve3z",
+     "posted": "2026-09-15",
+     "duration_s": 18,
+     "views": 1300000,
+     "likes": 107900,
+     "comments": 1195,
+     "shares": 8125,
+     "saves": 26084,
+     "author_followers": 11000,
+     "author_videos": 513,
+     "author_verified": false,
+     "views_per_follower": 118.18,
+     "caption": "aura│Bobby Fischer edit│Animations:@muhmandeod│Song: FUNK DO EVIL - Slowed│#fyp #edit #chess #chessedit #fischer",
+     "hashtags": [
+      "fyp",
+      "edit",
+      "chess",
+      "chessedit",
+      "fischer"
+     ],
+     "sound": {
+      "title": "original sound - 𝐋𝐈𝐕𝐄𝐙",
+      "author": "𝐋𝐈𝐕𝐄𝐙",
+      "original": true,
+      "id": "7685861948776942358"
+     },
+     "fetched_at": "2026-11-28T03:50:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@shadowjack141/video/7705456168340049159",
+     "id": "7705456168340049159",
+     "handle": "shadowjack141",
+     "posted": "2026-11-07",
+     "duration_s": 17,
+     "views": 609900,
+     "likes": 94200,
+     "comments": 752,
+     "shares": 4948,
+     "saves": 18012,
+     "author_followers": 30700,
+     "author_videos": 475,
+     "author_verified": false,
+     "views_per_follower": 19.87,
+     "caption": "1 man vs 1 nation || bobby fischer edit || song - montagem polychrome #bobbyfischer #chess #chessedit #chesstok #edit ",
+     "hashtags": [
+      "bobbyfischer",
+      "chess",
+      "chessedit",
+      "chesstok",
+      "edit"
+     ],
+     "sound": {
+      "title": "MONTAGEM POLYCHROME - Super Slowed",
+      "author": "NTLXSQ? & ?VLNS? & RONVXER & TRXSHBXY",
+      "original": false,
+      "id": "7699048124366604294"
+     },
+     "fetched_at": "2026-11-28T03:50:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kesha_based_edits/video/7611451502028197136",
+     "id": "7611451502028197136",
+     "handle": "kesha_based_edits",
+     "posted": "2026-02-27",
+     "duration_s": 23,
+     "views": 295300,
+     "likes": 30300,
+     "comments": 120,
+     "shares": 2079,
+     "saves": 3600,
+     "author_followers": 673,
+     "author_videos": 21,
+     "author_verified": false,
+     "views_per_follower": 438.78,
+     "caption": "« i hate chess » | Bobby Fischer edit #bobbyfischer #chess #edit ",
+     "hashtags": [
+      "bobbyfischer",
+      "chess",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "KESHAWELLX3BASEDEDITS",
+      "original": true,
+      "id": "7611451784276282120"
+     },
+     "fetched_at": "2026-11-28T03:50:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flashccfx/video/7710335168078171424",
+     "id": "7710335168078171424",
+     "handle": "flashccfx",
+     "posted": "2026-11-20",
+     "duration_s": 22,
+     "views": 323900,
+     "likes": 53200,
+     "comments": 191,
+     "shares": 2883,
+     "saves": 7985,
+     "author_followers": 42700,
+     "author_videos": 136,
+     "author_verified": false,
+     "views_per_follower": 7.59,
+     "caption": "#bobbyfisher#chess#legend#chesselo",
+     "hashtags": [
+      "bobbyfisher",
+      "chess",
+      "legend",
+      "chesselo"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "flxsh",
+      "original": true,
+      "id": "7710335190307965729"
+     },
+     "fetched_at": "2026-11-28T03:51:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@muhmandeod/video/7619389309082176798",
+     "id": "7619389309082176798",
+     "handle": "muhmandeod",
+     "posted": "2026-03-20",
+     "duration_s": 15,
+     "views": 816500,
+     "likes": 47800,
+     "comments": 477,
+     "shares": 5796,
+     "saves": 11965,
+     "author_followers": 46000,
+     "author_videos": 163,
+     "author_verified": false,
+     "views_per_follower": 17.75,
+     "caption": "WE BACK!! Fischer animation by me || audio: MONTAGEM SETHRON (slowed) || #chess #bobbyfischer #chessedit #chesstok #edit ",
+     "hashtags": [
+      "chess",
+      "bobbyfischer",
+      "chessedit",
+      "chesstok",
+      "edit"
+     ],
+     "sound": {
+      "title": "MONTAGEM SETHRON - Super Slowed",
+      "author": "SASORIIXPP & Zhanbxqq & DJ Javi26",
+      "original": false,
+      "id": "7616871904281069585"
+     },
+     "fetched_at": "2026-11-28T03:59:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - Vvexeyy",
+     "author": "Vvexeyy",
+     "seen_on": [
+      "https://www.tiktok.com/@vvexeyy/video/7698873996753800450"
+     ]
+    },
+    {
+     "title": "DEATH RATTLE - SLOW VERSION",
+     "author": "Miguel Angeles",
+     "seen_on": [
+      "https://www.tiktok.com/@patis.editz.cc/video/7434415883587538184"
+     ]
+    },
+    {
+     "title": "MONTAGEM POLYCHROME - Super Slowed",
+     "author": "NTLXSQ? & ?VLNS? & RONVXER & TRXSHBXY",
+     "seen_on": [
+      "https://www.tiktok.com/@nico69isbanned/video/7711782850517044488",
+      "https://www.tiktok.com/@shadowjack141/video/7705456168340049159"
+     ]
+    },
+    {
+     "title": "original sound - 𝐋𝐈𝐕𝐄𝐙",
+     "author": "𝐋𝐈𝐕𝐄𝐙",
+     "seen_on": [
+      "https://www.tiktok.com/@l1ve3z/video/7685861906464263446"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "KESHAWELLX3BASEDEDITS",
+     "seen_on": [
+      "https://www.tiktok.com/@kesha_based_edits/video/7611451502028197136"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "flxsh",
+     "seen_on": [
+      "https://www.tiktok.com/@flashccfx/video/7710335168078171424"
+     ]
+    },
+    {
+     "title": "MONTAGEM SETHRON - Super Slowed",
+     "author": "SASORIIXPP & Zhanbxqq & DJ Javi26",
+     "seen_on": [
+      "https://www.tiktok.com/@muhmandeod/video/7619389309082176798"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Brazilian funk / 'montagem' tracks, slowed: FUNK DO EVIL - Slowed, MONTAGEM POLYCHROME - Super Slowed, DEATH RATTLE - Slow Version",
+     "evidence": "observed",
+     "source": "captions/sound fields of the vvexeyy, l1ve3z, shadowjack141, nico69isbanned, patis.editz.cc videos"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Caption frames the story as David vs Goliath: '1 man vs 1 nation', 'bro dominated the USSR'",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@shadowjack141/video/7705456168340049159 and https://www.tiktok.com/@patis.editz.cc/video/7434415883587538184"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Some edits use animated Fischer clips made by muhmandeod (credited 'Animations:@muhmandeod')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@l1ve3z/video/7685861906464263446"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "Very short (probe duration_s mostly under 30 s), cut hard to the funk drops",
+     "evidence": "hypothesis",
+     "source": "duration_s in probe; cut rate not measured"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons Category:Bobby Fischer (36 files + subcats)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Bobby_Fischer",
+     "permission": "unclear",
+     "licence": "per-file; not checked individually",
+     "notes": "Fetched 2026-11-28. Some Fischer press photos on Commons are commonly from the Dutch Nationaal Archief (hypothesis: CC0/CC BY-SA), verify per file."
+    },
+    {
+     "name": "Lichess open game database (PGN of rated games)",
+     "url": "https://database.lichess.org/",
+     "permission": "permitted",
+     "licence": "CC0 (observed on the page)",
+     "notes": "Game moves are data; we would render our own board animation from PGN, so no third-party footage is needed. Famous historical games' moves are facts, not copyrightable (hypothesis, not legal advice)."
+    },
+    {
+     "name": "1972 match newsreels / documentaries (e.g. 'Bobby Fischer Against the World', Pawn Sacrifice film)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": "What fan edits mostly use; claim/takedown risk."
+    }
+   ],
+   "hashtags": [
+    "chess",
+    "chessedit",
+    "fischer",
+    "edit",
+    "viral",
+    "fyp",
+    "chesstok",
+    "gothamchess",
+    "fy",
+    "fyppppppppppppppppppppppp",
+    "xyzabc",
+    "bobbyfischer",
+    "elo",
+    "xyzbca",
+    "bobbyfisher",
+    "legend",
+    "chesselo"
+   ],
+   "competition": "Many one-off small editors post a Fischer edit; no dominant Fischer-only account seen. muhmandeod (46K) owns the animated variant. Observed via probes; total count is hypothesis.",
+   "risks": [
+    "Archival and documentary footage is rights-managed",
+    "Fischer's later antisemitic statements: avoid quoting his post-1990s interviews",
+    "Phonk/funk audio may be muted or claimed on reuse"
+   ],
+   "concept_seeds": [
+    "'1 man vs 1 nation': Soviet grandmasters' faces in grid -> drop lands on Fischer in Reykjavik 1972",
+    "Fischer's Game of the Century (1956, age 13) rendered move-by-move from PGN, queen sacrifice on the drop",
+    "Young Fischer photos -> 'I don't believe in psychology, I believe in good moves' style quote card -> checkmate board flash",
+    "Fischer vs Magnus 'who is the GOAT' split-screen countdown"
+   ],
+   "queries_used": [
+    "bobby fischer edit (tiktok.com)"
+   ],
+   "notes": "Strongest repeatable small-account signal in this slice. Engine can render boards from CC0 PGN, reducing reliance on archival footage."
+  },
+  {
+   "id": "magnus_carlsen_gm_aura",
+   "name": "Magnus Carlsen / Hikaru / Kasparov grandmaster aura edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "magnus carlsen",
+    "hikaru nakamura",
+    "garry kasparov",
+    "gothamchess",
+    "chess"
+   ],
+   "summary": "Aura montages of modern grandmasters: Magnus arriving late and still winning, 'Define Aura', young Magnus vs Kasparov, Hikaru 'IQ' edits, and animated GM edits. Small accounts (1.2K, 5.8K, 42K followers) reached 0.2-3M views; muhmandeod (46K) has a 7.38 median views/follower on animated Magnus/Gotham/Fischer edits.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "muhmandeod",
+     "role": "small_outperformer",
+     "niche_share": "most (animated chess-player edits)",
+     "probe": {
+      "followers": 46000,
+      "n": 30,
+      "median_views": 339350,
+      "median_views_per_follower": 7.38,
+      "share_over_100k": 0.93,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-22",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:58:13Z"
+     }
+    },
+    {
+     "handle": "checkmatecentral",
+     "role": "small_outperformer",
+     "niche_share": "most (Magnus clips; inactive since Jan 2025)",
+     "probe": {
+      "followers": 1235,
+      "n": 12,
+      "median_views": 14912,
+      "median_views_per_follower": 12.07,
+      "share_over_100k": 0.25,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.1,
+      "window": [
+       "2023-03-04",
+       "2025-01-06"
+      ],
+      "fetched_at": "2026-11-28T04:03:40Z"
+     }
+    },
+    {
+     "handle": "flashccfx",
+     "role": "small_outperformer",
+     "niche_share": "some (mixed celebrity/character edits incl. Hikaru, Fischer)",
+     "probe": {
+      "followers": 42700,
+      "n": 30,
+      "median_views": 7736,
+      "median_views_per_follower": 0.18,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.2,
+      "posts_per_week": 7.7,
+      "window": [
+       "2026-10-30",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:47:54Z"
+     }
+    },
+    {
+     "handle": "atomic_vfx",
+     "role": "one_hit",
+     "niche_share": "one video (mostly NBA)",
+     "probe": {
+      "followers": 5809,
+      "n": 30,
+      "median_views": 3674,
+      "median_views_per_follower": 0.63,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.4,
+      "posts_per_week": 0.2,
+      "window": [
+       "2023-01-26",
+       "2025-12-29"
+      ],
+      "fetched_at": "2026-11-28T03:48:07Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@muhmandeod/video/7632869374713400606",
+     "id": "7632869374713400606",
+     "handle": "muhmandeod",
+     "posted": "2026-04-26",
+     "duration_s": 12,
+     "views": 1400000,
+     "likes": 111000,
+     "comments": 1587,
+     "shares": 12500,
+     "saves": 27055,
+     "author_followers": 46000,
+     "author_videos": 163,
+     "author_verified": false,
+     "views_per_follower": 30.43,
+     "caption": "Magnus Carlsen animation is finally here!! || audio: MONTAGEM DOMER (Super Slowed) || #chess #chessedit #chesstok #magnuscarlsen #edit ",
+     "hashtags": [
+      "chess",
+      "chessedit",
+      "chesstok",
+      "magnuscarlsen",
+      "edit"
+     ],
+     "sound": {
+      "title": "MONTAGEM DOMER (Super Slowed)",
+      "author": "Paizo & DJ LXILL & DJ FallThox",
+      "original": false,
+      "id": "7598610657319372816"
+     },
+     "fetched_at": "2026-11-28T04:06:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@muhmandeod/video/7685241438031957278",
+     "id": "7685241438031957278",
+     "handle": "muhmandeod",
+     "posted": "2026-09-14",
+     "duration_s": 28,
+     "views": 1700000,
+     "likes": 206900,
+     "comments": 1920,
+     "shares": 17500,
+     "saves": 37424,
+     "author_followers": 46000,
+     "author_videos": 163,
+     "author_verified": false,
+     "views_per_follower": 36.96,
+     "caption": "Gotham be like, oh thats me? Pure aura || audio: FUNK DO EVIL || #chess #chessedit #chesstok #edit #gothamchess ",
+     "hashtags": [
+      "chess",
+      "chessedit",
+      "chesstok",
+      "edit",
+      "gothamchess"
+     ],
+     "sound": {
+      "title": "FUNK DO EVIL (Super Slowed)",
+      "author": "ZAYLO & IMARO",
+      "original": false,
+      "id": "7538578428077819920"
+     },
+     "fetched_at": "2026-11-28T04:06:42Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@muhmandeod/video/7657357018205818143",
+     "id": "7657357018205818143",
+     "handle": "muhmandeod",
+     "posted": "2026-07-01",
+     "duration_s": 15,
+     "views": 4100000,
+     "likes": 346700,
+     "comments": 3008,
+     "shares": 23400,
+     "saves": 65618,
+     "author_followers": 46000,
+     "author_videos": 163,
+     "author_verified": false,
+     "views_per_follower": 89.13,
+     "caption": "Can you tell i got lazy at the end ||  audio: MTG PRISM (slowed) || #chess #chessedit #chesstok #bobbyfischer #edit ",
+     "hashtags": [
+      "chess",
+      "chessedit",
+      "chesstok",
+      "bobbyfischer",
+      "edit"
+     ],
+     "sound": {
+      "title": "MTG PRISM (Super Slowed)",
+      "author": "ZMAJOR & -Prey & zxnc & Scythermane",
+      "original": false,
+      "id": "7631317415628752913"
+     },
+     "fetched_at": "2026-11-28T04:06:23Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@checkmatecentral/video/7454422578787028231",
+     "id": "7454422578787028231",
+     "handle": "checkmatecentral",
+     "posted": "2024-12-31",
+     "duration_s": 16,
+     "views": 401300,
+     "likes": 24500,
+     "comments": 109,
+     "shares": 822,
+     "saves": 2428,
+     "author_followers": 1235,
+     "author_videos": 12,
+     "author_verified": false,
+     "views_per_follower": 324.94,
+     "caption": "Magnus Carlsen. Define Aura 💀 🐐 #chess #magnuscarlsen",
+     "hashtags": [
+      "chess",
+      "magnuscarlsen"
+     ],
+     "sound": {
+      "title": "original sound - CHECKMATE",
+      "author": "CHECKMATE",
+      "original": true,
+      "id": "7454422637558303489"
+     },
+     "fetched_at": "2026-11-28T03:58:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@checkmatecentral/video/7452598677673233671",
+     "id": "7452598677673233671",
+     "handle": "checkmatecentral",
+     "posted": "2024-12-26",
+     "duration_s": 50,
+     "views": 1700000,
+     "likes": 70900,
+     "comments": 157,
+     "shares": 995,
+     "saves": 3794,
+     "author_followers": 1235,
+     "author_videos": 12,
+     "author_verified": false,
+     "views_per_follower": 1376.52,
+     "caption": "Young Magnus Carlsen vs. Garry Kasparov #chess #magnuscarlsen",
+     "hashtags": [
+      "chess",
+      "magnuscarlsen"
+     ],
+     "sound": {
+      "title": "original sound - CHECKMATE",
+      "author": "CHECKMATE",
+      "original": true,
+      "id": "7452599866254953217"
+     },
+     "fetched_at": "2026-11-28T04:18:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flashccfx/video/7708322775198371104",
+     "id": "7708322775198371104",
+     "handle": "flashccfx",
+     "posted": "2026-11-15",
+     "duration_s": 16,
+     "views": 224600,
+     "likes": 36700,
+     "comments": 104,
+     "shares": 2039,
+     "saves": 5662,
+     "author_followers": 42700,
+     "author_videos": 136,
+     "author_verified": false,
+     "views_per_follower": 5.26,
+     "caption": "Hikaru Nakamura…#smart#iq#hikaru#2ndplace",
+     "hashtags": [
+      "smart",
+      "iq",
+      "hikaru",
+      "2ndplace"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "flxsh",
+      "original": true,
+      "id": "7708322803698666272"
+     },
+     "fetched_at": "2026-11-28T03:51:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@atomic_vfx/video/7223708678145281281",
+     "id": "7223708678145281281",
+     "handle": "atomic_vfx",
+     "posted": "2023-04-19",
+     "duration_s": 24,
+     "views": 3000000,
+     "likes": 213300,
+     "comments": 1152,
+     "shares": 22600,
+     "saves": 49199,
+     "author_followers": 5809,
+     "author_videos": 88,
+     "author_verified": false,
+     "views_per_follower": 516.44,
+     "caption": "Chess 🔥 || #edit #magnuscarlsen #chess #magnus #chessedit #viral #fyp #foryou #akusq #pyrosq #omensqd",
+     "hashtags": [
+      "edit",
+      "magnuscarlsen",
+      "chess",
+      "magnus",
+      "chessedit",
+      "viral",
+      "fyp",
+      "foryou",
+      "akusq",
+      "pyrosq",
+      "omensqd"
+     ],
+     "sound": {
+      "title": "original sound - Atomic",
+      "author": "atomic",
+      "original": true,
+      "id": "7223708768604113665"
+     },
+     "fetched_at": "2026-11-28T04:08:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@billfilmz/video/7456879953313811734",
+     "id": "7456879953313811734",
+     "handle": "billfilmz",
+     "posted": "2025-01-06",
+     "duration_s": 31,
+     "views": 431300,
+     "likes": 65300,
+     "comments": 402,
+     "shares": 6366,
+     "saves": 8109,
+     "author_followers": 83200,
+     "author_videos": 112,
+     "author_verified": false,
+     "views_per_follower": 5.18,
+     "caption": "Magnus Carlsen#magnuscarlsen #fyp #chess #aura ",
+     "hashtags": [
+      "magnuscarlsen",
+      "fyp",
+      "chess",
+      "aura"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "BILLFILMZ",
+      "original": true,
+      "id": "7456879972016491287"
+     },
+     "fetched_at": "2026-11-28T03:58:59Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "MONTAGEM DOMER (Super Slowed)",
+     "author": "Paizo & DJ LXILL & DJ FallThox",
+     "seen_on": [
+      "https://www.tiktok.com/@muhmandeod/video/7632869374713400606"
+     ]
+    },
+    {
+     "title": "FUNK DO EVIL (Super Slowed)",
+     "author": "ZAYLO & IMARO",
+     "seen_on": [
+      "https://www.tiktok.com/@muhmandeod/video/7685241438031957278"
+     ]
+    },
+    {
+     "title": "MTG PRISM (Super Slowed)",
+     "author": "ZMAJOR & -Prey & zxnc & Scythermane",
+     "seen_on": [
+      "https://www.tiktok.com/@muhmandeod/video/7657357018205818143"
+     ]
+    },
+    {
+     "title": "original sound - CHECKMATE",
+     "author": "CHECKMATE",
+     "seen_on": [
+      "https://www.tiktok.com/@checkmatecentral/video/7454422578787028231",
+      "https://www.tiktok.com/@checkmatecentral/video/7452598677673233671"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "flxsh",
+     "seen_on": [
+      "https://www.tiktok.com/@flashccfx/video/7708322775198371104"
+     ]
+    },
+    {
+     "title": "original sound - Atomic",
+     "author": "atomic",
+     "seen_on": [
+      "https://www.tiktok.com/@atomic_vfx/video/7223708678145281281"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "BILLFILMZ",
+     "seen_on": [
+      "https://www.tiktok.com/@billfilmz/video/7456879953313811734"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Slowed 'montagem'/funk tracks: MONTAGEM DOMER, FUNK DO EVIL, MTG PRISM (all Super Slowed)",
+     "evidence": "observed",
+     "source": "sound fields of muhmandeod videos"
+    },
+    {
+     "aspect": "footage",
+     "claim": "muhmandeod draws its own animations of the players ('Magnus Carlsen animation', 'Gothamchess animation made by me', 'headbop'); a 'no intro' re-post of the same edit is a recurring tactic",
+     "evidence": "observed",
+     "source": "captions in muhmandeod --full probe"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Story beats: Magnus arriving late vs Kasparov, 'Define Aura', young Magnus vs Kasparov",
+     "evidence": "observed",
+     "source": "captions of checkmatecentral top videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons Category:Magnus Carlsen (8 files + 'by year' subcats)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Magnus_Carlsen",
+     "permission": "unclear",
+     "licence": "per-file, not checked",
+     "notes": "Fetched 2026-11-28; stills only."
+    },
+    {
+     "name": "Lichess open game database (PGN of rated games)",
+     "url": "https://database.lichess.org/",
+     "permission": "permitted",
+     "licence": "CC0 (observed on the page)",
+     "notes": "Game moves are data; we would render our own board animation from PGN, so no third-party footage is needed. Famous historical games' moves are facts, not copyrightable (hypothesis, not legal advice)."
+    },
+    {
+     "name": "Tournament broadcasts (Norway Chess, FIDE, Chess.com/Twitch streams)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": "Most viral clips come from these; organisers/streamers can claim."
+    }
+   ],
+   "hashtags": [
+    "chess",
+    "chessedit",
+    "chesstok",
+    "magnuscarlsen",
+    "edit",
+    "gothamchess",
+    "bobbyfischer",
+    "smart",
+    "iq",
+    "hikaru",
+    "2ndplace",
+    "magnus",
+    "viral",
+    "fyp",
+    "foryou",
+    "akusq",
+    "pyrosq",
+    "omensqd",
+    "aura"
+   ],
+   "competition": "Big chess accounts exist (chessfxs 492.6K, zaveechess 242.7K, both in the brilliant-move niche); for GM personality aura edits we found only scattered small editors. Hypothesis: room for a dedicated account.",
+   "risks": [
+    "Broadcast footage claims (FIDE/Chess.com)",
+    "Hans Niemann cheating controversy: defamation risk if implied"
+   ],
+   "concept_seeds": [
+    "Magnus arrives late, opponent waiting -> clock starts on the downbeat -> resignation on the drop",
+    "Kasparov 2004 vs 13-year-old Magnus: then/now split",
+    "Hikaru 'speed chess king': bullet-game board rendered from PGN, premove flashes on hi-hats"
+   ],
+   "queries_used": [
+    "magnus carlsen edit aura (tiktok.com)"
+   ],
+   "notes": "Animated variant is impossible for our engine without an animation pipeline; board-render + stills variant is feasible."
+  },
+  {
+   "id": "chess_brilliant_move_viz",
+   "name": "Chess brilliant-move / opening visualisation edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "chess openings",
+    "brilliant moves",
+    "queen sacrifice",
+    "knight fork"
+   ],
+   "summary": "Stylised board renders of a single brilliant combination or trap (glow, galaxy and particle effects) cut to slowed funk or cinematic audio. The leaders are big but low-frequency accounts with extreme views per follower (chessfxs median 8.63, zaveechess median 12.77 on <=19 videos); heisenberg_sss (22.6K) got 1.4M on one chess edit. Hypothesis: this is the niche that best fits a deterministic engine, since boards render from PGN data.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "chessfxs",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 492600,
+      "n": 6,
+      "median_views": 4250000,
+      "median_views_per_follower": 8.63,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.2,
+      "window": [
+       "2025-11-06",
+       "2026-06-22"
+      ],
+      "fetched_at": "2026-11-28T03:47:48Z"
+     }
+    },
+    {
+     "handle": "zaveechess",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 242700,
+      "n": 19,
+      "median_views": 3100000,
+      "median_views_per_follower": 12.77,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.3,
+      "window": [
+       "2025-09-03",
+       "2026-09-25"
+      ],
+      "fetched_at": "2026-11-28T03:48:53Z"
+     }
+    },
+    {
+     "handle": "heisenberg_sss",
+     "role": "small_outperformer",
+     "niche_share": "some (chess, physics, chemistry edits; only 4 videos)",
+     "probe": {
+      "followers": 22600,
+      "n": 4,
+      "median_views": 2900000,
+      "median_views_per_follower": 128.32,
+      "share_over_100k": 0.75,
+      "share_over_followers": 0.75,
+      "posts_per_week": 0.0,
+      "window": [
+       "2024-11-29",
+       "2026-08-06"
+      ],
+      "fetched_at": "2026-11-28T03:50:00Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@chessfxs/video/7642863340858969345",
+     "id": "7642863340858969345",
+     "handle": "chessfxs",
+     "posted": "2026-05-22",
+     "duration_s": 68,
+     "views": 38900000,
+     "likes": 5900000,
+     "comments": 62800,
+     "shares": 778100,
+     "saves": 857757,
+     "author_followers": 492600,
+     "author_videos": 6,
+     "author_verified": false,
+     "views_per_follower": 78.97,
+     "caption": "KNIGHTMARE ♞🌸 #Chess #chessedit #Brilliant #viral #Edit #skyfall  #Cinematic",
+     "hashtags": [
+      "chess",
+      "chessedit",
+      "brilliant",
+      "viral",
+      "edit",
+      "skyfall",
+      "cinematic"
+     ],
+     "sound": {
+      "title": "оригінальний звук",
+      "author": "WorldPop 🎶",
+      "original": true,
+      "id": "7597760974174587660"
+     },
+     "fetched_at": "2026-11-28T04:07:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@zaveechess/video/7556949208918396177",
+     "id": "7556949208918396177",
+     "handle": "zaveechess",
+     "posted": "2025-10-03",
+     "duration_s": 28,
+     "views": 13500000,
+     "likes": 1100000,
+     "comments": 7088,
+     "shares": 49200,
+     "saves": 262401,
+     "author_followers": 242700,
+     "author_videos": 19,
+     "author_verified": false,
+     "views_per_follower": 55.62,
+     "caption": "The Most Aggressive Opening for White..♟️🔥 --- Crush opponents quickly with the King's Gambit Accepted! This lightning-fast chess.com game demonstrates how the King's Pawn Opening develops into the remarkable King's Gambit, arguably the most attacking opening in the annals of chess. Watch as White sacrifices a pawn and delivers a breathtaking checkmate within 7 moves!♟️🔥 --- What is King's Pawn Opening? The King's Pawn Opening is White's most popular first move. Played by every top chess player in history (along with the Queen's Pawn Opening), this opening is almost as old as chess itself. The most aggressive first move White can play, this opening is suitable for players of every level. What is King's Gambit? The King's Gambit is an age-old aggressive opening that Romantic chess players revered. Largely employed by top players for more than 300 years, this opening leads to open games that are exciting and, in most cases, decisive. What is King's Gambit Accepted? The King's Gambit Accepted is the key test of the King's Gambit. Black calls White's \"bluff\" and captures the pawn on f4. One of Black's key strategies is to hold onto the pawn and thus restrict the Bc1. What is King's Gambit Accepted: King's Knight Gambit? The King's Gambit Accepted: King's Knight Gambit is a chess opening wherein White replies with 1. e4 e5 2. f4 exf4, accepting Black's capture of the gambit pawn, and then develops the knight to 3. Nf3. White's 3. Nf3 develops a piece, strives for control of the center, and prevents Black from playing Qh4+ check, a strong attack since the diagonal has been weakened. What is King's King's Gambit Accepted: Modern Defense? The Modern Defense to the King's Gambit operates by the principle of accepting the gambit and then returning the pawn while hitting back in the center. Usually White gets the gambit pawn back in this variation, but in the meantime Black destroys most of White's central superiority. --- #chess #chesscom #chesstok #chessmaster #checkmate #tactic #blitz #phonk #fyp #foryou #foryoupage",
+     "hashtags": [
+      "chess",
+      "chesscom",
+      "chesstok",
+      "chessmaster",
+      "checkmate",
+      "tactic",
+      "blitz",
+      "phonk",
+      "fyp",
+      "foryou",
+      "foryoupage"
+     ],
+     "sound": {
+      "title": "original sound - ZaveeCHESS",
+      "author": "ZaveeCHESS",
+      "original": true,
+      "id": "7556949335250946817"
+     },
+     "fetched_at": "2026-11-28T04:07:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@heisenberg_sss/video/7444968989073165576",
+     "id": "7444968989073165576",
+     "handle": "heisenberg_sss",
+     "posted": "2024-12-05",
+     "duration_s": 14,
+     "views": 1400000,
+     "likes": 138000,
+     "comments": 669,
+     "shares": 9669,
+     "saves": 24819,
+     "author_followers": 22600,
+     "author_videos": 4,
+     "author_verified": false,
+     "views_per_follower": 61.95,
+     "caption": "#chess #chesstok #chessmaster #chessedit chess edit",
+     "hashtags": [
+      "chess",
+      "chesstok",
+      "chessmaster",
+      "chessedit"
+     ],
+     "sound": {
+      "title": "suono originale",
+      "author": "alfyus",
+      "original": true,
+      "id": "7435655223072344864"
+     },
+     "fetched_at": "2026-11-28T04:08:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "оригінальний звук",
+     "author": "WorldPop 🎶",
+     "seen_on": [
+      "https://www.tiktok.com/@chessfxs/video/7642863340858969345"
+     ]
+    },
+    {
+     "title": "original sound - ZaveeCHESS",
+     "author": "ZaveeCHESS",
+     "seen_on": [
+      "https://www.tiktok.com/@zaveechess/video/7556949208918396177"
+     ]
+    },
+    {
+     "title": "suono originale",
+     "author": "alfyus",
+     "seen_on": [
+      "https://www.tiktok.com/@heisenberg_sss/video/7444968989073165576"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Captions name the trick: 'Brilliant Mate in 11', 'Most Galactic Knight Fork', 'The Underpromotion That Won the Game'",
+     "evidence": "observed",
+     "source": "chessfxs top captions in probe"
+    },
+    {
+     "aspect": "music",
+     "claim": "chessfxs tags #Phonk and #skyfall: phonk or cinematic songs",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@chessfxs/video/7642863340858969345"
+    },
+    {
+     "aspect": "structure",
+     "claim": "One combination per video; 'brilliant' (!!) glyph moment is the climax",
+     "evidence": "hypothesis",
+     "source": "captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Lichess open game database (PGN of rated games)",
+     "url": "https://database.lichess.org/",
+     "permission": "permitted",
+     "licence": "CC0 (observed on the page)",
+     "notes": "Game moves are data; we would render our own board animation from PGN, so no third-party footage is needed. Famous historical games' moves are facts, not copyrightable (hypothesis, not legal advice)."
+    }
+   ],
+   "hashtags": [
+    "chess",
+    "chessedit",
+    "brilliant",
+    "viral",
+    "edit",
+    "skyfall",
+    "cinematic",
+    "chesscom",
+    "chesstok",
+    "chessmaster",
+    "checkmate",
+    "tactic",
+    "blitz",
+    "phonk",
+    "fyp",
+    "foryou",
+    "foryoupage"
+   ],
+   "competition": "Two dominant accounts post rarely (posts_per_week 0.2-0.3); chessfxs did a @duolingo collaboration (observed in caption). Hypothesis: they leave room for a frequent poster.",
+   "risks": [
+    "Low: original renders. Music claims only",
+    "Copying a famous account's visual signature too closely"
+   ],
+   "concept_seeds": [
+    "Immortal Game (Anderssen 1851) rendered with glow trails, bishop sac on the drop",
+    "'This opening makes them resign': 6-move trap, each move on a beat, mate flash",
+    "Deep Blue vs Kasparov 1997 game 6: board render + archival photo stills"
+   ],
+   "queries_used": [
+    "(seed handles from reference collection)"
+   ],
+   "notes": "Established-account niche, kept because it fits the engine so well (everything generated from data)."
+  },
+  {
+   "id": "napoleon_bonaparte_aura",
+   "name": "Napoleon Bonaparte aura edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "napoleon bonaparte",
+    "napoleonic wars",
+    "french empire"
+   ],
+   "summary": "Napoleon montages (paintings, Ridley Scott's 2023 film, Waterloo/Austerlitz battle scenes) with 'Long live the Emperor' and 'my enemies are many, my equals are none' lines. tapewormeater21 (6.9K followers) posts almost only Napoleon and has a 21.76 median views/follower over 30 videos; focsy.vfx (36K) reached 12.6M; jamaloncc (6.4K) 954.9K; prussianeditor (37.2K) multiple 1M+ Napoleon edits.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "tapewormeater21",
+     "role": "small_outperformer",
+     "niche_share": "most (Napoleon; occasional Caesar, Marcus Aurelius)",
+     "probe": {
+      "followers": 6858,
+      "n": 30,
+      "median_views": 149250,
+      "median_views_per_follower": 21.76,
+      "share_over_100k": 0.63,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-03-20",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:55:42Z"
+     }
+    },
+    {
+     "handle": "focsy.vfx",
+     "role": "small_outperformer",
+     "niche_share": "some (Napoleon, Patrick Jane, football, F1)",
+     "probe": {
+      "followers": 36000,
+      "n": 30,
+      "median_views": 56800,
+      "median_views_per_follower": 1.58,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.63,
+      "posts_per_week": 2.8,
+      "window": [
+       "2026-09-13",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:56:20Z"
+     }
+    },
+    {
+     "handle": "prussianeditor",
+     "role": "small_outperformer",
+     "niche_share": "some (history/nation edits)",
+     "probe": {
+      "followers": 37200,
+      "n": 30,
+      "median_views": 136500,
+      "median_views_per_follower": 3.67,
+      "share_over_100k": 0.53,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-12-07",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T03:49:23Z"
+     }
+    },
+    {
+     "handle": "jamaloncc",
+     "role": "small_outperformer",
+     "niche_share": "some (history commanders, physics, NBA)",
+     "probe": {
+      "followers": 6385,
+      "n": 30,
+      "median_views": 3539,
+      "median_views_per_follower": 0.55,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.37,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-14",
+       "2026-11-23"
+      ],
+      "fetched_at": "2026-11-28T03:55:06Z"
+     }
+    },
+    {
+     "handle": "retroedits_777",
+     "role": "established",
+     "niche_share": "some (movie edits)",
+     "probe": {
+      "followers": 157400,
+      "n": 30,
+      "median_views": 31600,
+      "median_views_per_follower": 0.2,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.4,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-04-26",
+       "2026-11-17"
+      ],
+      "fetched_at": "2026-11-28T04:04:31Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@focsy.vfx/video/7685023301860773136",
+     "id": "7685023301860773136",
+     "handle": "focsy.vfx",
+     "posted": "2026-09-13",
+     "duration_s": 26,
+     "views": 12600000,
+     "likes": 1600000,
+     "comments": 14600,
+     "shares": 95300,
+     "saves": 202777,
+     "author_followers": 36000,
+     "author_videos": 136,
+     "author_verified": false,
+     "views_per_follower": 350.0,
+     "caption": "Napoleon Bonapart🔥| Napoleon Bonapart Edit | #napoleon #napoleonbonaparte #napoleonedits #napoleonfilm #france​",
+     "hashtags": [
+      "napoleon",
+      "napoleonbonaparte",
+      "napoleonedits",
+      "napoleonfilm",
+      "france"
+     ],
+     "sound": {
+      "title": "original sound - 𝙛𝙤𝙘𝙨𝙮®",
+      "author": "𝙛𝙤𝙘𝙨𝙮®",
+      "original": true,
+      "id": "7685023364100885265"
+     },
+     "fetched_at": "2026-11-28T04:05:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tapewormeater21/video/7636851799353298198",
+     "id": "7636851799353298198",
+     "handle": "tapewormeater21",
+     "posted": "2026-05-06",
+     "duration_s": 28,
+     "views": 1600000,
+     "likes": 234400,
+     "comments": 737,
+     "shares": 12600,
+     "saves": 40357,
+     "author_followers": 6858,
+     "author_videos": 121,
+     "author_verified": false,
+     "views_per_follower": 233.3,
+     "caption": "youre gonna regret that in about 20 years, sound:@katabatic.tunes #napoleon #napoleonbonaparte #france #historytime #aura #edit #fyp",
+     "hashtags": [
+      "napoleon",
+      "napoleonbonaparte",
+      "france",
+      "historytime",
+      "aura",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - God first",
+      "author": "God first",
+      "original": true,
+      "id": "7636851816562445078"
+     },
+     "fetched_at": "2026-11-28T04:05:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tapewormeater21/video/7677190031286635798",
+     "id": "7677190031286635798",
+     "handle": "tapewormeater21",
+     "posted": "2026-08-23",
+     "duration_s": 32,
+     "views": 847200,
+     "likes": 144100,
+     "comments": 396,
+     "shares": 9324,
+     "saves": 19502,
+     "author_followers": 6858,
+     "author_videos": 121,
+     "author_verified": false,
+     "views_per_follower": 123.53,
+     "caption": "my 25th napoleon edit by the way#napoleon #bonaparte #napoleonbonaparte #french #fyp #edit",
+     "hashtags": [
+      "napoleon",
+      "bonaparte",
+      "napoleonbonaparte",
+      "french",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound - God first",
+      "author": "God first",
+      "original": true,
+      "id": "7677190069282704150"
+     },
+     "fetched_at": "2026-11-28T03:51:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jamaloncc/video/7673822748904328455",
+     "id": "7673822748904328455",
+     "handle": "jamaloncc",
+     "posted": "2026-08-14",
+     "duration_s": 26,
+     "views": 954900,
+     "likes": 93900,
+     "comments": 1885,
+     "shares": 5571,
+     "saves": 16807,
+     "author_followers": 6385,
+     "author_videos": 94,
+     "author_verified": false,
+     "views_per_follower": 149.55,
+     "caption": "Greatest leader oat? || Napoleon Edit (made ts to help me revise so enjoy) #edit #napoleon #napoleonedit #aura #fyp ",
+     "hashtags": [
+      "edit",
+      "napoleon",
+      "napoleonedit",
+      "aura",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴊ",
+      "original": true,
+      "id": "7673822783374084884"
+     },
+     "fetched_at": "2026-11-28T03:51:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@focsy.vfx/video/7687318791314738439",
+     "id": "7687318791314738439",
+     "handle": "focsy.vfx",
+     "posted": "2026-09-19",
+     "duration_s": 24,
+     "views": 747900,
+     "likes": 79100,
+     "comments": 932,
+     "shares": 7191,
+     "saves": 14033,
+     "author_followers": 36000,
+     "author_videos": 136,
+     "author_verified": false,
+     "views_per_follower": 20.77,
+     "caption": "Just be napoleon! | Napoleon Bonaparte edit | Best Napoleon Edit? | #napoleon #napoleonedit #napoleonbonaparte #bonaparte #viral​",
+     "hashtags": [
+      "napoleon",
+      "napoleonedit",
+      "napoleonbonaparte",
+      "bonaparte",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound - 𝙛𝙤𝙘𝙨𝙮®",
+      "author": "𝙛𝙤𝙘𝙨𝙮®",
+      "original": true,
+      "id": "7687318822860131080"
+     },
+     "fetched_at": "2026-11-28T03:51:39Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yhorikedits/video/7699210681727339809",
+     "id": "7699210681727339809",
+     "handle": "yhorikedits",
+     "posted": "2026-10-21",
+     "duration_s": 18,
+     "views": 4700000,
+     "likes": 694600,
+     "comments": 6954,
+     "shares": 84500,
+     "saves": 91900,
+     "author_followers": 180300,
+     "author_videos": 355,
+     "author_verified": false,
+     "views_per_follower": 26.07,
+     "caption": "Napoleon IS Aura 😮‍💨🔥🔥 || Napoleon Edit || Song: FUNK LOADING || #napoleon #paris #france #napoleonfrance #edit ",
+     "hashtags": [
+      "napoleon",
+      "paris",
+      "france",
+      "napoleonfrance",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐘𝐇𝐎𝐑𝐈𝐊",
+      "original": true,
+      "id": "7699210700405295904"
+     },
+     "fetched_at": "2026-11-28T03:51:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@retroedits_777/video/7406986612749520160",
+     "id": "7406986612749520160",
+     "handle": "retroedits_777",
+     "posted": "2024-08-25",
+     "duration_s": 75,
+     "views": 3400000,
+     "likes": 369300,
+     "comments": 1493,
+     "shares": 9069,
+     "saves": 67790,
+     "author_followers": 157400,
+     "author_videos": 213,
+     "author_verified": false,
+     "views_per_follower": 21.6,
+     "caption": "\"Long Live The Emperor!\" - Napoleon EDIT | CC: Vintage CC | All the Stars - Kendrick Lamar, SZA #edit #viraltiktok #napoleon #fyp #trending ",
+     "hashtags": [
+      "edit",
+      "viraltiktok",
+      "napoleon",
+      "fyp",
+      "trending"
+     ],
+     "sound": {
+      "title": "All The Stars - From \"Black Panther: The Album\"",
+      "author": "Kendrick Lamar & SZA",
+      "original": false,
+      "id": "6741241695402199041"
+     },
+     "fetched_at": "2026-11-28T04:00:03Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - 𝙛𝙤𝙘𝙨𝙮®",
+     "author": "𝙛𝙤𝙘𝙨𝙮®",
+     "seen_on": [
+      "https://www.tiktok.com/@focsy.vfx/video/7685023301860773136",
+      "https://www.tiktok.com/@focsy.vfx/video/7687318791314738439"
+     ]
+    },
+    {
+     "title": "original sound - God first",
+     "author": "God first",
+     "seen_on": [
+      "https://www.tiktok.com/@tapewormeater21/video/7636851799353298198",
+      "https://www.tiktok.com/@tapewormeater21/video/7677190031286635798"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "ᴊ",
+     "seen_on": [
+      "https://www.tiktok.com/@jamaloncc/video/7673822748904328455"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝐘𝐇𝐎𝐑𝐈𝐊",
+     "seen_on": [
+      "https://www.tiktok.com/@yhorikedits/video/7699210681727339809"
+     ]
+    },
+    {
+     "title": "All The Stars - From \"Black Panther: The Album\"",
+     "author": "Kendrick Lamar & SZA",
+     "seen_on": [
+      "https://www.tiktok.com/@retroedits_777/video/7406986612749520160"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "FUNK LOADING (yhorikedits), All The Stars - Kendrick Lamar/SZA (retroedits_777); tapewormeater21 credits remix makers ('sound:@katabatic.tunes')",
+     "evidence": "observed",
+     "source": "captions/sound fields of those videos"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Quote-driven: 'Long Live The Emperor!', 'My enemies are many, my equals are none', 'youre gonna regret that in about 20 years'",
+     "evidence": "observed",
+     "source": "captions of retroedits_777, prussianeditor, tapewormeater21 videos"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Mix of the 2023 Napoleon film, paintings ('has there ever been a bad napoleon painting?') and versus formats (Napoleon vs Alexander, x Mehmed)",
+     "evidence": "observed",
+     "source": "captions in tapewormeater21 and focsy.vfx --full probes"
+    },
+    {
+     "aspect": "grade",
+     "claim": "retroedits_777 credits a colour pack ('CC: Vintage CC'): warm vintage grade",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@retroedits_777/video/7406986612749520160"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons (public-domain paintings, PD-Art reproductions, CC BY/BY-SA/CC0 photos)",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "Per-file: CC BY / BY-SA / CC0 / public domain; faithful reproductions of PD 2D artworks hosted as PD",
+     "notes": "Licensing page fetched 2026-11-28 (URL not from search). Check each file's own licence; BY-SA needs attribution + share-alike."
+    },
+    {
+     "name": "Napoleon (2023, Ridley Scott; Apple/Sony) film clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": "Most fan edits use it."
+    },
+    {
+     "name": "Napoleon paintings (David, Gros, Delaroche etc.) on Commons",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "public domain (PD-Art)",
+     "notes": "Ken Burns pans on paintings would be fully licence-clean."
+    }
+   ],
+   "hashtags": [
+    "napoleon",
+    "napoleonbonaparte",
+    "napoleonedits",
+    "napoleonfilm",
+    "france",
+    "historytime",
+    "aura",
+    "edit",
+    "fyp",
+    "bonaparte",
+    "french",
+    "napoleonedit",
+    "viral",
+    "paris",
+    "napoleonfrance",
+    "viraltiktok",
+    "trending"
+   ],
+   "competition": "Several active small accounts and established movie editors (yhorikedits 180.3K, retroedits_777 157.4K). Saturating but still rewarding newcomers (tapewormeater21's 25+ Napoleon edits keep >100K). Observed/hypothesis.",
+   "risks": [
+    "Film clip claims",
+    "Saturation: many Napoleon edits"
+   ],
+   "concept_seeds": [
+    "Painting-only Napoleon: David's 'Crossing the Alps' push-in, drop on Austerlitz sun",
+    "'My enemies are many' quote card -> coalition flags grid -> Napoleon portrait slam",
+    "Napoleon vs Alexander vs Caesar tier-list countdown",
+    "Rise and fall in 25 s: Corsica -> Emperor -> Waterloo -> St Helena, tempo slows at the end"
+   ],
+   "queries_used": [
+    "napoleon edit (tiktok.com)"
+   ],
+   "notes": "Public-domain paintings make a licence-clean version possible."
+  },
+  {
+   "id": "ancient_commanders_aura",
+   "name": "Ancient conquerors aura edits (Hannibal, Alexander, Caesar, Marcus Aurelius, Mehmed)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "hannibal barca",
+    "alexander the great",
+    "julius caesar",
+    "marcus aurelius",
+    "mehmed the conqueror",
+    "carthage",
+    "roman empire"
+   ],
+   "summary": "Same template as Napoleon, applied to ancient commanders. jamaloncc (6.4K followers) got 2.8M on Hannibal and 1.8M on Alexander within a week of each other in Aug 2026; tapewormeater21 445.2K on Caesar ('et tu brute'); focsy.vfx 330.8K Napoleon vs Alexander and 277.6K Napoleon x Mehmed x Alexander; prussianeditor 104.7K Carthage.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "jamaloncc",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 6385,
+      "n": 30,
+      "median_views": 3539,
+      "median_views_per_follower": 0.55,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.37,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-14",
+       "2026-11-23"
+      ],
+      "fetched_at": "2026-11-28T03:55:06Z"
+     }
+    },
+    {
+     "handle": "tapewormeater21",
+     "role": "small_outperformer",
+     "niche_share": "some (mostly Napoleon)",
+     "probe": {
+      "followers": 6858,
+      "n": 30,
+      "median_views": 149250,
+      "median_views_per_follower": 21.76,
+      "share_over_100k": 0.63,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-03-20",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:55:42Z"
+     }
+    },
+    {
+     "handle": "prussianeditor",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 37200,
+      "n": 30,
+      "median_views": 136500,
+      "median_views_per_follower": 3.67,
+      "share_over_100k": 0.53,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-12-07",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T03:49:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jamaloncc/video/7676404108236131591",
+     "id": "7676404108236131591",
+     "handle": "jamaloncc",
+     "posted": "2026-08-21",
+     "duration_s": 41,
+     "views": 2800000,
+     "likes": 338500,
+     "comments": 2859,
+     "shares": 13500,
+     "saves": 46071,
+     "author_followers": 6385,
+     "author_videos": 94,
+     "author_verified": false,
+     "views_per_follower": 438.53,
+     "caption": "Hannibal Barca edit || Digimons #hannibal #hannibalbarca #history #historyedit #fyp ",
+     "hashtags": [
+      "hannibal",
+      "hannibalbarca",
+      "history",
+      "historyedit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴊ",
+      "original": true,
+      "id": "7676404152226417416"
+     },
+     "fetched_at": "2026-11-28T04:04:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jamaloncc/video/7675735740352941320",
+     "id": "7675735740352941320",
+     "handle": "jamaloncc",
+     "posted": "2026-08-19",
+     "duration_s": 51,
+     "views": 1800000,
+     "likes": 237400,
+     "comments": 1217,
+     "shares": 14800,
+     "saves": 39333,
+     "author_followers": 6385,
+     "author_videos": 94,
+     "author_verified": false,
+     "views_per_follower": 281.91,
+     "caption": "Alexander The Great edit  || so much aura in this edit #alexanderthegreat #macedonianempire #history #fyp #viral ",
+     "hashtags": [
+      "alexanderthegreat",
+      "macedonianempire",
+      "history",
+      "fyp",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴊ",
+      "original": true,
+      "id": "7675735777192446738"
+     },
+     "fetched_at": "2026-11-28T04:05:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tapewormeater21/video/7625723264379145494",
+     "id": "7625723264379145494",
+     "handle": "tapewormeater21",
+     "posted": "2026-04-06",
+     "duration_s": 32,
+     "views": 445200,
+     "likes": 57000,
+     "comments": 269,
+     "shares": 3882,
+     "saves": 9879,
+     "author_followers": 6858,
+     "author_videos": 121,
+     "author_verified": false,
+     "views_per_follower": 64.92,
+     "caption": "et tu brutu? ib:@r10_dinho3 #juliusceasar #ceasar #roman #romanempire #brutus#historytime#italy#rome#fyp",
+     "hashtags": [
+      "juliusceasar",
+      "ceasar",
+      "roman",
+      "romanempire",
+      "brutus",
+      "historytime",
+      "italy",
+      "rome",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound - God first",
+      "author": "God first",
+      "original": true,
+      "id": "7625723289654086422"
+     },
+     "fetched_at": "2026-11-28T04:05:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@prussianeditor/video/7704459756953406750",
+     "id": "7704459756953406750",
+     "handle": "prussianeditor",
+     "posted": "2026-11-04",
+     "duration_s": 13,
+     "views": 104700,
+     "likes": 9033,
+     "comments": 268,
+     "shares": 520,
+     "saves": 1859,
+     "author_followers": 37200,
+     "author_videos": 118,
+     "author_verified": false,
+     "views_per_follower": 2.81,
+     "caption": "Carthage edit #edit #hannibal #foryou #history ",
+     "hashtags": [
+      "edit",
+      "hannibal",
+      "foryou",
+      "history"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+      "original": true,
+      "id": "7704459803275299615"
+     },
+     "fetched_at": "2026-11-28T04:06:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "ᴊ",
+     "seen_on": [
+      "https://www.tiktok.com/@jamaloncc/video/7676404108236131591",
+      "https://www.tiktok.com/@jamaloncc/video/7675735740352941320"
+     ]
+    },
+    {
+     "title": "original sound - God first",
+     "author": "God first",
+     "seen_on": [
+      "https://www.tiktok.com/@tapewormeater21/video/7625723264379145494"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+     "seen_on": [
+      "https://www.tiktok.com/@prussianeditor/video/7704459756953406750"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Hannibal edit credits 'Digimons' in caption (likely the source/series used); others use film/TV (e.g. Rome, Alexander 2004) - hypothesis for the latter",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@jamaloncc/video/7676404108236131591"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Versus and lineup formats (King vs Emperor, Napoleon x Mehmed x Alexander) recur",
+     "evidence": "observed",
+     "source": "focsy.vfx captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons (public-domain paintings, PD-Art reproductions, CC BY/BY-SA/CC0 photos)",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "Per-file: CC BY / BY-SA / CC0 / public domain; faithful reproductions of PD 2D artworks hosted as PD",
+     "notes": "Licensing page fetched 2026-11-28 (URL not from search). Check each file's own licence; BY-SA needs attribution + share-alike."
+    },
+    {
+     "name": "Films/series (Alexander 2004, Rome HBO, Netflix Roman Empire / Rise of Empires: Ottoman)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": ""
+    },
+    {
+     "name": "Classical statues/coins/maps photographed on Commons",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "per-file CC/PD",
+     "notes": "Busts of Caesar/Alexander, battle maps (Cannae) - animatable"
+    }
+   ],
+   "hashtags": [
+    "hannibal",
+    "hannibalbarca",
+    "history",
+    "historyedit",
+    "fyp",
+    "alexanderthegreat",
+    "macedonianempire",
+    "viral",
+    "juliusceasar",
+    "ceasar",
+    "roman",
+    "romanempire",
+    "brutus",
+    "historytime",
+    "italy",
+    "rome",
+    "edit",
+    "foryou"
+   ],
+   "competition": "Fewer dedicated accounts than Napoleon (hypothesis); same editors rotate subjects.",
+   "risks": [
+    "Mehmed/Ottoman and Alexander can draw nationalist comment fights (Greek/Turkish/Macedonian)",
+    "Film clip claims"
+   ],
+   "concept_seeds": [
+    "Cannae map animation: double envelopment closing on the drop",
+    "Hannibal crossing the Alps: elephants + snow, 'I will either find a way or make one'",
+    "Caesar 'et tu, Brute' -> 23 stab flashes on hi-hats",
+    "Marcus Aurelius Meditations quote over bust push-in (stoic slow-burn variant)"
+   ],
+   "queries_used": [
+    "napoleon edit (tiktok.com) -> snowball"
+   ],
+   "notes": "Found via snowball from Napoleon accounts."
+  },
+  {
+   "id": "victor_gao_china_statecraft",
+   "name": "Victor Gao / Xi Jinping China-statecraft speech edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "victor gao",
+    "xi jinping",
+    "china",
+    "us-china trade war",
+    "chinese diplomacy"
+   ],
+   "summary": "Clips of Victor Gao's TV interviews ('China has been here for 5000 years', 'tit for tat', 'no second shot') and Xi speeches, cut as aura edits with red-flag/military imagery. Very strong small-account signal in Sep-Nov 2026: thes1lkroad (4K followers) 5.6M; bankster.ss (13.1K) 15.3M and 1M; houseofqing (41.2K) has a 1.34 median views/follower with five 1M+ Gao/Xi edits in three weeks.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "houseofqing",
+     "role": "small_outperformer",
+     "niche_share": "most (China / Victor Gao / Xi / Qing)",
+     "probe": {
+      "followers": 41200,
+      "n": 30,
+      "median_views": 55400,
+      "median_views_per_follower": 1.34,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.53,
+      "posts_per_week": 10.5,
+      "window": [
+       "2026-11-07",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:08Z"
+     }
+    },
+    {
+     "handle": "bankster.ss",
+     "role": "small_outperformer",
+     "niche_share": "most (geopolitics speech edits: Gao, Iran, Saddam)",
+     "probe": {
+      "followers": 13100,
+      "n": 30,
+      "median_views": 11300,
+      "median_views_per_follower": 0.86,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.43,
+      "posts_per_week": 4.0,
+      "window": [
+       "2026-09-30",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T03:57:34Z"
+     }
+    },
+    {
+     "handle": "thes1lkroad",
+     "role": "one_hit",
+     "niche_share": "most (China edits)",
+     "probe": {
+      "followers": 4029,
+      "n": 7,
+      "median_views": 0,
+      "median_views_per_follower": 0.0,
+      "share_over_100k": 0.14,
+      "share_over_followers": 0.29,
+      "posts_per_week": 1.5,
+      "window": [
+       "2026-09-26",
+       "2026-10-29"
+      ],
+      "fetched_at": "2026-11-28T03:56:57Z"
+     }
+    },
+    {
+     "handle": "kazakhmarxist",
+     "role": "established",
+     "niche_share": "some (socialist-state edits; Xi 'Do nothing. Win.' 5M)",
+     "probe": {
+      "followers": 411600,
+      "n": 30,
+      "median_views": 96650,
+      "median_views_per_follower": 0.23,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.23,
+      "posts_per_week": 1.3,
+      "window": [
+       "2026-06-06",
+       "2026-11-17"
+      ],
+      "fetched_at": "2026-11-28T03:49:35Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bankster.ss/video/7691194057330150688",
+     "id": "7691194057330150688",
+     "handle": "bankster.ss",
+     "posted": "2026-09-30",
+     "duration_s": 24,
+     "views": 15300000,
+     "likes": 3000000,
+     "comments": 18200,
+     "shares": 303200,
+     "saves": 289605,
+     "author_followers": 13100,
+     "author_videos": 61,
+     "author_verified": false,
+     "views_per_follower": 1167.94,
+     "caption": "#china #israel #edit #victorgao #xijingping ",
+     "hashtags": [
+      "china",
+      "israel",
+      "edit",
+      "victorgao",
+      "xijingping"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "BANKSTERS",
+      "original": true,
+      "id": "7691194064728787744"
+     },
+     "fetched_at": "2026-11-28T03:51:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thes1lkroad/video/7690842196987170070",
+     "id": "7690842196987170070",
+     "handle": "thes1lkroad",
+     "posted": "2026-09-29",
+     "duration_s": 25,
+     "views": 5600000,
+     "likes": 1000000,
+     "comments": 6757,
+     "shares": 43400,
+     "saves": 85423,
+     "author_followers": 4029,
+     "author_videos": 7,
+     "author_verified": false,
+     "views_per_follower": 1389.92,
+     "caption": "🇨🇳#china#victorgao#🇨🇳#thesilkroad#edit ",
+     "hashtags": [
+      "china",
+      "victorgao",
+      "🇨🇳",
+      "thesilkroad",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Fishy 🐟",
+      "original": true,
+      "id": "7625339016338639638"
+     },
+     "fetched_at": "2026-11-28T03:51:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@houseofqing/video/7710009583615446305",
+     "id": "7710009583615446305",
+     "handle": "houseofqing",
+     "posted": "2026-11-19",
+     "duration_s": 57,
+     "views": 2300000,
+     "likes": 443700,
+     "comments": 4416,
+     "shares": 22400,
+     "saves": 35712,
+     "author_followers": 41200,
+     "author_videos": 104,
+     "author_verified": false,
+     "views_per_follower": 55.83,
+     "caption": "Xi Jinping's goated speech 🇨🇳 #china #chinese #xijingping ",
+     "hashtags": [
+      "china",
+      "chinese",
+      "xijingping"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "qing",
+      "original": true,
+      "id": "7710009627642956577"
+     },
+     "fetched_at": "2026-11-28T03:52:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@houseofqing/video/7705499630347259168",
+     "id": "7705499630347259168",
+     "handle": "houseofqing",
+     "posted": "2026-11-07",
+     "duration_s": 25,
+     "views": 2000000,
+     "likes": 283100,
+     "comments": 2393,
+     "shares": 11000,
+     "saves": 18170,
+     "author_followers": 41200,
+     "author_videos": 104,
+     "author_verified": false,
+     "views_per_follower": 48.54,
+     "caption": "no second shot. 🇨🇳 #china #victorgao #xijingping ",
+     "hashtags": [
+      "china",
+      "victorgao",
+      "xijingping"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "qing",
+      "original": true,
+      "id": "7705499658898098976"
+     },
+     "fetched_at": "2026-11-28T03:52:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@houseofqing/video/7706272464308817184",
+     "id": "7706272464308817184",
+     "handle": "houseofqing",
+     "posted": "2026-11-09",
+     "duration_s": 31,
+     "views": 1500000,
+     "likes": 276200,
+     "comments": 1037,
+     "shares": 14800,
+     "saves": 25974,
+     "author_followers": 41200,
+     "author_videos": 104,
+     "author_verified": false,
+     "views_per_follower": 36.41,
+     "caption": "tit for tat 🇨🇳 #china #victorgao #chinese ",
+     "hashtags": [
+      "china",
+      "victorgao",
+      "chinese"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "qing",
+      "original": true,
+      "id": "7706272474027051809"
+     },
+     "fetched_at": "2026-11-28T04:08:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bankster.ss/video/7692411993608785184",
+     "id": "7692411993608785184",
+     "handle": "bankster.ss",
+     "posted": "2026-10-03",
+     "duration_s": 24,
+     "views": 1000000,
+     "likes": 166100,
+     "comments": 1305,
+     "shares": 11500,
+     "saves": 17153,
+     "author_followers": 13100,
+     "author_videos": 61,
+     "author_verified": false,
+     "views_per_follower": 76.34,
+     "caption": "Victor goated gao #victorgao #china #edit #iranwar #xijingping ",
+     "hashtags": [
+      "victorgao",
+      "china",
+      "edit",
+      "iranwar",
+      "xijingping"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "BANKSTERS",
+      "original": true,
+      "id": "7692412009035467552"
+     },
+     "fetched_at": "2026-11-28T04:08:24Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@c4news/video/7491984703789042977",
+     "id": "7491984703789042977",
+     "handle": "c4news",
+     "posted": "2025-04-11",
+     "duration_s": 97,
+     "views": 29900000,
+     "likes": 2800000,
+     "comments": 86000,
+     "shares": 338900,
+     "saves": 227648,
+     "author_followers": 3500000,
+     "author_videos": 12900,
+     "author_verified": true,
+     "views_per_follower": 8.54,
+     "caption": "‘China has been here for 5000 years. Most of the time, there was no United States and we survived’ China analyst, Victor Gao, say that ‘China will fight to the very end’ in a trade war after President Trump hit China with 145% tariffs. #China #US #Trump #TradeWar #Tariffs #Channel4News",
+     "hashtags": [
+      "china",
+      "us",
+      "trump",
+      "tradewar",
+      "tariffs",
+      "channel4news"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Channel 4 News",
+      "original": true,
+      "id": "7491986928309521185"
+     },
+     "fetched_at": "2026-11-28T04:00:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Originalton",
+     "author": "BANKSTERS",
+     "seen_on": [
+      "https://www.tiktok.com/@bankster.ss/video/7691194057330150688",
+      "https://www.tiktok.com/@bankster.ss/video/7692411993608785184"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Fishy 🐟",
+     "seen_on": [
+      "https://www.tiktok.com/@thes1lkroad/video/7690842196987170070"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "qing",
+     "seen_on": [
+      "https://www.tiktok.com/@houseofqing/video/7710009583615446305",
+      "https://www.tiktok.com/@houseofqing/video/7705499630347259168",
+      "https://www.tiktok.com/@houseofqing/video/7706272464308817184"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Channel 4 News",
+     "seen_on": [
+      "https://www.tiktok.com/@c4news/video/7491984703789042977"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "A spoken line is the backbone ('original sound' = interview audio), with short captions summarising the line ('tit for tat', 'Very simple logic', 'no second shot')",
+     "evidence": "observed",
+     "source": "houseofqing captions/sound fields"
+    },
+    {
+     "aspect": "music",
+     "claim": "Some use phonk under the speech: AGRESSAO, FMJTEKK - Slowed, 'ski slopes'",
+     "evidence": "observed",
+     "source": "sound fields in houseofqing --full probe"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Source clip popularity: Channel 4 News' own Victor Gao clip has 29.9M views",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@c4news/video/7491984703789042977"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Broadcast interviews (Channel 4 News, CGTN, Al Jazeera, BBC)",
+     "url": "https://www.tiktok.com/@c4news/video/7491984703789042977",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": "Edits are built on broadcaster footage; claim risk."
+    },
+    {
+     "name": "Chinese state media (CCTV/Xinhua) parade and infrastructure footage",
+     "url": "",
+     "permission": "unclear",
+     "licence": "unknown",
+     "notes": "Widely reposted; terms not checked."
+    }
+   ],
+   "hashtags": [
+    "china",
+    "israel",
+    "edit",
+    "victorgao",
+    "xijingping",
+    "🇨🇳",
+    "thesilkroad",
+    "chinese",
+    "iranwar",
+    "us",
+    "trump",
+    "tradewar",
+    "tariffs",
+    "channel4news"
+   ],
+   "competition": "Several new small accounts (created Sep-Oct 2026) riding it; kazakhmarxist (411.6K) is the big adjacent account. Hypothesis: trend-driven by 2026 US-China/Iran news, so it may fade.",
+   "risks": [
+    "Political / state-propaganda content: brand and platform-policy risk; can read as pro-CCP messaging",
+    "Broadcaster claims",
+    "Trend may be short-lived (news-cycle driven)",
+    "Comment sections get heated (Israel/Iran tags seen on bankster.ss)"
+   ],
+   "concept_seeds": [
+    "'5000 years' line -> dynasty timeline montage (Qin -> Tang -> Qing -> today) on the drop",
+    "'Tit for tat' tariff numbers rising as on-screen counters, cut per beat",
+    "Neutral variant: Chinese megaproject B-roll (bridges, HSR) under a statesman quote, no partisan captions"
+   ],
+   "queries_used": [
+    "victor gao edit (tiktok.com)"
+   ],
+   "notes": "Very high reward, high risk. If used, keep captions descriptive rather than partisan."
+  },
+  {
+   "id": "nation_empire_edits",
+   "name": "Nation / empire history edits (Egypt, USSR, USA, Prussia)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "ancient egypt",
+    "soviet union",
+    "united states",
+    "prussia",
+    "roman empire",
+    "mongol empire"
+   ],
+   "summary": "A whole country or empire treated as an aura character: monuments, maps, parades, leaders. prussianeditor (37.2K followers) has a 3.67 median views/follower with 0.97 of videos above follower count: Egypt 6.7M, Napoleon 2.6M, USA 1.1M, USSR 479K. Only one small account was evidenced in depth.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "prussianeditor",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 37200,
+      "n": 30,
+      "median_views": 136500,
+      "median_views_per_follower": 3.67,
+      "share_over_100k": 0.53,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-12-07",
+       "2026-11-21"
+      ],
+      "fetched_at": "2026-11-28T03:49:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@prussianeditor/video/7564252438786608414",
+     "id": "7564252438786608414",
+     "handle": "prussianeditor",
+     "posted": "2025-10-23",
+     "duration_s": 14,
+     "views": 6700000,
+     "likes": 513400,
+     "comments": 7057,
+     "shares": 64600,
+     "saves": 135016,
+     "author_followers": 37200,
+     "author_videos": 118,
+     "author_verified": false,
+     "views_per_follower": 180.11,
+     "caption": "Egypt Edit #fyp #foryou #edit #egypt ",
+     "hashtags": [
+      "fyp",
+      "foryou",
+      "edit",
+      "egypt"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+      "original": true,
+      "id": "7564252410937035551"
+     },
+     "fetched_at": "2026-11-28T04:05:57Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@prussianeditor/video/7591214765201034526",
+     "id": "7591214765201034526",
+     "handle": "prussianeditor",
+     "posted": "2026-01-03",
+     "duration_s": 15,
+     "views": 479000,
+     "likes": 20900,
+     "comments": 1052,
+     "shares": 3639,
+     "saves": 6476,
+     "author_followers": 37200,
+     "author_videos": 118,
+     "author_verified": false,
+     "views_per_follower": 12.88,
+     "caption": "USSR edit | Happy new year🎉#fyp #foryou #edit #sovietunion ",
+     "hashtags": [
+      "fyp",
+      "foryou",
+      "edit",
+      "sovietunion"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+      "original": true,
+      "id": "7591214745148001055"
+     },
+     "fetched_at": "2026-11-28T04:06:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@prussianeditor/video/7704459756953406750",
+     "id": "7704459756953406750",
+     "handle": "prussianeditor",
+     "posted": "2026-11-04",
+     "duration_s": 13,
+     "views": 104700,
+     "likes": 9033,
+     "comments": 268,
+     "shares": 520,
+     "saves": 1859,
+     "author_followers": 37200,
+     "author_videos": 118,
+     "author_verified": false,
+     "views_per_follower": 2.81,
+     "caption": "Carthage edit #edit #hannibal #foryou #history ",
+     "hashtags": [
+      "edit",
+      "hannibal",
+      "foryou",
+      "history"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+      "original": true,
+      "id": "7704459803275299615"
+     },
+     "fetched_at": "2026-11-28T04:06:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "PʀᴜssɪᴀɴEᴅɪᴛᴏʀ⚜️",
+     "seen_on": [
+      "https://www.tiktok.com/@prussianeditor/video/7564252438786608414",
+      "https://www.tiktok.com/@prussianeditor/video/7591214765201034526",
+      "https://www.tiktok.com/@prussianeditor/video/7704459756953406750"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Formats: single nation edit, 'Big 3 / Big 4' lineups, 'best rival generals', collabs",
+     "evidence": "observed",
+     "source": "prussianeditor --full captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons (public-domain paintings, PD-Art reproductions, CC BY/BY-SA/CC0 photos)",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "Per-file: CC BY / BY-SA / CC0 / public domain; faithful reproductions of PD 2D artworks hosted as PD",
+     "notes": "Licensing page fetched 2026-11-28 (URL not from search). Check each file's own licence; BY-SA needs attribution + share-alike."
+    },
+    {
+     "name": "NASA image and video library / NASA media usage guidelines",
+     "url": "https://www.nasa.gov/multimedia/guidelines/index.html",
+     "permission": "permitted",
+     "licence": "NASA media generally not copyrighted in the US; credit NASA; no implied endorsement; NASA insignia/logos are not public domain",
+     "notes": "Guidelines page fetched 2026-11-28 (URL not from search; read directly). Also bars implying NASA approval of AI-generated imagery and requires marking AI-generated products."
+    },
+    {
+     "name": "Public-domain newsreels / US government archives (hypothesis: US federal works are PD)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "",
+     "notes": "Needs per-source check."
+    }
+   ],
+   "hashtags": [
+    "fyp",
+    "foryou",
+    "edit",
+    "egypt",
+    "sovietunion",
+    "hannibal",
+    "history"
+   ],
+   "competition": "Hypothesis: many 'countryball'/nation editors; not measured beyond one account.",
+   "risks": [
+    "Nationalism/war-glorification comments; USSR/Stalin edits can be read as apologia",
+    "Map edits that touch disputed borders"
+   ],
+   "concept_seeds": [
+    "Egypt: pyramids drone -> hieroglyph flashes -> Abu Simbel sun alignment on the drop",
+    "Soviet space firsts: Sputnik, Gagarin, Vostok, each on a downbeat (NASA/Roscosmos-era PD archive stills)",
+    "Prussia: from duchy to empire map growth animation"
+   ],
+   "queries_used": [
+    "(seed handle prussianeditor) -> --full"
+   ],
+   "notes": "Weakly evidenced breadth (one account); kept because the account is consistent over 2 years."
+  },
+  {
+   "id": "physics_genius_edits",
+   "name": "Physics / math genius edits (Einstein, Tesla, E=mc2, Perelman)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "albert einstein",
+    "nikola tesla",
+    "richard feynman",
+    "e=mc2",
+    "grigori perelman",
+    "leonhard euler",
+    "blue led"
+   ],
+   "summary": "Genius-scientist aura edits and 'math behind X' equation edits. thephysiksnerd (34.2K) has a 4.91 median views/follower (Tesla 5.2M, Relativity 2.8M, E=mc2 1.7M), mostly from 2023-2024; heisenberg_sss (22.6K) has 4.4M physics and 5.3M chemistry edits (2024); jamaloncc (6.4K) got 805.9K on 'the blue LED' in Aug 2026. Recent posts from these accounts are weaker.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "thephysiksnerd",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 34200,
+      "n": 29,
+      "median_views": 167800,
+      "median_views_per_follower": 4.91,
+      "share_over_100k": 0.55,
+      "share_over_followers": 0.72,
+      "posts_per_week": 0.2,
+      "window": [
+       "2023-04-13",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T03:49:51Z"
+     }
+    },
+    {
+     "handle": "heisenberg_sss",
+     "role": "small_outperformer",
+     "niche_share": "most (4 videos)",
+     "probe": {
+      "followers": 22600,
+      "n": 4,
+      "median_views": 2900000,
+      "median_views_per_follower": 128.32,
+      "share_over_100k": 0.75,
+      "share_over_followers": 0.75,
+      "posts_per_week": 0.0,
+      "window": [
+       "2024-11-29",
+       "2026-08-06"
+      ],
+      "fetched_at": "2026-11-28T03:50:00Z"
+     }
+    },
+    {
+     "handle": "jamaloncc",
+     "role": "small_outperformer",
+     "niche_share": "one video in this niche",
+     "probe": {
+      "followers": 6385,
+      "n": 30,
+      "median_views": 3539,
+      "median_views_per_follower": 0.55,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.37,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-14",
+       "2026-11-23"
+      ],
+      "fetched_at": "2026-11-28T03:55:06Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thephysiksnerd/video/7303649921591233825",
+     "id": "7303649921591233825",
+     "handle": "thephysiksnerd",
+     "posted": "2023-11-20",
+     "duration_s": 63,
+     "views": 5200000,
+     "likes": 372400,
+     "comments": 2147,
+     "shares": 7369,
+     "saves": 55700,
+     "author_followers": 34200,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 152.05,
+     "caption": "Nikola Tesla ⚡️ #physics #nicolatesla #electrician #genius #fyp #edit ",
+     "hashtags": [
+      "physics",
+      "nicolatesla",
+      "electrician",
+      "genius",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "The Physics Nerd",
+      "original": true,
+      "id": "7303649963563567905"
+     },
+     "fetched_at": "2026-11-28T04:07:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@heisenberg_sss/video/7448802993681485063",
+     "id": "7448802993681485063",
+     "handle": "heisenberg_sss",
+     "posted": "2024-12-16",
+     "duration_s": 14,
+     "views": 4400000,
+     "likes": 416400,
+     "comments": 2412,
+     "shares": 38500,
+     "saves": 70788,
+     "author_followers": 22600,
+     "author_videos": 4,
+     "author_verified": false,
+     "views_per_follower": 194.69,
+     "caption": "#math #maths #mathematics #physics #physicsedit physics edit ",
+     "hashtags": [
+      "math",
+      "maths",
+      "mathematics",
+      "physics",
+      "physicsedit"
+     ],
+     "sound": {
+      "title": "suono originale",
+      "author": "alfyus",
+      "original": true,
+      "id": "7435655223072344864"
+     },
+     "fetched_at": "2026-11-28T04:07:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@jamaloncc/video/7674954247531793671",
+     "id": "7674954247531793671",
+     "handle": "jamaloncc",
+     "posted": "2026-08-17",
+     "duration_s": 35,
+     "views": 805900,
+     "likes": 85800,
+     "comments": 363,
+     "shares": 3187,
+     "saves": 15107,
+     "author_followers": 6385,
+     "author_videos": 94,
+     "author_verified": false,
+     "views_per_follower": 126.22,
+     "caption": "The blue led #blue #blueled #physics #edit #science ",
+     "hashtags": [
+      "blue",
+      "blueled",
+      "physics",
+      "edit",
+      "science"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴊ",
+      "original": true,
+      "id": "7674954271352179474"
+     },
+     "fetched_at": "2026-11-28T04:05:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thephysiksnerd/video/7711760249568447777",
+     "id": "7711760249568447777",
+     "handle": "thephysiksnerd",
+     "posted": "2026-11-24",
+     "duration_s": 17,
+     "views": 68900,
+     "likes": 8654,
+     "comments": 67,
+     "shares": 400,
+     "saves": 1371,
+     "author_followers": 34200,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 2.01,
+     "caption": "Poincaré conjecture | Perelman  #math #geometry #millenium #fyp #edit ",
+     "hashtags": [
+      "math",
+      "geometry",
+      "millenium",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "The Physics Nerd",
+      "original": true,
+      "id": "7711760274319084321"
+     },
+     "fetched_at": "2026-11-28T04:07:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Originalton",
+     "author": "The Physics Nerd",
+     "seen_on": [
+      "https://www.tiktok.com/@thephysiksnerd/video/7303649921591233825",
+      "https://www.tiktok.com/@thephysiksnerd/video/7711760249568447777"
+     ]
+    },
+    {
+     "title": "suono originale",
+     "author": "alfyus",
+     "seen_on": [
+      "https://www.tiktok.com/@heisenberg_sss/video/7448802993681485063"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "ᴊ",
+     "seen_on": [
+      "https://www.tiktok.com/@jamaloncc/video/7674954247531793671"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "Equations and diagrams as visuals ('Maths behind E=mc2', 'Maxwell's Equation', 'Superposition explained') mixed with archival portraits",
+     "evidence": "observed",
+     "source": "thephysiksnerd --full captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Original/unknown audio ('Originalton', 'suono originale'); one uses 'Can You Hear The Music' (Oppenheimer score)",
+     "evidence": "observed",
+     "source": "sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Wikimedia Commons (public-domain paintings, PD-Art reproductions, CC BY/BY-SA/CC0 photos)",
+     "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+     "permission": "permitted",
+     "licence": "Per-file: CC BY / BY-SA / CC0 / public domain; faithful reproductions of PD 2D artworks hosted as PD",
+     "notes": "Licensing page fetched 2026-11-28 (URL not from search). Check each file's own licence; BY-SA needs attribution + share-alike."
+    },
+    {
+     "name": "NASA image and video library / NASA media usage guidelines",
+     "url": "https://www.nasa.gov/multimedia/guidelines/index.html",
+     "permission": "permitted",
+     "licence": "NASA media generally not copyrighted in the US; credit NASA; no implied endorsement; NASA insignia/logos are not public domain",
+     "notes": "Guidelines page fetched 2026-11-28 (URL not from search; read directly). Also bars implying NASA approval of AI-generated imagery and requires marking AI-generated products."
+    },
+    {
+     "name": "Generated equation/diagram renders (our own)",
+     "url": "",
+     "permission": "permitted",
+     "licence": "own work",
+     "notes": "Engine can typeset equations itself (Remotion)"
+    }
+   ],
+   "hashtags": [
+    "physics",
+    "nicolatesla",
+    "electrician",
+    "genius",
+    "fyp",
+    "edit",
+    "math",
+    "maths",
+    "mathematics",
+    "physicsedit",
+    "blue",
+    "blueled",
+    "science",
+    "geometry",
+    "millenium"
+   ],
+   "competition": "Few dedicated accounts found; they post rarely (0.2 posts/week). Hypothesis: under-served.",
+   "risks": [
+    "Low: mostly PD photos and own renders",
+    "Factual errors in 'explained' captions draw corrections"
+   ],
+   "concept_seeds": [
+    "Tesla vs Edison: AC waveform render, each beat a coil spark flash",
+    "E=mc2 build-up: terms typeset one per beat, drop = Trinity test still",
+    "Perelman refuses the $1M: Poincare sphere morph + quote card",
+    "Blue LED: 30 years of failure -> Nakamura's breakthrough, colour shift to blue on the drop"
+   ],
+   "queries_used": [
+    "(seed handles thephysiksnerd, heisenberg_sss) -> snowball"
+   ],
+   "notes": "Fits the user's existing 'genius'/math edit work (Alpoge edit)."
+  },
+  {
+   "id": "oppenheimer_nolan_edits",
+   "name": "Oppenheimer / Nolan-film edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "oppenheimer",
+    "christopher nolan",
+    "manhattan project",
+    "cillian murphy"
+   ],
+   "summary": "Oppenheimer film scenes ('Can you hear the music', 'destroyer of worlds') recut to outside songs. thephysiksnerd 982K (Oppenheimer x Skyfall, 28.7x followers) and filmenthusiasts0 (1.6K followers) 143.6K with Linkin Park's 'What I've Done'; both from 2024. No 2026 small-account hit found.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "thephysiksnerd",
+     "role": "small_outperformer",
+     "niche_share": "one video in this niche",
+     "probe": {
+      "followers": 34200,
+      "n": 29,
+      "median_views": 167800,
+      "median_views_per_follower": 4.91,
+      "share_over_100k": 0.55,
+      "share_over_followers": 0.72,
+      "posts_per_week": 0.2,
+      "window": [
+       "2023-04-13",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T03:49:51Z"
+     }
+    },
+    {
+     "handle": "filmenthusiasts0",
+     "role": "one_hit",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 1604,
+      "n": 30,
+      "median_views": 1816,
+      "median_views_per_follower": 1.13,
+      "share_over_100k": 0.0,
+      "share_over_followers": 0.53,
+      "posts_per_week": 0.4,
+      "window": [
+       "2024-02-24",
+       "2025-07-01"
+      ],
+      "fetched_at": "2026-11-28T04:02:46Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thephysiksnerd/video/7454614784374230294",
+     "id": "7454614784374230294",
+     "handle": "thephysiksnerd",
+     "posted": "2024-12-31",
+     "duration_s": 61,
+     "views": 982000,
+     "likes": 106900,
+     "comments": 283,
+     "shares": 7231,
+     "saves": 16886,
+     "author_followers": 34200,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 28.71,
+     "caption": "Oppenheimer x Skyfall  #oppenheimer#skyfall#edit#christophernolan#adele#einstein#science#fyp",
+     "hashtags": [
+      "oppenheimer",
+      "skyfall",
+      "edit",
+      "christophernolan",
+      "adele",
+      "einstein",
+      "science",
+      "fyp"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "The Physics Nerd",
+      "original": true,
+      "id": "7454614790880283414"
+     },
+     "fetched_at": "2026-11-28T04:06:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@filmenthusiasts0/video/7327696284784151810",
+     "id": "7327696284784151810",
+     "handle": "filmenthusiasts0",
+     "posted": "2024-01-24",
+     "duration_s": 35,
+     "views": 143600,
+     "likes": 4319,
+     "comments": 30,
+     "shares": 411,
+     "saves": 1114,
+     "author_followers": 1604,
+     "author_videos": 140,
+     "author_verified": false,
+     "views_per_follower": 89.53,
+     "caption": "Couldn’t imagine linkinpark’s ‘What I’ve Done’ would fit Oppenheimer ending so well 🔥  #oppenheimer #linkinpark # cillianmurphy #movieedit #movieedits #shorts #foryoupage #fyp ",
+     "hashtags": [
+      "oppenheimer",
+      "linkinpark",
+      "movieedit",
+      "movieedits",
+      "shorts",
+      "foryoupage",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "filmenthusiasts.",
+      "original": true,
+      "id": "7327696330217409282"
+     },
+     "fetched_at": "2026-11-28T03:58:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@officialaloboi/video/7472379351678340374",
+     "id": "7472379351678340374",
+     "handle": "officialaloboi",
+     "posted": "2025-02-17",
+     "duration_s": 19,
+     "views": 21500,
+     "likes": 480,
+     "comments": 9,
+     "shares": 6,
+     "saves": 63,
+     "author_followers": 220400,
+     "author_videos": 881,
+     "author_verified": false,
+     "views_per_follower": 0.1,
+     "caption": "did my own oppenheimer edit  song: aloboi give me more (just rawer)",
+     "hashtags": [],
+     "sound": {
+      "title": "original sound - Aloboi",
+      "author": "Aloboi",
+      "original": true,
+      "id": "7472379356141783830"
+     },
+     "fetched_at": "2026-11-28T03:57:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Originalton",
+     "author": "The Physics Nerd",
+     "seen_on": [
+      "https://www.tiktok.com/@thephysiksnerd/video/7454614784374230294"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "filmenthusiasts.",
+     "seen_on": [
+      "https://www.tiktok.com/@filmenthusiasts0/video/7327696284784151810"
+     ]
+    },
+    {
+     "title": "original sound - Aloboi",
+     "author": "Aloboi",
+     "seen_on": [
+      "https://www.tiktok.com/@officialaloboi/video/7472379351678340374"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Song-swap mashups: Skyfall (Adele), What I've Done (Linkin Park), the score's 'Can You Hear The Music'",
+     "evidence": "observed",
+     "source": "captions of the probed videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Oppenheimer (2023, Universal)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": ""
+    },
+    {
+     "name": "Trinity test / Manhattan Project archival footage (US government)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "hypothesis: US federal works PD",
+     "notes": "Could replace film footage"
+    }
+   ],
+   "hashtags": [
+    "oppenheimer",
+    "skyfall",
+    "edit",
+    "christophernolan",
+    "adele",
+    "einstein",
+    "science",
+    "fyp",
+    "linkinpark",
+    "movieedit",
+    "movieedits",
+    "shorts",
+    "foryoupage"
+   ],
+   "competition": "Peaked with the 2023-24 release cycle (hypothesis).",
+   "risks": [
+    "Film footage and song claims",
+    "Dated: no 2026 evidence"
+   ],
+   "concept_seeds": [
+    "Trinity archival countdown -> flash on the drop -> 'Now I am become Death' quote card",
+    "Nolan filmography lineup (Interstellar -> Oppenheimer -> The Odyssey 2026) - hypothesis on timing"
+   ],
+   "queries_used": [
+    "oppenheimer edit (tiktok.com)"
+   ],
+   "notes": "Kept as weak; better served as an archival 'Manhattan Project' angle inside physics_genius_edits."
+  },
+  {
+   "id": "dune_paul_atreides",
+   "name": "Dune / Paul Atreides edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "dune",
+    "paul atreides",
+    "denis villeneuve",
+    "timothee chalamet",
+    "fremen"
+   ],
+   "summary": "Paul Atreides 'SILENCE' / Voice / Lisan al-Gaib scenes as aura edits. arca.cc (49.7K) got 1.1M (22x) and asxmble71 (now 408.1K) 18.9M on its first Paul edit, both 2024; lennyeditss 864.6K in 2025. Hypothesis: Dune: Part Three's release (scheduled for December 2026) should bring a fresh wave.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "arca.cc",
+     "role": "small_outperformer",
+     "niche_share": "some (film/TV edits: GoT, Walking Dead, Project Hail Mary)",
+     "probe": {
+      "followers": 49700,
+      "n": 30,
+      "median_views": 29950,
+      "median_views_per_follower": 0.6,
+      "share_over_100k": 0.2,
+      "share_over_followers": 0.3,
+      "posts_per_week": 0.7,
+      "window": [
+       "2026-01-16",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T04:01:32Z"
+     }
+    },
+    {
+     "handle": "asxmble71",
+     "role": "established",
+     "niche_share": "some (Marvel villains, Dune)",
+     "probe": {
+      "followers": 408100,
+      "n": 30,
+      "median_views": 563650,
+      "median_views_per_follower": 1.38,
+      "share_over_100k": 0.73,
+      "share_over_followers": 0.57,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-07-28",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T04:03:19Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@arca.cc/video/7446465688199318806",
+     "id": "7446465688199318806",
+     "handle": "arca.cc",
+     "posted": "2024-12-09",
+     "duration_s": 49,
+     "views": 1100000,
+     "likes": 188500,
+     "comments": 673,
+     "shares": 19300,
+     "saves": 35443,
+     "author_followers": 49700,
+     "author_videos": 103,
+     "author_verified": false,
+     "views_per_follower": 22.13,
+     "caption": "Wait til the end👀🐐 | fake everything | #dune2 #dune #duneedit #paulatreides #edit #fyp #foruyou |",
+     "hashtags": [
+      "dune2",
+      "dune",
+      "duneedit",
+      "paulatreides",
+      "edit",
+      "fyp",
+      "foruyou"
+     ],
+     "sound": {
+      "title": "originalljud",
+      "author": "arca",
+      "original": true,
+      "id": "7446465773683395350"
+     },
+     "fetched_at": "2026-11-28T03:56:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@asxmble71/video/7355583777567001889",
+     "id": "7355583777567001889",
+     "handle": "asxmble71",
+     "posted": "2024-04-08",
+     "duration_s": 64,
+     "views": 18900000,
+     "likes": 2100000,
+     "comments": 5925,
+     "shares": 59600,
+     "saves": 277751,
+     "author_followers": 408100,
+     "author_videos": 450,
+     "author_verified": false,
+     "views_per_follower": 46.31,
+     "caption": "First Paul Atreides Edit🔥 || Dune 2 was so peak Fr🐐 #dune2 #dune #paulatreides #dunemovie #fyp #foryoupage #viral #xbcyza ",
+     "hashtags": [
+      "dune2",
+      "dune",
+      "paulatreides",
+      "dunemovie",
+      "fyp",
+      "foryoupage",
+      "viral",
+      "xbcyza"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "ᗩ𝘀ͥ𝘅ͣ𝗺ͫ𝗯𝗹𝗲𝟳𝟭",
+      "original": true,
+      "id": "7355583818935388960"
+     },
+     "fetched_at": "2026-11-28T03:57:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lennyeditss/video/7527426315549543702",
+     "id": "7527426315549543702",
+     "handle": "lennyeditss",
+     "posted": "2025-07-15",
+     "duration_s": 60,
+     "views": 864600,
+     "likes": 105000,
+     "comments": 474,
+     "shares": 4883,
+     "saves": 19949,
+     "author_followers": 191300,
+     "author_videos": 349,
+     "author_verified": false,
+     "views_per_follower": 4.52,
+     "caption": "As Written. #paulatreides #paulatreidesedit #dune #duneparttwo #timotheechalamet #edit #fyp ",
+     "hashtags": [
+      "paulatreides",
+      "paulatreidesedit",
+      "dune",
+      "duneparttwo",
+      "timotheechalamet",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Lenny",
+      "original": true,
+      "id": "7527426340170025750"
+     },
+     "fetched_at": "2026-11-28T03:56:02Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ajmal_vfxedits/video/7512026593317948694",
+     "id": "7512026593317948694",
+     "handle": "ajmal_vfxedits",
+     "posted": "2025-06-04",
+     "duration_s": 30,
+     "views": 367800,
+     "likes": 32100,
+     "comments": 59,
+     "shares": 1018,
+     "saves": 3828,
+     "author_followers": 224200,
+     "author_videos": 828,
+     "author_verified": false,
+     "views_per_follower": 1.64,
+     "caption": "Silence - Paul Muad_dib Atreides Edit _ Dune _ FE_N - Travis Scott #atreides #paulatreides #paulatreidesedit #edit #fyp #foryou #viral #sohaibvfxedits ",
+     "hashtags": [
+      "atreides",
+      "paulatreides",
+      "paulatreidesedit",
+      "edit",
+      "fyp",
+      "foryou",
+      "viral",
+      "sohaibvfxedits"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝗔𝗷𝗺𝗮𝗹 𝗩𝗙𝗫 🎬",
+      "original": true,
+      "id": "7512026598913461014"
+     },
+     "fetched_at": "2026-11-28T03:56:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@dzqly/video/7348515942952897835",
+     "id": "7348515942952897835",
+     "handle": "dzqly",
+     "posted": "2024-03-20",
+     "duration_s": 74,
+     "views": 150900,
+     "likes": 21200,
+     "comments": 102,
+     "shares": 559,
+     "saves": 3917,
+     "author_followers": 288500,
+     "author_videos": 130,
+     "author_verified": false,
+     "views_per_follower": 0.52,
+     "caption": "SILENCE ‼️⏳| follow MY ALT: @Dzqly | #dune #dune2 #paulatreides #paulatreidesedit #lisanalgaib #timotheechalamet #zendaya | FAKE EVERYTHING | (ORIGINAL CONTENT)",
+     "hashtags": [
+      "dune",
+      "dune2",
+      "paulatreides",
+      "paulatreidesedit",
+      "lisanalgaib",
+      "timotheechalamet",
+      "zendaya"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "dzqly",
+      "original": true,
+      "id": "7348516113208281902"
+     },
+     "fetched_at": "2026-11-28T03:57:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "originalljud",
+     "author": "arca",
+     "seen_on": [
+      "https://www.tiktok.com/@arca.cc/video/7446465688199318806"
+     ]
+    },
+    {
+     "title": "Originalton",
+     "author": "ᗩ𝘀ͥ𝘅ͣ𝗺ͫ𝗯𝗹𝗲𝟳𝟭",
+     "seen_on": [
+      "https://www.tiktok.com/@asxmble71/video/7355583777567001889"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Lenny",
+     "seen_on": [
+      "https://www.tiktok.com/@lennyeditss/video/7527426315549543702"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝗔𝗷𝗺𝗮𝗹 𝗩𝗙𝗫 🎬",
+     "seen_on": [
+      "https://www.tiktok.com/@ajmal_vfxedits/video/7512026593317948694"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "dzqly",
+     "seen_on": [
+      "https://www.tiktok.com/@dzqly/video/7348515942952897835"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "The 'SILENCE' Voice moment is the anchor line; 'Wait til the end' captions",
+     "evidence": "observed",
+     "source": "captions of dzqly, micael.edit, arca.cc videos"
+    },
+    {
+     "aspect": "music",
+     "claim": "FE!N (Travis Scott), Yeat 'tell me' slowed + reverb",
+     "evidence": "observed",
+     "source": "captions of ajmal_vfxedits and micael.edit videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Dune films (Legendary / Warner Bros.)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": "Official trailers on YouTube are still copyrighted"
+    }
+   ],
+   "hashtags": [
+    "dune2",
+    "dune",
+    "duneedit",
+    "paulatreides",
+    "edit",
+    "fyp",
+    "foruyou",
+    "dunemovie",
+    "foryoupage",
+    "viral",
+    "xbcyza",
+    "paulatreidesedit",
+    "duneparttwo",
+    "timotheechalamet",
+    "atreides",
+    "foryou",
+    "sohaibvfxedits",
+    "lisanalgaib",
+    "zendaya"
+   ],
+   "competition": "Big film-edit accounts dominate (asxmble71, ajmal_vfxedits 224.2K, dzqly 288.5K). Hypothesis: crowded during release windows.",
+   "risks": [
+    "Studio claims, especially around a theatrical release",
+    "Saturation"
+   ],
+   "concept_seeds": [
+    "'Silence' Voice line cuts the music dead -> drop on the sandworm ride",
+    "Paul's arc in 3 bars: kneel (Part 1) -> SILENCE (Part 2) -> emperor (Part 3)",
+    "Spice-orange grade, letterboxed widescreen window (engine already supports letterbox styles)"
+   ],
+   "queries_used": [
+    "paul atreides edit dune (tiktok.com)"
+   ],
+   "notes": "Film IP: only viable with a claim-tolerant posting strategy."
+  },
+  {
+   "id": "mastermind_characters",
+   "name": "Genius / mastermind TV-film characters (Patrick Jane, Hans Landa, Gus Fring)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "patrick jane",
+    "the mentalist",
+    "hans landa",
+    "inglourious basterds",
+    "gus fring",
+    "sherlock"
+   ],
+   "summary": "'The bro is smart' edits of fictional masterminds. Patrick Jane (The Mentalist) is surging in Nov 2026: yhorikedits (180.3K) 2.4M, 1.4M, 1.3M in one week; focsy.vfx (36K) 258.3K and 218.3K; kesha_based_edits (673 followers) got 1.2M on Hans Landa. Partly a meme format ('she might be Patrick Jane'), so it may overlap the ironic slice.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "yhorikedits",
+     "role": "established",
+     "niche_share": "some (Patrick Jane run in Nov 2026)",
+     "probe": {
+      "followers": 180300,
+      "n": 30,
+      "median_views": 95850,
+      "median_views_per_follower": 0.53,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.37,
+      "posts_per_week": 12.9,
+      "window": [
+       "2026-11-11",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:00:23Z"
+     }
+    },
+    {
+     "handle": "focsy.vfx",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 36000,
+      "n": 30,
+      "median_views": 56800,
+      "median_views_per_follower": 1.58,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.63,
+      "posts_per_week": 2.8,
+      "window": [
+       "2026-09-13",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:56:20Z"
+     }
+    },
+    {
+     "handle": "kesha_based_edits",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 673,
+      "n": 21,
+      "median_views": 3504,
+      "median_views_per_follower": 5.21,
+      "share_over_100k": 0.14,
+      "share_over_followers": 0.9,
+      "posts_per_week": 0.6,
+      "window": [
+       "2025-07-10",
+       "2026-03-22"
+      ],
+      "fetched_at": "2026-11-28T03:54:23Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yhorikedits/video/7711056194265173281",
+     "id": "7711056194265173281",
+     "handle": "yhorikedits",
+     "posted": "2026-11-22",
+     "duration_s": 87,
+     "views": 2400000,
+     "likes": 358500,
+     "comments": 2515,
+     "shares": 13200,
+     "saves": 29138,
+     "author_followers": 180400,
+     "author_videos": 355,
+     "author_verified": false,
+     "views_per_follower": 13.3,
+     "caption": "Bro migh be Patrick Jane 😮‍💨🔥 || Patrick Jane Edit || Song: PANCADA - 4WIZZ || #patrickjane #thementalist #thementalistedit #patrickjaneedits #edit ",
+     "hashtags": [
+      "patrickjane",
+      "thementalist",
+      "thementalistedit",
+      "patrickjaneedits",
+      "edit"
+     ],
+     "sound": {
+      "title": "pancada - Slowed",
+      "author": "4WIZZ",
+      "original": false,
+      "id": "7686771562283091985"
+     },
+     "fetched_at": "2026-11-28T04:18:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@focsy.vfx/video/7693631676202650898",
+     "id": "7693631676202650898",
+     "handle": "focsy.vfx",
+     "posted": "2026-10-06",
+     "duration_s": 14,
+     "views": 258300,
+     "likes": 26900,
+     "comments": 740,
+     "shares": 2646,
+     "saves": 6108,
+     "author_followers": 36000,
+     "author_videos": 136,
+     "author_verified": false,
+     "views_per_follower": 7.17,
+     "caption": "You the main ATTRACTION!!! | Patrick jane edit | #patrickjane #patrickjaneedit #thementalist #mentalist #thementalistedit #simonbakeredit #simonbaker #viral​",
+     "hashtags": [
+      "patrickjane",
+      "patrickjaneedit",
+      "thementalist",
+      "mentalist",
+      "thementalistedit",
+      "simonbakeredit",
+      "simonbaker",
+      "viral"
+     ],
+     "sound": {
+      "title": "Undress Rehearsal (Hardtekk - Slowed)",
+      "author": "VXLTAGE",
+      "original": false,
+      "id": "7683712280437835793"
+     },
+     "fetched_at": "2026-11-28T04:07:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kesha_based_edits/video/7612224608997002513",
+     "id": "7612224608997002513",
+     "handle": "kesha_based_edits",
+     "posted": "2026-03-01",
+     "duration_s": 22,
+     "views": 1200000,
+     "likes": 77400,
+     "comments": 336,
+     "shares": 8451,
+     "saves": 17158,
+     "author_followers": 673,
+     "author_videos": 21,
+     "author_verified": false,
+     "views_per_follower": 1783.06,
+     "caption": "(проходной Эдит) #hanslanda #ingloriousbastard #edit #бесславныеубюдки  Hans Landa dark triad edit | inglorious bastards",
+     "hashtags": [
+      "hanslanda",
+      "ingloriousbastard",
+      "edit",
+      "бесславныеубюдки"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "KESHAWELLX3BASEDEDITS",
+      "original": true,
+      "id": "7612224845039848209"
+     },
+     "fetched_at": "2026-11-28T04:07:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kesha_based_edits/video/7560612979071323404",
+     "id": "7560612979071323404",
+     "handle": "kesha_based_edits",
+     "posted": "2025-10-13",
+     "duration_s": 11,
+     "views": 36100,
+     "likes": 3825,
+     "comments": 97,
+     "shares": 433,
+     "saves": 764,
+     "author_followers": 673,
+     "author_videos": 21,
+     "author_verified": false,
+     "views_per_follower": 53.64,
+     "caption": "Dark triad / / Gustavo Fring #edit #darktriad #fyp #breakingbad",
+     "hashtags": [
+      "darktriad",
+      "fyp",
+      "breakingbad"
+     ],
+     "sound": {
+      "title": "оригінальний аудіозапис – KESHAWELLX3BASEDEDITS",
+      "author": "KESHAWELLX3BASEDEDITS",
+      "original": true,
+      "id": "7560613003083795256"
+     },
+     "fetched_at": "2026-11-28T04:18:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "pancada - Slowed",
+     "author": "4WIZZ",
+     "seen_on": [
+      "https://www.tiktok.com/@yhorikedits/video/7711056194265173281"
+     ]
+    },
+    {
+     "title": "Undress Rehearsal (Hardtekk - Slowed)",
+     "author": "VXLTAGE",
+     "seen_on": [
+      "https://www.tiktok.com/@focsy.vfx/video/7693631676202650898"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "KESHAWELLX3BASEDEDITS",
+     "seen_on": [
+      "https://www.tiktok.com/@kesha_based_edits/video/7612224608997002513"
+     ]
+    },
+    {
+     "title": "оригінальний аудіозапис – KESHAWELLX3BASEDEDITS",
+     "author": "KESHAWELLX3BASEDEDITS",
+     "seen_on": [
+      "https://www.tiktok.com/@kesha_based_edits/video/7560612979071323404"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Slowed hardtekk/funk: PANCADA - Slowed, KIAT JUD DAY HARDTEKK, Undress Rehearsal (Hardtekk - Slowed)",
+     "evidence": "observed",
+     "source": "yhorikedits/focsy.vfx sound fields"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Meme captions transfer the character onto viewers ('The bro might be Patrick Jane')",
+     "evidence": "observed",
+     "source": "yhorikedits captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "The Mentalist (CBS/Warner Bros. TV), Inglourious Basterds (Universal/Weinstein), Breaking Bad (Sony)",
+     "url": "",
+     "permission": "restricted",
+     "licence": "rights-managed (hypothesis)",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "patrickjane",
+    "thementalist",
+    "thementalistedit",
+    "patrickjaneedits",
+    "edit",
+    "patrickjaneedit",
+    "mentalist",
+    "simonbakeredit",
+    "simonbaker",
+    "viral",
+    "hanslanda",
+    "ingloriousbastard",
+    "бесславныеубюдки",
+    "darktriad",
+    "fyp",
+    "breakingbad"
+   ],
+   "competition": "Large edit accounts jumped on Patrick Jane in Nov 2026 (yhorikedits, gigasethh-type accounts); hypothesis: short-lived spike.",
+   "risks": [
+    "All footage rights-managed",
+    "Trend may pass in weeks",
+    "Overlap with ironic/meme slice"
+   ],
+   "concept_seeds": [
+    "Patrick Jane cold read: 3 deductions, each on a snare, reveal on the drop",
+    "Hans Landa 'That's a bingo!' -> menace slow-burn",
+    "Mastermind tier list: Jane vs Landa vs Fring vs Lelouch"
+   ],
+   "queries_used": [
+    "(snowball from focsy.vfx / yhorikedits probes)"
+   ],
+   "notes": "Fictional-genius angle on the slice's 'intellect' theme."
+  },
+  {
+   "id": "socialist_statesmen_edits",
+   "name": "Socialist statesmen edits (Ho Chi Minh, Giap, Tito, Mao)",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "ho chi minh",
+    "vo nguyen giap",
+    "josip broz tito",
+    "mao zedong",
+    "socialism"
+   ],
+   "summary": "Statesman aura edits from a Marxist-Leninist account: Ho Chi Minh/Giap 711.1K and 518.7K, Tito 1.3M. Only one large account (411.6K followers, median views/follower 0.23), so there is no small-account evidence.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "kazakhmarxist",
+     "role": "established",
+     "niche_share": "most",
+     "probe": {
+      "followers": 411600,
+      "n": 30,
+      "median_views": 96650,
+      "median_views_per_follower": 0.23,
+      "share_over_100k": 0.5,
+      "share_over_followers": 0.23,
+      "posts_per_week": 1.3,
+      "window": [
+       "2026-06-06",
+       "2026-11-17"
+      ],
+      "fetched_at": "2026-11-28T03:49:35Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kazakhmarxist/video/7692703238482578708",
+     "id": "7692703238482578708",
+     "handle": "kazakhmarxist",
+     "posted": "2026-10-04",
+     "duration_s": 0,
+     "views": 711100,
+     "likes": 124900,
+     "comments": 2339,
+     "shares": 11000,
+     "saves": 14166,
+     "author_followers": 411600,
+     "author_videos": 1234,
+     "author_verified": false,
+     "views_per_follower": 1.73,
+     "caption": "#hochiminh #vonguyengiap #vietnam #socialism #kazakhmarxist ",
+     "hashtags": [
+      "hochiminh",
+      "vonguyengiap",
+      "vietnam",
+      "socialism",
+      "kazakhmarxist"
+     ],
+     "sound": {
+      "title": "BAIXO TECLAS 2 (Slowed)",
+      "author": "DJ Nexus8 & DJ ADIMA & -Prey & Tonzão",
+      "original": false,
+      "id": "7658017370388908048"
+     },
+     "fetched_at": "2026-11-28T04:08:38Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "BAIXO TECLAS 2 (Slowed)",
+     "author": "DJ Nexus8 & DJ ADIMA & -Prey & Tonzão",
+     "seen_on": [
+      "https://www.tiktok.com/@kazakhmarxist/video/7692703238482578708"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "BAIXO TECLAS 2 (Slowed) on the Ho Chi Minh edit; others original/speech audio",
+     "evidence": "observed",
+     "source": "sound field"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Archival newsreels (various state archives)",
+     "url": "",
+     "permission": "unclear",
+     "licence": "",
+     "notes": ""
+    }
+   ],
+   "hashtags": [
+    "hochiminh",
+    "vonguyengiap",
+    "vietnam",
+    "socialism",
+    "kazakhmarxist"
+   ],
+   "competition": "One dominant ideological account.",
+   "risks": [
+    "Ideological/propaganda content; glorifying authoritarian leaders",
+    "Platform political-content policy"
+   ],
+   "concept_seeds": [
+    "Dien Bien Phu 1954: map + Giap portrait, artillery hits on beats (neutral historical framing)"
+   ],
+   "queries_used": [
+    "(seed handle kazakhmarxist)"
+   ],
+   "notes": "Included for completeness; not recommended."
+  },
+  {
+   "id": "nasa_artemis_space",
+   "name": "NASA Artemis / space-mission edits",
+   "category": "corporate_intellectual",
+   "subjects": [
+    "nasa artemis",
+    "artemis ii",
+    "moon landing",
+    "sls"
+   ],
+   "summary": "Space-mission hype edits. Only evidence: thephysiksnerd's Artemis 3 explainer edit at 242.9K views (7.1x followers, Jan 2024). Search budget ran out before space-specific accounts could be found. Hypothesis: high potential because all NASA footage is reusable.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "thephysiksnerd",
+     "role": "small_outperformer",
+     "niche_share": "one video in this niche",
+     "probe": {
+      "followers": 34200,
+      "n": 29,
+      "median_views": 167800,
+      "median_views_per_follower": 4.91,
+      "share_over_100k": 0.55,
+      "share_over_followers": 0.72,
+      "posts_per_week": 0.2,
+      "window": [
+       "2023-04-13",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T03:49:51Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@thephysiksnerd/video/7328162469938056481",
+     "id": "7328162469938056481",
+     "handle": "thephysiksnerd",
+     "posted": "2024-01-25",
+     "duration_s": 60,
+     "views": 242900,
+     "likes": 13200,
+     "comments": 366,
+     "shares": 285,
+     "saves": 2573,
+     "author_followers": 34200,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 7.1,
+     "caption": "Artemis 3 is a planned space mission under NASA's Artemis program. It is expected to be the second manned mission of the Orion spacecraft and the first manned lunar landing since Apollo 17. #artemis#nasa#moon#space#physics#rocketscience#fyp#edit ",
+     "hashtags": [
+      "artemis",
+      "nasa",
+      "moon",
+      "space",
+      "physics",
+      "rocketscience",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "The Physics Nerd",
+      "original": true,
+      "id": "7328162550065941281"
+     },
+     "fetched_at": "2026-11-28T04:08:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "Originalton",
+     "author": "The Physics Nerd",
+     "seen_on": [
+      "https://www.tiktok.com/@thephysiksnerd/video/7328162469938056481"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Explainer caption ('Artemis 3 is a planned space mission under NASA's Artemis program...')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@thephysiksnerd/video/7328162469938056481"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NASA image and video library / NASA media usage guidelines",
+     "url": "https://www.nasa.gov/multimedia/guidelines/index.html",
+     "permission": "permitted",
+     "licence": "NASA media generally not copyrighted in the US; credit NASA; no implied endorsement; NASA insignia/logos are not public domain",
+     "notes": "Guidelines page fetched 2026-11-28 (URL not from search; read directly). Also bars implying NASA approval of AI-generated imagery and requires marking AI-generated products."
+    }
+   ],
+   "hashtags": [
+    "artemis",
+    "nasa",
+    "moon",
+    "space",
+    "physics",
+    "rocketscience",
+    "fyp",
+    "edit"
+   ],
+   "competition": "Unknown (not researched; search budget exhausted).",
+   "risks": [
+    "Must not imply NASA endorsement; no NASA insignia as branding",
+    "Overlaps with SpaceX/Starship (excluded company slice)"
+   ],
+   "concept_seeds": [
+    "SLS launch countdown: T-10 numbers on beats, ignition on the drop (NASA footage, permitted)",
+    "Apollo 11 -> Artemis split-screen 'we're going back'",
+    "Earthrise / Earthset stills with a slow-burn build"
+   ],
+   "queries_used": [],
+   "notes": "Footage-permission winner but not performance-evidenced; worth a dedicated search pass."
+  }
+ ]
+}

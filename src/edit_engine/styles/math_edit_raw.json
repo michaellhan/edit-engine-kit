@@ -1,0 +1,50 @@
+{
+  "name": "math_edit_raw",
+  "description": "math_edit variant: ungraded found-footage look (natural colour, light contrast), no vignette, plain hard cuts with few effects; the footage and song carry it.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.015,
+    "punch_scale": 1.06,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 0.6,
+    "flash_frames": 2,
+    "flash_color": "#ffffff",
+    "shake_px": 6,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.06,
+    "saturate": 1.0,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.0,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {"fontFamily": "Inter", "color": "#f2f2f0", "weight": 600, "size": 50, "accent": "#ffffff", "phrase": true, "emphasis": "bright", "shadow": "lift"},
+      "subtitle": {"fontFamily": "Oswald", "color": "#111111", "weight": 600, "size": 34, "box": "#EFE8D8", "tracking": 0.08},
+      "impact": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "case": "upper", "tracking": 0.14, "shadow": "glow"},
+      "title": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "tracking": 0.04, "shadow": "glow"},
+      "kinetic": {"fontFamily": "League Gothic", "color": "#f2f2f0", "weight": 400, "case": "upper", "tracking": 0.18, "shadow": "soft"},
+      "typewriter": {"fontFamily": "Inter", "color": "#e8e8e6", "weight": 500},
+      "drop": {"fontFamily": "Montserrat", "color": "#d9d9d9", "weight": 600, "opacity": 0.85, "tracking": 0.02, "shadow": "none"}
+    }
+  },
+  "audio": {
+    "bass_db": 3.0,
+    "target_lufs": -9.0
+  }
+}

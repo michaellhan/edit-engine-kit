@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edit-engine"
+version = "0.1.0"
+description = "Automated, beat-synchronized short-form video editing engine"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy>=1.26,<3",
+  "librosa>=0.10.2",
+  "soundfile>=0.12",
+  "scenedetect>=0.6.4",
+  "opencv-python>=4.9",  # scenedetect requires opencv-python; never install -headless alongside it
+  "pydantic>=2.6",
+  "python-dotenv>=1.0",
+  "google-genai>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+voice = ["demucs==4.1.0"]
+# transcription on this machine (Apple silicon only; the main setup sends whisper to the Mac mini). The kit's
+# setup.sh installs it. Keep in step with tools/remote/whisper-requirements.txt.
+whisper = ["mlx==0.32.5; sys_platform == 'darwin' and platform_machine == 'arm64'",
+           "mlx-whisper==0.4.3; sys_platform == 'darwin' and platform_machine == 'arm64'"]  # remake: separate a reference's song from its voice, isolate dialogue from scene music
+
+[project.scripts]
+edit-engine = "edit_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+edit_engine = ["styles/*.json", "templates/*.json", "avant/concepts/*.json", "music_catalog.json", "caption_styles/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "e2e: full pipeline render through Remotion (slow, needs node_modules)",
+  "gemini: live Gemini API calls (opt-in: needs GEMINI_API_KEY; uses a few calls)",
+]
+addopts = "-m 'not e2e and not gemini'"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

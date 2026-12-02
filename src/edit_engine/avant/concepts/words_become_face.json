@@ -1,0 +1,42 @@
+{
+ "name": "words_become_face",
+ "title": "WORDS BECOME THE FACE",
+ "logline": "He is made of what he said.",
+ "rules": [
+  {
+   "technique": "glyphs",
+   "where": {
+    "range": "post_drop",
+    "first": 1
+   },
+   "params": {
+    "cellW": 20,
+    "cellH": 31,
+    "resolveBeats": 2,
+    "scrollDiv": 1,
+    "gain": 2.6,
+    "ground": 0.2,
+    "spot": 0.72
+   }
+  },
+  {
+   "technique": "glyphs",
+   "where": {
+    "range": "post_drop",
+    "on_bars": true,
+    "min_frames": 24,
+    "skip_first": true,
+    "every": 4
+   },
+   "params": {
+    "cellW": 20,
+    "cellH": 31,
+    "resolveBeats": 1,
+    "scrollDiv": 1,
+    "gain": 2.6,
+    "ground": 0.2,
+    "spot": 0.72
+   }
+  }
+ ]
+}

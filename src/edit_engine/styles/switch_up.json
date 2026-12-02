@@ -1,0 +1,92 @@
+{
+  "name": "switch_up",
+  "description": "The switch-up (realizedsanth 'There can only be one Empire', 778K views, 1920x1080): a bait intro with the rival's own meme song, cut dead; the taunt line word by word on black in glowing condensed caps; a beat of silence, then the real song's drop on the hardest shot and a white blow-out; a montage of sharp, high-quality 16:9 footage cut every 1.5 beats on the drill bass, white frames on hits and black breaths on the bass gaps; cold, desaturated cinema grade with crushed shadows and a heavy vignette.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.12,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.95,
+    "flash_frames": 3,
+    "flash_color": "#f4f6f8",
+    "shake_px": 8,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.14,
+    "saturate": 0.72,
+    "brightness": 0.98,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#102a33",
+    "tintOpacity": 0.14,
+    "tintBlend": "soft-light",
+    "vignette": 0.32,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Bebas Neue",
+        "color": "#ffffff",
+        "weight": 400,
+        "size": 110,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "none",
+        "shadow": "glow"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 2.0,
+    "target_lufs": -9.0
+  }
+}

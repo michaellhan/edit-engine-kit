@@ -1,0 +1,14 @@
+{
+ "name": "palindrome",
+ "title": "PALINDROME",
+ "logline": "The ending is the beginning.",
+ "rules": [
+  {
+   "technique": "palindrome",
+   "where": {
+    "range": "post_drop"
+   },
+   "params": {}
+  }
+ ]
+}

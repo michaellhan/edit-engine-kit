@@ -1,0 +1,100 @@
+{
+  "name": "anime",
+  "description": "Anime AMV-style fan edit: character-driven, cut tight to the music's hits; saturated high-contrast grade, white flashes and short shakes on big impacts, zoom punches on hits, speed ramps into action frames, big bold kinetic type only for a lyric or a name. No talking-head quotes unless the show's own line is the hook.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.16,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 0.85,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 18,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.2,
+    "saturate": 1.35,
+    "brightness": 1.03,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#5b2bff",
+    "tintOpacity": 0.08,
+    "tintBlend": "soft-light",
+    "vignette": 0.32,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f0",
+        "weight": 500,
+        "size": 46,
+        "accent": "#ffffff",
+        "phrase": true,
+        "case": "upper",
+        "tracking": 0.06,
+        "emphasis": "bright",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.14,
+        "shadow": "glow"
+      },
+      "title": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 400,
+        "tracking": 0.04,
+        "shadow": "glow"
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none",
+        "strobe": true
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 3.0,
+    "target_lufs": -9.0
+  }
+}

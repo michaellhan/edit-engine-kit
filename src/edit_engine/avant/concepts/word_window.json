@@ -1,0 +1,37 @@
+{
+ "name": "word_window",
+ "title": "THE WORD IS THE WINDOW",
+ "logline": "Language is the only opening.",
+ "rules": [
+  {
+   "technique": "typeMask",
+   "where": {
+    "range": "pre_drop"
+   },
+   "params": {
+    "paper": "#ece6da",
+    "stretch": 3.4,
+    "maxHeight": 0.86,
+    "fit": 0.9,
+    "dive": 9,
+    "diveZoom": 120,
+    "hide": "caption,impact,subtitle"
+   }
+  },
+  {
+   "technique": "typeMask",
+   "where": {
+    "range": "post_drop",
+    "trim_end_bars": 1
+   },
+   "params": {
+    "mode": "downbeats",
+    "everyBars": 1,
+    "paper": "#080808",
+    "stretch": 3.4,
+    "maxHeight": 0.86,
+    "hold": 10
+   }
+  }
+ ]
+}

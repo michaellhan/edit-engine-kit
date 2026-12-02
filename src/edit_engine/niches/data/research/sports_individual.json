@@ -1,0 +1,4322 @@
+{
+ "slice": "sports_individual",
+ "niches": [
+  {
+   "id": "max_verstappen",
+   "name": "Max Verstappen aura edits",
+   "category": "sports",
+   "subjects": [
+    "max verstappen",
+    "red bull racing"
+   ],
+   "summary": "Short (15-35 s) Verstappen edits: interview line or radio message, then race/onboard footage on the beat. Several different small accounts get 10-170x their followers on Verstappen posts in 2026 (verified). Hypothesis: the 2026 'Max struggles / mad Max returns' storyline gives fresh hooks every race weekend.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "pilo.f1",
+     "role": "small_outperformer",
+     "niche_share": "some (Verstappen + Hamilton)",
+     "probe": {
+      "followers": 9361,
+      "n": 30,
+      "median_views": 170350,
+      "median_views_per_follower": 18.2,
+      "share_over_100k": 0.63,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-02-20",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:49:05Z"
+     }
+    },
+    {
+     "handle": "sarstappen",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 4780,
+      "n": 30,
+      "median_views": 14450,
+      "median_views_per_follower": 3.02,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.77,
+      "posts_per_week": 2.3,
+      "window": [
+       "2026-08-26",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:50:29Z"
+     }
+    },
+    {
+     "handle": "_mc.44_",
+     "role": "small_outperformer",
+     "niche_share": "some (multi-driver F1)",
+     "probe": {
+      "followers": 27100,
+      "n": 30,
+      "median_views": 161450,
+      "median_views_per_follower": 5.96,
+      "share_over_100k": 0.6,
+      "share_over_followers": 0.77,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-04-06",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:54:12Z"
+     }
+    },
+    {
+     "handle": "lestappenbest",
+     "role": "small_outperformer",
+     "niche_share": "some (multi-driver F1)",
+     "probe": {
+      "followers": 52400,
+      "n": 30,
+      "median_views": 40800,
+      "median_views_per_follower": 0.78,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.4,
+      "posts_per_week": 3.7,
+      "window": [
+       "2026-09-30",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:50:48Z"
+     }
+    },
+    {
+     "handle": "f1edits.ae",
+     "role": "established",
+     "niche_share": "some (all F1)",
+     "probe": {
+      "followers": 511500,
+      "n": 30,
+      "median_views": 249000,
+      "median_views_per_follower": 0.49,
+      "share_over_100k": 0.77,
+      "share_over_followers": 0.23,
+      "posts_per_week": 5.7,
+      "window": [
+       "2026-10-21",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:18Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@pilo.f1/video/7710961913596808480",
+     "id": "7710961913596808480",
+     "handle": "pilo.f1",
+     "posted": "2026-11-22",
+     "duration_s": 24,
+     "views": 1600000,
+     "likes": 307300,
+     "comments": 1307,
+     "shares": 31600,
+     "saves": 30515,
+     "author_followers": 9361,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 170.92,
+     "caption": "mad max returns one again 🦁 | #f1 #formula1 #f1edit #maxverstappen | verstappen interview las vegas, max verstappen interview edit",
+     "hashtags": [
+      "f1",
+      "formula1",
+      "f1edit",
+      "maxverstappen"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐏𝐈𝐋𝐎",
+      "original": true,
+      "id": "7710961944181754657"
+     },
+     "fetched_at": "2026-11-28T03:54:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@pilo.f1/video/7617061907291278624",
+     "id": "7617061907291278624",
+     "handle": "pilo.f1",
+     "posted": "2026-03-14",
+     "duration_s": 15,
+     "views": 633400,
+     "likes": 124700,
+     "comments": 665,
+     "shares": 11000,
+     "saves": 16337,
+     "author_followers": 9361,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 67.66,
+     "caption": "Seeing Max struggle doesn’t feel right man… | Max Verstappen Edit | China Sprint Race 2026 | #maxverstappen #formula1 #redbull #edit #mv1 ",
+     "hashtags": [
+      "maxverstappen",
+      "formula1",
+      "redbull",
+      "edit",
+      "mv1"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐏𝐈𝐋𝐎",
+      "original": true,
+      "id": "7617061946101107488"
+     },
+     "fetched_at": "2026-11-28T03:54:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sarstappen/video/7684338968204283156",
+     "id": "7684338968204283156",
+     "handle": "sarstappen",
+     "posted": "2026-09-11",
+     "duration_s": 24,
+     "views": 174700,
+     "likes": 44400,
+     "comments": 106,
+     "shares": 2710,
+     "saves": 10018,
+     "author_followers": 4780,
+     "author_videos": 297,
+     "author_verified": false,
+     "views_per_follower": 36.55,
+     "caption": "max are u, coming? #maxverstappen #mv3 #mv1 #maxverstappenedit scp @𝙚𝙡𝙤 @anela⁴ ⁸¹ tags @vx @Ameliaꨄ︎²²¹⁰ @darcy @v3rstapp3n★⁸¹ @doll 🎀 @yume ᨳଓ @londonf1x @yellowflagss @padvgreys ",
+     "hashtags": [
+      "maxverstappen",
+      "mv3",
+      "mv1",
+      "maxverstappenedit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sarah",
+      "original": true,
+      "id": "7684339025633233671"
+     },
+     "fetched_at": "2026-11-28T03:54:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@_mc.44_/video/7675152975307771168",
+     "id": "7675152975307771168",
+     "handle": "_mc.44_",
+     "posted": "2026-08-17",
+     "duration_s": 35,
+     "views": 2000000,
+     "likes": 381100,
+     "comments": 1592,
+     "shares": 34700,
+     "saves": 60442,
+     "author_followers": 27100,
+     "author_videos": 102,
+     "author_verified": false,
+     "views_per_follower": 73.8,
+     "caption": "Surely the best driver of all time. | Thanks for the 20k ! | #maxverstappen #formula1 #edit #thedutchlion #redbullracing ",
+     "hashtags": [
+      "maxverstappen",
+      "formula1",
+      "edit",
+      "thedutchlion",
+      "redbullracing"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "𝐌𝐂𝟒𝟒",
+      "original": true,
+      "id": "7675152989128051489"
+     },
+     "fetched_at": "2026-11-28T03:58:03Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lestappenbest/video/7695076361542651169",
+     "id": "7695076361542651169",
+     "handle": "lestappenbest",
+     "posted": "2026-10-10",
+     "duration_s": 16,
+     "views": 165400,
+     "likes": 34300,
+     "comments": 126,
+     "shares": 2010,
+     "saves": 5586,
+     "author_followers": 52400,
+     "author_videos": 379,
+     "author_verified": false,
+     "views_per_follower": 3.16,
+     "caption": "max verstappen on pole in singapore 😍😍😍 | 2 edits in a day | #f1 #formula1 #f1edit #singaporegp #maxverstappen ",
+     "hashtags": [
+      "f1",
+      "formula1",
+      "f1edit",
+      "singaporegp",
+      "maxverstappen"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "MCVL",
+      "original": true,
+      "id": "7695076381350103840"
+     },
+     "fetched_at": "2026-11-28T03:55:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@f1edits.ae/video/7705449872203287830",
+     "id": "7705449872203287830",
+     "handle": "f1edits.ae",
+     "posted": "2026-11-07",
+     "duration_s": 59,
+     "views": 1700000,
+     "likes": 318000,
+     "comments": 733,
+     "shares": 16100,
+     "saves": 34859,
+     "author_followers": 511500,
+     "author_videos": 550,
+     "author_verified": false,
+     "views_per_follower": 3.32,
+     "caption": "Where is Max?🫣 // #maxverstappen #brazil #f1 #f1edit #fyp ",
+     "hashtags": [
+      "maxverstappen",
+      "brazil",
+      "f1",
+      "f1edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐅𝟏 𝐄𝐃𝐈𝐓𝐒",
+      "original": true,
+      "id": "7705449896463076118"
+     },
+     "fetched_at": "2026-11-28T03:55:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "𝐏𝐈𝐋𝐎",
+     "seen_on": [
+      "https://www.tiktok.com/@pilo.f1/video/7710961913596808480",
+      "https://www.tiktok.com/@pilo.f1/video/7617061907291278624"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "sarah",
+     "seen_on": [
+      "https://www.tiktok.com/@sarstappen/video/7684338968204283156"
+     ]
+    },
+    {
+     "title": "son original",
+     "author": "𝐌𝐂𝟒𝟒",
+     "seen_on": [
+      "https://www.tiktok.com/@_mc.44_/video/7675152975307771168"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "MCVL",
+     "seen_on": [
+      "https://www.tiktok.com/@lestappenbest/video/7695076361542651169"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝐅𝟏 𝐄𝐃𝐈𝐓𝐒",
+     "seen_on": [
+      "https://www.tiktok.com/@f1edits.ae/video/7705449872203287830"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "opens on a Verstappen interview clip (Las Vegas interview) before the montage",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@pilo.f1/video/7710961913596808480"
+    },
+    {
+     "aspect": "structure",
+     "claim": "edits are pegged to the current race weekend (China Sprint 2026, Brazil comeback, Singapore pole)",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@pilo.f1/video/7617061907291278624 and https://www.tiktok.com/@lestappenbest/video/7695076361542651169"
+    },
+    {
+     "aspect": "music",
+     "claim": "every top video uses an 'original sound' uploaded by the editor (a re-uploaded song or remix), so the song title is hidden",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "footage",
+     "claim": "editors credit scene packs ('scp @...') and tag each other; footage is broadcast clips collected by scene-pack accounts",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@sarstappen/video/7684338968204283156"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "small editors' top posts run 15-35 s; the big account f1edits.ae runs 59 s",
+     "evidence": "verified",
+     "source": "probe duration_s"
+    },
+    {
+     "aspect": "text",
+     "claim": "trend formats are reused across drivers ('Love Me trend')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@f1edits.ae/video/7707062782566468886 (from profile top list)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Formula 1 (FOM) broadcast / F1 TV / official social footage",
+     "url": "https://www.formula1.com/en/toolbar/guidelines.html",
+     "permission": "restricted",
+     "licence": "F1 Guidelines: audio/video may be shared or embedded through platform features, but F1 does 'not permit the copying and reproduction' of it; using F1 rights for AI training/operation needs an express licence",
+     "notes": "Every F1 fan edit we probed is built from this footage. FOM sent DMCA notices for 2021 Abu Dhabi onboards (https://www.sportskeeda.com/f1/news-f1-reportedly-blocking-videos-showing-drivers-confusion-safety-car-restart-2021-season-finale) and cease-and-desists over broadcast footage and 'F1' in handles (https://www.motorsport.com/f1/news/the-growing-role-content-creators-play-in-the-formula-1-ecosystem/10738942/). The AI clause matters for an automated engine."
+    },
+    {
+     "name": "Red Bull Content Pool",
+     "url": "https://redbullmediahouse.com/en/red-bull-content-pool",
+     "permission": "unclear",
+     "licence": "described as free and rights-cleared for editorial and news use (registration)",
+     "notes": "Red Bull's own production portal warns not to download and edit Content Pool footage (https://productionpartnerportal.redbull.com/journey/post-production/rbmh-archive-footage-service): editorial-only, so not cleared for edits"
+    },
+    {
+     "name": "Team media sites (e.g. Mercedes-Benz media / Mercedes-AMG F1)",
+     "url": "https://media.mercedes-benz.com/en/article/1af834e6-efcd-409c-892b-a1155c95f9ea",
+     "permission": "unclear",
+     "licence": "a 2021 team release (search snippet) called its media assets 'rights-free for editorial use'; current Terms of Use not read",
+     "notes": "editorial use is not the same as a fan edit or a monetised account; ask the team press office before relying on it"
+    },
+    {
+     "name": "Wikimedia Commons: Category:Videos of Formula One",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_Formula_One",
+     "permission": "permitted",
+     "licence": "per file (CC or public domain); check each file page",
+     "notes": "tiny (about 11 files + 3 in a subcategory, e.g. '1963 Dutch Grand Prix.ogv', 'Red Bull Racing Pit Stop Practice.webm'): texture/B-roll only"
+    }
+   ],
+   "hashtags": [
+    "f1",
+    "formula1",
+    "f1edit",
+    "maxverstappen",
+    "redbull",
+    "edit",
+    "mv1",
+    "mv3",
+    "maxverstappenedit",
+    "thedutchlion",
+    "redbullracing",
+    "singaporegp",
+    "brazil",
+    "fyp"
+   ],
+   "competition": "Crowded: one big account (f1edits.ae, 511K) plus many small editors; small ones still break out (pilo.f1 9K followers, 1.6M views). Hypothesis: fandom rewards quick reaction edits after each GP.",
+   "risks": [
+    "FOM footage claims/takedowns; F1 guidelines forbid copying video and require a licence for AI use",
+    "song claims on re-uploaded 'original sound' audio",
+    "fandom toxicity (Max vs Lewis) in comments"
+   ],
+   "concept_seeds": [
+    "Post-race reaction edit within 12 h: his team-radio line as the hook, the decisive overtake landing on the drop",
+    "'Mad Max returns' arc: three seasons of title-clinching moments, slow-mo helmet close-up on the last bar",
+    "Verstappen vs 2026 rookies: older champion stare-down vs young pole-sitter cuts, quote -> drop",
+    "Interview deadpan line ('simply lovely') as a meme hook, then onboard lap on the beat"
+   ],
+   "queries_used": [
+    "verstappen edit (tiktok.com)",
+    "probe @pilo.f1 @sarstappen @lestappenbest @_mc.44_ @f1edits.ae"
+   ],
+   "notes": "f1edits.ae is in our reference set (docs/REFERENCES.md). sarstappen's audience is fangirl-leaning (captions), pilo.f1 is hype/aura-leaning."
+  },
+  {
+   "id": "lewis_hamilton",
+   "name": "Lewis Hamilton GOAT / Ferrari-era edits",
+   "category": "sports",
+   "subjects": [
+    "lewis hamilton",
+    "ferrari",
+    "mercedes"
+   ],
+   "summary": "'THE greatest driver' tribute edits mixing his Mercedes title years with the Ferrari era; small editors get 50-350x their followers on single posts (verified). Hypothesis: nostalgia for 2016-2020 plus Ferrari-era doubt makes emotional 'he is still the greatest' edits share well.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "pilo.f1",
+     "role": "small_outperformer",
+     "niche_share": "some (Hamilton + Verstappen)",
+     "probe": {
+      "followers": 9361,
+      "n": 30,
+      "median_views": 170350,
+      "median_views_per_follower": 18.2,
+      "share_over_100k": 0.63,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-02-20",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:49:05Z"
+     }
+    },
+    {
+     "handle": "_mc.44_",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 27100,
+      "n": 30,
+      "median_views": 161450,
+      "median_views_per_follower": 5.96,
+      "share_over_100k": 0.6,
+      "share_over_followers": 0.77,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-04-06",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:54:12Z"
+     }
+    },
+    {
+     "handle": "bela.films",
+     "role": "small_outperformer",
+     "niche_share": "some (5 videos; F1 + film)",
+     "probe": {
+      "followers": 16300,
+      "n": 5,
+      "median_views": 914500,
+      "median_views_per_follower": 56.1,
+      "share_over_100k": 0.8,
+      "share_over_followers": 0.8,
+      "posts_per_week": 0.1,
+      "window": [
+       "2024-07-09",
+       "2026-03-06"
+      ],
+      "fetched_at": "2026-11-28T03:49:27Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@pilo.f1/video/7627078704417525025",
+     "id": "7627078704417525025",
+     "handle": "pilo.f1",
+     "posted": "2026-04-10",
+     "duration_s": 17,
+     "views": 912000,
+     "likes": 134000,
+     "comments": 268,
+     "shares": 10400,
+     "saves": 21395,
+     "author_followers": 9361,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 97.43,
+     "caption": "His pole laps are so satisfying 🙏 | Lewis Hamilton X Worry Version 2👀 | #sirlewishamilton #lewishamiltonedit #formulaone #f1 #trendaudio ",
+     "hashtags": [
+      "sirlewishamilton",
+      "lewishamiltonedit",
+      "formulaone",
+      "f1",
+      "trendaudio"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐏𝐈𝐋𝐎",
+      "original": true,
+      "id": "7627078740849298209"
+     },
+     "fetched_at": "2026-11-28T03:55:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@pilo.f1/video/7692791038808722721",
+     "id": "7692791038808722721",
+     "handle": "pilo.f1",
+     "posted": "2026-10-04",
+     "duration_s": 17,
+     "views": 677100,
+     "likes": 111400,
+     "comments": 250,
+     "shares": 6782,
+     "saves": 15971,
+     "author_followers": 9361,
+     "author_videos": 36,
+     "author_verified": false,
+     "views_per_follower": 72.33,
+     "caption": "Lewis Hamilton - The Hammer. #lewishamilton #formulaone #lewishamiltonedit #f1 #f1edit ",
+     "hashtags": [
+      "lewishamilton",
+      "formulaone",
+      "lewishamiltonedit",
+      "f1",
+      "f1edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐏𝐈𝐋𝐎",
+      "original": true,
+      "id": "7692791068278098721"
+     },
+     "fetched_at": "2026-11-28T03:56:05Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@_mc.44_/video/7636506518241709334",
+     "id": "7636506518241709334",
+     "handle": "_mc.44_",
+     "posted": "2026-05-05",
+     "duration_s": 60,
+     "views": 1400000,
+     "likes": 222300,
+     "comments": 590,
+     "shares": 17700,
+     "saves": 28714,
+     "author_followers": 27100,
+     "author_videos": 102,
+     "author_verified": false,
+     "views_per_follower": 51.66,
+     "caption": "THE greatest driver, no debate | #sirlewishamilton #formula1 #mercedes #ferrari #f1edit ",
+     "hashtags": [
+      "sirlewishamilton",
+      "formula1",
+      "mercedes",
+      "ferrari",
+      "f1edit"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "𝐌𝐂𝟒𝟒",
+      "original": true,
+      "id": "7636506587636534038"
+     },
+     "fetched_at": "2026-11-28T03:58:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bela.films/video/7389468552807451934",
+     "id": "7389468552807451934",
+     "handle": "bela.films",
+     "posted": "2024-07-09",
+     "duration_s": 20,
+     "views": 5700000,
+     "likes": 877400,
+     "comments": 1667,
+     "shares": 60500,
+     "saves": 139785,
+     "author_followers": 16300,
+     "author_videos": 5,
+     "author_verified": false,
+     "views_per_follower": 349.69,
+     "caption": "ham szn . . .@Mercedes-AMG F1 @Formula 1  #lewishamilton #lewishamiltonedit #lewishamiltonedits #mercedes #lh44 #mercedesedit #f1 #formula1 #formulaone #formulaoneedit #viraledits #mercedesf1 #mercedesamg #sirlewishamilton #kendricklamar #kendricklamaredit #iamreincarnated #notlikeus #stargazing #silverstonegp #britishgp #grandprix ",
+     "hashtags": [
+      "lewishamilton",
+      "lewishamiltonedit",
+      "lewishamiltonedits",
+      "mercedes",
+      "lh44",
+      "mercedesedit",
+      "f1",
+      "formula1",
+      "formulaone",
+      "formulaoneedit",
+      "viraledits",
+      "mercedesf1",
+      "mercedesamg",
+      "sirlewishamilton",
+      "kendricklamar",
+      "kendricklamaredit",
+      "iamreincarnated",
+      "notlikeus",
+      "stargazing",
+      "silverstonegp",
+      "britishgp",
+      "grandprix"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "bela.films",
+      "original": true,
+      "id": "7389468652648581918"
+     },
+     "fetched_at": "2026-11-28T03:56:20Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "𝐏𝐈𝐋𝐎",
+     "seen_on": [
+      "https://www.tiktok.com/@pilo.f1/video/7627078704417525025",
+      "https://www.tiktok.com/@pilo.f1/video/7692791038808722721"
+     ]
+    },
+    {
+     "title": "son original",
+     "author": "𝐌𝐂𝟒𝟒",
+     "seen_on": [
+      "https://www.tiktok.com/@_mc.44_/video/7636506518241709334"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "bela.films",
+     "seen_on": [
+      "https://www.tiktok.com/@bela.films/video/7389468552807451934"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "pilo.f1 builds a series around one song ('Lewis Hamilton X Worry', 'Worry Version 2')",
+     "evidence": "observed",
+     "source": "captions in pilo.f1 profile top list (7627078704417525025, 7621146337194544417)"
+    },
+    {
+     "aspect": "structure",
+     "claim": "pole-lap edits ('His pole laps are so satisfying'): one qualifying lap cut to the beat",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@pilo.f1/video/7627078704417525025"
+    },
+    {
+     "aspect": "hook",
+     "claim": "team-radio quote as the opening line ('Hey, wake ur ass up', 2016 era)",
+     "evidence": "observed",
+     "source": "_mc.44_ profile top list, video 7674353063003458848"
+    },
+    {
+     "aspect": "grade",
+     "claim": "bela.films (5.7M on 16K followers) is a VFX/marketing editor: polished compositing rather than raw clips",
+     "evidence": "hypothesis",
+     "source": "bio 'editing, vfx, marketing' of @bela.films"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Formula 1 (FOM) broadcast / F1 TV / official social footage",
+     "url": "https://www.formula1.com/en/toolbar/guidelines.html",
+     "permission": "restricted",
+     "licence": "F1 Guidelines: audio/video may be shared or embedded through platform features, but F1 does 'not permit the copying and reproduction' of it; using F1 rights for AI training/operation needs an express licence",
+     "notes": "Every F1 fan edit we probed is built from this footage. FOM sent DMCA notices for 2021 Abu Dhabi onboards (https://www.sportskeeda.com/f1/news-f1-reportedly-blocking-videos-showing-drivers-confusion-safety-car-restart-2021-season-finale) and cease-and-desists over broadcast footage and 'F1' in handles (https://www.motorsport.com/f1/news/the-growing-role-content-creators-play-in-the-formula-1-ecosystem/10738942/). The AI clause matters for an automated engine."
+    },
+    {
+     "name": "Team media sites (e.g. Mercedes-Benz media / Mercedes-AMG F1)",
+     "url": "https://media.mercedes-benz.com/en/article/1af834e6-efcd-409c-892b-a1155c95f9ea",
+     "permission": "unclear",
+     "licence": "a 2021 team release (search snippet) called its media assets 'rights-free for editorial use'; current Terms of Use not read",
+     "notes": "editorial use is not the same as a fan edit or a monetised account; ask the team press office before relying on it"
+    },
+    {
+     "name": "Wikimedia Commons: Category:Videos of Formula One",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_Formula_One",
+     "permission": "permitted",
+     "licence": "per file (CC or public domain); check each file page",
+     "notes": "tiny (about 11 files + 3 in a subcategory, e.g. '1963 Dutch Grand Prix.ogv', 'Red Bull Racing Pit Stop Practice.webm'): texture/B-roll only"
+    }
+   ],
+   "hashtags": [
+    "sirlewishamilton",
+    "lewishamiltonedit",
+    "formulaone",
+    "f1",
+    "trendaudio",
+    "lewishamilton",
+    "f1edit",
+    "formula1",
+    "mercedes",
+    "ferrari",
+    "lewishamiltonedits",
+    "lh44",
+    "mercedesedit",
+    "formulaoneedit",
+    "viraledits",
+    "mercedesf1",
+    "mercedesamg",
+    "kendricklamar",
+    "kendricklamaredit",
+    "iamreincarnated",
+    "notlikeus",
+    "stargazing",
+    "silverstonegp",
+    "britishgp",
+    "grandprix"
+   ],
+   "competition": "Many fan editors; the same multi-driver small accounts (pilo.f1, _mc.44_) cover him. bela.films shows a single polished edit can reach 5.7M.",
+   "risks": [
+    "FOM claims",
+    "music claims",
+    "fan wars"
+   ],
+   "concept_seeds": [
+    "Seven titles in 20 s: one shot per title year, each landing on a downbeat, ending on the Ferrari red reveal",
+    "Pole-lap edit: one full qualifying lap, sector times as on-screen text, cut on kicks",
+    "'Still I rise' quote -> drop on his first Ferrari podium celebration"
+   ],
+   "queries_used": [
+    "lewis hamilton edit f1edit (tiktok.com)",
+    "probe @pilo.f1 @_mc.44_ @bela.films"
+   ],
+   "notes": "bela.films is in our reference set (docs/REFERENCES.md); its 2024 videos are older than 2026 but the account is tiny."
+  },
+  {
+   "id": "charles_leclerc",
+   "name": "Charles Leclerc fan edits (Ferrari heartthrob)",
+   "category": "sports",
+   "subjects": [
+    "charles leclerc",
+    "ferrari"
+   ],
+   "summary": "Fan-girl leaning Leclerc edits (looks, birthday, 'that water bottle') rather than pure aura; veyroeditz has a 1M median on 14.5K followers (verified), but its posts are 2025 to May 2026 and it is the only small Leclerc editor probed, hence moderate. Note the audience is different from hype edits: softer songs, face close-ups (hypothesis).",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "veyroeditz",
+     "role": "small_outperformer",
+     "niche_share": "most (Leclerc)",
+     "probe": {
+      "followers": 14500,
+      "n": 15,
+      "median_views": 1000000,
+      "median_views_per_follower": 68.97,
+      "share_over_100k": 0.8,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.2,
+      "window": [
+       "2025-03-19",
+       "2026-05-19"
+      ],
+      "fetched_at": "2026-11-28T03:51:37Z"
+     }
+    },
+    {
+     "handle": "bela.films",
+     "role": "small_outperformer",
+     "niche_share": "one video",
+     "probe": {
+      "followers": 16300,
+      "n": 5,
+      "median_views": 914500,
+      "median_views_per_follower": 56.1,
+      "share_over_100k": 0.8,
+      "share_over_followers": 0.8,
+      "posts_per_week": 0.1,
+      "window": [
+       "2024-07-09",
+       "2026-03-06"
+      ],
+      "fetched_at": "2026-11-28T03:49:27Z"
+     }
+    },
+    {
+     "handle": "f1edits.ae",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 511500,
+      "n": 30,
+      "median_views": 249000,
+      "median_views_per_follower": 0.49,
+      "share_over_100k": 0.77,
+      "share_over_followers": 0.23,
+      "posts_per_week": 5.7,
+      "window": [
+       "2026-10-21",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:18Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@veyroeditz/video/7540492885293124882",
+     "id": "7540492885293124882",
+     "handle": "veyroeditz",
+     "posted": "2025-08-20",
+     "duration_s": 18,
+     "views": 8700000,
+     "likes": 1100000,
+     "comments": 2581,
+     "shares": 162400,
+     "saves": 176251,
+     "author_followers": 14500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 600.0,
+     "caption": "that damn water bottle 🫦 // cc : @16chleclerc | #charlesleclerc #charlesleclercedit #charlesleclerc16 #cl16 #ferrari ",
+     "hashtags": [
+      "charlesleclerc",
+      "charlesleclercedit",
+      "charlesleclerc16",
+      "cl16",
+      "ferrari"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴠᴇʏʀᴏᴇᴅɪᴛᴢ",
+      "original": true,
+      "id": "7540492929803094800"
+     },
+     "fetched_at": "2026-11-28T03:56:34Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@veyroeditz/video/7561944232974404872",
+     "id": "7561944232974404872",
+     "handle": "veyroeditz",
+     "posted": "2025-10-16",
+     "duration_s": 18,
+     "views": 5000000,
+     "likes": 857100,
+     "comments": 1211,
+     "shares": 73300,
+     "saves": 120120,
+     "author_followers": 14500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 344.83,
+     "caption": "charles has a goated birthday month // happy birthday!! ❤️ cc : @16chleclerc | #charlesleclerc #charlesleclercedit #ferrari #edit #fyp ",
+     "hashtags": [
+      "charlesleclerc",
+      "charlesleclercedit",
+      "ferrari",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴠᴇʏʀᴏᴇᴅɪᴛᴢ",
+      "original": true,
+      "id": "7561944268341857044"
+     },
+     "fetched_at": "2026-11-28T03:56:52Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@veyroeditz/video/7495938952906411270",
+     "id": "7495938952906411270",
+     "handle": "veyroeditz",
+     "posted": "2025-04-22",
+     "duration_s": 21,
+     "views": 3600000,
+     "likes": 521700,
+     "comments": 975,
+     "shares": 40800,
+     "saves": 84103,
+     "author_followers": 14500,
+     "author_videos": 16,
+     "author_verified": false,
+     "views_per_follower": 248.28,
+     "caption": "bubblegum // #charlesleclerc #charlesleclercedit #charlesleclerc16 #cl16 #ferrari #formula1 #f1 #f1drivers #edit #fyp #foryou #foryoupage ",
+     "hashtags": [
+      "charlesleclerc",
+      "charlesleclercedit",
+      "charlesleclerc16",
+      "cl16",
+      "ferrari",
+      "formula1",
+      "f1",
+      "f1drivers",
+      "edit",
+      "fyp",
+      "foryou",
+      "foryoupage"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᴠᴇʏʀᴏᴇᴅɪᴛᴢ",
+      "original": true,
+      "id": "7495938963651595014"
+     },
+     "fetched_at": "2026-11-28T03:59:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@bela.films/video/7407363386113117483",
+     "id": "7407363386113117483",
+     "handle": "bela.films",
+     "posted": "2024-08-26",
+     "duration_s": 40,
+     "views": 914500,
+     "likes": 146200,
+     "comments": 568,
+     "shares": 13200,
+     "saves": 30334,
+     "author_followers": 16300,
+     "author_videos": 5,
+     "author_verified": false,
+     "views_per_follower": 56.1,
+     "caption": "Charles Leclerc: Better Late Than Never #leclerc #charlesleclerc #ferrari #richamiri #f1 #f1edit #onecall #ferrarif1 #edit #cinematic",
+     "hashtags": [
+      "leclerc",
+      "charlesleclerc",
+      "ferrari",
+      "richamiri",
+      "f1",
+      "f1edit",
+      "onecall",
+      "ferrarif1",
+      "edit",
+      "cinematic"
+     ],
+     "sound": {
+      "title": "original sound - Béla David",
+      "author": "bela.films",
+      "original": true,
+      "id": "7407363266281835307"
+     },
+     "fetched_at": "2026-11-28T03:57:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "ᴠᴇʏʀᴏᴇᴅɪᴛᴢ",
+     "seen_on": [
+      "https://www.tiktok.com/@veyroeditz/video/7540492885293124882",
+      "https://www.tiktok.com/@veyroeditz/video/7561944232974404872",
+      "https://www.tiktok.com/@veyroeditz/video/7495938952906411270"
+     ]
+    },
+    {
+     "title": "original sound - Béla David",
+     "author": "bela.films",
+     "seen_on": [
+      "https://www.tiktok.com/@bela.films/video/7407363386113117483"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "lowercase, flirty captions ('how is he so good looking', 'bubblegum') and creator credits ('cc : @16chleclerc')",
+     "evidence": "observed",
+     "source": "captions in veyroeditz profile top list"
+    },
+    {
+     "aspect": "footage",
+     "claim": "off-track footage (paddock, interviews, water-bottle moment) matters more than racing",
+     "evidence": "hypothesis",
+     "source": "caption of https://www.tiktok.com/@veyroeditz/video/7540492885293124882"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "made in After Effects ('after effects 2026' in bio)",
+     "evidence": "observed",
+     "source": "bio of @veyroeditz"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Formula 1 (FOM) broadcast / F1 TV / official social footage",
+     "url": "https://www.formula1.com/en/toolbar/guidelines.html",
+     "permission": "restricted",
+     "licence": "F1 Guidelines: audio/video may be shared or embedded through platform features, but F1 does 'not permit the copying and reproduction' of it; using F1 rights for AI training/operation needs an express licence",
+     "notes": "Every F1 fan edit we probed is built from this footage. FOM sent DMCA notices for 2021 Abu Dhabi onboards (https://www.sportskeeda.com/f1/news-f1-reportedly-blocking-videos-showing-drivers-confusion-safety-car-restart-2021-season-finale) and cease-and-desists over broadcast footage and 'F1' in handles (https://www.motorsport.com/f1/news/the-growing-role-content-creators-play-in-the-formula-1-ecosystem/10738942/). The AI clause matters for an automated engine."
+    },
+    {
+     "name": "Team media sites (e.g. Mercedes-Benz media / Mercedes-AMG F1)",
+     "url": "https://media.mercedes-benz.com/en/article/1af834e6-efcd-409c-892b-a1155c95f9ea",
+     "permission": "unclear",
+     "licence": "a 2021 team release (search snippet) called its media assets 'rights-free for editorial use'; current Terms of Use not read",
+     "notes": "editorial use is not the same as a fan edit or a monetised account; ask the team press office before relying on it"
+    }
+   ],
+   "hashtags": [
+    "charlesleclerc",
+    "charlesleclercedit",
+    "charlesleclerc16",
+    "cl16",
+    "ferrari",
+    "edit",
+    "fyp",
+    "formula1",
+    "f1",
+    "f1drivers",
+    "foryou",
+    "foryoupage",
+    "leclerc",
+    "richamiri",
+    "f1edit",
+    "onecall",
+    "ferrarif1",
+    "cinematic"
+   ],
+   "competition": "Big fan-girl edit community (many Leclerc editor accounts in search results); veyroeditz posts rarely (0.2/week) but each post lands.",
+   "risks": [
+    "FOM claims",
+    "thirst-edit framing may not fit an 'aura' brand",
+    "posting cadence of top account is low: hard to tell if a new account can repeat it"
+   ],
+   "concept_seeds": [
+    "Monaco home-hero edit: childhood karting photo -> 2024 Monaco win, slow song, slow-mo tears on the drop",
+    "Ferrari tifosi roar edit: Monza crowd audio as the hook, then his win",
+    "'Birthday month' edit format each October (observed seasonal hook)"
+   ],
+   "queries_used": [
+    "leclerc edit (tiktok.com)",
+    "probe @veyroeditz @bela.films"
+   ],
+   "notes": "@vfxlerc and @leclerc.fx were found by search; vfxlerc failed in the probe (yt-dlp returned no playlist), leclerc.fx is tiny/inactive."
+  },
+  {
+   "id": "kimi_antonelli",
+   "name": "Kimi Antonelli rise edits (2026 champion per captions)",
+   "category": "sports",
+   "subjects": [
+    "kimi antonelli",
+    "mercedes"
+   ],
+   "summary": "Edits celebrating Antonelli; a _mc.44_ caption calls him 'the youngest ever champion of THE WORLD' (observed, not independently checked). A new young champion is a fresh subject with fewer established editors (hypothesis).",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "_mc.44_",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 27100,
+      "n": 30,
+      "median_views": 161450,
+      "median_views_per_follower": 5.96,
+      "share_over_100k": 0.6,
+      "share_over_followers": 0.77,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-04-06",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:54:12Z"
+     }
+    },
+    {
+     "handle": "lestappenbest",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 52400,
+      "n": 30,
+      "median_views": 40800,
+      "median_views_per_follower": 0.78,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.4,
+      "posts_per_week": 3.7,
+      "window": [
+       "2026-09-30",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:50:48Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@_mc.44_/video/7704310560879398177",
+     "id": "7704310560879398177",
+     "handle": "_mc.44_",
+     "posted": "2026-11-04",
+     "duration_s": 60,
+     "views": 1100000,
+     "likes": 229800,
+     "comments": 566,
+     "shares": 21800,
+     "saves": 31376,
+     "author_followers": 27100,
+     "author_videos": 102,
+     "author_verified": false,
+     "views_per_follower": 40.59,
+     "caption": "FORZA KIMI 🇮🇹 | Antonelli is the youngest ever champion of THE WORLD ! | #kimiantonelli #mercedes #formulaone #forzakimi #F12026 ",
+     "hashtags": [
+      "kimiantonelli",
+      "mercedes",
+      "formulaone",
+      "forzakimi",
+      "f12026"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "𝐌𝐂𝟒𝟒",
+      "original": true,
+      "id": "7704310576658402080"
+     },
+     "fetched_at": "2026-11-28T03:56:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lestappenbest/video/7703689355063299361",
+     "id": "7703689355063299361",
+     "handle": "lestappenbest",
+     "posted": "2026-11-02",
+     "duration_s": 20,
+     "views": 237100,
+     "likes": 48600,
+     "comments": 159,
+     "shares": 2994,
+     "saves": 6327,
+     "author_followers": 52400,
+     "author_videos": 379,
+     "author_verified": false,
+     "views_per_follower": 4.52,
+     "caption": "Kimi Antonelli. | ib: le @𝐔𝐅𝐔𝐊 | #f1 #formula1 #f1edit #f1tiktok #kimiantonelli ",
+     "hashtags": [
+      "f1",
+      "formula1",
+      "f1edit",
+      "f1tiktok",
+      "kimiantonelli"
+     ],
+     "sound": {
+      "title": "Originalton",
+      "author": "MCVL",
+      "original": true,
+      "id": "7703689405152955169"
+     },
+     "fetched_at": "2026-11-28T03:56:51Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "son original",
+     "author": "𝐌𝐂𝟒𝟒",
+     "seen_on": [
+      "https://www.tiktok.com/@_mc.44_/video/7704310560879398177"
+     ]
+    },
+    {
+     "title": "Originalton",
+     "author": "MCVL",
+     "seen_on": [
+      "https://www.tiktok.com/@lestappenbest/video/7703689355063299361"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Italian-flag hook text ('FORZA KIMI')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@_mc.44_/video/7704310560879398177"
+    },
+    {
+     "aspect": "footage",
+     "claim": "editors borrow from each other ('ib: le @UFUK' = inspired by)",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@lestappenbest/video/7703689355063299361"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Formula 1 (FOM) broadcast / F1 TV / official social footage",
+     "url": "https://www.formula1.com/en/toolbar/guidelines.html",
+     "permission": "restricted",
+     "licence": "F1 Guidelines: audio/video may be shared or embedded through platform features, but F1 does 'not permit the copying and reproduction' of it; using F1 rights for AI training/operation needs an express licence",
+     "notes": "Every F1 fan edit we probed is built from this footage. FOM sent DMCA notices for 2021 Abu Dhabi onboards (https://www.sportskeeda.com/f1/news-f1-reportedly-blocking-videos-showing-drivers-confusion-safety-car-restart-2021-season-finale) and cease-and-desists over broadcast footage and 'F1' in handles (https://www.motorsport.com/f1/news/the-growing-role-content-creators-play-in-the-formula-1-ecosystem/10738942/). The AI clause matters for an automated engine."
+    },
+    {
+     "name": "Team media sites (e.g. Mercedes-Benz media / Mercedes-AMG F1)",
+     "url": "https://media.mercedes-benz.com/en/article/1af834e6-efcd-409c-892b-a1155c95f9ea",
+     "permission": "unclear",
+     "licence": "a 2021 team release (search snippet) called its media assets 'rights-free for editorial use'; current Terms of Use not read",
+     "notes": "editorial use is not the same as a fan edit or a monetised account; ask the team press office before relying on it"
+    }
+   ],
+   "hashtags": [
+    "kimiantonelli",
+    "mercedes",
+    "formulaone",
+    "forzakimi",
+    "f12026",
+    "f1",
+    "formula1",
+    "f1edit",
+    "f1tiktok"
+   ],
+   "competition": "Only multi-driver accounts seen; no dedicated small Antonelli editor probed (search budget ran out). Hypothesis: early-mover room.",
+   "risks": [
+    "FOM claims",
+    "title claim comes from a fan caption; verify before using it on screen"
+   ],
+   "concept_seeds": [
+    "Teen karting -> F1 champion in 20 s, age counter as on-screen text",
+    "'The seat': Hamilton leaves Mercedes -> Antonelli inherits it -> title, three acts",
+    "Italian anthem swell as the drop over the championship-winning finish"
+   ],
+   "queries_used": [
+    "kimi antonelli edit (tiktok.com)",
+    "probe @_mc.44_ @lestappenbest"
+   ],
+   "notes": "Only two probed videos; evidence is moderate because the accounts are multi-driver."
+  },
+  {
+   "id": "f1_nostalgia_eras",
+   "name": "F1 nostalgia-era edits (Alonso 2010-12, Rosberg 2016)",
+   "category": "sports",
+   "subjects": [
+    "fernando alonso",
+    "nico rosberg",
+    "f1 history"
+   ],
+   "summary": "Edits of past seasons and older drivers (Alonso's Ferrari years, Rosberg's 2016 title) by vett5l_ (17.4K followers, up to 408K views, verified). Hypothesis: era nostalgia ('2010-2012>>>') is less crowded than current drivers and pairs well with archive footage.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "vett5l_",
+     "role": "small_outperformer",
+     "niche_share": "most (F1 drivers, some cars)",
+     "probe": {
+      "followers": 17400,
+      "n": 30,
+      "median_views": 20950,
+      "median_views_per_follower": 1.2,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.6,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-07-18",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:51:05Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vett5l_/video/7666465809056992532",
+     "id": "7666465809056992532",
+     "handle": "vett5l_",
+     "posted": "2026-07-25",
+     "duration_s": 37,
+     "views": 408800,
+     "likes": 87300,
+     "comments": 1561,
+     "shares": 10300,
+     "saves": 14736,
+     "author_followers": 17400,
+     "author_videos": 513,
+     "author_verified": false,
+     "views_per_follower": 23.49,
+     "caption": "#VETT5L || Por solo 33 (Scene Pack: @Dromodf) || #FA14 #fernandoalonso #33 #fyp ",
+     "hashtags": [
+      "vett5l",
+      "fa14",
+      "fernandoalonso",
+      "33",
+      "fyp"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "𝐕𝐄𝐓𝐓5𝐋_",
+      "original": true,
+      "id": "7666465859187051284"
+     },
+     "fetched_at": "2026-11-28T03:57:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vett5l_/video/7671287087416610068",
+     "id": "7671287087416610068",
+     "handle": "vett5l_",
+     "posted": "2026-08-07",
+     "duration_s": 20,
+     "views": 217400,
+     "likes": 29700,
+     "comments": 140,
+     "shares": 2923,
+     "saves": 6563,
+     "author_followers": 17400,
+     "author_videos": 513,
+     "author_verified": false,
+     "views_per_follower": 12.49,
+     "caption": "#VETT5L || Fernando Alonso 2010-2012>>> || #FA14 #fernandoalonso #ferrari #fyp ",
+     "hashtags": [
+      "vett5l",
+      "fa14",
+      "fernandoalonso",
+      "ferrari",
+      "fyp"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "𝐕𝐄𝐓𝐓5𝐋_",
+      "original": true,
+      "id": "7671287118977534741"
+     },
+     "fetched_at": "2026-11-28T03:57:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@vett5l_/video/7663867692742528277",
+     "id": "7663867692742528277",
+     "handle": "vett5l_",
+     "posted": "2026-07-18",
+     "duration_s": 25,
+     "views": 202500,
+     "likes": 28800,
+     "comments": 96,
+     "shares": 2617,
+     "saves": 6507,
+     "author_followers": 17400,
+     "author_videos": 513,
+     "author_verified": false,
+     "views_per_follower": 11.64,
+     "caption": "#VETT5L || Rosberg vibes>>> || #NR6 #nicorosberg #mercedes #2016 ",
+     "hashtags": [
+      "vett5l",
+      "nr6",
+      "nicorosberg",
+      "mercedes",
+      "2016"
+     ],
+     "sound": {
+      "title": "som original",
+      "author": "𝐕𝐄𝐓𝐓5𝐋_",
+      "original": true,
+      "id": "7663867753040710407"
+     },
+     "fetched_at": "2026-11-28T03:59:25Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "som original",
+     "author": "𝐕𝐄𝐓𝐓5𝐋_",
+     "seen_on": [
+      "https://www.tiktok.com/@vett5l_/video/7666465809056992532",
+      "https://www.tiktok.com/@vett5l_/video/7671287087416610068",
+      "https://www.tiktok.com/@vett5l_/video/7663867692742528277"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "footage",
+     "claim": "scene packs credited to @Dromodf",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@vett5l_/video/7666465809056992532"
+    },
+    {
+     "aspect": "text",
+     "claim": "signature tag '#VETT5L ||' plus driver number hashtags (#FA14, #NR6)",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "structure",
+     "claim": "the edit's title is an era ('Fernando Alonso 2010-2012>>>', 'Rosberg vibes>>>')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@vett5l_/video/7671287087416610068"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Formula 1 (FOM) broadcast / F1 TV / official social footage",
+     "url": "https://www.formula1.com/en/toolbar/guidelines.html",
+     "permission": "restricted",
+     "licence": "F1 Guidelines: audio/video may be shared or embedded through platform features, but F1 does 'not permit the copying and reproduction' of it; using F1 rights for AI training/operation needs an express licence",
+     "notes": "Every F1 fan edit we probed is built from this footage. FOM sent DMCA notices for 2021 Abu Dhabi onboards (https://www.sportskeeda.com/f1/news-f1-reportedly-blocking-videos-showing-drivers-confusion-safety-car-restart-2021-season-finale) and cease-and-desists over broadcast footage and 'F1' in handles (https://www.motorsport.com/f1/news/the-growing-role-content-creators-play-in-the-formula-1-ecosystem/10738942/). The AI clause matters for an automated engine."
+    },
+    {
+     "name": "Wikimedia Commons: Category:Videos of Formula One",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_Formula_One",
+     "permission": "permitted",
+     "licence": "per file (CC or public domain); check each file page",
+     "notes": "tiny (about 11 files + 3 in a subcategory, e.g. '1963 Dutch Grand Prix.ogv', 'Red Bull Racing Pit Stop Practice.webm'): texture/B-roll only"
+    }
+   ],
+   "hashtags": [
+    "vett5l",
+    "fa14",
+    "fernandoalonso",
+    "33",
+    "fyp",
+    "ferrari",
+    "nr6",
+    "nicorosberg",
+    "mercedes",
+    "2016"
+   ],
+   "competition": "One small account probed doing this well; the 'El Plan' Alonso meme is a large separate meme format (search results).",
+   "risks": [
+    "FOM claims on archive footage too",
+    "narrow audience"
+   ],
+   "concept_seeds": [
+    "Alonso 'El Plan' meme turned aura: 2005-06 titles -> 2010 heartbreak -> 2023 podiums, ending on 'El Plan' text",
+    "Rosberg 2016: retirement announcement audio as the hook, title-deciding lap on the drop",
+    "Senna 'Rain Master' Monaco edit (search shows Senna edits with 100K+ likes; not probed)"
+   ],
+   "queries_used": [
+    "fernando alonso edit el plan (tiktok.com)",
+    "senna edit aura (tiktok.com)",
+    "probe @vett5l_"
+   ],
+   "notes": "Senna/Prost legacy edits were found in search (e.g. https://www.tiktok.com/@ethanflry/video/7467936644344089888) but not probed, so they are only mentioned here."
+  },
+  {
+   "id": "gervonta_davis",
+   "name": "Gervonta 'Tank' Davis knockout edits",
+   "category": "sports",
+   "subjects": [
+    "gervonta davis",
+    "tank davis",
+    "boxing"
+   ],
+   "summary": "Short (11-32 s) Tank Davis edits (knockouts, training) are the most repeatable boxing niche: yyah1rr has a 434.6K median on 27.8K followers, and several unrelated tiny accounts have 1-4M-view Tank edits (verified).",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "yyah1rr",
+     "role": "small_outperformer",
+     "niche_share": "most (Tank Davis)",
+     "probe": {
+      "followers": 27800,
+      "n": 30,
+      "median_views": 434600,
+      "median_views_per_follower": 15.63,
+      "share_over_100k": 0.83,
+      "share_over_followers": 0.93,
+      "posts_per_week": 3.8,
+      "window": [
+       "2026-10-03",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:48:28Z"
+     }
+    },
+    {
+     "handle": "natediazedits6",
+     "role": "one_hit",
+     "niche_share": "one video (Tank); rest Nate Diaz",
+     "probe": {
+      "followers": 2174,
+      "n": 18,
+      "median_views": 4166,
+      "median_views_per_follower": 1.92,
+      "share_over_100k": 0.06,
+      "share_over_followers": 0.61,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-06-16",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:42Z"
+     }
+    },
+    {
+     "handle": "notoriousss4life",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 17300,
+      "n": 30,
+      "median_views": 86350,
+      "median_views_per_follower": 4.99,
+      "share_over_100k": 0.43,
+      "share_over_followers": 0.87,
+      "posts_per_week": 9.3,
+      "window": [
+       "2026-11-05",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:58:16Z"
+     }
+    },
+    {
+     "handle": "lnf.fx",
+     "role": "established",
+     "niche_share": "some (boxing news edits)",
+     "probe": {
+      "followers": 104100,
+      "n": 30,
+      "median_views": 18750,
+      "median_views_per_follower": 0.18,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.13,
+      "posts_per_week": 2.0,
+      "window": [
+       "2026-07-25",
+       "2026-11-06"
+      ],
+      "fetched_at": "2026-11-28T03:54:20Z"
+     }
+    },
+    {
+     "handle": "theboxingarchive",
+     "role": "small_outperformer",
+     "niche_share": "some (boxing legends; inactive since 2025)",
+     "probe": {
+      "followers": 36400,
+      "n": 30,
+      "median_views": 49150,
+      "median_views_per_follower": 1.35,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.57,
+      "posts_per_week": 0.4,
+      "window": [
+       "2024-05-27",
+       "2025-10-21"
+      ],
+      "fetched_at": "2026-11-28T03:55:37Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yyah1rr/video/7700785906348821773",
+     "id": "7700785906348821773",
+     "handle": "yyah1rr",
+     "posted": "2026-10-26",
+     "duration_s": 16,
+     "views": 2800000,
+     "likes": 510200,
+     "comments": 769,
+     "shares": 22000,
+     "saves": 56954,
+     "author_followers": 27800,
+     "author_videos": 174,
+     "author_verified": false,
+     "views_per_follower": 100.72,
+     "caption": "Gervonta Tank Davis edit #boxing #boxer #edit #fyp #gervontadavis ",
+     "hashtags": [
+      "boxing",
+      "boxer",
+      "edit",
+      "fyp",
+      "gervontadavis"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝒴💫",
+      "original": true,
+      "id": "7700785969213098765"
+     },
+     "fetched_at": "2026-11-28T03:58:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yyah1rr/video/7698998036084706573",
+     "id": "7698998036084706573",
+     "handle": "yyah1rr",
+     "posted": "2026-10-21",
+     "duration_s": 17,
+     "views": 1800000,
+     "likes": 286000,
+     "comments": 602,
+     "shares": 9666,
+     "saves": 30653,
+     "author_followers": 27800,
+     "author_videos": 174,
+     "author_verified": false,
+     "views_per_follower": 64.75,
+     "caption": "Gervonta Tank Davis 💀 #boxing #boxer #edit #fyp #gervontadavis ",
+     "hashtags": [
+      "boxing",
+      "boxer",
+      "edit",
+      "fyp",
+      "gervontadavis"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝒴💫",
+      "original": true,
+      "id": "7698998011254475534"
+     },
+     "fetched_at": "2026-11-28T03:58:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@yyah1rr/video/7704521575311150350",
+     "id": "7704521575311150350",
+     "handle": "yyah1rr",
+     "posted": "2026-11-05",
+     "duration_s": 14,
+     "views": 1500000,
+     "likes": 216300,
+     "comments": 185,
+     "shares": 6066,
+     "saves": 20640,
+     "author_followers": 27800,
+     "author_videos": 174,
+     "author_verified": false,
+     "views_per_follower": 53.96,
+     "caption": "Gervonta Tank Davis 😮‍💨 #boxing #boxer #edit #fyp #gervontadavis ",
+     "hashtags": [
+      "boxing",
+      "boxer",
+      "edit",
+      "fyp",
+      "gervontadavis"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝒴💫",
+      "original": true,
+      "id": "7704521646731791117"
+     },
+     "fetched_at": "2026-11-28T03:58:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@natediazedits6/video/7655812560469462286",
+     "id": "7655812560469462286",
+     "handle": "natediazedits6",
+     "posted": "2026-06-26",
+     "duration_s": 32,
+     "views": 3900000,
+     "likes": 510900,
+     "comments": 510,
+     "shares": 6250,
+     "saves": 31677,
+     "author_followers": 2174,
+     "author_videos": 19,
+     "author_verified": false,
+     "views_per_follower": 1793.93,
+     "caption": "Gervonta “Tank” Davis Edit #gervontadavis #viral #edit #boxing #aura ",
+     "hashtags": [
+      "gervontadavis",
+      "viral",
+      "edit",
+      "boxing",
+      "aura"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "NateDiazEdits6",
+      "original": true,
+      "id": "7655812605164538637"
+     },
+     "fetched_at": "2026-11-28T03:59:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@notoriousss4life/video/7706233064975863041",
+     "id": "7706233064975863041",
+     "handle": "notoriousss4life",
+     "posted": "2026-11-09",
+     "duration_s": 19,
+     "views": 1200000,
+     "likes": 170100,
+     "comments": 241,
+     "shares": 7348,
+     "saves": 16574,
+     "author_followers": 17300,
+     "author_videos": 182,
+     "author_verified": false,
+     "views_per_follower": 69.36,
+     "caption": "First boxing edit | Gervonta Davis    #Gervontadavis#boxing#tankdavis#fyp#viralvideo",
+     "hashtags": [
+      "gervontadavis",
+      "boxing",
+      "tankdavis",
+      "fyp",
+      "viralvideo"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝑁𝑂𝑇𝑂𝑅𝐼𝑂𝑈𝑆",
+      "original": true,
+      "id": "7706233127308102418"
+     },
+     "fetched_at": "2026-11-28T03:59:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lnf.fx/video/7680110525790965014",
+     "id": "7680110525790965014",
+     "handle": "lnf.fx",
+     "posted": "2026-08-31",
+     "duration_s": 11,
+     "views": 4500000,
+     "likes": 104700,
+     "comments": 0,
+     "shares": 839,
+     "saves": 4383,
+     "author_followers": 104100,
+     "author_videos": 153,
+     "author_verified": false,
+     "views_per_follower": 43.23,
+     "caption": "Tank Davis Training 🤩🔥 || #fyp #boxing #gervontadavis #tank #viral ",
+     "hashtags": [
+      "fyp",
+      "boxing",
+      "gervontadavis",
+      "tank",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "CHRYSTAL",
+      "original": true,
+      "id": "7678395508062341891"
+     },
+     "fetched_at": "2026-11-28T03:58:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@theboxingarchive/video/7417540960705400097",
+     "id": "7417540960705400097",
+     "handle": "theboxingarchive",
+     "posted": "2024-09-22",
+     "duration_s": 23,
+     "views": 559200,
+     "likes": 71000,
+     "comments": 231,
+     "shares": 1418,
+     "saves": 9830,
+     "author_followers": 36400,
+     "author_videos": 38,
+     "author_verified": false,
+     "views_per_follower": 15.36,
+     "caption": "He willl be back || Gervonta “Tank” Davis #foryou #foryoupage #fyp #edit #boxing #knockout #viral #boxing🥊 #legend #boxingedit #tank #gervontadavis #tankdavis #tankdavis🥊 ",
+     "hashtags": [
+      "foryou",
+      "foryoupage",
+      "fyp",
+      "edit",
+      "boxing",
+      "knockout",
+      "viral",
+      "boxing🥊",
+      "legend",
+      "boxingedit",
+      "tank",
+      "gervontadavis",
+      "tankdavis",
+      "tankdavis🥊"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "BoxingArchive ♛",
+      "original": true,
+      "id": "7417540967399525152"
+     },
+     "fetched_at": "2026-11-28T04:00:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "𝒴💫",
+     "seen_on": [
+      "https://www.tiktok.com/@yyah1rr/video/7700785906348821773",
+      "https://www.tiktok.com/@yyah1rr/video/7698998036084706573",
+      "https://www.tiktok.com/@yyah1rr/video/7704521575311150350"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "NateDiazEdits6",
+     "seen_on": [
+      "https://www.tiktok.com/@natediazedits6/video/7655812560469462286"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝑁𝑂𝑇𝑂𝑅𝐼𝑂𝑈𝑆",
+     "seen_on": [
+      "https://www.tiktok.com/@notoriousss4life/video/7706233064975863041"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "CHRYSTAL",
+     "seen_on": [
+      "https://www.tiktok.com/@lnf.fx/video/7680110525790965014"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "BoxingArchive ♛",
+     "seen_on": [
+      "https://www.tiktok.com/@theboxingarchive/video/7417540960705400097"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "pacing",
+     "claim": "very short: yyah1rr's top posts are 14-17 s; other accounts 11-32 s",
+     "evidence": "verified",
+     "source": "probe duration_s"
+    },
+    {
+     "aspect": "text",
+     "claim": "minimal captions: name + one emoji ('Gervonta Tank Davis 💀'), same 5 hashtags every post",
+     "evidence": "observed",
+     "source": "probe captions of yyah1rr"
+    },
+    {
+     "aspect": "footage",
+     "claim": "training/bag-work clips perform as well as fights ('Tank Davis Training' 4.5M)",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@lnf.fx/video/7680110525790965014"
+    },
+    {
+     "aspect": "music",
+     "claim": "user's reference (boxing_hub40 Tank edit) has no Shazam match: likely a slowed/edited remix",
+     "evidence": "observed",
+     "source": "docs/REFERENCES.md row 'boxing | boxing_hub40 | 3.2M'"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Boxing broadcasters / promoters (DAZN, PBC, Matchroom, Ring Magazine)",
+     "url": "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage; no reuse licence found",
+     "notes": "observed: small boxing editors (sulik_boxing, boxing.arc) caption edits 'Watch Canelo vs Mbilli live on DAZN || Link in bio', which suggests a broadcaster affiliate/creator programme (hypothesis); that could be a legitimate footage route worth asking DAZN about"
+    },
+    {
+     "name": "Wikimedia Commons: Category:Videos of boxing (1890s-1910 fight films)",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_boxing",
+     "permission": "permitted",
+     "licence": "mostly public domain (pre-1929 US films); verify each file page",
+     "notes": "34 files, e.g. 'Corbett and Courtney Before the Kinetograph (1894).webm', 'Leonard-Cushing fight (1894).webm'; Johnson-Jeffries (1910) is listed public domain in the US (https://silentera.com/PSFL/data/J/JeffriesJohnsonWorldsC1910.html). Vintage texture/intro only, not modern fighters."
+    }
+   ],
+   "hashtags": [
+    "boxing",
+    "boxer",
+    "edit",
+    "fyp",
+    "gervontadavis",
+    "viral",
+    "aura",
+    "tankdavis",
+    "viralvideo",
+    "tank",
+    "foryou",
+    "foryoupage",
+    "knockout",
+    "boxing🥊",
+    "legend",
+    "boxingedit",
+    "tankdavis🥊"
+   ],
+   "competition": "Many small editors; yyah1rr posts ~4/week almost only Tank and keeps a 15x median. No dominant big account seen in this sub-niche.",
+   "risks": [
+    "broadcaster (PBC/Showtime/Amazon/DAZN) claims",
+    "Davis's legal issues: edits glorifying him can draw backlash; keep to boxing",
+    "music claims"
+   ],
+   "concept_seeds": [
+    "'Small man, big power': size comparison text, then three one-punch KOs, each on a kick",
+    "Bag-work training montage with the punch sounds as percussion, KO on the drop",
+    "Quote hook ('I'm not here to play') -> Ryan Garcia KO in slow motion"
+   ],
+   "queries_used": [
+    "gervonta davis edit 2026 (tiktok.com)",
+    "tank davis edit boxing phonk (tiktok.com)",
+    "probe @yyah1rr @natediazedits6 @notoriousss4life @lnf.fx @theboxingarchive"
+   ],
+   "notes": "Seed from our reference collection (assets/references/boxing) and the user's own pick boxing_hub40."
+  },
+  {
+   "id": "jon_jones",
+   "name": "Jon 'Bones' Jones GOAT / villain edits",
+   "category": "sports",
+   "subjects": [
+    "jon jones",
+    "ufc"
+   ],
+   "summary": "Jon Jones 'goat' and 'bad man trying to be good' edits; abucage4 (113K followers, just over the small cap) has an 80% share over 100K, mostly Jones (verified). Moderate because the main account is mid-size.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "abucage4",
+     "role": "established",
+     "niche_share": "most (Jon Jones + some Tank)",
+     "probe": {
+      "followers": 113000,
+      "n": 30,
+      "median_views": 269650,
+      "median_views_per_follower": 2.39,
+      "share_over_100k": 0.8,
+      "share_over_followers": 0.8,
+      "posts_per_week": 6.6,
+      "window": [
+       "2026-10-26",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:53Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@abucage4/video/7707990943676517639",
+     "id": "7707990943676517639",
+     "handle": "abucage4",
+     "posted": "2026-11-14",
+     "duration_s": 37,
+     "views": 5400000,
+     "likes": 1100000,
+     "comments": 1836,
+     "shares": 29200,
+     "saves": 94026,
+     "author_followers": 113000,
+     "author_videos": 183,
+     "author_verified": false,
+     "views_per_follower": 47.79,
+     "caption": "The goat🐐 #jonjones #gervontadavis #goat #ufcedit #fyp ",
+     "hashtags": [
+      "jonjones",
+      "gervontadavis",
+      "goat",
+      "ufcedit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "orijinal ses",
+      "author": "Abucage",
+      "original": true,
+      "id": "7708916811761732359"
+     },
+     "fetched_at": "2026-11-28T03:59:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@abucage4/video/7710354515806932231",
+     "id": "7710354515806932231",
+     "handle": "abucage4",
+     "posted": "2026-11-20",
+     "duration_s": 32,
+     "views": 1600000,
+     "likes": 282500,
+     "comments": 898,
+     "shares": 9752,
+     "saves": 25239,
+     "author_followers": 113000,
+     "author_videos": 183,
+     "author_verified": false,
+     "views_per_follower": 14.16,
+     "caption": "A bad man trying to be good🦴 #jonjones #jonbonesjones #ufcedit #ufc #fyp ",
+     "hashtags": [
+      "jonjones",
+      "jonbonesjones",
+      "ufcedit",
+      "ufc",
+      "fyp"
+     ],
+     "sound": {
+      "title": "L1E!",
+      "author": "Hxlkart & VANISHGOLDD",
+      "original": false,
+      "id": "7696256759897245697"
+     },
+     "fetched_at": "2026-11-28T04:00:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@abucage4/video/7702024127644830996",
+     "id": "7702024127644830996",
+     "handle": "abucage4",
+     "posted": "2026-10-29",
+     "duration_s": 25,
+     "views": 1300000,
+     "likes": 125800,
+     "comments": 645,
+     "shares": 2523,
+     "saves": 7183,
+     "author_followers": 113000,
+     "author_videos": 183,
+     "author_verified": false,
+     "views_per_follower": 11.5,
+     "caption": "20seconds💀 #jonjones #jonbonesjones #ufcedit #ufc #fyp ",
+     "hashtags": [
+      "jonjones",
+      "jonbonesjones",
+      "ufcedit",
+      "ufc",
+      "fyp"
+     ],
+     "sound": {
+      "title": "Young Black & Rich - Slowed",
+      "author": "Melly Mike",
+      "original": false,
+      "id": "7468838301828433936"
+     },
+     "fetched_at": "2026-11-28T04:00:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "orijinal ses",
+     "author": "Abucage",
+     "seen_on": [
+      "https://www.tiktok.com/@abucage4/video/7707990943676517639"
+     ]
+    },
+    {
+     "title": "L1E!",
+     "author": "Hxlkart & VANISHGOLDD",
+     "seen_on": [
+      "https://www.tiktok.com/@abucage4/video/7710354515806932231"
+     ]
+    },
+    {
+     "title": "Young Black & Rich - Slowed",
+     "author": "Melly Mike",
+     "seen_on": [
+      "https://www.tiktok.com/@abucage4/video/7702024127644830996"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "named tracks rather than only original sounds: 'L1E!' (Hxlkart, VANISHGOLDD), 'Young Black & Rich - Slowed'",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "structure",
+     "claim": "redemption/villain arc framing ('A bad man trying to be good')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@abucage4/video/7710354515806932231"
+    },
+    {
+     "aspect": "text",
+     "claim": "bio 'Dm for song promo': editor monetises by placing songs",
+     "evidence": "observed",
+     "source": "bio of @abucage4"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "UFC fight footage / UFC Fight Pass",
+     "url": "https://www.ufc.com/terms",
+     "permission": "restricted",
+     "licence": "ufc.com terms: commercial reproduction without Zuffa LLC's prior written permission is not permitted",
+     "notes": "UFC has a takedown record, including against commentary channels (https://www.eff.org/press/releases/youtube-user-fights-unfair-takedown-campaign-ufc), and sued documentary makers over 160 clips (https://torrentfreak.com/new-ufc-copyright-lawsuit-rejects-fair-use-defense-for-documentary-makers-220820/)"
+    }
+   ],
+   "hashtags": [
+    "jonjones",
+    "gervontadavis",
+    "goat",
+    "ufcedit",
+    "fyp",
+    "jonbonesjones",
+    "ufc"
+   ],
+   "competition": "Many UFC edit accounts (fighting.focus 460K is big but low median per follower); abucage4 dominates Jones edits in our probes.",
+   "risks": [
+    "UFC takedowns (aggressive record)",
+    "Jones's legal history: villain framing may draw backlash",
+    "song-promo deals can bring paid placement disclosure issues"
+   ],
+   "concept_seeds": [
+    "'20 seconds': one round of total dominance compressed to 20 s, timer as on-screen text",
+    "Villain arc: press-conference trash talk as the hook, spinning elbow on the drop",
+    "Jones vs Cormier rivalry two-hander, alternating faces on each beat"
+   ],
+   "queries_used": [
+    "jon jones edit ufcedit (tiktok.com)",
+    "probe @abucage4"
+   ],
+   "notes": "abucage4 is in our reference set (assets/references/boxing)."
+  },
+  {
+   "id": "conor_benn_uk_boxing",
+   "name": "Conor Benn / UK boxing rivalry edits",
+   "category": "sports",
+   "subjects": [
+    "conor benn",
+    "chris eubank jr",
+    "ryan garcia"
+   ],
+   "summary": "Relatable/'rage' boxing edits of Conor Benn (bag work, Eubank rivalry) by boxing_hub40 (58.6K followers; 3.7M and 950K on Benn posts, verified) and Benn fight previews by lnf.fx. The account's median is low, so outperformance is spiky.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "boxing_hub40",
+     "role": "small_outperformer",
+     "niche_share": "some (Benn + other boxers)",
+     "probe": {
+      "followers": 58600,
+      "n": 30,
+      "median_views": 8245,
+      "median_views_per_follower": 0.14,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.27,
+      "posts_per_week": 9.1,
+      "window": [
+       "2026-11-04",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:47:59Z"
+     }
+    },
+    {
+     "handle": "lnf.fx",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 104100,
+      "n": 30,
+      "median_views": 18750,
+      "median_views_per_follower": 0.18,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.13,
+      "posts_per_week": 2.0,
+      "window": [
+       "2026-07-25",
+       "2026-11-06"
+      ],
+      "fetched_at": "2026-11-28T03:54:20Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@boxing_hub40/video/7706624506348997910",
+     "id": "7706624506348997910",
+     "handle": "boxing_hub40",
+     "posted": "2026-11-10",
+     "duration_s": 19,
+     "views": 3700000,
+     "likes": 433100,
+     "comments": 1453,
+     "shares": 17800,
+     "saves": 53429,
+     "author_followers": 58600,
+     "author_videos": 338,
+     "author_verified": false,
+     "views_per_follower": 63.14,
+     "caption": "real | #relatable #boxing🥊 #conorbenn #viral #fyp",
+     "hashtags": [
+      "relatable",
+      "boxing🥊",
+      "conorbenn",
+      "viral",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Boxing Editzz🥊",
+      "original": true,
+      "id": "7706624533846870787"
+     },
+     "fetched_at": "2026-11-28T04:00:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@boxing_hub40/video/7705877196191059222",
+     "id": "7705877196191059222",
+     "handle": "boxing_hub40",
+     "posted": "2026-11-08",
+     "duration_s": 20,
+     "views": 950300,
+     "likes": 141300,
+     "comments": 213,
+     "shares": 5116,
+     "saves": 15602,
+     "author_followers": 58600,
+     "author_videos": 338,
+     "author_verified": false,
+     "views_per_follower": 16.22,
+     "caption": "real | #relatable #boxing🥊 #conorbenn #viral #fyp",
+     "hashtags": [
+      "relatable",
+      "boxing🥊",
+      "conorbenn",
+      "viral",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Boxing Editzz🥊",
+      "original": true,
+      "id": "7705877207939287830"
+     },
+     "fetched_at": "2026-11-28T04:01:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lnf.fx/video/7682532476022951190",
+     "id": "7682532476022951190",
+     "handle": "lnf.fx",
+     "posted": "2026-09-06",
+     "duration_s": 27,
+     "views": 186200,
+     "likes": 23700,
+     "comments": 125,
+     "shares": 860,
+     "saves": 3026,
+     "author_followers": 104100,
+     "author_videos": 153,
+     "author_verified": false,
+     "views_per_follower": 1.79,
+     "caption": "Can conor benn pull of the upset next week? || #fyp #boxing #conorbenn #sad #viral ",
+     "hashtags": [
+      "fyp",
+      "boxing",
+      "conorbenn",
+      "sad",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "INF",
+      "original": true,
+      "id": "7682532489675705090"
+     },
+     "fetched_at": "2026-11-28T03:59:03Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Boxing Editzz🥊",
+     "seen_on": [
+      "https://www.tiktok.com/@boxing_hub40/video/7706624506348997910",
+      "https://www.tiktok.com/@boxing_hub40/video/7705877196191059222"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "INF",
+     "seen_on": [
+      "https://www.tiktok.com/@lnf.fx/video/7682532476022951190"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "'relatable' framing ('real |') turns a boxer edit into a motivational meme",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@boxing_hub40/video/7706624506348997910"
+    },
+    {
+     "aspect": "structure",
+     "claim": "fight-week preview edits ('Can Conor Benn pull off the upset next week?')",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@lnf.fx/video/7682532476022951190"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Boxing broadcasters / promoters (DAZN, PBC, Matchroom, Ring Magazine)",
+     "url": "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage; no reuse licence found",
+     "notes": "observed: small boxing editors (sulik_boxing, boxing.arc) caption edits 'Watch Canelo vs Mbilli live on DAZN || Link in bio', which suggests a broadcaster affiliate/creator programme (hypothesis); that could be a legitimate footage route worth asking DAZN about"
+    }
+   ],
+   "hashtags": [
+    "relatable",
+    "boxing🥊",
+    "conorbenn",
+    "viral",
+    "fyp",
+    "boxing",
+    "sad"
+   ],
+   "competition": "UK boxing edit accounts are active around fight weeks; boxing_hub40 posts 9/week with a 0.14 median views/follower: hits are spiky.",
+   "risks": [
+    "broadcaster claims",
+    "Benn's doping case is sensitive"
+   ],
+   "concept_seeds": [
+    "'Real' relatable edit: 'when you train after work' text over Benn bag work, punches on the beat",
+    "Benn vs Eubank Jr. sons-of-rivals edit: 1990 Benn-Eubank fathers archive -> sons face-off"
+   ],
+   "queries_used": [
+    "probe @boxing_hub40 @lnf.fx"
+   ],
+   "notes": "boxing_hub40 is the user's own reference pick (docs/REFERENCES.md); its 3.2M reference is a Tank Davis edit."
+  },
+  {
+   "id": "isle_of_man_tt",
+   "name": "Isle of Man TT 'deadliest race' edits",
+   "category": "sports",
+   "subjects": [
+    "isle of man tt",
+    "road racing",
+    "michael dunlop"
+   ],
+   "summary": "Road-racing edits framed as danger/legend ('The deadliest race on earth', 'Dark side of the TT'); isleofmantt.edits (62K) hit 2.2M and 1.1M in Oct 2026 and tiny kaylanedits_ (1.8K) got 3M (verified). Hypothesis: the danger story is a strong hook outside motorsport fans.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "isleofmantt.edits",
+     "role": "small_outperformer",
+     "niche_share": "most",
+     "probe": {
+      "followers": 62200,
+      "n": 30,
+      "median_views": 48900,
+      "median_views_per_follower": 0.79,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.33,
+      "posts_per_week": 2.1,
+      "window": [
+       "2026-08-10",
+       "2026-11-18"
+      ],
+      "fetched_at": "2026-11-28T03:51:55Z"
+     }
+    },
+    {
+     "handle": "kaylanedits_",
+     "role": "one_hit",
+     "niche_share": "some (TT + Star Wars)",
+     "probe": {
+      "followers": 1811,
+      "n": 7,
+      "median_views": 35200,
+      "median_views_per_follower": 19.44,
+      "share_over_100k": 0.29,
+      "share_over_followers": 0.86,
+      "posts_per_week": 0.2,
+      "window": [
+       "2026-02-18",
+       "2026-10-20"
+      ],
+      "fetched_at": "2026-11-28T03:52:10Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@isleofmantt.edits/video/7695488824528375062",
+     "id": "7695488824528375062",
+     "handle": "isleofmantt.edits",
+     "posted": "2026-10-11",
+     "duration_s": 23,
+     "views": 2200000,
+     "likes": 387800,
+     "comments": 632,
+     "shares": 17600,
+     "saves": 32880,
+     "author_followers": 62200,
+     "author_videos": 461,
+     "author_verified": false,
+     "views_per_follower": 35.37,
+     "caption": "The deadliest race on earth 🌎  . . . . #isleofmantt #motorcycles #touristtrophy #superbike ",
+     "hashtags": [
+      "isleofmantt",
+      "motorcycles",
+      "touristtrophy",
+      "superbike"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Isleofmantt.edits",
+      "original": true,
+      "id": "7695488842517728022"
+     },
+     "fetched_at": "2026-11-28T04:01:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@isleofmantt.edits/video/7701439605295418646",
+     "id": "7701439605295418646",
+     "handle": "isleofmantt.edits",
+     "posted": "2026-10-27",
+     "duration_s": 60,
+     "views": 1100000,
+     "likes": 175600,
+     "comments": 261,
+     "shares": 6554,
+     "saves": 22031,
+     "author_followers": 62200,
+     "author_videos": 461,
+     "author_verified": false,
+     "views_per_follower": 17.68,
+     "caption": "Dark side of the TT ☠️ . . . . #isleofmantt #motorcycle #roadracing #superbike ",
+     "hashtags": [
+      "isleofmantt",
+      "motorcycle",
+      "roadracing",
+      "superbike"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Isleofmantt.edits",
+      "original": true,
+      "id": "7701439607786916611"
+     },
+     "fetched_at": "2026-11-28T04:01:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kaylanedits_/video/7608257607005916437",
+     "id": "7608257607005916437",
+     "handle": "kaylanedits_",
+     "posted": "2026-02-18",
+     "duration_s": 53,
+     "views": 3000000,
+     "likes": 379400,
+     "comments": 641,
+     "shares": 20200,
+     "saves": 38990,
+     "author_followers": 1811,
+     "author_videos": 7,
+     "author_verified": false,
+     "views_per_follower": 1656.54,
+     "caption": "Absolutely insane | #isleofmantt #edit #viral #motorcycle #tiktok",
+     "hashtags": [
+      "isleofmantt",
+      "edit",
+      "viral",
+      "motorcycle",
+      "tiktok"
+     ],
+     "sound": {
+      "title": "original sound - Kaylan",
+      "author": "Kaylan",
+      "original": true,
+      "id": "7608257662106536721"
+     },
+     "fetched_at": "2026-11-28T04:02:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kaylanedits_/video/7660207819425172757",
+     "id": "7660207819425172757",
+     "handle": "kaylanedits_",
+     "posted": "2026-07-08",
+     "duration_s": 39,
+     "views": 35200,
+     "likes": 3369,
+     "comments": 12,
+     "shares": 123,
+     "saves": 173,
+     "author_followers": 1811,
+     "author_videos": 7,
+     "author_verified": false,
+     "views_per_follower": 19.44,
+     "caption": "Honorable | #isleofmantt #edit #viral #fyp #motorcycle #tiktok #racing",
+     "hashtags": [
+      "isleofmantt",
+      "edit",
+      "viral",
+      "fyp",
+      "motorcycle",
+      "tiktok",
+      "racing"
+     ],
+     "sound": {
+      "title": "original sound - Kaylan",
+      "author": "Kaylan",
+      "original": true,
+      "id": "7660207865697274644"
+     },
+     "fetched_at": "2026-11-28T04:02:16Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Isleofmantt.edits",
+     "seen_on": [
+      "https://www.tiktok.com/@isleofmantt.edits/video/7695488824528375062",
+      "https://www.tiktok.com/@isleofmantt.edits/video/7701439605295418646"
+     ]
+    },
+    {
+     "title": "original sound - Kaylan",
+     "author": "Kaylan",
+     "seen_on": [
+      "https://www.tiktok.com/@kaylanedits_/video/7608257607005916437",
+      "https://www.tiktok.com/@kaylanedits_/video/7660207819425172757"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "danger framing in the caption/title ('The deadliest race on earth', 'Dark side of the TT ☠️')",
+     "evidence": "observed",
+     "source": "captions of the isleofmantt.edits videos"
+    },
+    {
+     "aspect": "footage",
+     "claim": "roadside fly-bys and onboards; editors credit ttracesofficial and roadside filmers",
+     "evidence": "observed",
+     "source": "search summary of TikTok discover page 'Isle of Man TT edits'"
+    },
+    {
+     "aspect": "music",
+     "claim": "a pdr__editz TT edit uses 'Bring Me to Life'",
+     "evidence": "observed",
+     "source": "search summary of https://www.tiktok.com/discover/isle-of-man-tt-edits"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Isle of Man TT official footage (Isle of Man Department for Enterprise)",
+     "url": "https://iom-tt-races-2022.s3.eu-west-1.amazonaws.com/competitor-media-policy-v1-7.pdf",
+     "permission": "restricted",
+     "licence": "the Department owns video captured in pass/ticket areas and by pass holders; competitors may post licensed clips of up to 30 s on their own channels, credited 'Isle of Man TT Races <year>'",
+     "notes": "Spectators may record but not broadcast/livestream (https://www.manx.news/fans-can-record-tt-but-not-broadcast-it/). Footage shot by a spectator from public roadside is the cleanest route (hypothesis: would need our own filming or a licence from a roadside filmer)."
+    }
+   ],
+   "hashtags": [
+    "isleofmantt",
+    "motorcycles",
+    "touristtrophy",
+    "superbike",
+    "motorcycle",
+    "roadracing",
+    "edit",
+    "viral",
+    "tiktok",
+    "fyp",
+    "racing"
+   ],
+   "competition": "Few dedicated accounts (isleofmantt.edits, pdr__editz, roadracingempire); seasonal around the June race week (hypothesis), yet the top 2026 hits were in October.",
+   "risks": [
+    "fatalities: the danger angle must not celebrate crashes or deaths",
+    "Department for Enterprise footage rights"
+   ],
+   "concept_seeds": [
+    "'37.73 miles of public road': speed counter text over roadside fly-bys, each pass on a snare",
+    "Dunlop dynasty: Joey -> Robert -> Michael, archive to modern, quiet ending",
+    "Village-street fly-by POV with house fronts, crowd gasp audio as the hook"
+   ],
+   "queries_used": [
+    "isle of man tt edit (tiktok.com)",
+    "Isle of Man TT official media footage licence press access terms",
+    "probe @isleofmantt.edits @kaylanedits_"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "alex_honnold_free_solo",
+   "name": "Alex Honnold / free solo climber edits",
+   "category": "sports",
+   "subjects": [
+    "alex honnold",
+    "free solo",
+    "dean potter",
+    "el capitan"
+   ],
+   "summary": "Free-solo edits of Honnold (and Dean Potter): calm interview lines, then El Capitan exposure shots on the drop. Two tiny accounts (emc.cc 3.7K, karlsefni_002 2.1K) each have 0.6-1.5M-view Honnold edits in 2026 (verified).",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "emc.cc",
+     "role": "small_outperformer",
+     "niche_share": "most (climbing/mountains)",
+     "probe": {
+      "followers": 3651,
+      "n": 30,
+      "median_views": 3527,
+      "median_views_per_follower": 0.97,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.5,
+      "posts_per_week": 1.2,
+      "window": [
+       "2026-05-31",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:14Z"
+     }
+    },
+    {
+     "handle": "karlsefni_002",
+     "role": "small_outperformer",
+     "niche_share": "some (free solo + film edits)",
+     "probe": {
+      "followers": 2145,
+      "n": 29,
+      "median_views": 5760,
+      "median_views_per_follower": 2.69,
+      "share_over_100k": 0.24,
+      "share_over_followers": 0.66,
+      "posts_per_week": 1.5,
+      "window": [
+       "2026-06-29",
+       "2026-11-12"
+      ],
+      "fetched_at": "2026-11-28T03:53:38Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@emc.cc/video/7712645634305559821",
+     "id": "7712645634305559821",
+     "handle": "emc.cc",
+     "posted": "2026-11-27",
+     "duration_s": 46,
+     "views": 646800,
+     "likes": 143000,
+     "comments": 256,
+     "shares": 8571,
+     "saves": 20309,
+     "author_followers": 3653,
+     "author_videos": 43,
+     "author_verified": false,
+     "views_per_follower": 177.06,
+     "caption": "#alexhonnold #climbing #mountaineering #edit #fyp ",
+     "hashtags": [
+      "alexhonnold",
+      "climbing",
+      "mountaineering",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "EMC.CC",
+      "original": true,
+      "id": "7712645710885210894"
+     },
+     "fetched_at": "2026-11-28T04:02:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@emc.cc/video/7648386984796294414",
+     "id": "7648386984796294414",
+     "handle": "emc.cc",
+     "posted": "2026-06-06",
+     "duration_s": 17,
+     "views": 255200,
+     "likes": 45000,
+     "comments": 47,
+     "shares": 1883,
+     "saves": 4681,
+     "author_followers": 3653,
+     "author_videos": 43,
+     "author_verified": false,
+     "views_per_follower": 69.86,
+     "caption": "#gorpcore #mountains #mountaineering #climbing #fyp ",
+     "hashtags": [
+      "gorpcore",
+      "mountains",
+      "mountaineering",
+      "climbing",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "EMC.CC",
+      "original": true,
+      "id": "7648387027418761998"
+     },
+     "fetched_at": "2026-11-28T04:02:47Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@karlsefni_002/video/7682515696378645783",
+     "id": "7682515696378645783",
+     "handle": "karlsefni_002",
+     "posted": "2026-09-06",
+     "duration_s": 19,
+     "views": 1500000,
+     "likes": 157100,
+     "comments": 1413,
+     "shares": 9918,
+     "saves": 18614,
+     "author_followers": 2145,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 699.3,
+     "caption": "Alex honnold edit// #alexhonnold #freesolo #freesoloclimb #rockclimbing #elcapitan ",
+     "hashtags": [
+      "alexhonnold",
+      "freesolo",
+      "freesoloclimb",
+      "rockclimbing",
+      "elcapitan"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Karlsefni_002",
+      "original": true,
+      "id": "7682515715567684354"
+     },
+     "fetched_at": "2026-11-28T03:57:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@karlsefni_002/video/7682836157104917783",
+     "id": "7682836157104917783",
+     "handle": "karlsefni_002",
+     "posted": "2026-09-07",
+     "duration_s": 15,
+     "views": 1200000,
+     "likes": 172400,
+     "comments": 145,
+     "shares": 5438,
+     "saves": 10895,
+     "author_followers": 2145,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 559.44,
+     "caption": "#alexhonnold #freesolo #freesoloclimb #rockclimbing #themchanges ",
+     "hashtags": [
+      "alexhonnold",
+      "freesolo",
+      "freesoloclimb",
+      "rockclimbing",
+      "themchanges"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Karlsefni_002",
+      "original": true,
+      "id": "7682836159583587094"
+     },
+     "fetched_at": "2026-11-28T03:57:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@karlsefni_002/video/7689152679708282134",
+     "id": "7689152679708282134",
+     "handle": "karlsefni_002",
+     "posted": "2026-09-24",
+     "duration_s": 19,
+     "views": 261100,
+     "likes": 30200,
+     "comments": 290,
+     "shares": 1632,
+     "saves": 3522,
+     "author_followers": 2145,
+     "author_videos": 29,
+     "author_verified": false,
+     "views_per_follower": 121.72,
+     "caption": "Dean potter edit// #deanpotter #deanpotteredit #freesolo #rockclimbing #freesoloclimb ",
+     "hashtags": [
+      "deanpotter",
+      "deanpotteredit",
+      "freesolo",
+      "rockclimbing",
+      "freesoloclimb"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Karlsefni_002",
+      "original": true,
+      "id": "7689152676285893398"
+     },
+     "fetched_at": "2026-11-28T03:57:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "EMC.CC",
+     "seen_on": [
+      "https://www.tiktok.com/@emc.cc/video/7712645634305559821",
+      "https://www.tiktok.com/@emc.cc/video/7648386984796294414"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Karlsefni_002",
+     "seen_on": [
+      "https://www.tiktok.com/@karlsefni_002/video/7682515696378645783",
+      "https://www.tiktok.com/@karlsefni_002/video/7682836157104917783",
+      "https://www.tiktok.com/@karlsefni_002/video/7689152679708282134"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "interview line on camera with word captions, then the montage hits on the drop",
+     "evidence": "observed",
+     "source": "docs/REFERENCES.md (emc.cc row, style interview_drop)"
+    },
+    {
+     "aspect": "music",
+     "claim": "emc.cc reference uses 'I Really Want to Stay at Your House' (Rosa Walton), verified by ref-music chroma match 0.997",
+     "evidence": "observed",
+     "source": "docs/REFERENCES.md"
+    },
+    {
+     "aspect": "footage",
+     "claim": "adjacent subjects work for the same accounts: Dean Potter, mountaineering/gorpcore",
+     "evidence": "observed",
+     "source": "probe captions of karlsefni_002 and emc.cc"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Free Solo (National Geographic, 2018) and Netflix 'Skyscraper Live' (Taipei 101, Jan 2026)",
+     "url": "https://press.nationalgeographic.com/2017/06/06/media-alert-first-video-of-most-dangerous-rope-free-climb-ever/",
+     "permission": "restricted",
+     "licence": "studio-owned documentary / live-broadcast footage",
+     "notes": "the source fan edits use (hypothesis from #freesolo captions). Netflix's own clip of the Taipei 101 finish: https://www.tiktok.com/@netflix/video/7599126235020561678"
+    },
+    {
+     "name": "NPS Yosemite stock footage (2009 and 2021 B-roll)",
+     "url": "https://www.nps.gov/yose/learn/photosmultimedia/videos.htm",
+     "permission": "permitted",
+     "licence": "page states: 'All footage is in the public domain and may be used for any purpose.'",
+     "notes": "scenery (El Capitan, valley, weather), not climbers. NPGallery has more PD Yosemite assets (https://npgallery.nps.gov/AssetDetail/594f5345-524f-434b-2022-020230621012)."
+    }
+   ],
+   "hashtags": [
+    "alexhonnold",
+    "climbing",
+    "mountaineering",
+    "edit",
+    "fyp",
+    "gorpcore",
+    "mountains",
+    "freesolo",
+    "freesoloclimb",
+    "rockclimbing",
+    "elcapitan",
+    "themchanges",
+    "deanpotter",
+    "deanpotteredit"
+   ],
+   "competition": "Thin: few dedicated edit accounts; Netflix's Taipei 101 climb (Jan 2026) refreshed interest (hypothesis).",
+   "risks": [
+    "studio footage (NatGeo, Netflix) claims",
+    "death-adjacent subject (Dean Potter died BASE flying): keep it respectful"
+   ],
+   "concept_seeds": [
+    "Honnold 'I don't feel fear' interview line -> Boulder Problem crux on the drop",
+    "Taipei 101: city-scale exposure, floor counter on screen, top-out on the last beat",
+    "Dean Potter tribute: slackline silhouettes, quiet song, no crash footage",
+    "NPS public-domain El Capitan B-roll as establishing shots (permitted)"
+   ],
+   "queries_used": [
+    "alex honnold edit (tiktok.com)",
+    "free solo edit climbing honnold el capitan tiktok (tiktok.com)",
+    "honnold taipei 101 edit (tiktok.com)",
+    "probe @emc.cc @karlsefni_002"
+   ],
+   "notes": "User's loved reference (emc.cc, Rosa Walton song). @smileystevens (Boulder Problem clip) queued for probe."
+  },
+  {
+   "id": "ilia_topuria",
+   "name": "Ilia Topuria 'El Matador' edits",
+   "category": "sports",
+   "subjects": [
+    "ilia topuria",
+    "ufc",
+    "spain",
+    "georgia"
+   ],
+   "summary": "Topuria knockout / 'pure domination' / rich-lifestyle edits. Three different small-to-mid UFC editors each have 250-550K-view Topuria posts in Oct-Nov 2026 (verified); matadormmx (9.9K followers) has a 243K median. Hypothesis: a Spanish + Georgian dual fanbase plus his trash talk gives both hype and quote hooks.",
+   "evidence_strength": "strong",
+   "accounts": [
+    {
+     "handle": "matadormmx",
+     "role": "small_outperformer",
+     "niche_share": "most (UFC; Topuria is the namesake)",
+     "probe": {
+      "followers": 9907,
+      "n": 30,
+      "median_views": 242650,
+      "median_views_per_follower": 24.49,
+      "share_over_100k": 0.83,
+      "share_over_followers": 0.97,
+      "posts_per_week": 3.4,
+      "window": [
+       "2026-09-26",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:57:38Z"
+     }
+    },
+    {
+     "handle": "notoriousss4life",
+     "role": "small_outperformer",
+     "niche_share": "some (Topuria, McGregor, Tank)",
+     "probe": {
+      "followers": 17300,
+      "n": 30,
+      "median_views": 86350,
+      "median_views_per_follower": 4.99,
+      "share_over_100k": 0.43,
+      "share_over_followers": 0.87,
+      "posts_per_week": 9.3,
+      "window": [
+       "2026-11-05",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:58:16Z"
+     }
+    },
+    {
+     "handle": "mmartist.2",
+     "role": "small_outperformer",
+     "niche_share": "some (UFC personalities)",
+     "probe": {
+      "followers": 87100,
+      "n": 30,
+      "median_views": 27100,
+      "median_views_per_follower": 0.31,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.27,
+      "posts_per_week": 4.9,
+      "window": [
+       "2026-10-14",
+       "2026-11-26"
+      ],
+      "fetched_at": "2026-11-28T03:57:02Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@matadormmx/video/7692113708142644512",
+     "id": "7692113708142644512",
+     "handle": "matadormmx",
+     "posted": "2026-10-02",
+     "duration_s": 24,
+     "views": 552600,
+     "likes": 56600,
+     "comments": 803,
+     "shares": 3238,
+     "saves": 9084,
+     "author_followers": 9909,
+     "author_videos": 65,
+     "author_verified": false,
+     "views_per_follower": 55.77,
+     "caption": "Pure domination 🇪🇸🇬🇪 #iliatopuria #edit #ufc #mma ",
+     "hashtags": [
+      "iliatopuria",
+      "edit",
+      "ufc",
+      "mma"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "🦔",
+      "original": true,
+      "id": "7689834567833783062"
+     },
+     "fetched_at": "2026-11-28T03:59:38Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@notoriousss4life/video/7705778535822150919",
+     "id": "7705778535822150919",
+     "handle": "notoriousss4life",
+     "posted": "2026-11-08",
+     "duration_s": 14,
+     "views": 552800,
+     "likes": 74400,
+     "comments": 178,
+     "shares": 4038,
+     "saves": 10162,
+     "author_followers": 17300,
+     "author_videos": 182,
+     "author_verified": false,
+     "views_per_follower": 31.95,
+     "caption": "How you alive? | Ilia topuria edit #iliatopuria#ufc#ufcedit#fyp#viralvideo",
+     "hashtags": [
+      "iliatopuria",
+      "ufc",
+      "ufcedit",
+      "fyp",
+      "viralvideo"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝑁𝑂𝑇𝑂𝑅𝐼𝑂𝑈𝑆",
+      "original": true,
+      "id": "7705778581792410389"
+     },
+     "fetched_at": "2026-11-28T03:59:59Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@notoriousss4life/video/7704617598909959432",
+     "id": "7704617598909959432",
+     "handle": "notoriousss4life",
+     "posted": "2026-11-05",
+     "duration_s": 21,
+     "views": 346600,
+     "likes": 47800,
+     "comments": 114,
+     "shares": 2636,
+     "saves": 6888,
+     "author_followers": 17300,
+     "author_videos": 182,
+     "author_verified": false,
+     "views_per_follower": 20.03,
+     "caption": "How deep is your love | Ilia topuria edit  #iliatopuria#ufc#ufcedit#fyp#viralvideo",
+     "hashtags": [
+      "iliatopuria",
+      "ufc",
+      "ufcedit",
+      "fyp",
+      "viralvideo"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝑁𝑂𝑇𝑂𝑅𝐼𝑂𝑈𝑆",
+      "original": true,
+      "id": "7704617637275323156"
+     },
+     "fetched_at": "2026-11-28T04:00:20Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mmartist.2/video/7698321514508094751",
+     "id": "7698321514508094751",
+     "handle": "mmartist.2",
+     "posted": "2026-10-19",
+     "duration_s": 37,
+     "views": 477500,
+     "likes": 43800,
+     "comments": 123,
+     "shares": 2308,
+     "saves": 4373,
+     "author_followers": 87100,
+     "author_videos": 419,
+     "author_verified": false,
+     "views_per_follower": 5.48,
+     "caption": "“Many many things…” || Ilia Topuria rich lifestyle. || #iliatopuria #topuria #rich #ufc #edit ",
+     "hashtags": [
+      "iliatopuria",
+      "topuria",
+      "rich",
+      "ufc",
+      "edit"
+     ],
+     "sound": {
+      "title": "Never Knew",
+      "author": "Apex",
+      "original": false,
+      "id": "7693086097325557761"
+     },
+     "fetched_at": "2026-11-28T04:00:41Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@mmartist.2/video/7707400692121537822",
+     "id": "7707400692121537822",
+     "handle": "mmartist.2",
+     "posted": "2026-11-12",
+     "duration_s": 30,
+     "views": 263500,
+     "likes": 42700,
+     "comments": 343,
+     "shares": 3228,
+     "saves": 5293,
+     "author_followers": 87100,
+     "author_videos": 419,
+     "author_verified": false,
+     "views_per_follower": 3.03,
+     "caption": "Ilia wipes the floor with Usman. || #iliatopuria #topuria #ufc #edit #fyp ",
+     "hashtags": [
+      "iliatopuria",
+      "topuria",
+      "ufc",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "SYNTHETIC",
+      "author": "moshc0re",
+      "original": false,
+      "id": "7689568886145402881"
+     },
+     "fetched_at": "2026-11-28T04:01:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "🦔",
+     "seen_on": [
+      "https://www.tiktok.com/@matadormmx/video/7692113708142644512"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝑁𝑂𝑇𝑂𝑅𝐼𝑂𝑈𝑆",
+     "seen_on": [
+      "https://www.tiktok.com/@notoriousss4life/video/7705778535822150919",
+      "https://www.tiktok.com/@notoriousss4life/video/7704617598909959432"
+     ]
+    },
+    {
+     "title": "Never Knew",
+     "author": "Apex",
+     "seen_on": [
+      "https://www.tiktok.com/@mmartist.2/video/7698321514508094751"
+     ]
+    },
+    {
+     "title": "SYNTHETIC",
+     "author": "moshc0re",
+     "seen_on": [
+      "https://www.tiktok.com/@mmartist.2/video/7707400692121537822"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "quote/captioned-line hooks ('Many many things…', 'How you alive?')",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@mmartist.2/video/7698321514508094751 and https://www.tiktok.com/@notoriousss4life/video/7705778535822150919"
+    },
+    {
+     "aspect": "music",
+     "claim": "mmartist.2 credits named tracks on each edit ('Never Knew', 'SYNTHETIC'); notoriousss4life uses song-title captions ('How deep is your love')",
+     "evidence": "verified",
+     "source": "probe sound fields / captions"
+    },
+    {
+     "aspect": "text",
+     "claim": "Spanish + Georgian flag emoji in captions",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@matadormmx/video/7692113708142644512"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "UFC fight footage / UFC Fight Pass",
+     "url": "https://www.ufc.com/terms",
+     "permission": "restricted",
+     "licence": "ufc.com terms: commercial reproduction without Zuffa LLC's prior written permission is not permitted",
+     "notes": "UFC has a takedown record, including against commentary channels (https://www.eff.org/press/releases/youtube-user-fights-unfair-takedown-campaign-ufc), and sued documentary makers over 160 clips (https://torrentfreak.com/new-ufc-copyright-lawsuit-rejects-fair-use-defense-for-documentary-makers-220820/)"
+    }
+   ],
+   "hashtags": [
+    "iliatopuria",
+    "edit",
+    "ufc",
+    "mma",
+    "ufcedit",
+    "fyp",
+    "viralvideo",
+    "topuria",
+    "rich"
+   ],
+   "competition": "Active and growing: several small editors post Topuria weekly; no single dominant Topuria account seen.",
+   "risks": [
+    "UFC takedowns",
+    "fight outcomes change the narrative fast (a loss kills the 'undefeated' framing)"
+   ],
+   "concept_seeds": [
+    "'Undefeated' counter: each KO adds one to an on-screen record, the last lands on the drop",
+    "Trash-talk press-conference line -> Volkanovski/Holloway KO in slow motion",
+    "Spain + Georgia: two flags, two anthems' swells, walkout to the belt"
+   ],
+   "queries_used": [
+    "topuria edit aura (tiktok.com)",
+    "probe @matadormmx @notoriousss4life @mmartist.2"
+   ],
+   "notes": "matadormmx is in our reference set (Dustin Poirier edit, 2.0M). Same accounts also cover Merab, Poirier, McGregor: one 'UFC aura' account could rotate these."
+  },
+  {
+   "id": "oleksandr_usyk",
+   "name": "Oleksandr Usyk heavyweight edits",
+   "category": "sports",
+   "subjects": [
+    "oleksandr usyk",
+    "tyson fury",
+    "heavyweight boxing"
+   ],
+   "summary": "Minimal-caption Usyk edits ('💀', 'USYK VS FURY') by usyk_edit: 43.9K followers, median 1.3M over its last 30 posts, every post over its follower count (verified). Moderate because it is one account posting rarely (0.3/week) and most top posts are 2024-2025.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "usyk_edit",
+     "role": "small_outperformer",
+     "niche_share": "most (Usyk + heavyweights)",
+     "probe": {
+      "followers": 43900,
+      "n": 30,
+      "median_views": 1300000,
+      "median_views_per_follower": 29.61,
+      "share_over_100k": 0.93,
+      "share_over_followers": 1.0,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-08-25",
+       "2026-06-30"
+      ],
+      "fetched_at": "2026-11-28T03:58:59Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@usyk_edit/video/7485956455099632901",
+     "id": "7485956455099632901",
+     "handle": "usyk_edit",
+     "posted": "2025-03-26",
+     "duration_s": 37,
+     "views": 3500000,
+     "likes": 361600,
+     "comments": 1929,
+     "shares": 28900,
+     "saves": 37454,
+     "author_followers": 43900,
+     "author_videos": 39,
+     "author_verified": false,
+     "views_per_follower": 79.73,
+     "caption": "🖤 #usyk #edit #boxing ",
+     "hashtags": [
+      "usyk",
+      "edit",
+      "boxing"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "Usyk edit",
+      "original": true,
+      "id": "7485956461600869125"
+     },
+     "fetched_at": "2026-11-28T04:01:18Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@usyk_edit/video/7443711716044655927",
+     "id": "7443711716044655927",
+     "handle": "usyk_edit",
+     "posted": "2024-12-02",
+     "duration_s": 56,
+     "views": 3300000,
+     "likes": 349400,
+     "comments": 1068,
+     "shares": 51800,
+     "saves": 38261,
+     "author_followers": 43900,
+     "author_videos": 39,
+     "author_verified": false,
+     "views_per_follower": 75.17,
+     "caption": "USYK VS FURY 💀 #boxing #edit #usyk #fury ",
+     "hashtags": [
+      "boxing",
+      "edit",
+      "usyk",
+      "fury"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "Usyk edit",
+      "original": true,
+      "id": "7443711737599150904"
+     },
+     "fetched_at": "2026-11-28T04:01:37Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@usyk_edit/video/7412637838879001862",
+     "id": "7412637838879001862",
+     "handle": "usyk_edit",
+     "posted": "2024-09-09",
+     "duration_s": 19,
+     "views": 11500000,
+     "likes": 1100000,
+     "comments": 3531,
+     "shares": 26900,
+     "saves": 133889,
+     "author_followers": 43900,
+     "author_videos": 39,
+     "author_verified": false,
+     "views_per_follower": 261.96,
+     "caption": "💀 #usyk #boxing #edit ",
+     "hashtags": [
+      "usyk",
+      "boxing",
+      "edit"
+     ],
+     "sound": {
+      "title": "оригинальный звук",
+      "author": "Usyk edit",
+      "original": true,
+      "id": "7412637864842103557"
+     },
+     "fetched_at": "2026-11-28T04:01:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "оригинальный звук",
+     "author": "Usyk edit",
+     "seen_on": [
+      "https://www.tiktok.com/@usyk_edit/video/7485956455099632901",
+      "https://www.tiktok.com/@usyk_edit/video/7443711716044655927",
+      "https://www.tiktok.com/@usyk_edit/video/7412637838879001862"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "captions are just an emoji and 2-3 hashtags",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Russian-language 'оригинальный звук' original sounds: re-uploaded audio, title hidden",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "structure",
+     "claim": "giant-slayer framing (Usyk vs Fury / Klitschko brothers)",
+     "evidence": "observed",
+     "source": "captions in usyk_edit profile top list"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Boxing broadcasters / promoters (DAZN, PBC, Matchroom, Ring Magazine)",
+     "url": "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage; no reuse licence found",
+     "notes": "observed: small boxing editors (sulik_boxing, boxing.arc) caption edits 'Watch Canelo vs Mbilli live on DAZN || Link in bio', which suggests a broadcaster affiliate/creator programme (hypothesis); that could be a legitimate footage route worth asking DAZN about"
+    }
+   ],
+   "hashtags": [
+    "usyk",
+    "edit",
+    "boxing",
+    "fury"
+   ],
+   "competition": "One dominant small editor; Russian/Ukrainian-language audience (hypothesis from sound titles).",
+   "risks": [
+    "broadcaster claims (DAZN/Riyadh Season events)",
+    "war/national-identity comments: keep edits about boxing"
+   ],
+   "concept_seeds": [
+    "Giant slayer: height/weight text vs each heavyweight, the knockdown on the drop",
+    "Undisputed: four belts appear one per bar",
+    "Cruiserweight -> heavyweight two-act edit"
+   ],
+   "queries_used": [
+    "usyk edit (tiktok.com)",
+    "probe @usyk_edit"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "classic_rally_legends",
+   "name": "Classic rally / Group B legends (Colin McRae, Michèle Mouton)",
+   "category": "sports",
+   "subjects": [
+    "colin mcrae",
+    "michele mouton",
+    "group b",
+    "wrc"
+   ],
+   "summary": "Retro rally edits (80s-90s cars, Colin McRae, Michèle Mouton) cut to named dance/house tracks; rallyledit (70.8K followers) had 0.7-3.3M views in Nov 2026 (verified). A second small WRC account (edits.wrc) does not outperform, so the evidence rests on one account.",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "rallyledit",
+     "role": "small_outperformer",
+     "niche_share": "most (rally)",
+     "probe": {
+      "followers": 70800,
+      "n": 30,
+      "median_views": 54100,
+      "median_views_per_follower": 0.76,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.43,
+      "posts_per_week": 2.7,
+      "window": [
+       "2026-09-09",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:03:00Z"
+     }
+    },
+    {
+     "handle": "edits.wrc",
+     "role": "small_outperformer",
+     "niche_share": "most (current WRC) - not outperforming",
+     "probe": {
+      "followers": 3461,
+      "n": 30,
+      "median_views": 1408,
+      "median_views_per_follower": 0.41,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.33,
+      "posts_per_week": 3.5,
+      "window": [
+       "2026-09-28",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:02:24Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rallyledit/video/7705030939293895958",
+     "id": "7705030939293895958",
+     "handle": "rallyledit",
+     "posted": "2026-11-06",
+     "duration_s": 61,
+     "views": 3300000,
+     "likes": 424000,
+     "comments": 1903,
+     "shares": 24700,
+     "saves": 44380,
+     "author_followers": 70800,
+     "author_videos": 119,
+     "author_verified": false,
+     "views_per_follower": 46.61,
+     "caption": "Colin McRae THE BEST 🏴󠁧󠁢󠁳󠁣󠁴󠁿🔥 #edit #rally #motorsport #racing #cartok ",
+     "hashtags": [
+      "edit",
+      "rally",
+      "motorsport",
+      "racing",
+      "cartok"
+     ],
+     "sound": {
+      "title": "No Limit",
+      "author": "2 Unlimited",
+      "original": false,
+      "id": "6832229196765333505"
+     },
+     "fetched_at": "2026-11-28T04:03:36Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rallyledit/video/7707335319955328278",
+     "id": "7707335319955328278",
+     "handle": "rallyledit",
+     "posted": "2026-11-12",
+     "duration_s": 61,
+     "views": 723800,
+     "likes": 136400,
+     "comments": 734,
+     "shares": 9565,
+     "saves": 17054,
+     "author_followers": 70800,
+     "author_videos": 119,
+     "author_verified": false,
+     "views_per_follower": 10.22,
+     "caption": "Michele Mouton THE QUEEN OF RALLY 🔥🇫🇷 #cartok #edit #racing #rally #motorsport ",
+     "hashtags": [
+      "cartok",
+      "edit",
+      "racing",
+      "rally",
+      "motorsport"
+     ],
+     "sound": {
+      "title": "No Limit",
+      "author": "2 Unlimited",
+      "original": false,
+      "id": "6832229196765333505"
+     },
+     "fetched_at": "2026-11-28T04:03:55Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rallyledit/video/7703683926442675478",
+     "id": "7703683926442675478",
+     "handle": "rallyledit",
+     "posted": "2026-11-02",
+     "duration_s": 63,
+     "views": 1500000,
+     "likes": 239400,
+     "comments": 487,
+     "shares": 17200,
+     "saves": 23773,
+     "author_followers": 70800,
+     "author_videos": 119,
+     "author_verified": false,
+     "views_per_follower": 21.19,
+     "caption": "Can’t wait for more rally next year 🕺 #cartok #racing #edit #rally #motorsport ",
+     "hashtags": [
+      "cartok",
+      "racing",
+      "edit",
+      "rally",
+      "motorsport"
+     ],
+     "sound": {
+      "title": "Get a Way (Airplay Mix)",
+      "author": "Maxx",
+      "original": false,
+      "id": "6733657347589146626"
+     },
+     "fetched_at": "2026-11-28T04:04:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@edits.wrc/video/7692710517063912726",
+     "id": "7692710517063912726",
+     "handle": "edits.wrc",
+     "posted": "2026-10-04",
+     "duration_s": 60,
+     "views": 115000,
+     "likes": 23700,
+     "comments": 180,
+     "shares": 1569,
+     "saves": 3047,
+     "author_followers": 3461,
+     "author_videos": 80,
+     "author_verified": false,
+     "views_per_follower": 33.23,
+     "caption": "Five seasons. Countless battles. Thousands of kilometres. Unforgettable memories. The Rally1 era gave us some of the most incredible moments in WRC history. The speed. The sound. The jumps. The crashes. The victories. Now, it's time to say goodbye. Not goodbye to rallying. Goodbye to an era. Thank you, Rally1. 2022 — 2026. The end of an era. 🖤🏁 #wrcmotorsport #rallyedit #rally #wrc #edit ",
+     "hashtags": [
+      "wrcmotorsport",
+      "rallyedit",
+      "rally",
+      "wrc",
+      "edit"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "Info & Edits WRC",
+      "original": true,
+      "id": "7692710543777418006"
+     },
+     "fetched_at": "2026-11-28T04:04:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "No Limit",
+     "author": "2 Unlimited",
+     "seen_on": [
+      "https://www.tiktok.com/@rallyledit/video/7705030939293895958",
+      "https://www.tiktok.com/@rallyledit/video/7707335319955328278"
+     ]
+    },
+    {
+     "title": "Get a Way (Airplay Mix)",
+     "author": "Maxx",
+     "seen_on": [
+      "https://www.tiktok.com/@rallyledit/video/7703683926442675478"
+     ]
+    },
+    {
+     "title": "son original",
+     "author": "Info & Edits WRC",
+     "seen_on": [
+      "https://www.tiktok.com/@edits.wrc/video/7692710517063912726"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "named songs rather than original sounds: 'No Limit', 'Get a Way (Airplay Mix)', 'Renegade Masta', 'I'm Not Alone (2009 Remaster)': upbeat dance/house, not phonk",
+     "evidence": "verified",
+     "source": "probe sound fields of rallyledit"
+    },
+    {
+     "aspect": "text",
+     "claim": "legend-title captions ('Colin McRae THE BEST', 'Michele Mouton THE QUEEN OF RALLY') with country flags",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Group B edits pair footage with hard techno/house (e.g. 'Hear Me' by Square Perception)",
+     "evidence": "observed",
+     "source": "search summary of https://www.tiktok.com/discover/group-b-rally-edit"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "WRC / rally broadcast and archive footage (WRC Promoter, Group B archive holders)",
+     "url": "https://www.tiktok.com/@wrc",
+     "permission": "restricted",
+     "licence": "rights-managed; no reuse licence found for WRC footage",
+     "notes": "classic Group B / 1990s rally footage in fan edits comes from old broadcasts (hypothesis); rights holders vary and are often unclear. Spectator footage from rally stages is the realistic licensed route (ask the filmer)."
+    }
+   ],
+   "hashtags": [
+    "edit",
+    "rally",
+    "motorsport",
+    "racing",
+    "cartok",
+    "wrcmotorsport",
+    "rallyedit",
+    "wrc"
+   ],
+   "competition": "rallyledit dominates what we saw; many generic car-edit accounts overlap (#cartok).",
+   "risks": [
+    "archive footage claims",
+    "crash footage (Group B fatalities): avoid celebrating fatal crashes"
+   ],
+   "concept_seeds": [
+    "Colin McRae 'If in doubt, flat out' quote card -> Subaru jumps on every kick",
+    "Michèle Mouton 1981 San Remo: the only woman to win a WRC round, on-screen year counter",
+    "Group B in 20 s: one car per bar (Quattro, 037, 205 T16, Delta S4)"
+   ],
+   "queries_used": [
+    "wrc rally edit (tiktok.com)",
+    "group b rally edit tiktok (tiktok.com)",
+    "probe @rallyledit @edits.wrc"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "usain_bolt",
+   "name": "Usain Bolt / 2008 sprint nostalgia edits",
+   "category": "sports",
+   "subjects": [
+    "usain bolt",
+    "track and field",
+    "beijing 2008"
+   ],
+   "summary": "Bolt nostalgia and 'how fast he really was' edits; ubolt.aep posts almost only Bolt and has 2-18M-view posts in 2026 (verified), but at 200.8K followers it is established, not small. Moderate: no small Bolt editor was probed (search budget ran out).",
+   "evidence_strength": "moderate",
+   "accounts": [
+    {
+     "handle": "ubolt.aep",
+     "role": "established",
+     "niche_share": "most (Usain Bolt)",
+     "probe": {
+      "followers": 200800,
+      "n": 30,
+      "median_views": 316200,
+      "median_views_per_follower": 1.57,
+      "share_over_100k": 0.67,
+      "share_over_followers": 0.63,
+      "posts_per_week": 0.7,
+      "window": [
+       "2026-02-08",
+       "2026-11-24"
+      ],
+      "fetched_at": "2026-11-28T04:00:30Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ubolt.aep/video/7695573360339651862",
+     "id": "7695573360339651862",
+     "handle": "ubolt.aep",
+     "posted": "2026-10-12",
+     "duration_s": 12,
+     "views": 3500000,
+     "likes": 380000,
+     "comments": 3305,
+     "shares": 12700,
+     "saves": 53735,
+     "author_followers": 200800,
+     "author_videos": 188,
+     "author_verified": false,
+     "views_per_follower": 17.43,
+     "caption": "bro is really that fast 😭🙏 #track #trackandfield #usainbolt #edit #fastestmanalive ",
+     "hashtags": [
+      "track",
+      "trackandfield",
+      "usainbolt",
+      "edit",
+      "fastestmanalive"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "bolt.aep",
+      "original": true,
+      "id": "7695573435933641494"
+     },
+     "fetched_at": "2026-11-28T04:03:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ubolt.aep/video/7699297483582704918",
+     "id": "7699297483582704918",
+     "handle": "ubolt.aep",
+     "posted": "2026-10-22",
+     "duration_s": 19,
+     "views": 3000000,
+     "likes": 463100,
+     "comments": 1413,
+     "shares": 12300,
+     "saves": 56978,
+     "author_followers": 200800,
+     "author_videos": 188,
+     "author_verified": false,
+     "views_per_follower": 14.94,
+     "caption": "People forget how hard he worked 💔🇯🇲 #track #trackandfield #worldathletics #usainbolt #edit ",
+     "hashtags": [
+      "track",
+      "trackandfield",
+      "worldathletics",
+      "usainbolt",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "bolt.aep",
+      "original": true,
+      "id": "7699297671038749462"
+     },
+     "fetched_at": "2026-11-28T04:03:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@ubolt.aep/video/7707322888352763158",
+     "id": "7707322888352763158",
+     "handle": "ubolt.aep",
+     "posted": "2026-11-12",
+     "duration_s": 60,
+     "views": 2000000,
+     "likes": 402000,
+     "comments": 1690,
+     "shares": 14700,
+     "saves": 47448,
+     "author_followers": 200800,
+     "author_videos": 188,
+     "author_verified": false,
+     "views_per_follower": 9.96,
+     "caption": "Usain proved everyone wrong 🤐🇯🇲 #track #trackandfield #worldathletics #usainbolt #edit ",
+     "hashtags": [
+      "track",
+      "trackandfield",
+      "worldathletics",
+      "usainbolt",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "bolt.aep",
+      "original": true,
+      "id": "7707322919856458518"
+     },
+     "fetched_at": "2026-11-28T04:03:49Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "bolt.aep",
+     "seen_on": [
+      "https://www.tiktok.com/@ubolt.aep/video/7695573360339651862",
+      "https://www.tiktok.com/@ubolt.aep/video/7699297483582704918",
+      "https://www.tiktok.com/@ubolt.aep/video/7707322888352763158"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "emotional-reframe captions ('People forget how hard he worked 💔', 'Usain proved everyone wrong')",
+     "evidence": "observed",
+     "source": "probe captions of ubolt.aep"
+    },
+    {
+     "aspect": "structure",
+     "claim": "'2008 was the best year in sports' crossover nostalgia (Bolt + Ronaldo) reached 18.1M",
+     "evidence": "observed",
+     "source": "ubolt.aep profile top list, video 7670944132780576022"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Olympic Games footage (IOC / Olympic Broadcasting Services)",
+     "url": "https://www.worldipreview.com/news/ioc-athletes-can-t-share-olympic-videos-without-permission-21590",
+     "permission": "restricted",
+     "licence": "even athletes may not share unlicensed Olympic video; personal non-commercial use only under each Games' guidelines",
+     "notes": "Paris 2024 social media guidelines: https://stillmed.olympics.com/media/Documents/Olympic-Games/Paris-2024/social-media/Paris-2024-Social-Media-Guidelines.pdf"
+    }
+   ],
+   "hashtags": [
+    "track",
+    "trackandfield",
+    "usainbolt",
+    "edit",
+    "fastestmanalive",
+    "worldathletics"
+   ],
+   "competition": "One large dedicated account; track-edit accounts (#trackedits) exist but were not probed.",
+   "risks": [
+    "IOC / World Athletics footage is tightly controlled",
+    "music claims"
+   ],
+   "concept_seeds": [
+    "9.58: race clock as on-screen text, each 10 m split on a beat, the chest-slap at 80 m on the drop",
+    "'People forget how hard he worked': training clips -> Beijing 2008, slow song",
+    "2008 nostalgia: Bolt, Phelps, Beijing opening ceremony, one shot per bar"
+   ],
+   "queries_used": [
+    "usain bolt edit aura (tiktok.com)",
+    "probe @ubolt.aep"
+   ],
+   "notes": "Phelps 'definition of aura' edits (pxlr_editz) were found in search; probe pending/failed, so not used."
+  },
+  {
+   "id": "tennis_goat_aura",
+   "name": "Tennis GOAT aura edits (Alcaraz, Djokovic, Federer)",
+   "category": "sports",
+   "subjects": [
+    "carlos alcaraz",
+    "novak djokovic",
+    "roger federer",
+    "jannik sinner"
+   ],
+   "summary": "'X goat 👑 #aura' tennis edits: tennis.culture made 5 videos in July-August 2024, all 0.9-5.8M on 25.6K followers (verified). Weak for 2026: the account stopped posting and we found no active small tennis editor (search budget ran out).",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "tennis.culture",
+     "role": "one_hit",
+     "niche_share": "most (5 videos, 2024)",
+     "probe": {
+      "followers": 25600,
+      "n": 5,
+      "median_views": 1500000,
+      "median_views_per_follower": 58.59,
+      "share_over_100k": 1.0,
+      "share_over_followers": 1.0,
+      "posts_per_week": 1.3,
+      "window": [
+       "2024-07-26",
+       "2024-08-21"
+      ],
+      "fetched_at": "2026-11-28T04:01:10Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tennis.culture/video/7396996084117015840",
+     "id": "7396996084117015840",
+     "handle": "tennis.culture",
+     "posted": "2024-07-29",
+     "duration_s": 64,
+     "views": 5800000,
+     "likes": 637000,
+     "comments": 882,
+     "shares": 16800,
+     "saves": 37444,
+     "author_followers": 25600,
+     "author_videos": 5,
+     "author_verified": false,
+     "views_per_follower": 226.56,
+     "caption": "the new spanish king is here 👑 #tennis #alcaraz #nadal #aura #edit #fyp ",
+     "hashtags": [
+      "tennis",
+      "alcaraz",
+      "nadal",
+      "aura",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "tennis.culture",
+      "original": true,
+      "id": "7396996125846227745"
+     },
+     "fetched_at": "2026-11-28T04:04:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@tennis.culture/video/7396316340249775392",
+     "id": "7396316340249775392",
+     "handle": "tennis.culture",
+     "posted": "2024-07-27",
+     "duration_s": 80,
+     "views": 4800000,
+     "likes": 499500,
+     "comments": 1277,
+     "shares": 17900,
+     "saves": 47579,
+     "author_followers": 25600,
+     "author_videos": 5,
+     "author_verified": false,
+     "views_per_follower": 187.5,
+     "caption": "djokovic goat 👑 #djokovic #aura #tennis #edit #fyp ",
+     "hashtags": [
+      "djokovic",
+      "aura",
+      "tennis",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "son original",
+      "author": "tennis.culture",
+      "original": true,
+      "id": "7396317343258856225"
+     },
+     "fetched_at": "2026-11-28T04:04:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "son original",
+     "author": "tennis.culture",
+     "seen_on": [
+      "https://www.tiktok.com/@tennis.culture/video/7396996084117015840",
+      "https://www.tiktok.com/@tennis.culture/video/7396316340249775392"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "one-line caption template '<player> goat 👑 #aura #tennis #edit'",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Grand Slams post their own '#edit' clips (Roland-Garros 'AURA level: DJOKOVIC'), so the format is officially embraced",
+     "evidence": "observed",
+     "source": "https://www.tiktok.com/@rolandgarros/video/7652387030495661344 (search result)"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Grand Slam / ATP / WTA broadcast footage",
+     "url": "https://www.tiktok.com/@rolandgarros/video/7652387030495661344",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage",
+     "notes": "slams run their own edit-style accounts; reuse still needs a licence"
+    }
+   ],
+   "hashtags": [
+    "tennis",
+    "alcaraz",
+    "nadal",
+    "aura",
+    "edit",
+    "fyp",
+    "djokovic"
+   ],
+   "competition": "Large fandom edit scene (Sincaraz pairs, Federer nostalgia) per search, but no small 2026 outperformer verified.",
+   "risks": [
+    "broadcaster claims",
+    "stale evidence (2024)"
+   ],
+   "concept_seeds": [
+    "'The new Spanish king': Nadal -> Alcaraz handover, trophy shots on the beat",
+    "Djokovic 24 slams: one trophy per beat, counter on screen",
+    "Federer all-black night-session aura edit"
+   ],
+   "queries_used": [
+    "alcaraz edit (tiktok.com)",
+    "sinner edit tennis (tiktok.com)",
+    "federer edit tennis aura (tiktok.com)",
+    "djokovic edit aura (tiktok.com)",
+    "probe @tennis.culture"
+   ],
+   "notes": "@medwaxx_tennis probe failed (yt-dlp returned no playlist)."
+  },
+  {
+   "id": "canelo_alvarez",
+   "name": "Canelo Álvarez fight-week edits (DAZN-promoted)",
+   "category": "sports",
+   "subjects": [
+    "canelo alvarez",
+    "boxing",
+    "dazn"
+   ],
+   "summary": "Canelo hype/'crashed out' edits around his autumn 2026 fight; several carry 'Watch Canelo vs Mbilli live on DAZN || Link in bio', i.e. broadcaster-promoted edits (observed). Weak as an outperformance niche: the bigger account (boxing.arc, 139K) is established with a low median and the small one (sulik_boxing) only spikes on fight week. Included for the footage/permission angle.",
+   "evidence_strength": "weak",
+   "accounts": [
+    {
+     "handle": "boxing.arc",
+     "role": "established",
+     "niche_share": "most (boxing, Canelo-heavy)",
+     "probe": {
+      "followers": 139200,
+      "n": 30,
+      "median_views": 25100,
+      "median_views_per_follower": 0.18,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.13,
+      "posts_per_week": 4.3,
+      "window": [
+       "2026-09-28",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T04:05:50Z"
+     }
+    },
+    {
+     "handle": "sulik_boxing",
+     "role": "small_outperformer",
+     "niche_share": "most (Canelo) - spiky",
+     "probe": {
+      "followers": 19400,
+      "n": 30,
+      "median_views": 3595,
+      "median_views_per_follower": 0.19,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.13,
+      "posts_per_week": 4.2,
+      "window": [
+       "2026-10-01",
+       "2026-11-20"
+      ],
+      "fetched_at": "2026-11-28T03:55:00Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@boxing.arc/video/7699970485911637280",
+     "id": "7699970485911637280",
+     "handle": "boxing.arc",
+     "posted": "2026-10-23",
+     "duration_s": 19,
+     "views": 1700000,
+     "likes": 205400,
+     "comments": 574,
+     "shares": 4144,
+     "saves": 18482,
+     "author_followers": 139200,
+     "author_videos": 629,
+     "author_verified": false,
+     "views_per_follower": 12.21,
+     "caption": "The Momment Canelo Crashed out 🇲🇽😈 || Watch Canelo vs Mbili live on DAZN #boxing #knockout #canelo #mexico #edit ",
+     "hashtags": [
+      "boxing",
+      "knockout",
+      "canelo",
+      "mexico",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "boxing.arc",
+      "original": true,
+      "id": "7699970528454576928"
+     },
+     "fetched_at": "2026-11-28T04:07:09Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@boxing.arc/video/7702444956123680033",
+     "id": "7702444956123680033",
+     "handle": "boxing.arc",
+     "posted": "2026-10-30",
+     "duration_s": 8,
+     "views": 177000,
+     "likes": 32100,
+     "comments": 144,
+     "shares": 1059,
+     "saves": 2641,
+     "author_followers": 139200,
+     "author_videos": 629,
+     "author_verified": false,
+     "views_per_follower": 1.27,
+     "caption": "Prime Canelo back in the ring 🇲🇽 || Watch live on DAZN LINK IN BIO  #boxing #knockout #canelo #mexico #skit ",
+     "hashtags": [
+      "boxing",
+      "knockout",
+      "canelo",
+      "mexico",
+      "skit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Playboiisoundss🎶",
+      "original": true,
+      "id": "6976269118085335813"
+     },
+     "fetched_at": "2026-11-28T04:07:27Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568",
+     "id": "7695017401234017568",
+     "handle": "sulik_boxing",
+     "posted": "2026-10-10",
+     "duration_s": 24,
+     "views": 120800,
+     "likes": 14000,
+     "comments": 197,
+     "shares": 978,
+     "saves": 2190,
+     "author_followers": 19400,
+     "author_videos": 706,
+     "author_verified": false,
+     "views_per_follower": 6.23,
+     "caption": "Watch Canelo vs Mbilli live on DAZN || Link in bio || #canelo #edit #fyp #boxing #sulikboxing ",
+     "hashtags": [
+      "canelo",
+      "edit",
+      "fyp",
+      "boxing",
+      "sulikboxing"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Sulik_boxing",
+      "original": true,
+      "id": "7695017411904359201"
+     },
+     "fetched_at": "2026-11-28T04:07:19Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "boxing.arc",
+     "seen_on": [
+      "https://www.tiktok.com/@boxing.arc/video/7699970485911637280"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Playboiisoundss🎶",
+     "seen_on": [
+      "https://www.tiktok.com/@boxing.arc/video/7702444956123680033"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Sulik_boxing",
+     "seen_on": [
+      "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568"
+     ]
+    }
+   ],
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "DAZN call-to-action in the caption ('Watch live on DAZN LINK IN BIO')",
+     "evidence": "observed",
+     "source": "probe captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Brazilian funk / slowed tracks appear ('MONTAGEM KALI - Slowed')",
+     "evidence": "verified",
+     "source": "sulik_boxing profile top list sound field (video 7692086738654711072)"
+    },
+    {
+     "aspect": "structure",
+     "claim": "lyric/pop crossover titles ('Ultraviolence X Bivol' with #lanadelrey)",
+     "evidence": "observed",
+     "source": "boxing.arc profile top list, video 7695011806619684128"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Boxing broadcasters / promoters (DAZN, PBC, Matchroom, Ring Magazine)",
+     "url": "https://www.tiktok.com/@sulik_boxing/video/7695017401234017568",
+     "permission": "restricted",
+     "licence": "rights-managed broadcast footage; no reuse licence found",
+     "notes": "observed: small boxing editors (sulik_boxing, boxing.arc) caption edits 'Watch Canelo vs Mbilli live on DAZN || Link in bio', which suggests a broadcaster affiliate/creator programme (hypothesis); that could be a legitimate footage route worth asking DAZN about"
+    }
+   ],
+   "hashtags": [
+    "boxing",
+    "knockout",
+    "canelo",
+    "mexico",
+    "edit",
+    "skit",
+    "fyp",
+    "sulikboxing"
+   ],
+   "competition": "Spanish/Mexican boxing edit scene is large (search); affiliate-style fight-week promotion seems common (hypothesis).",
+   "risks": [
+    "broadcaster claims outside an affiliate deal",
+    "affiliate/paid promotion must be disclosed as an ad"
+   ],
+   "concept_seeds": [
+    "Mexican Independence-weekend fight edit: crowd chant audio hook, Canelo slips on the beat",
+    "'Prime Canelo': 2017-2021 knockouts with a year counter",
+    "Ask DAZN about its creator programme as a licensed footage route (action, not an edit)"
+   ],
+   "queries_used": [
+    "canelo edit boxing aura (tiktok.com)",
+    "probe @boxing.arc @sulik_boxing"
+   ],
+   "notes": "Mike Tyson edits also perform (irxnmike 5.9M in Nov 2025; boxraw 'moving like Mike Tyson' 644K) but the probed accounts are inactive or mixed, so Tyson is not a separate niche here."
+  }
+ ]
+}

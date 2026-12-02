@@ -1,0 +1,37 @@
+{
+ "name": "luxury_catalogue",
+ "title": "LUXURY CATALOGUE OF THE APOCALYPSE",
+ "logline": "Interceptor No. 4. Price on request.",
+ "look": {
+  "grain": 0.03,
+  "grade": {
+   "tintOpacity": 0.0,
+   "vignette": 0.0,
+   "contrast": 1.02
+  }
+ },
+ "rules": [
+  {
+   "technique": "catalogue",
+   "where": {
+    "range": "pre_drop",
+    "overlapping": true
+   },
+   "params": {
+    "startNo": 1,
+    "every": 1
+   }
+  },
+  {
+   "technique": "catalogue",
+   "where": {
+    "from_bar": 1,
+    "trim_end_bars": 0
+   },
+   "params": {
+    "startNo": 2,
+    "every": 2
+   }
+  }
+ ]
+}

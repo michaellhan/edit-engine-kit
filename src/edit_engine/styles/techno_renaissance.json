@@ -1,0 +1,65 @@
+{
+  "name": "techno_renaissance",
+  "description": "Technocrat aesthete edit (from the user's 'technocracy / sensitive young man / aristocrat' reference by withered_darko16): a short, dense collage of cinema and archive (space flight, marching ranks of soldiers, classical marble statues, a close-up eye, a lone figure) washed in one violet-blue tint so everything reads as one dream. A serif title card over an extreme close-up opens it ('Techno-Renaissance'), the beat drops and it cuts on every beat (about 0.43 s), with a name in serif type over a face. Hyperpop / rage track with lyrics. Retro, grand, ironic; 8-15 s, built to loop.",
+  "keywords": [],
+  "instructions": "Open on an extreme close-up (an eye, a face, a statue) with the edit's serif title over it, held until the drop. Then cut on every beat; mix space and technology with classical art and military ceremony; one serif name card over a face. Keep it short, end on a shot that loops back to the opening.",
+  "cut": {
+    "beats_per_cut": {"low": 2, "mid": 1, "high": 1},
+    "intro_hold_beats": 4,
+    "min_clip_s": 0.3,
+    "max_clip_s": 1.4,
+    "pacing": {
+      "intro": {"beats_per_cut": 4, "snap": "downbeat"},
+      "groove": {"beats_per_cut": 1},
+      "build": {"beats_per_cut": 1, "accelerate_to": 0.5},
+      "drop": {"beats_per_cut": 1},
+      "breakdown": {"beats_per_cut": 2},
+      "outro": {"beats_per_cut": 2}
+    }
+  },
+  "motion": {
+    "kenburns": 0.05,
+    "punch_scale": 1.08,
+    "punch_frames": 6,
+    "slowmo": 0.6
+  },
+  "impacts": {
+    "flash_opacity": 0.5,
+    "flash_frames": 2,
+    "flash_color": "#e6dcff",
+    "shake_px": 0,
+    "shake_frames": 4,
+    "max_per_second": 0.5,
+    "flash_every_bars": 4,
+    "shake_sections": []
+  },
+  "grade": {
+    "contrast": 1.12,
+    "saturate": 1.15,
+    "brightness": 1.04,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#6b3cf5",
+    "tintOpacity": 0.4,
+    "tintBlend": "color",
+    "vignette": 0.25,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#efe9ff",
+    "letterSpacing": 0.01,
+    "weight": 600,
+    "fontFamily": "Cormorant Garamond, Garamond, serif",
+    "presets": {
+      "caption": {"fontFamily": "Inter", "color": "#f3eeff", "weight": 500, "size": 46, "phrase": true, "italic": true, "emphasis": "bright", "shadow": "lift"},
+      "subtitle": {"fontFamily": "Cormorant Garamond", "color": "#efe9ff", "weight": 500, "size": 46},
+      "impact": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "case": "as_is", "tracking": 0.02, "shadow": "glow"},
+      "title": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "case": "as_is", "shadow": "glow"},
+      "kinetic": {"fontFamily": "League Gothic", "color": "#f3eeff", "weight": 400, "case": "upper", "tracking": 0.18, "shadow": "soft"},
+      "typewriter": {"fontFamily": "Cormorant Garamond", "color": "#efe9ff", "weight": 500},
+      "drop": {"fontFamily": "Montserrat", "color": "#d9d9d9", "weight": 600, "opacity": 0.85, "tracking": 0.02, "shadow": "none"}
+    }
+  }
+}

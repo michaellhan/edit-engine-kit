@@ -1,0 +1,93 @@
+{
+  "name": "loco_nba",
+  "description": "NBA storyline (from locoprezident43, 10-24M views): a white hook title, then the story told in clips with their own game / mic'd-up / commentary sound over a soft song; each clip cropped to a 4:5 window over a blurred, darkened copy of itself; crisp high-contrast saturated grade; yellow outlined quote captions, red caps labels, green stat counters; warm flash hits on the turns; slow motion on reactions; about one cut every 2 s.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.12,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.55,
+    "flash_frames": 5,
+    "flash_color": "#ff7a1f",
+    "shake_px": 10,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.2,
+    "saturate": 1.22,
+    "brightness": 1.02,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#ff8a00",
+    "tintOpacity": 0.04,
+    "tintBlend": "soft-light",
+    "vignette": 0.18,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f0",
+        "weight": 600,
+        "size": 50,
+        "accent": "#ffffff",
+        "phrase": true,
+        "emphasis": "color",
+        "emph_color": "#F2D21B",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 1.5,
+    "target_lufs": -9.0
+  }
+}

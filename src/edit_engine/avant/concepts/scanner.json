@@ -1,0 +1,18 @@
+{
+ "name": "scanner",
+ "title": "THE SCANNER",
+ "logline": "A line passes; the world is replaced.",
+ "rules": [
+  {
+   "technique": "scan",
+   "where": {
+    "range": "post_drop"
+   },
+   "params": {
+    "beats": 1,
+    "directions": "down,up",
+    "color": "#d6fbff"
+   }
+  }
+ ]
+}

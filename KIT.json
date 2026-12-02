@@ -1,0 +1,16 @@
+{
+ "source": "edit-engine (Michael's main repo)",
+ "commit": "7e5e41402980bebb7ca363a8e08cff71965819db",
+ "committed": "2026-12-01",
+ "subject": "Music catalog: We Ready (Archie Eversole) under Jimmy Butler's 'I call them teammates' presser-bar edit",
+ "standalone": "this file switches the engine to standalone: every job runs on this machine",
+ "playbooks": [
+  "anime",
+  "chess",
+  "mathai",
+  "nba",
+  "nfl",
+  "palantir"
+ ],
+ "pinned_packages": 78
+}

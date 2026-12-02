@@ -1,0 +1,18 @@
+{
+ "name": "silence_drop",
+ "title": "SILENCE IS THE DROP",
+ "logline": "The rug pull.",
+ "rules": [
+  {
+   "technique": "silence",
+   "where": {
+    "from_bar": 0
+   },
+   "params": {
+    "bars": 1,
+    "hold": "first",
+    "boost": 8
+   }
+  }
+ ]
+}

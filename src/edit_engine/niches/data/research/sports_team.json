@@ -1,0 +1,3947 @@
+{
+ "slice": "sports_team",
+ "niches": [
+  {
+   "id": "victor_wembanyama_alien",
+   "name": "Victor Wembanyama 'alien' aura edits (Spurs)",
+   "category": "sports",
+   "subjects": [
+    "victor wembanyama",
+    "san antonio spurs",
+    "wemby"
+   ],
+   "summary": "Edits framing Wembanyama as an alien / supervillain (Dr Doom, 'new york's villain', 'WEMBY IS AN ALIEN'). Four different small/mid NBA editors each got 100K-1.1M on a Wemby post in 2026. Hypothesis: his unreal proportions make the 'not human' framing self-evident in one shot, and each 50-point game / Finals run gives a fresh news peg.",
+   "evidence_strength": "strong",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Captions frame him as non-human or a villain: 'WEMBY IS AN ALIEN', 'new york's villain', 'Victor Wembanyama X Victor Von Doom'.",
+     "evidence": "observed",
+     "source": "captions of https://www.tiktok.com/@lividprodz/video/7711778324170804511, https://www.tiktok.com/@opp.vfx/video/7649835959306964254, https://www.tiktok.com/@swish.cc4/video/7708318730236759316"
+    },
+    {
+     "aspect": "music",
+     "claim": "All probed Wemby videos use 'original sound' (editor-cut audio), so the track is not identifiable from metadata.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "structure",
+     "claim": "into.ball uses a classic-song frame ('My Way - Victor Wembanyama', Frank Sinatra tag): old crooner over modern highlights.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@into.ball/video/7646683882678422802"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Cross-over with movie villains (Dr Doom / Avengers Doomsday trailer) piggybacks on film hype.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@swish.cc4/video/7708318730236759316"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "Short (about 20 s) news-peg edits posted within a day of the game.",
+     "evidence": "hypothesis",
+     "source": "swish.cc4 durations 19-21 s in full listing; posting dates match game days in captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NBA game footage / NBA.com and league social clips",
+     "url": "https://www.nba.com/termsofuse",
+     "permission": "restricted",
+     "licence": "NBA.com Terms of Use: download only 'for your personal, noncommercial use'; other reproduction needs written permission (observed on fetched page)",
+     "notes": "Every NBA fan edit probed uses broadcast/league footage; claims and takedowns are possible at any time."
+    },
+    {
+     "name": "Wikimedia Commons category: Victor Wembanyama",
+     "url": "https://commons.wikimedia.org/wiki/Category:Victor_Wembanyama",
+     "permission": "unclear",
+     "licence": "per-file (Commons hosts only free licences, but each file's page must be checked; observed on fetched category page that per-file licences are not shown on the category)",
+     "notes": "Stills only for this subject (no game video). Usable through `edit-engine stills` as Ken-Burns cards. Observed: 20 files (photos incl. 'Victor Wembanyama NBA Paris Game.jpg'), no video."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of basketball",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_basketball",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 39 files + subcategories, almost no NBA content (a Bob Cousy reel, a 'Curry shot.gif'). Generic b-roll at best."
+    }
+   ],
+   "competition": "Observed: at least 4 small/mid editors (11K-65K followers) with a Wemby hit in Oct-Nov 2026, plus big accounts (hoopsme4, 130K) doing general NBA 'aura'. Hypothesis: crowded on game nights, but the alien/villain framing is still producing outsized hits.",
+   "risks": [
+    "NBA broadcast footage: claims/takedowns",
+    "Music claims if a commercial track is used instead of 'original sound'",
+    "News-peg format needs fast turnaround after games"
+   ],
+   "concept_seeds": [
+    "'Not from this planet': Wemby blocks and step-back threes, cut on every kick, with a slow-zoom 'signal lost' glitch on the drop (hypothesis)",
+    "Villain arc: Spurs-Knicks Finals moments graded cold green, title card 'NEW YORK'S VILLAIN' (hypothesis)",
+    "Scale shots: Wemby next to guards, letterbox, crooner-song intro then phonk drop (hypothesis)",
+    "50-point night recap within 24 h using a fixed template so only footage changes (hypothesis)"
+   ],
+   "queries_used": [
+    "wembanyama edit aura (tiktok.com)",
+    "probe of seed handles lividprodz, swish.cc4, opp.vfx, into.ball"
+   ],
+   "notes": "Wemby also appears on bucko.editz34k (46K) and flxer.editzz (26.7K) in their full listings.",
+   "accounts": [
+    {
+     "handle": "lividprodz",
+     "role": "small_outperformer",
+     "niche_share": "some (general NBA + meme edits; Wemby is its top post)",
+     "probe": {
+      "followers": 11200,
+      "n": 30,
+      "median_views": 10576,
+      "median_views_per_follower": 0.94,
+      "share_over_100k": 0.13,
+      "share_over_followers": 0.5,
+      "posts_per_week": 2.9,
+      "window": [
+       "2026-09-17",
+       "2026-11-28"
+      ],
+      "fetched_at": "2026-11-28T03:49:47Z"
+     }
+    },
+    {
+     "handle": "swish.cc4",
+     "role": "small_outperformer",
+     "niche_share": "some (daily NBA news-peg edits, several Wemby)",
+     "probe": {
+      "followers": 17900,
+      "n": 30,
+      "median_views": 131350,
+      "median_views_per_follower": 7.34,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.93,
+      "posts_per_week": 16.5,
+      "window": [
+       "2026-11-15",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:34Z"
+     }
+    },
+    {
+     "handle": "opp.vfx",
+     "role": "small_outperformer",
+     "niche_share": "some (NBA + Marvel edits; Wemby Finals edit is its top post)",
+     "probe": {
+      "followers": 65100,
+      "n": 30,
+      "median_views": 147250,
+      "median_views_per_follower": 2.26,
+      "share_over_100k": 0.7,
+      "share_over_followers": 0.83,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-03-20",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T03:48:21Z"
+     }
+    },
+    {
+     "handle": "into.ball",
+     "role": "small_outperformer",
+     "niche_share": "some (NBA legacy edits; 4 Wemby posts in window)",
+     "probe": {
+      "followers": 61700,
+      "n": 30,
+      "median_views": 78050,
+      "median_views_per_follower": 1.26,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.53,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-05-12",
+       "2026-11-04"
+      ],
+      "fetched_at": "2026-11-28T03:48:03Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@lividprodz/video/7711778324170804511",
+     "id": "7711778324170804511",
+     "handle": "lividprodz",
+     "posted": "2026-11-24",
+     "duration_s": 24,
+     "views": 905500,
+     "likes": 164500,
+     "comments": 1152,
+     "shares": 19500,
+     "saves": 22191,
+     "author_followers": 11200,
+     "author_videos": 49,
+     "author_verified": false,
+     "views_per_follower": 80.85,
+     "caption": "WEMBY IS AN ALIEN👽👾🛸|| Wemby edit bc why not🥹|| SORRY ABT THE LAG BTW😔 || #nbaedits #wembyedit #wemby #spurs #edit ",
+     "hashtags": [
+      "nbaedits",
+      "wembyedit",
+      "wemby",
+      "spurs",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝑳𝑰𝑽𝑰𝑫",
+      "original": true,
+      "id": "7711778409261206285"
+     },
+     "fetched_at": "2026-11-28T03:58:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@opp.vfx/video/7649835959306964254",
+     "id": "7649835959306964254",
+     "handle": "opp.vfx",
+     "posted": "2026-06-10",
+     "duration_s": 34,
+     "views": 1100000,
+     "likes": 154900,
+     "comments": 642,
+     "shares": 10100,
+     "saves": 16602,
+     "author_followers": 65100,
+     "author_videos": 376,
+     "author_verified": false,
+     "views_per_follower": 16.9,
+     "caption": "new york’s villain || pack in bio || #fyp #viral #nbafinals #victorwembanyama #traeyoung ",
+     "hashtags": [
+      "fyp",
+      "viral",
+      "nbafinals",
+      "victorwembanyama",
+      "traeyoung"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "opp",
+      "original": true,
+      "id": "7649835947705600798"
+     },
+     "fetched_at": "2026-11-28T04:00:02Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@swish.cc4/video/7708318730236759316",
+     "id": "7708318730236759316",
+     "handle": "swish.cc4",
+     "posted": "2026-11-15",
+     "duration_s": 33,
+     "views": 261900,
+     "likes": 35000,
+     "comments": 160,
+     "shares": 2523,
+     "saves": 3922,
+     "author_followers": 17900,
+     "author_videos": 359,
+     "author_verified": false,
+     "views_per_follower": 14.63,
+     "caption": "Victor Wembanyama X Victor Von Doom Edit #victorwembanyama #sanantoniospurs #nba #nbaedits #drdoom ",
+     "hashtags": [
+      "victorwembanyama",
+      "sanantoniospurs",
+      "nba",
+      "nbaedits",
+      "drdoom"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "swish.cc",
+      "original": true,
+      "id": "7708318807903521543"
+     },
+     "fetched_at": "2026-11-28T03:59:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@swish.cc4/video/7710848690012851476",
+     "id": "7710848690012851476",
+     "handle": "swish.cc4",
+     "posted": "2026-11-22",
+     "duration_s": 19,
+     "views": 122500,
+     "likes": 19600,
+     "comments": 90,
+     "shares": 1075,
+     "saves": 2487,
+     "author_followers": 17900,
+     "author_videos": 359,
+     "author_verified": false,
+     "views_per_follower": 6.84,
+     "caption": "Wemby And The Spurs Climb To The Top Of The League, With Wemby’s 50 Points || Victor Wembanyama Edit #victorwembanyama #sanantoniospurs #nba #nbaedits #50points ib: @𝙢𝙖𝙢𝙗𝙖 ",
+     "hashtags": [
+      "victorwembanyama",
+      "sanantoniospurs",
+      "nba",
+      "nbaedits",
+      "50points"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "swish.cc",
+      "original": true,
+      "id": "7710848716915133192"
+     },
+     "fetched_at": "2026-11-28T03:59:40Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@into.ball/video/7646683882678422802",
+     "id": "7646683882678422802",
+     "handle": "into.ball",
+     "posted": "2026-06-02",
+     "duration_s": 59,
+     "views": 205200,
+     "likes": 52900,
+     "comments": 274,
+     "shares": 3646,
+     "saves": 5820,
+     "author_followers": 61700,
+     "author_videos": 305,
+     "author_verified": false,
+     "views_per_follower": 3.33,
+     "caption": "My Way - Victor Wenbanyama #victorwenbanyama #spurs #wemby #myway #franksinatra ",
+     "hashtags": [
+      "victorwenbanyama",
+      "spurs",
+      "wemby",
+      "myway",
+      "franksinatra"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ball.",
+      "original": true,
+      "id": "7646683941518838549"
+     },
+     "fetched_at": "2026-11-28T04:00:24Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "𝑳𝑰𝑽𝑰𝑫",
+     "seen_on": [
+      "https://www.tiktok.com/@lividprodz/video/7711778324170804511"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "opp",
+     "seen_on": [
+      "https://www.tiktok.com/@opp.vfx/video/7649835959306964254"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "swish.cc",
+     "seen_on": [
+      "https://www.tiktok.com/@swish.cc4/video/7708318730236759316",
+      "https://www.tiktok.com/@swish.cc4/video/7710848690012851476"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "ball.",
+     "seen_on": [
+      "https://www.tiktok.com/@into.ball/video/7646683882678422802"
+     ]
+    }
+   ],
+   "hashtags": [
+    "nbaedits",
+    "wembyedit",
+    "wemby",
+    "spurs",
+    "edit",
+    "fyp",
+    "viral",
+    "nbafinals",
+    "victorwembanyama",
+    "traeyoung",
+    "sanantoniospurs",
+    "nba",
+    "drdoom",
+    "50points",
+    "victorwenbanyama",
+    "myway",
+    "franksinatra"
+   ]
+  },
+  {
+   "id": "new_york_knicks_title_era",
+   "name": "New York Knicks 2026 title era (Brunson, OG Anunoby, MSG)",
+   "category": "sports",
+   "subjects": [
+    "new york knicks",
+    "jalen brunson",
+    "og anunoby",
+    "madison square garden"
+   ],
+   "summary": "Knicks fan edits after the 2026 championship (caption-observed: 'NEW YORK WINS THE CHAMPIONSHIP'). A 17.9K-follower editor got 1M on 'The Greatest Shot In New York Knicks History' and re-posted the same moment four days later (62.6K). Hypothesis: a huge, emotionally invested fanbase that just ended a long drought rewards nostalgia/celebration edits all season.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "The 3.4M title edit uses Alicia Keys 'Empire State of Mind (Part II) Broken Down' - a city anthem rather than phonk.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@halftime.prod/video/7651114672543894798"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Superlative captions ('The Greatest Shot In New York Knicks History') carry the hook; swish.cc4 re-posted the same moment 4 days later.",
+     "evidence": "observed",
+     "source": "swish.cc4 full listing (7711299312860400916 and 7712992611593735445)"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Courtside-celebrity moments (caption names a celebrity courtside) also travel.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@swish.cc4/video/7711258066766843157"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NBA game footage / NBA.com and league social clips",
+     "url": "https://www.nba.com/termsofuse",
+     "permission": "restricted",
+     "licence": "NBA.com Terms of Use: download only 'for your personal, noncommercial use'; other reproduction needs written permission (observed on fetched page)",
+     "notes": "Every NBA fan edit probed uses broadcast/league footage; claims and takedowns are possible at any time."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of basketball",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_basketball",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 39 files + subcategories, almost no NBA content (a Bob Cousy reel, a 'Curry shot.gif'). Generic b-roll at best."
+    }
+   ],
+   "competition": "Observed: one big generalist (halftime.prod, 202.7K) had the title-night hit; small editors keep getting 100K+ on Knicks moments. Hypothesis: moderate competition; the fanbase is large enough for a dedicated account.",
+   "risks": [
+    "NBA footage claims",
+    "Commercial anthem tracks (Jay-Z/Alicia Keys) may be muted or claimed off-platform",
+    "Recency: title glow fades if the 2026-27 season goes badly"
+   ],
+   "concept_seeds": [
+    "Drought-to-parade: archival-looking grade for the losing years, colour snaps back at the title clinch (hypothesis)",
+    "OG Anunoby game-winner told in 3 beats: inbound, release, MSG roar, with crowd-noise riser (hypothesis)",
+    "'King of New York' Brunson edit with skyline b-roll between plays (hypothesis)"
+   ],
+   "queries_used": [
+    "knicks edit championship (tiktok.com)",
+    "probe of swish.cc4, halftime.prod, opp.vfx"
+   ],
+   "notes": "Title claim is from captions only (observed), not independently verified here; web search results were conflicting.",
+   "accounts": [
+    {
+     "handle": "swish.cc4",
+     "role": "small_outperformer",
+     "niche_share": "some (several Knicks posts among daily NBA edits)",
+     "probe": {
+      "followers": 17900,
+      "n": 30,
+      "median_views": 131350,
+      "median_views_per_follower": 7.34,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.93,
+      "posts_per_week": 16.5,
+      "window": [
+       "2026-11-15",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:34Z"
+     }
+    },
+    {
+     "handle": "opp.vfx",
+     "role": "small_outperformer",
+     "niche_share": "one video ('king of new york')",
+     "probe": {
+      "followers": 65100,
+      "n": 30,
+      "median_views": 147250,
+      "median_views_per_follower": 2.26,
+      "share_over_100k": 0.7,
+      "share_over_followers": 0.83,
+      "posts_per_week": 0.9,
+      "window": [
+       "2026-03-20",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T03:48:21Z"
+     }
+    },
+    {
+     "handle": "halftime.prod",
+     "role": "established",
+     "niche_share": "one video (3.4M title edit) among NFL/NBA/CFB",
+     "probe": {
+      "followers": 202700,
+      "n": 30,
+      "median_views": 60050,
+      "median_views_per_follower": 0.3,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.2,
+      "posts_per_week": 1.3,
+      "window": [
+       "2026-06-14",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T03:48:37Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@swish.cc4/video/7711299312860400916",
+     "id": "7711299312860400916",
+     "handle": "swish.cc4",
+     "posted": "2026-11-23",
+     "duration_s": 24,
+     "views": 1000000,
+     "likes": 177800,
+     "comments": 359,
+     "shares": 5205,
+     "saves": 11121,
+     "author_followers": 17900,
+     "author_videos": 359,
+     "author_verified": false,
+     "views_per_follower": 55.87,
+     "caption": "The Greatest Shot In New York Knicks History || OG Anunoby Edit #oganunoby #newyorkknicks #nba #nbaedits #nbafinals",
+     "hashtags": [
+      "oganunoby",
+      "newyorkknicks",
+      "nba",
+      "nbaedits",
+      "nbafinals"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "swish.cc",
+      "original": true,
+      "id": "7711299390493395718"
+     },
+     "fetched_at": "2026-11-28T04:00:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@swish.cc4/video/7711258066766843157",
+     "id": "7711258066766843157",
+     "handle": "swish.cc4",
+     "posted": "2026-11-23",
+     "duration_s": 25,
+     "views": 180900,
+     "likes": 34500,
+     "comments": 97,
+     "shares": 2875,
+     "saves": 3110,
+     "author_followers": 17900,
+     "author_videos": 359,
+     "author_verified": false,
+     "views_per_follower": 10.11,
+     "caption": "The New York Knicks All Locked In When They Saw Inde Navarrette Courtside || New York Knicks Edit #newyorkknicks #indenavarrette #nba #nbaedits #jalenbrunson ",
+     "hashtags": [
+      "newyorkknicks",
+      "indenavarrette",
+      "nba",
+      "nbaedits",
+      "jalenbrunson"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "swish.cc",
+      "original": true,
+      "id": "7711258156134927125"
+     },
+     "fetched_at": "2026-11-28T04:01:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@halftime.prod/video/7651114672543894798",
+     "id": "7651114672543894798",
+     "handle": "halftime.prod",
+     "posted": "2026-06-14",
+     "duration_s": 61,
+     "views": 3400000,
+     "likes": 481600,
+     "comments": 977,
+     "shares": 26500,
+     "saves": 43931,
+     "author_followers": 202700,
+     "author_videos": 1005,
+     "author_verified": false,
+     "views_per_follower": 16.77,
+     "caption": "THE KNICKS HAVE DONE IT || NEW YORK WINS THE CHAMPIONSHIP! 🗽🏆 #nba #newyorkknicks #edit #nbachampion #basketball ",
+     "hashtags": [
+      "nba",
+      "newyorkknicks",
+      "edit",
+      "nbachampion",
+      "basketball"
+     ],
+     "sound": {
+      "title": "Empire State of Mind (Part II) Broken Down [These streets will make you feel brand new]",
+      "author": "Alicia Keys",
+      "original": false,
+      "id": "7299905487083948033"
+     },
+     "fetched_at": "2026-11-28T04:01:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@opp.vfx/video/7644339292453555486",
+     "id": "7644339292453555486",
+     "handle": "opp.vfx",
+     "posted": "2026-05-26",
+     "duration_s": 24,
+     "views": 87500,
+     "likes": 9062,
+     "comments": 173,
+     "shares": 921,
+     "saves": 2188,
+     "author_followers": 65100,
+     "author_videos": 376,
+     "author_verified": false,
+     "views_per_follower": 1.34,
+     "caption": "king of new york || pack in bio || #fyp #viral #nbaedit #newyork #jalenbrunson ",
+     "hashtags": [
+      "fyp",
+      "viral",
+      "nbaedit",
+      "newyork",
+      "jalenbrunson"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "opp",
+      "original": true,
+      "id": "7644339334086888222"
+     },
+     "fetched_at": "2026-11-28T04:01:38Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "swish.cc",
+     "seen_on": [
+      "https://www.tiktok.com/@swish.cc4/video/7711299312860400916",
+      "https://www.tiktok.com/@swish.cc4/video/7711258066766843157"
+     ]
+    },
+    {
+     "title": "Empire State of Mind (Part II) Broken Down [These streets will make you feel brand new]",
+     "author": "Alicia Keys",
+     "seen_on": [
+      "https://www.tiktok.com/@halftime.prod/video/7651114672543894798"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "opp",
+     "seen_on": [
+      "https://www.tiktok.com/@opp.vfx/video/7644339292453555486"
+     ]
+    }
+   ],
+   "hashtags": [
+    "oganunoby",
+    "newyorkknicks",
+    "nba",
+    "nbaedits",
+    "nbafinals",
+    "indenavarrette",
+    "jalenbrunson",
+    "edit",
+    "nbachampion",
+    "basketball",
+    "fyp",
+    "viral",
+    "nbaedit",
+    "newyork"
+   ]
+  },
+  {
+   "id": "neymar_skills_aep",
+   "name": "Neymar skills / 'style' edits (After Effects, funk slowed)",
+   "category": "sports",
+   "subjects": [
+    "neymar",
+    "neymar jr",
+    "santos",
+    "barcelona msn era",
+    "brazil"
+   ],
+   "summary": "Skill-highlight edits of Neymar (mostly Barcelona/PSG/Brazil archive) cut to Brazilian funk 'slowed' tracks in an After Effects style. One sub-100K editor (aeibraep, 97.2K) posts almost only Neymar and has median 169K views; the largest football edit in our seeds (reliquent, 64.9M) is also Neymar. Hypothesis: Neymar's flair skills suit beat-synced cuts better than any current player.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Brazilian funk / montagem tracks, usually 'Slowed' (FUNK TAKA, SUNMOMI SLOWED, MALEMO, FUNK MANDALA, SULCO Super Slowed).",
+     "evidence": "observed",
+     "source": "captions in aeibraep full listing"
+    },
+    {
+     "aspect": "music",
+     "claim": "Top sound on the 64.9M reliquent video is 'Parado no Bailão'.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@reliquent/video/7640135747974073630"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Named-match framing ('Neymar Vs FC Nantes', 'vs Spain 2013', 'Bilbao 2015') and 'style' variants ('Neymar 2015 style', 'in another style').",
+     "evidence": "observed",
+     "source": "aeibraep captions"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "Editors advertise After Effects ('3 months using Ae', '6 months using Ae') and transition edits; anime crossovers (One Piece, Sharingan) recur.",
+     "evidence": "observed",
+     "source": "aeibraep captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Club/league match broadcasts and club social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No public reuse licence found for top-flight club/league footage (no league terms page fetched; search budget ran out)",
+     "notes": "Every probed football edit uses broadcast highlights; fan edits live with claim risk."
+    },
+    {
+     "name": "Agência Brasil (Brazilian public news agency)",
+     "url": "https://agenciabrasil.ebc.com.br/en/about",
+     "permission": "unclear",
+     "licence": "Current terms (per search summary of the About page): free reproduction with credit, framed for journalistic use; the older CC BY 3.0 BR licence does not cover material after 23 Feb 2017 (per Commons file note in search results)",
+     "notes": "Photos of Brazil national team / Neymar at public events. Pre-2017 items on Commons are CC BY 3.0 BR."
+    },
+    {
+     "name": "kremlin.ru (2018 FIFA World Cup official events, via Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Template:Kremlin.ru/uk",
+     "permission": "permitted",
+     "licence": "CC BY 4.0, credit kremlin.ru (observed on fetched Commons template)",
+     "notes": "Covers ceremonies/officials at the 2018 World Cup (trophy lift, stands), not match broadcast. Politically loaded source: use sparingly and never as the edit's message."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of association football",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_association_football",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 96 files, mostly amateur/youth matches and a few club trailers; no Messi/Ronaldo/Neymar/Barcelona/Real Madrid footage. Useful only as generic crowd/pitch b-roll."
+    }
+   ],
+   "competition": "Observed: crowded with big AE editors (r2e.aep 360K, 1omarfx 639K, reliquent 272K) but a 97K Neymar-only account still medians 169K. Hypothesis: high demand absorbs many editors; differentiation is in the 'style' (transitions) not the subject.",
+   "risks": [
+    "Broadcast footage claims",
+    "Funk tracks are usually TikTok-library sounds (fine on TikTok, risky elsewhere)",
+    "Very competitive craft bar (AE transitions)"
+   ],
+   "concept_seeds": [
+    "'Neymar 2015 style': MSN-era Barcelona skills, one skill per beat, white flash on each nutmeg (hypothesis)",
+    "Neymar vs <one opponent> mini-series: a fixed template per match (hypothesis)",
+    "Santos-to-Brazil career arc in 4 sections matched to the song's build/drop (hypothesis)"
+   ],
+   "queries_used": [
+    "probe of reference uploaders in assets/references/soccer/*.info.json (reliquent, aeibraep)",
+    "lamine yamal edit (tiktok.com) surfaced r2e.aep / 1omarfx"
+   ],
+   "notes": "No football-league licence page was found or claimed (shared web-search budget ran out).",
+   "accounts": [
+    {
+     "handle": "aeibraep",
+     "role": "small_outperformer",
+     "niche_share": "most (nearly every post is Neymar)",
+     "probe": {
+      "followers": 97200,
+      "n": 30,
+      "median_views": 169200,
+      "median_views_per_follower": 1.74,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.67,
+      "posts_per_week": 0.6,
+      "window": [
+       "2026-01-01",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:52:49Z"
+     }
+    },
+    {
+     "handle": "reliquent",
+     "role": "established",
+     "niche_share": "some (Neymar, Ronaldo, Bellingham, Yamal)",
+     "probe": {
+      "followers": 271600,
+      "n": 30,
+      "median_views": 2300000,
+      "median_views_per_follower": 8.47,
+      "share_over_100k": 0.93,
+      "share_over_followers": 0.93,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-19",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:52:29Z"
+     }
+    },
+    {
+     "handle": "r2e.aep",
+     "role": "established",
+     "niche_share": "most (Neymar X <song> series)",
+     "probe": {
+      "followers": 360200,
+      "n": 30,
+      "median_views": 27150,
+      "median_views_per_follower": 0.08,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.2,
+      "posts_per_week": 2.5,
+      "window": [
+       "2026-09-04",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:55:51Z"
+     }
+    },
+    {
+     "handle": "1omarfx",
+     "role": "established",
+     "niche_share": "some",
+     "probe": {
+      "followers": 638700,
+      "n": 30,
+      "median_views": 346550,
+      "median_views_per_follower": 0.54,
+      "share_over_100k": 0.97,
+      "share_over_followers": 0.3,
+      "posts_per_week": 3.2,
+      "window": [
+       "2026-09-23",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:55:14Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aeibraep/video/7669442207786601736",
+     "id": "7669442207786601736",
+     "handle": "aeibraep",
+     "posted": "2026-08-02",
+     "duration_s": 31,
+     "views": 2000000,
+     "likes": 343600,
+     "comments": 6905,
+     "shares": 27400,
+     "saves": 46428,
+     "author_followers": 97200,
+     "author_videos": 38,
+     "author_verified": false,
+     "views_per_follower": 20.58,
+     "caption": "Neymar Vs FC Nantes👀 // Song: FUNK TAKA // Tag your bro😜 // #ibraep #neymar #xybca #football #footballedit #edit #reverse #neymarjr #promo #fyp #viral #brazil #sharingan #psg",
+     "hashtags": [
+      "ibraep",
+      "neymar",
+      "xybca",
+      "football",
+      "footballedit",
+      "edit",
+      "reverse",
+      "neymarjr",
+      "promo",
+      "fyp",
+      "viral",
+      "brazil",
+      "sharingan",
+      "psg"
+     ],
+     "sound": {
+      "title": "som original - IBRAEP🇧🇷",
+      "author": "IBRAEP🇧🇷",
+      "original": true,
+      "id": "7669442255358987026"
+     },
+     "fetched_at": "2026-11-28T04:01:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aeibraep/video/7685095151731019029",
+     "id": "7685095151731019029",
+     "handle": "aeibraep",
+     "posted": "2026-09-13",
+     "duration_s": 23,
+     "views": 853100,
+     "likes": 128700,
+     "comments": 2401,
+     "shares": 11500,
+     "saves": 14656,
+     "author_followers": 97200,
+     "author_videos": 38,
+     "author_verified": false,
+     "views_per_follower": 8.78,
+     "caption": "Neymar in another style🤩 // SONG: SUNMOMI SLOWED // Tag your bro for watch this edit🤙 // #ibraep #neymar #xybca #football #footballedit #edit #reverse #promo #brazil #brawlstars #barcelona #soccer #sharingan #fyp #viral",
+     "hashtags": [
+      "ibraep",
+      "neymar",
+      "xybca",
+      "football",
+      "footballedit",
+      "edit",
+      "reverse",
+      "promo",
+      "brazil",
+      "brawlstars",
+      "barcelona",
+      "soccer",
+      "sharingan",
+      "fyp",
+      "viral"
+     ],
+     "sound": {
+      "title": "som original - IBRAEP🇧🇷",
+      "author": "IBRAEP🇧🇷",
+      "original": true,
+      "id": "7685095212404296469"
+     },
+     "fetched_at": "2026-11-28T04:02:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@aeibraep/video/7712853196837899541",
+     "id": "7712853196837899541",
+     "handle": "aeibraep",
+     "posted": "2026-11-27",
+     "duration_s": 38,
+     "views": 697500,
+     "likes": 180100,
+     "comments": 3472,
+     "shares": 18100,
+     "saves": 20901,
+     "author_followers": 97200,
+     "author_videos": 38,
+     "author_verified": false,
+     "views_per_follower": 7.18,
+     "caption": "Neymar 2015 style🤩 // SONG: MALEMO // tag your bro to watch this edit🤙 // #ibraep #neymar #football #edit #barcelona #reverse #xybca #footballedit #editingnews ・ Upload Method → @editingnews.com",
+     "hashtags": [
+      "ibraep",
+      "neymar",
+      "football",
+      "edit",
+      "barcelona",
+      "reverse",
+      "xybca",
+      "footballedit",
+      "editingnews"
+     ],
+     "sound": {
+      "title": "MALEMO (Slowed)",
+      "author": "Zericxxn & Vultury",
+      "original": false,
+      "id": "7694497589374666804"
+     },
+     "fetched_at": "2026-11-28T04:02:30Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@reliquent/video/7640135747974073630",
+     "id": "7640135747974073630",
+     "handle": "reliquent",
+     "posted": "2026-05-15",
+     "duration_s": 20,
+     "views": 64900000,
+     "likes": 11400000,
+     "comments": 38500,
+     "shares": 826300,
+     "saves": 912389,
+     "author_followers": 271600,
+     "author_videos": 42,
+     "author_verified": false,
+     "views_per_follower": 238.95,
+     "caption": "neymar is playing in the world cup 🤩 #targetaudience #soccer #neymarjr #fyp #edit",
+     "hashtags": [
+      "targetaudience",
+      "soccer",
+      "neymarjr",
+      "fyp",
+      "edit"
+     ],
+     "sound": {
+      "title": "Parado no Bailão",
+      "author": "MQ I dU ViMtA",
+      "original": false,
+      "id": "6767387698505189377"
+     },
+     "fetched_at": "2026-11-28T04:02:45Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "som original - IBRAEP🇧🇷",
+     "author": "IBRAEP🇧🇷",
+     "seen_on": [
+      "https://www.tiktok.com/@aeibraep/video/7669442207786601736",
+      "https://www.tiktok.com/@aeibraep/video/7685095151731019029"
+     ]
+    },
+    {
+     "title": "MALEMO (Slowed)",
+     "author": "Zericxxn & Vultury",
+     "seen_on": [
+      "https://www.tiktok.com/@aeibraep/video/7712853196837899541"
+     ]
+    },
+    {
+     "title": "Parado no Bailão",
+     "author": "MQ I dU ViMtA",
+     "seen_on": [
+      "https://www.tiktok.com/@reliquent/video/7640135747974073630"
+     ]
+    }
+   ],
+   "hashtags": [
+    "ibraep",
+    "neymar",
+    "xybca",
+    "football",
+    "footballedit",
+    "edit",
+    "reverse",
+    "neymarjr",
+    "promo",
+    "fyp",
+    "viral",
+    "brazil",
+    "sharingan",
+    "psg",
+    "brawlstars",
+    "barcelona",
+    "soccer",
+    "editingnews",
+    "targetaudience"
+   ]
+  },
+  {
+   "id": "real_madrid_mbappe_bellingham_guler",
+   "name": "Real Madrid current squad edits (Mbappé, Bellingham, Arda Güler)",
+   "category": "sports",
+   "subjects": [
+    "real madrid",
+    "kylian mbappe",
+    "jude bellingham",
+    "arda guler",
+    "fede valverde"
+   ],
+   "summary": "Match-by-match edits of Real Madrid's current stars, each titled 'Player vs Opponent edit' with a slowed funk track in the caption. An 18K-follower editor posting ~6x/week has median 43K and repeated 100K-3M hits; a big account's Bellingham edit hit 8.1M. Hypothesis: a weekly fixture list gives an endless supply of fresh pegs.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "structure",
+     "claim": "Caption template '<Player> vs <Opponent> edit | Song: <TRACK> (Slowed)': one match, one player, one track.",
+     "evidence": "observed",
+     "source": "moody.aepp full listing captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Slowed Brazilian funk/montagem: FUNK DO PATRÃO - Slowed, FUNK BATALLA UNRELEASED, MALEMO (Slowed), MONTAGEM RAMPAGE.",
+     "evidence": "verified",
+     "source": "probe sound fields of moody.aepp videos"
+    },
+    {
+     "aspect": "hook",
+     "claim": "Trend formats travel furthest: 'Mbappe LOVE ME trend' (3M) vs ~10-180K for plain match edits.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@moody.aepp/video/7706317706995240198"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Club/league match broadcasts and club social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No public reuse licence found for top-flight club/league footage (no league terms page fetched; search budget ran out)",
+     "notes": "Every probed football edit uses broadcast highlights; fan edits live with claim risk."
+    },
+    {
+     "name": "kremlin.ru (2018 FIFA World Cup official events, via Commons)",
+     "url": "https://commons.wikimedia.org/wiki/Template:Kremlin.ru/uk",
+     "permission": "permitted",
+     "licence": "CC BY 4.0, credit kremlin.ru (observed on fetched Commons template)",
+     "notes": "Covers ceremonies/officials at the 2018 World Cup (trophy lift, stands), not match broadcast. Politically loaded source: use sparingly and never as the edit's message."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of association football",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_association_football",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 96 files, mostly amateur/youth matches and a few club trailers; no Messi/Ronaldo/Neymar/Barcelona/Real Madrid footage. Useful only as generic crowd/pitch b-roll."
+    }
+   ],
+   "competition": "Observed: many football AE editors, but moody.aepp (18K, bio says banned at 68K) rebuilt to 100K+ hits within a month. Hypothesis: Real Madrid's global fanbase supports several editors.",
+   "risks": [
+    "Broadcast claims (bio of moody.aepp says the previous account was banned at 68K)",
+    "Club rivalry comments",
+    "Music library dependence"
+   ],
+   "concept_seeds": [
+    "'Mbappé vs <this week's opponent>': template edit published the night of each match (hypothesis)",
+    "Arda Güler free-kick slow-motion: ball flight in speed ramp, flash on net ripple (hypothesis)",
+    "Bellingham 'Hey Jude' celebration montage cut to the celebration pose on every downbeat (hypothesis)"
+   ],
+   "queries_used": [
+    "probe of reference uploader moody.aepp (assets/references/soccer)"
+   ],
+   "notes": "",
+   "accounts": [
+    {
+     "handle": "moody.aepp",
+     "role": "small_outperformer",
+     "niche_share": "most (Real Madrid players almost exclusively)",
+     "probe": {
+      "followers": 18000,
+      "n": 30,
+      "median_views": 43150,
+      "median_views_per_follower": 2.4,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.63,
+      "posts_per_week": 6.2,
+      "window": [
+       "2026-10-24",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:54:04Z"
+     }
+    },
+    {
+     "handle": "reliquent",
+     "role": "established",
+     "niche_share": "some (Bellingham 8.1M among Neymar/Ronaldo)",
+     "probe": {
+      "followers": 271600,
+      "n": 30,
+      "median_views": 2300000,
+      "median_views_per_follower": 8.47,
+      "share_over_100k": 0.93,
+      "share_over_followers": 0.93,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-19",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:52:29Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@moody.aepp/video/7706317706995240198",
+     "id": "7706317706995240198",
+     "handle": "moody.aepp",
+     "posted": "2026-11-09",
+     "duration_s": 26,
+     "views": 3000000,
+     "likes": 751400,
+     "comments": 2048,
+     "shares": 62400,
+     "saves": 59156,
+     "author_followers": 18000,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 166.67,
+     "caption": "Mbappe LOVE ME trend |  #kylianmbappé #mbappe #footballedit #realmadrid #highqualityedit\n𝘜𝘱𝘭𝘰𝘢𝘥 𝘔𝘦𝘵𝘩𝘰𝘥 @.kuronai​",
+     "hashtags": [
+      "kylianmbappé",
+      "mbappe",
+      "footballedit",
+      "realmadrid",
+      "highqualityedit"
+     ],
+     "sound": {
+      "title": "original sound - moody",
+      "author": "moody",
+      "original": true,
+      "id": "7706317745834461958"
+     },
+     "fetched_at": "2026-11-28T04:02:59Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@moody.aepp/video/7707804105640561941",
+     "id": "7707804105640561941",
+     "handle": "moody.aepp",
+     "posted": "2026-11-13",
+     "duration_s": 36,
+     "views": 138900,
+     "likes": 16700,
+     "comments": 157,
+     "shares": 941,
+     "saves": 2182,
+     "author_followers": 18000,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 7.72,
+     "caption": "Arda Guler free kick goal edit | Song: FUNK BATALLA (Slowed) release soon... | #ardagüler #guler #realmadrid #footballedit #highqualityedit #turkeyfootball #editingnews ・ Upload Method → @editingnews.com",
+     "hashtags": [
+      "ardagüler",
+      "guler",
+      "realmadrid",
+      "footballedit",
+      "highqualityedit",
+      "turkeyfootball",
+      "editingnews"
+     ],
+     "sound": {
+      "title": "FUNK BATALLA UNRELEASED",
+      "author": "ICEDMANE",
+      "original": true,
+      "id": "7696978384672983828"
+     },
+     "fetched_at": "2026-11-28T04:03:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@moody.aepp/video/7707043637661666578",
+     "id": "7707043637661666578",
+     "handle": "moody.aepp",
+     "posted": "2026-11-11",
+     "duration_s": 34,
+     "views": 160400,
+     "likes": 18200,
+     "comments": 311,
+     "shares": 1356,
+     "saves": 3053,
+     "author_followers": 18000,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 8.91,
+     "caption": "He is the best | Song: FUNK DO PATRÃO (Super Slowed) | #judebellingham #bellingham #footballedit #realmadrid #highqualityedit #editingnews ・ Upload Method → @editingnews.com",
+     "hashtags": [
+      "judebellingham",
+      "bellingham",
+      "footballedit",
+      "realmadrid",
+      "highqualityedit",
+      "editingnews"
+     ],
+     "sound": {
+      "title": "FUNK DO PATRÃO - Slowed",
+      "author": "SCHWVFTY & SUNJI & underonii",
+      "original": false,
+      "id": "7696656712419182593"
+     },
+     "fetched_at": "2026-11-28T04:03:28Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound - moody",
+     "author": "moody",
+     "seen_on": [
+      "https://www.tiktok.com/@moody.aepp/video/7706317706995240198"
+     ]
+    },
+    {
+     "title": "FUNK BATALLA UNRELEASED",
+     "author": "ICEDMANE",
+     "seen_on": [
+      "https://www.tiktok.com/@moody.aepp/video/7707804105640561941"
+     ]
+    },
+    {
+     "title": "FUNK DO PATRÃO - Slowed",
+     "author": "SCHWVFTY & SUNJI & underonii",
+     "seen_on": [
+      "https://www.tiktok.com/@moody.aepp/video/7707043637661666578"
+     ]
+    }
+   ],
+   "hashtags": [
+    "kylianmbappé",
+    "mbappe",
+    "footballedit",
+    "realmadrid",
+    "highqualityedit",
+    "ardagüler",
+    "guler",
+    "turkeyfootball",
+    "editingnews",
+    "judebellingham",
+    "bellingham"
+   ]
+  },
+  {
+   "id": "lamine_yamal_barcelona",
+   "name": "Lamine Yamal / new Barcelona edits",
+   "category": "sports",
+   "subjects": [
+    "lamine yamal",
+    "fc barcelona",
+    "pedri",
+    "pau cubarsi",
+    "raphinha"
+   ],
+   "summary": "Yamal skill/dance edits, often a song mash ('lamine yamal x old town road', 'suave, suavecito'). A 13.6K account got 6.2M and 829.9K on Yamal posts (both Nov 2025); big AE accounts (1omarfx, crannyjr_utd) post him constantly. Caption claims he won the 2026 World Cup (reliquent caption, observed). Hypothesis: the youngest global star, so the audience skews to the TikTok core.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "The 6.2M small-account hit uses a reggaeton remix ('X (feat. Maluma & Ozuna) (Remix)', Nicky Jam & J Balvin), not phonk.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@1k._xtra/video/7578609851199147278"
+    },
+    {
+     "aspect": "music",
+     "claim": "Big-account Yamal hit uses 'ABYS5 - Slowed'.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@1omarfx/video/7694573614644989192"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Song-mash framing ('x old town road', 'YAMAL X GTA IV') and dance/celebration focus.",
+     "evidence": "observed",
+     "source": "captions of 1k._xtra and crannyjr_utd top videos"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Club/league match broadcasts and club social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No public reuse licence found for top-flight club/league footage (no league terms page fetched; search budget ran out)",
+     "notes": "Every probed football edit uses broadcast highlights; fan edits live with claim risk."
+    },
+    {
+     "name": "Wikimedia Commons category: Lamine Yamal",
+     "url": "https://commons.wikimedia.org/wiki/Category:Lamine_Yamal",
+     "permission": "unclear",
+     "licence": "per-file (Commons hosts only free licences, but each file's page must be checked; observed on fetched category page that per-file licences are not shown on the category)",
+     "notes": "Stills only for this subject (no game video). Usable through `edit-engine stills` as Ken-Burns cards. Observed: 18 files + 'Lamine Yamal in 2026' subcategory (36 files), one 2:42 WebM of a Shanghai visit."
+    }
+   ],
+   "competition": "Observed: very crowded at the top (1omarfx 639K, crannyjr_utd 303K, r2e.aep 360K) and only one small outperformer found, whose recent median is driven by older posts. Hypothesis: winnable only with a distinct format (song mash / humour).",
+   "risks": [
+    "Broadcast claims",
+    "Minor (born 2007): avoid sexualised or personal-life content",
+    "Saturation by big AE editors"
+   ],
+   "concept_seeds": [
+    "Yamal x unexpected genre (country, bossa nova) mash, cut on the song's hits (hypothesis)",
+    "'La Masia' lineage: Messi-era stills -> Yamal clips with matching poses (hypothesis)",
+    "Celebration-only edit: every goal celebration in beat order (hypothesis)"
+   ],
+   "queries_used": [
+    "lamine yamal edit (tiktok.com)",
+    "\"lamine yamal\" edit 2026 barcelona fyp video (tiktok.com)"
+   ],
+   "notes": "fmb.ae6 and ayp_ft (found by search) could not be probed (probe crashed in yt-dlp listing).",
+   "accounts": [
+    {
+     "handle": "1k._xtra",
+     "role": "small_outperformer",
+     "niche_share": "some (Yamal, Olise, Doué)",
+     "probe": {
+      "followers": 13600,
+      "n": 30,
+      "median_views": 43950,
+      "median_views_per_follower": 3.23,
+      "share_over_100k": 0.33,
+      "share_over_followers": 0.63,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-06-02",
+       "2026-11-25"
+      ],
+      "fetched_at": "2026-11-28T03:56:26Z"
+     }
+    },
+    {
+     "handle": "1omarfx",
+     "role": "established",
+     "niche_share": "most (Barcelona players)",
+     "probe": {
+      "followers": 638700,
+      "n": 30,
+      "median_views": 346550,
+      "median_views_per_follower": 0.54,
+      "share_over_100k": 0.97,
+      "share_over_followers": 0.3,
+      "posts_per_week": 3.2,
+      "window": [
+       "2026-09-23",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:55:14Z"
+     }
+    },
+    {
+     "handle": "crannyjr_utd",
+     "role": "established",
+     "niche_share": "most (Yamal)",
+     "probe": {
+      "followers": 302500,
+      "n": 30,
+      "median_views": 88800,
+      "median_views_per_follower": 0.29,
+      "share_over_100k": 0.47,
+      "share_over_followers": 0.13,
+      "posts_per_week": 1.8,
+      "window": [
+       "2026-08-03",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:00:55Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@1k._xtra/video/7578609851199147278",
+     "id": "7578609851199147278",
+     "handle": "1k._xtra",
+     "posted": "2025-11-30",
+     "duration_s": 17,
+     "views": 6200000,
+     "likes": 846200,
+     "comments": 1149,
+     "shares": 57500,
+     "saves": 89924,
+     "author_followers": 13600,
+     "author_videos": 32,
+     "author_verified": false,
+     "views_per_follower": 455.88,
+     "caption": "suave, suavecito | #lamineyamal #fcbarcelona #fyp #edit #viral ",
+     "hashtags": [
+      "lamineyamal",
+      "fcbarcelona",
+      "fyp",
+      "edit",
+      "viral"
+     ],
+     "sound": {
+      "title": "X (feat. Maluma & Ozuna) (Remix)",
+      "author": "Nicky Jam & J Balvin",
+      "original": false,
+      "id": "5000000001402711377"
+     },
+     "fetched_at": "2026-11-28T04:04:06Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@1k._xtra/video/7570408747022011703",
+     "id": "7570408747022011703",
+     "handle": "1k._xtra",
+     "posted": "2025-11-08",
+     "duration_s": 19,
+     "views": 829900,
+     "likes": 146800,
+     "comments": 318,
+     "shares": 7312,
+     "saves": 17857,
+     "author_followers": 13600,
+     "author_videos": 32,
+     "author_verified": false,
+     "views_per_follower": 61.02,
+     "caption": "lamine yamal x old town road | #lamineyamal #fcbarcelona #edit #fyp #viral ",
+     "hashtags": [
+      "lamineyamal",
+      "fcbarcelona",
+      "edit",
+      "fyp",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "xtra☆",
+      "original": true,
+      "id": "7570408881164159758"
+     },
+     "fetched_at": "2026-11-28T04:04:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@1omarfx/video/7694573614644989192",
+     "id": "7694573614644989192",
+     "handle": "1omarfx",
+     "posted": "2026-10-09",
+     "duration_s": 20,
+     "views": 4700000,
+     "likes": 632900,
+     "comments": 2728,
+     "shares": 31400,
+     "saves": 60499,
+     "author_followers": 638700,
+     "author_videos": 139,
+     "author_verified": false,
+     "views_per_follower": 7.36,
+     "caption": "Lamine Yamal 🔥. || ABYS5 / Slowed - (1/2). || #lamineyamal #barcelona #fyp #fypシ゚ #foryou​",
+     "hashtags": [
+      "lamineyamal",
+      "barcelona",
+      "fyp",
+      "fypシ゚",
+      "foryou"
+     ],
+     "sound": {
+      "title": "ABYS5 - Slowed",
+      "author": "dj Samir & VUTRA",
+      "original": false,
+      "id": "7688849810280564742"
+     },
+     "fetched_at": "2026-11-28T04:04:42Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@crannyjr_utd/video/7696120814474775860",
+     "id": "7696120814474775860",
+     "handle": "crannyjr_utd",
+     "posted": "2026-10-13",
+     "duration_s": 10,
+     "views": 1700000,
+     "likes": 204900,
+     "comments": 1402,
+     "shares": 14500,
+     "saves": 29468,
+     "author_followers": 302500,
+     "author_videos": 179,
+     "author_verified": false,
+     "views_per_follower": 5.62,
+     "caption": "Lamine Dances 🤩😍 #lamineyamal #barcalonafc #yamaledit #fyp #edit #aftereffects",
+     "hashtags": [
+      "lamineyamal",
+      "barcalonafc",
+      "yamaledit",
+      "fyp",
+      "edit",
+      "aftereffects"
+     ],
+     "sound": {
+      "title": "original sound - CrannyAE",
+      "author": "CrannyAE",
+      "original": true,
+      "id": "7696120883873991445"
+     },
+     "fetched_at": "2026-11-28T04:09:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "X (feat. Maluma & Ozuna) (Remix)",
+     "author": "Nicky Jam & J Balvin",
+     "seen_on": [
+      "https://www.tiktok.com/@1k._xtra/video/7578609851199147278"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "xtra☆",
+     "seen_on": [
+      "https://www.tiktok.com/@1k._xtra/video/7570408747022011703"
+     ]
+    },
+    {
+     "title": "ABYS5 - Slowed",
+     "author": "dj Samir & VUTRA",
+     "seen_on": [
+      "https://www.tiktok.com/@1omarfx/video/7694573614644989192"
+     ]
+    },
+    {
+     "title": "original sound - CrannyAE",
+     "author": "CrannyAE",
+     "seen_on": [
+      "https://www.tiktok.com/@crannyjr_utd/video/7696120814474775860"
+     ]
+    }
+   ],
+   "hashtags": [
+    "lamineyamal",
+    "fcbarcelona",
+    "fyp",
+    "edit",
+    "viral",
+    "barcelona",
+    "fypシ゚",
+    "foryou",
+    "barcalonafc",
+    "yamaledit",
+    "aftereffects"
+   ]
+  },
+  {
+   "id": "michael_jordan_kobe_legacy",
+   "name": "Michael Jordan / Kobe Bryant legacy aura",
+   "category": "sports",
+   "subjects": [
+    "michael jordan",
+    "kobe bryant",
+    "chicago bulls",
+    "mamba mentality"
+   ],
+   "summary": "Nostalgic 'aura' edits of MJ and Kobe ('MJ's aura', 'Mamba mentality', 'MJ - goat'). A 1.3K-follower account got 990K on one MJ edit; into.ball got 1.9M (MJ) and 1.1M (Kobe) at 61.7K followers. Hypothesis: evergreen subjects, GOAT debates drive comments, and archive footage feels cinematic in a dark grade.",
+   "evidence_strength": "strong",
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Two-to-three word captions ending in a full stop ('MJ's aura.', 'Mamba mentality.', 'MJ -🐐.'): minimal text, footage does the talking.",
+     "evidence": "observed",
+     "source": "captions of the three videos"
+    },
+    {
+     "aspect": "music",
+     "claim": "All three use 'original sound'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    },
+    {
+     "aspect": "structure",
+     "claim": "into.ball pairs crooner classics with legends ('My Way - Kobe Bryant', 'That's Life - Russell Westbrook').",
+     "evidence": "observed",
+     "source": "into.ball full listing captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NBA game footage / NBA.com and league social clips",
+     "url": "https://www.nba.com/termsofuse",
+     "permission": "restricted",
+     "licence": "NBA.com Terms of Use: download only 'for your personal, noncommercial use'; other reproduction needs written permission (observed on fetched page)",
+     "notes": "Every NBA fan edit probed uses broadcast/league footage; claims and takedowns are possible at any time."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of basketball",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_basketball",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 39 files + subcategories, almost no NBA content (a Bob Cousy reel, a 'Curry shot.gif'). Generic b-roll at best."
+    }
+   ],
+   "competition": "Observed: evergreen and widely edited (hoopsme4 130.7K posts NBA aura compilations), yet tiny accounts still land 1M. Hypothesis: low barrier, high variance.",
+   "risks": [
+    "NBA archive footage claims",
+    "Kobe content: the 2020 death is sensitive (into.ball's 'Kobe was innocent' caption shows controversy bait - avoid)"
+   ],
+   "concept_seeds": [
+    "'The Last Shot' 1998: one play told in 3 bars with crowd-noise build (hypothesis)",
+    "Mamba mentality quotes as text cards between Kobe fadeaways (hypothesis)",
+    "MJ vs LeBron split-screen GOAT debate ending on a question card (hypothesis)"
+   ],
+   "queries_used": [
+    "probe of seed handles into.ball, kpzy.hd; hoopsme4 found via 'wembanyama edit aura' search"
+   ],
+   "notes": "",
+   "accounts": [
+    {
+     "handle": "into.ball",
+     "role": "small_outperformer",
+     "niche_share": "some (legacy + current NBA)",
+     "probe": {
+      "followers": 61700,
+      "n": 30,
+      "median_views": 78050,
+      "median_views_per_follower": 1.26,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.53,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-05-12",
+       "2026-11-04"
+      ],
+      "fetched_at": "2026-11-28T03:48:03Z"
+     }
+    },
+    {
+     "handle": "kpzy.hd",
+     "role": "small_outperformer",
+     "niche_share": "some (NBA legends + movies)",
+     "probe": {
+      "followers": 1292,
+      "n": 30,
+      "median_views": 856,
+      "median_views_per_follower": 0.66,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.3,
+      "posts_per_week": 5.7,
+      "window": [
+       "2026-09-29",
+       "2026-11-05"
+      ],
+      "fetched_at": "2026-11-28T03:49:22Z"
+     }
+    },
+    {
+     "handle": "hoopsme4",
+     "role": "established",
+     "niche_share": "most (NBA 'aura' compilations)",
+     "probe": {
+      "followers": 130700,
+      "n": 30,
+      "median_views": 152750,
+      "median_views_per_follower": 1.17,
+      "share_over_100k": 0.57,
+      "share_over_followers": 0.53,
+      "posts_per_week": 1.6,
+      "window": [
+       "2026-05-13",
+       "2026-09-24"
+      ],
+      "fetched_at": "2026-11-28T04:01:36Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@into.ball/video/7535812899986607367",
+     "id": "7535812899986607367",
+     "handle": "into.ball",
+     "posted": "2025-08-07",
+     "duration_s": 16,
+     "views": 1900000,
+     "likes": 258800,
+     "comments": 563,
+     "shares": 9591,
+     "saves": 26207,
+     "author_followers": 61700,
+     "author_videos": 305,
+     "author_verified": false,
+     "views_per_follower": 30.79,
+     "caption": "MJ’s aura. #michaeljordan #mj #edit ",
+     "hashtags": [
+      "michaeljordan",
+      "mj",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ball.",
+      "original": true,
+      "id": "7535812930894334721"
+     },
+     "fetched_at": "2026-11-28T04:05:33Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@into.ball/video/7536522265073143047",
+     "id": "7536522265073143047",
+     "handle": "into.ball",
+     "posted": "2025-08-09",
+     "duration_s": 23,
+     "views": 1100000,
+     "likes": 131100,
+     "comments": 367,
+     "shares": 7640,
+     "saves": 22169,
+     "author_followers": 61700,
+     "author_videos": 305,
+     "author_verified": false,
+     "views_per_follower": 17.83,
+     "caption": "Mamba mentality. #kobe #kobebryant #edit ",
+     "hashtags": [
+      "kobe",
+      "kobebryant",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ball.",
+      "original": true,
+      "id": "7536522373371579153"
+     },
+     "fetched_at": "2026-11-28T04:05:44Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@kpzy.hd/video/7698457403909475616",
+     "id": "7698457403909475616",
+     "handle": "kpzy.hd",
+     "posted": "2026-10-19",
+     "duration_s": 33,
+     "views": 990100,
+     "likes": 166300,
+     "comments": 719,
+     "shares": 10400,
+     "saves": 23348,
+     "author_followers": 1292,
+     "author_videos": 37,
+     "author_verified": false,
+     "views_per_follower": 766.33,
+     "caption": "MJ -🐐. #michaeljordan #jordan #bulls #basketballedit #fyp ",
+     "hashtags": [
+      "michaeljordan",
+      "jordan",
+      "bulls",
+      "basketballedit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Will",
+      "original": true,
+      "id": "7653861425945479958"
+     },
+     "fetched_at": "2026-11-28T04:05:54Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "ball.",
+     "seen_on": [
+      "https://www.tiktok.com/@into.ball/video/7535812899986607367",
+      "https://www.tiktok.com/@into.ball/video/7536522265073143047"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Will",
+     "seen_on": [
+      "https://www.tiktok.com/@kpzy.hd/video/7698457403909475616"
+     ]
+    }
+   ],
+   "hashtags": [
+    "michaeljordan",
+    "mj",
+    "edit",
+    "kobe",
+    "kobebryant",
+    "jordan",
+    "bulls",
+    "basketballedit",
+    "fyp"
+   ]
+  },
+  {
+   "id": "lebron_james_legacy",
+   "name": "LeBron James legacy edits (3-1 comeback, GOAT debate)",
+   "category": "sports",
+   "subjects": [
+    "lebron james",
+    "2016 nba finals",
+    "cleveland cavaliers",
+    "lakers"
+   ],
+   "summary": "LeBron legacy edits around the 2016 3-1 comeback, 'The Block' and the GOAT debate. A 24.9K editor got 1.7M and 1.4M on two LeBron 3-1 edits two weeks apart; into.ball's 'Lebron is the GOAT.' got 2.7M. Hypothesis: GOAT framing is comment bait and his late-career news keeps it current.",
+   "evidence_strength": "strong",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Confused/meme captions ('I don't even know what this is', 'HOW YOU ALIVE//WTF EDIT') around a famous moment.",
+     "evidence": "observed",
+     "source": "captions of flxer.editzz videos"
+    },
+    {
+     "aspect": "music",
+     "claim": "Sounds are 'original sound' including one credited to another creator ('Teepee Edits'), i.e. reused edit audio.",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@flxer.editzz/video/7701681194554969357"
+    },
+    {
+     "aspect": "transitions",
+     "claim": "flxer.editzz also posts 'shake' and 'headbop' animation edits (Steph Curry animation shake edit 149.2K).",
+     "evidence": "observed",
+     "source": "flxer.editzz full listing"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NBA game footage / NBA.com and league social clips",
+     "url": "https://www.nba.com/termsofuse",
+     "permission": "restricted",
+     "licence": "NBA.com Terms of Use: download only 'for your personal, noncommercial use'; other reproduction needs written permission (observed on fetched page)",
+     "notes": "Every NBA fan edit probed uses broadcast/league footage; claims and takedowns are possible at any time."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of basketball",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_basketball",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 39 files + subcategories, almost no NBA content (a Bob Cousy reel, a 'Curry shot.gif'). Generic b-roll at best."
+    }
+   ],
+   "competition": "Observed: LeBron is one of the most-edited NBA subjects; small editors still repeat hits. Hypothesis: moderate-high competition.",
+   "risks": [
+    "NBA footage claims",
+    "Fan-war comments (GOAT debate)"
+   ],
+   "concept_seeds": [
+    "3-1 comeback in 4 sections: down 3-1 (desaturated) -> Game 5/6 -> The Block (freeze + flash) -> 'Cleveland this is for you' (hypothesis)",
+    "Year-by-year LeBron: one clip per season, a beat each, age counter overlay (hypothesis)",
+    "'The Block' only: the chase-down rebuilt from 3 angles with speed ramps (hypothesis)"
+   ],
+   "queries_used": [
+    "probe of seed handles flxer.editzz, into.ball"
+   ],
+   "notes": "flxer.editzz's biggest post (3.4M) is a Shaquille O'Neal mixtape (legacy adjacent).",
+   "accounts": [
+    {
+     "handle": "flxer.editzz",
+     "role": "small_outperformer",
+     "niche_share": "some (LeBron, Curry, Shaq, meme edits)",
+     "probe": {
+      "followers": 24900,
+      "n": 30,
+      "median_views": 23500,
+      "median_views_per_follower": 0.94,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.47,
+      "posts_per_week": 1.7,
+      "window": [
+       "2026-07-24",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:48Z"
+     }
+    },
+    {
+     "handle": "into.ball",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 61700,
+      "n": 30,
+      "median_views": 78050,
+      "median_views_per_follower": 1.26,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.53,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-05-12",
+       "2026-11-04"
+      ],
+      "fetched_at": "2026-11-28T03:48:03Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flxer.editzz/video/7696991201383271694",
+     "id": "7696991201383271694",
+     "handle": "flxer.editzz",
+     "posted": "2026-10-15",
+     "duration_s": 17,
+     "views": 1700000,
+     "likes": 260400,
+     "comments": 1892,
+     "shares": 47100,
+     "saves": 41691,
+     "author_followers": 24900,
+     "author_videos": 457,
+     "author_verified": false,
+     "views_per_follower": 68.27,
+     "caption": "I don’t even know what this is//Lebron james 3-1 comeback edit #lebron #edit #fyp #comeback #explosion ",
+     "hashtags": [
+      "lebron",
+      "edit",
+      "fyp",
+      "comeback",
+      "explosion"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ᶠᴸˣᴱᴿ",
+      "original": true,
+      "id": "7696991206714215182"
+     },
+     "fetched_at": "2026-11-28T04:06:12Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flxer.editzz/video/7701681194554969357",
+     "id": "7701681194554969357",
+     "handle": "flxer.editzz",
+     "posted": "2026-10-28",
+     "duration_s": 15,
+     "views": 1400000,
+     "likes": 195300,
+     "comments": 457,
+     "shares": 17000,
+     "saves": 30202,
+     "author_followers": 24900,
+     "author_videos": 457,
+     "author_verified": false,
+     "views_per_follower": 56.22,
+     "caption": "HOW YOU ALIVE//WTF EDIT LEBRON RAYMONE JAMES #lebron #edit #wtf #3to1comeback #fyp ",
+     "hashtags": [
+      "lebron",
+      "edit",
+      "wtf",
+      "3to1comeback",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Teepee Edits",
+      "original": true,
+      "id": "7698418538389785375"
+     },
+     "fetched_at": "2026-11-28T04:06:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@into.ball/video/7503542681767775496",
+     "id": "7503542681767775496",
+     "handle": "into.ball",
+     "posted": "2025-05-12",
+     "duration_s": 36,
+     "views": 2700000,
+     "likes": 493600,
+     "comments": 3946,
+     "shares": 28800,
+     "saves": 72377,
+     "author_followers": 61700,
+     "author_videos": 305,
+     "author_verified": false,
+     "views_per_follower": 43.76,
+     "caption": "Lebron is the GOAT. #lebron #lebronjames #michaeljordan #edit #goat ",
+     "hashtags": [
+      "lebron",
+      "lebronjames",
+      "michaeljordan",
+      "edit",
+      "goat"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "ball.",
+      "original": true,
+      "id": "7503542823069698832"
+     },
+     "fetched_at": "2026-11-28T04:06:31Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "ᶠᴸˣᴱᴿ",
+     "seen_on": [
+      "https://www.tiktok.com/@flxer.editzz/video/7696991201383271694"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Teepee Edits",
+     "seen_on": [
+      "https://www.tiktok.com/@flxer.editzz/video/7701681194554969357"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "ball.",
+     "seen_on": [
+      "https://www.tiktok.com/@into.ball/video/7503542681767775496"
+     ]
+    }
+   ],
+   "hashtags": [
+    "lebron",
+    "edit",
+    "fyp",
+    "comeback",
+    "explosion",
+    "wtf",
+    "3to1comeback",
+    "lebronjames",
+    "michaeljordan",
+    "goat"
+   ]
+  },
+  {
+   "id": "detroit_lions",
+   "name": "Detroit Lions fan edits (Dan Campbell era)",
+   "category": "sports",
+   "subjects": [
+    "detroit lions",
+    "dan campbell",
+    "amon-ra st. brown",
+    "jahmyr gibbs",
+    "barry sanders"
+   ],
+   "summary": "Team-loyal Lions edits mixing current players with Barry Sanders / Megatron nostalgia, each cut to a rap or rock track (artist tagged in hashtags). A 60.3K Lions-only account has median 66.7K with 1.5M/1.1M hits; a 1K-follower account got 195.8K. Hypothesis: a long-suffering, newly winning fanbase with strong Detroit identity.",
+   "evidence_strength": "strong",
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Artist hashtags indicate rap/rock/alt tracks per edit (Incubus, Pink Floyd, The Police, Tool, Type O Negative, Westside Gunn, Carti, J. Cole).",
+     "evidence": "observed",
+     "source": "motown.football full listing hashtags"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Nostalgia hooks ('When 9-8 meant something', Megatron 'Hudson hornet', Barry Sanders 'Hit the a gap') alongside current stars.",
+     "evidence": "observed",
+     "source": "motown.football captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "All Lions videos probed report 'original sound'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NFL game broadcasts / NFL and team social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No reuse licence found; NFL footage is rights-managed (no NFL terms page fetched)",
+     "notes": "All probed NFL edits use broadcast footage."
+    },
+    {
+     "name": "DVIDS (US military public affairs media)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US Government works 'are not eligible for copyright protection in the United States' (observed on fetched page); some items may carry third-party rights",
+     "notes": "Relevant for US sports only where the military is involved (service academy football, flyovers, anthem moments at NFL games). Check each item's credit line."
+    }
+   ],
+   "competition": "Observed: two small Lions-dedicated accounts outperform; no dominant big Lions editor surfaced (lion.fx__ could not be probed). Hypothesis: low-moderate competition.",
+   "risks": [
+    "NFL footage claims",
+    "Commercial music (rock/rap tracks) claims",
+    "Mood swings with team results"
+   ],
+   "concept_seeds": [
+    "Barry Sanders -> Jahmyr Gibbs: same cut, two eras, side-by-side on the beat (hypothesis)",
+    "Dan Campbell press-conference line as the intro, hard cut to a defensive highlight drop (hypothesis)",
+    "'When 9-8 meant something': lean-years archive grade -> current playoff colour (hypothesis)"
+   ],
+   "queries_used": [
+    "detroit lions edit nfl fyp aura (tiktok.com)",
+    "probe of seed motown.football"
+   ],
+   "notes": "lion.fx__ (from search) could not be probed (probe crashed).",
+   "accounts": [
+    {
+     "handle": "motown.football",
+     "role": "small_outperformer",
+     "niche_share": "most (Lions only)",
+     "probe": {
+      "followers": 60300,
+      "n": 30,
+      "median_views": 66650,
+      "median_views_per_follower": 1.11,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.5,
+      "posts_per_week": 0.7,
+      "window": [
+       "2025-12-13",
+       "2026-10-03"
+      ],
+      "fetched_at": "2026-11-28T03:51:40Z"
+     }
+    },
+    {
+     "handle": "sports.lions.edits",
+     "role": "small_outperformer",
+     "niche_share": "most (Lions + Michigan basketball)",
+     "probe": {
+      "followers": 1048,
+      "n": 30,
+      "median_views": 2994,
+      "median_views_per_follower": 2.86,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.97,
+      "posts_per_week": 0.7,
+      "window": [
+       "2026-01-20",
+       "2026-10-27"
+      ],
+      "fetched_at": "2026-11-28T04:05:17Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@motown.football/video/7596442731648503071",
+     "id": "7596442731648503071",
+     "handle": "motown.football",
+     "posted": "2026-01-17",
+     "duration_s": 32,
+     "views": 1500000,
+     "likes": 180900,
+     "comments": 659,
+     "shares": 4491,
+     "saves": 14006,
+     "author_followers": 60300,
+     "author_videos": 154,
+     "author_verified": false,
+     "views_per_follower": 24.88,
+     "caption": "This song so tuff #lions #nfl #detroitlions #detroit #amonrastbrown ",
+     "hashtags": [
+      "lions",
+      "nfl",
+      "detroitlions",
+      "detroit",
+      "amonrastbrown"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Motown",
+      "original": true,
+      "id": "7596442717363276574"
+     },
+     "fetched_at": "2026-11-28T04:04:53Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@motown.football/video/7596717726375087390",
+     "id": "7596717726375087390",
+     "handle": "motown.football",
+     "posted": "2026-01-18",
+     "duration_s": 30,
+     "views": 1100000,
+     "likes": 179000,
+     "comments": 201,
+     "shares": 22000,
+     "saves": 15613,
+     "author_followers": 60300,
+     "author_videos": 154,
+     "author_verified": false,
+     "views_per_follower": 18.24,
+     "caption": "Hit the a gap like a mf #lions #nfl #detroitlions #detroit #barrysanders #goat ",
+     "hashtags": [
+      "lions",
+      "nfl",
+      "detroitlions",
+      "detroit",
+      "barrysanders",
+      "goat"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Motown",
+      "original": true,
+      "id": "7596717780435553055"
+     },
+     "fetched_at": "2026-11-28T04:05:07Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@motown.football/video/7669563949192334606",
+     "id": "7669563949192334606",
+     "handle": "motown.football",
+     "posted": "2026-08-02",
+     "duration_s": 60,
+     "views": 519600,
+     "likes": 97200,
+     "comments": 254,
+     "shares": 5339,
+     "saves": 16109,
+     "author_followers": 60300,
+     "author_videos": 154,
+     "author_verified": false,
+     "views_per_follower": 8.62,
+     "caption": "When 9-8 meant something #detroitlions #detroit #nfl #dancampbell #rivetgun ",
+     "hashtags": [
+      "detroitlions",
+      "detroit",
+      "nfl",
+      "dancampbell",
+      "rivetgun"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Motown",
+      "original": true,
+      "id": "7669564046517095181"
+     },
+     "fetched_at": "2026-11-28T04:05:21Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@sports.lions.edits/video/7685400565555137805",
+     "id": "7685400565555137805",
+     "handle": "sports.lions.edits",
+     "posted": "2026-09-14",
+     "duration_s": 31,
+     "views": 195800,
+     "likes": 27300,
+     "comments": 287,
+     "shares": 1618,
+     "saves": 1522,
+     "author_followers": 1048,
+     "author_videos": 188,
+     "author_verified": false,
+     "views_per_follower": 186.83,
+     "caption": "Not the same #detroit #lions #monty #edit #fyp ",
+     "hashtags": [
+      "detroit",
+      "lions",
+      "monty",
+      "edit",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "sports.lions.edits",
+      "original": true,
+      "id": "7685400633280645901"
+     },
+     "fetched_at": "2026-11-28T04:09:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Motown",
+     "seen_on": [
+      "https://www.tiktok.com/@motown.football/video/7596442731648503071",
+      "https://www.tiktok.com/@motown.football/video/7596717726375087390",
+      "https://www.tiktok.com/@motown.football/video/7669563949192334606"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "sports.lions.edits",
+     "seen_on": [
+      "https://www.tiktok.com/@sports.lions.edits/video/7685400565555137805"
+     ]
+    }
+   ],
+   "hashtags": [
+    "lions",
+    "nfl",
+    "detroitlions",
+    "detroit",
+    "amonrastbrown",
+    "barrysanders",
+    "goat",
+    "dancampbell",
+    "rivetgun",
+    "monty",
+    "edit",
+    "fyp"
+   ]
+  },
+  {
+   "id": "patrick_mahomes_chiefs",
+   "name": "Patrick Mahomes / Kansas City Chiefs edits",
+   "category": "sports",
+   "subjects": [
+    "patrick mahomes",
+    "kansas city chiefs",
+    "travis kelce"
+   ],
+   "summary": "Mahomes throwing-motion and GOAT-debate edits. A 1.5K-follower account got 165.4K and 123.3K on Mahomes edits in 2026; a 17.9K NFL editor got 7M (2024); 44creates (25K) got 394.1K. Hypothesis: his no-look/sidearm throws are inherently 'edit-able' moments and he polarises fans.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Debate captions ('Buddy is not the best', 'If Mahomes 3-peats, is he the GOAT?').",
+     "evidence": "observed",
+     "source": "captions of flockkninerss and 44creates videos"
+    },
+    {
+     "aspect": "pacing",
+     "claim": "Editor notes quick turnaround ('super easy took me like 30 minutes', 'put it in 2x').",
+     "evidence": "observed",
+     "source": "rxe.motion full listing captions (top-5 summary)"
+    },
+    {
+     "aspect": "music",
+     "claim": "All probed videos use 'original sound'.",
+     "evidence": "verified",
+     "source": "probe sound fields"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NFL game broadcasts / NFL and team social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No reuse licence found; NFL footage is rights-managed (no NFL terms page fetched)",
+     "notes": "All probed NFL edits use broadcast footage."
+    },
+    {
+     "name": "DVIDS (US military public affairs media)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US Government works 'are not eligible for copyright protection in the United States' (observed on fetched page); some items may carry third-party rights",
+     "notes": "Relevant for US sports only where the military is involved (service academy football, flyovers, anthem moments at NFL games). Check each item's credit line."
+    }
+   ],
+   "competition": "Observed: several small NFL editors hit with Mahomes; flockkninerss' 7M is from 2024. Hypothesis: moderate competition, strong demand around playoffs.",
+   "risks": [
+    "NFL footage claims",
+    "Fan polarisation (Chiefs fatigue) cuts both ways"
+   ],
+   "concept_seeds": [
+    "Every no-look/sidearm throw, one per beat, ball-tracking zoom (hypothesis)",
+    "'3-peat?' Super Bowl rings as title cards between drives (hypothesis)",
+    "Mahomes vs Josh Allen rivalry split-screen (hypothesis)"
+   ],
+   "queries_used": [
+    "mahomes edit chiefs nfl edit (tiktok.com)",
+    "probe of seeds rxe.motion, flockkninerss, 44creates"
+   ],
+   "notes": "",
+   "accounts": [
+    {
+     "handle": "rxe.motion",
+     "role": "small_outperformer",
+     "niche_share": "most (Mahomes / Josh Allen)",
+     "probe": {
+      "followers": 1499,
+      "n": 30,
+      "median_views": 2917,
+      "median_views_per_follower": 1.95,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.73,
+      "posts_per_week": 0.8,
+      "window": [
+       "2026-03-02",
+       "2026-11-11"
+      ],
+      "fetched_at": "2026-11-28T03:51:57Z"
+     }
+    },
+    {
+     "handle": "flockkninerss",
+     "role": "small_outperformer",
+     "niche_share": "some (NFL stars; posts infrequently)",
+     "probe": {
+      "followers": 17900,
+      "n": 30,
+      "median_views": 123750,
+      "median_views_per_follower": 6.91,
+      "share_over_100k": 0.6,
+      "share_over_followers": 0.87,
+      "posts_per_week": 0.2,
+      "window": [
+       "2024-06-30",
+       "2026-10-25"
+      ],
+      "fetched_at": "2026-11-28T03:50:31Z"
+     }
+    },
+    {
+     "handle": "44creates",
+     "role": "small_outperformer",
+     "niche_share": "some (NFL playoffs / QBs)",
+     "probe": {
+      "followers": 25000,
+      "n": 30,
+      "median_views": 20000,
+      "median_views_per_follower": 0.8,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.5,
+      "posts_per_week": 0.3,
+      "window": [
+       "2024-12-17",
+       "2026-11-22"
+      ],
+      "fetched_at": "2026-11-28T03:50:50Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rxe.motion/video/7614625105125149966",
+     "id": "7614625105125149966",
+     "handle": "rxe.motion",
+     "posted": "2026-03-07",
+     "duration_s": 13,
+     "views": 165400,
+     "likes": 13200,
+     "comments": 160,
+     "shares": 886,
+     "saves": 2198,
+     "author_followers": 1499,
+     "author_videos": 71,
+     "author_verified": false,
+     "views_per_follower": 110.34,
+     "caption": "I got motion #patrickmahomes #patrickmahomesedit #fyp #nfl #chiefs",
+     "hashtags": [
+      "patrickmahomes",
+      "patrickmahomesedit",
+      "fyp",
+      "nfl",
+      "chiefs"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "rxe.motion",
+      "original": true,
+      "id": "7614625131658300173"
+     },
+     "fetched_at": "2026-11-28T04:07:03Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rxe.motion/video/7627282194175692045",
+     "id": "7627282194175692045",
+     "handle": "rxe.motion",
+     "posted": "2026-04-10",
+     "duration_s": 22,
+     "views": 123300,
+     "likes": 13800,
+     "comments": 241,
+     "shares": 812,
+     "saves": 1461,
+     "author_followers": 1499,
+     "author_videos": 71,
+     "author_verified": false,
+     "views_per_follower": 82.25,
+     "caption": "I forgot to post this #fyp #chiefs #patrickmahomes #viral #fyp",
+     "hashtags": [
+      "fyp",
+      "chiefs",
+      "patrickmahomes",
+      "viral"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "rxe.motion",
+      "original": true,
+      "id": "7627282277088693006"
+     },
+     "fetched_at": "2026-11-28T04:07:14Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flockkninerss/video/7408040584729873706",
+     "id": "7408040584729873706",
+     "handle": "flockkninerss",
+     "posted": "2024-08-28",
+     "duration_s": 60,
+     "views": 7000000,
+     "likes": 685800,
+     "comments": 6328,
+     "shares": 37200,
+     "saves": 51405,
+     "author_followers": 17900,
+     "author_videos": 33,
+     "author_verified": false,
+     "views_per_follower": 391.06,
+     "caption": "Buddy is not the best💯 #nfl #nfledits #patrickmahomes #cheifs #qb #fyp",
+     "hashtags": [
+      "nfl",
+      "nfledits",
+      "patrickmahomes",
+      "cheifs",
+      "qb",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "M",
+      "original": true,
+      "id": "7346788043434625834"
+     },
+     "fetched_at": "2026-11-28T04:07:22Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@44creates/video/7466547052885904671",
+     "id": "7466547052885904671",
+     "handle": "44creates",
+     "posted": "2025-02-01",
+     "duration_s": 27,
+     "views": 394100,
+     "likes": 40400,
+     "comments": 388,
+     "shares": 2768,
+     "saves": 5529,
+     "author_followers": 25000,
+     "author_videos": 270,
+     "author_verified": false,
+     "views_per_follower": 15.76,
+     "caption": "If Mahomes 3-peats, is he the GOAT? | #nfledits #patrickmahomes #superbowl #chiefs #eagles #nflplayoffs ",
+     "hashtags": [
+      "nfledits",
+      "patrickmahomes",
+      "superbowl",
+      "chiefs",
+      "eagles",
+      "nflplayoffs"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "44creates",
+      "original": true,
+      "id": "7466546927337851678"
+     },
+     "fetched_at": "2026-11-28T04:07:32Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "rxe.motion",
+     "seen_on": [
+      "https://www.tiktok.com/@rxe.motion/video/7614625105125149966",
+      "https://www.tiktok.com/@rxe.motion/video/7627282194175692045"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "M",
+     "seen_on": [
+      "https://www.tiktok.com/@flockkninerss/video/7408040584729873706"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "44creates",
+     "seen_on": [
+      "https://www.tiktok.com/@44creates/video/7466547052885904671"
+     ]
+    }
+   ],
+   "hashtags": [
+    "patrickmahomes",
+    "patrickmahomesedit",
+    "fyp",
+    "nfl",
+    "chiefs",
+    "viral",
+    "nfledits",
+    "cheifs",
+    "qb",
+    "superbowl",
+    "eagles",
+    "nflplayoffs"
+   ]
+  },
+  {
+   "id": "anthony_edwards_ant",
+   "name": "Anthony Edwards ('Ant-Man') edits",
+   "category": "sports",
+   "subjects": [
+    "anthony edwards",
+    "minnesota timberwolves"
+   ],
+   "summary": "Ant Edwards dunk/trash-talk edits. A 14K account got 6.1M (2025) on an Ant edit; swish.cc4 (17.9K) gets 159-184K on Ant news-peg edits; flxer.editzz about 161K on Ant & Melo. Hypothesis: posterising dunks plus a loud personality give both the highlight and the caption hook.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Dominance captions ('Anthony Edwards Owns The Denver Nuggets Now', 'Ended John Collins Career With This Dunk').",
+     "evidence": "observed",
+     "source": "swish.cc4 full listing"
+    },
+    {
+     "aspect": "footage",
+     "claim": "rem_ck credits a logo-less scene pack ('scp - twizzylogoless'), i.e. editors trade clean broadcast clips.",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@rem_ck/video/7482470363327221014"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NBA game footage / NBA.com and league social clips",
+     "url": "https://www.nba.com/termsofuse",
+     "permission": "restricted",
+     "licence": "NBA.com Terms of Use: download only 'for your personal, noncommercial use'; other reproduction needs written permission (observed on fetched page)",
+     "notes": "Every NBA fan edit probed uses broadcast/league footage; claims and takedowns are possible at any time."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of basketball",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_basketball",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 39 files + subcategories, almost no NBA content (a Bob Cousy reel, a 'Curry shot.gif'). Generic b-roll at best."
+    }
+   ],
+   "competition": "Observed: regular subject for small NBA editors (also jaymxtps, lividprodz, into.ball). Ja Morant is a similar adjacent subject (bucko.editz34k 1.3M, rem_ck 1.5M). Hypothesis: moderate.",
+   "risks": [
+    "NBA footage claims",
+    "Scene packs of unknown provenance"
+   ],
+   "concept_seeds": [
+    "Poster-dunk countdown, each dunk on a drop with a white flash and shake (hypothesis)",
+    "Ant trash-talk quote as the intro, cut to the dunk on the drop (hypothesis)",
+    "Ant + Ja 'young guards' dunk duel split-screen (hypothesis)"
+   ],
+   "queries_used": [
+    "anthony edwards edit timberwolves nbaedits (tiktok.com)"
+   ],
+   "notes": "",
+   "accounts": [
+    {
+     "handle": "swish.cc4",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 17900,
+      "n": 30,
+      "median_views": 131350,
+      "median_views_per_follower": 7.34,
+      "share_over_100k": 0.63,
+      "share_over_followers": 0.93,
+      "posts_per_week": 16.5,
+      "window": [
+       "2026-11-15",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:49:34Z"
+     }
+    },
+    {
+     "handle": "flxer.editzz",
+     "role": "small_outperformer",
+     "niche_share": "some",
+     "probe": {
+      "followers": 24900,
+      "n": 30,
+      "median_views": 23500,
+      "median_views_per_follower": 0.94,
+      "share_over_100k": 0.23,
+      "share_over_followers": 0.47,
+      "posts_per_week": 1.7,
+      "window": [
+       "2026-07-24",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:48:48Z"
+     }
+    },
+    {
+     "handle": "rem_ck",
+     "role": "one_hit",
+     "niche_share": "some (inactive since 2025-09)",
+     "probe": {
+      "followers": 14000,
+      "n": 30,
+      "median_views": 2126,
+      "median_views_per_follower": 0.15,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.13,
+      "posts_per_week": 0.5,
+      "window": [
+       "2024-06-16",
+       "2025-09-22"
+      ],
+      "fetched_at": "2026-11-28T04:02:11Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@swish.cc4/video/7709773408564808961",
+     "id": "7709773408564808961",
+     "handle": "swish.cc4",
+     "posted": "2026-11-19",
+     "duration_s": 21,
+     "views": 184400,
+     "likes": 33300,
+     "comments": 158,
+     "shares": 1636,
+     "saves": 3933,
+     "author_followers": 17900,
+     "author_videos": 359,
+     "author_verified": false,
+     "views_per_follower": 10.3,
+     "caption": "Anthony Edwards Owns The Denver Nuggets Now || Anthony Edwards Edit #anthonyedwards #minnesotatimberwolves #nba #nbaedits #denvernuggets ",
+     "hashtags": [
+      "anthonyedwards",
+      "minnesotatimberwolves",
+      "nba",
+      "nbaedits",
+      "denvernuggets"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "swish.cc",
+      "original": true,
+      "id": "7709773457915628295"
+     },
+     "fetched_at": "2026-11-28T04:08:01Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@flxer.editzz/video/7706304636386299149",
+     "id": "7706304636386299149",
+     "handle": "flxer.editzz",
+     "posted": "2026-11-09",
+     "duration_s": 18,
+     "views": 161400,
+     "likes": 36400,
+     "comments": 137,
+     "shares": 3570,
+     "saves": 5777,
+     "author_followers": 24900,
+     "author_videos": 457,
+     "author_verified": false,
+     "views_per_follower": 6.48,
+     "caption": "Ant and melo will go all the way this season//SONG:Brain-Rmedy//lamelo ball x Anthony Edwards edit #lameloball #anthonyedwards #edit #mixtape #rmedy ",
+     "hashtags": [
+      "lameloball",
+      "anthonyedwards",
+      "edit",
+      "mixtape",
+      "rmedy"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Rmedy!!",
+      "original": true,
+      "id": "7701071375989017375"
+     },
+     "fetched_at": "2026-11-28T04:08:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rem_ck/video/7482470363327221014",
+     "id": "7482470363327221014",
+     "handle": "rem_ck",
+     "posted": "2025-03-16",
+     "duration_s": 30,
+     "views": 6100000,
+     "likes": 744700,
+     "comments": 1790,
+     "shares": 38500,
+     "saves": 85574,
+     "author_followers": 14000,
+     "author_videos": 113,
+     "author_verified": false,
+     "views_per_follower": 435.71,
+     "caption": "5. | scp - twizzylogoless | #anthonyedwards #timberwolves #nbaedits #edit ",
+     "hashtags": [
+      "anthonyedwards",
+      "timberwolves",
+      "nbaedits",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "REM",
+      "original": true,
+      "id": "7482470502914001686"
+     },
+     "fetched_at": "2026-11-28T04:09:23Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "swish.cc",
+     "seen_on": [
+      "https://www.tiktok.com/@swish.cc4/video/7709773408564808961"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Rmedy!!",
+     "seen_on": [
+      "https://www.tiktok.com/@flxer.editzz/video/7706304636386299149"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "REM",
+     "seen_on": [
+      "https://www.tiktok.com/@rem_ck/video/7482470363327221014"
+     ]
+    }
+   ],
+   "hashtags": [
+    "anthonyedwards",
+    "minnesotatimberwolves",
+    "nba",
+    "nbaedits",
+    "denvernuggets",
+    "lameloball",
+    "edit",
+    "mixtape",
+    "rmedy",
+    "timberwolves"
+   ]
+  },
+  {
+   "id": "champions_league_coach_rivalries",
+   "name": "Mourinho / Klopp / Guardiola coach-rivalry nostalgia (Real Madrid)",
+   "category": "sports",
+   "subjects": [
+    "jose mourinho",
+    "jurgen klopp",
+    "pep guardiola",
+    "carlo ancelotti",
+    "real madrid",
+    "champions league"
+   ],
+   "summary": "Spanish-language nostalgia edits of Champions League coach rivalries and Real Madrid eras ('Recuerdos de este Duo', 'Nunca puede con el rey', 'Guardiola domado'). A 48.5K account has median 124K (2.56 views/follower); moody.aepp's Mourinho 'The special one' got 182.5K. Hypothesis: touchline reactions and press-conference lines give character beats that player edits lack.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "text",
+     "claim": "Short Spanish captions ('Recuerdos', 'Nunca puede con el rey'): Spanish-speaking audience.",
+     "evidence": "observed",
+     "source": "nkhelios top-video captions"
+    },
+    {
+     "aspect": "music",
+     "claim": "Mourinho edit uses 'Royal Funk' (Artefxct), captioned FUNK ROYAL (Slowed).",
+     "evidence": "verified",
+     "source": "https://www.tiktok.com/@moody.aepp/video/7708863131799325973"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Coach-vs-coach framing (Klopp-Mourinho duo, Guardiola vs Real Madrid) rather than single-player.",
+     "evidence": "observed",
+     "source": "nkhelios captions"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "Club/league match broadcasts and club social clips",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No public reuse licence found for top-flight club/league footage (no league terms page fetched; search budget ran out)",
+     "notes": "Every probed football edit uses broadcast highlights; fan edits live with claim risk."
+    },
+    {
+     "name": "Wikimedia Commons: Videos of association football",
+     "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_association_football",
+     "permission": "unclear",
+     "licence": "per-file free licences (check each)",
+     "notes": "Observed: 96 files, mostly amateur/youth matches and a few club trailers; no Messi/Ronaldo/Neymar/Barcelona/Real Madrid footage. Useful only as generic crowd/pitch b-roll."
+    }
+   ],
+   "competition": "Observed: one dedicated small account outperforming; coach edits otherwise appear as one-offs on player accounts. Hypothesis: low competition.",
+   "risks": [
+    "Broadcast and press-conference footage claims (UEFA/club)",
+    "Spanish-language market: captions should match"
+   ],
+   "concept_seeds": [
+    "Mourinho 'I am a special one' press line as intro, touchline sprint at Old Trafford on the drop (hypothesis)",
+    "Klopp vs Pep handshake-to-celebration rivalry in 3 eras (hypothesis)",
+    "Ancelotti eyebrow raise as the beat accent across Real Madrid comebacks (hypothesis)"
+   ],
+   "queries_used": [
+    "guardiola edit aura coach (tiktok.com)",
+    "mourinho edit aura special one (tiktok.com)"
+   ],
+   "notes": "",
+   "accounts": [
+    {
+     "handle": "nkhelios",
+     "role": "small_outperformer",
+     "niche_share": "most (UCL / Real Madrid nostalgia, coaches)",
+     "probe": {
+      "followers": 48500,
+      "n": 30,
+      "median_views": 124000,
+      "median_views_per_follower": 2.56,
+      "share_over_100k": 0.53,
+      "share_over_followers": 0.63,
+      "posts_per_week": 0.5,
+      "window": [
+       "2025-08-05",
+       "2026-10-26"
+      ],
+      "fetched_at": "2026-11-28T04:05:30Z"
+     }
+    },
+    {
+     "handle": "moody.aepp",
+     "role": "small_outperformer",
+     "niche_share": "one video (Mourinho)",
+     "probe": {
+      "followers": 18000,
+      "n": 30,
+      "median_views": 43150,
+      "median_views_per_follower": 2.4,
+      "share_over_100k": 0.37,
+      "share_over_followers": 0.63,
+      "posts_per_week": 6.2,
+      "window": [
+       "2026-10-24",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T03:54:04Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@nkhelios/video/7626465686738636052",
+     "id": "7626465686738636052",
+     "handle": "nkhelios",
+     "posted": "2026-04-08",
+     "duration_s": 17,
+     "views": 547300,
+     "likes": 34800,
+     "comments": 62,
+     "shares": 833,
+     "saves": 3854,
+     "author_followers": 48500,
+     "author_videos": 126,
+     "author_verified": false,
+     "views_per_follower": 11.28,
+     "caption": "Recuerdos de este Duo #klopp #mourinho #dortmund #realmadrid #ucl ",
+     "hashtags": [
+      "klopp",
+      "mourinho",
+      "dortmund",
+      "realmadrid",
+      "ucl"
+     ],
+     "sound": {
+      "title": "sonido original",
+      "author": "nkhelios",
+      "original": true,
+      "id": "7626465753202543368"
+     },
+     "fetched_at": "2026-11-28T04:08:08Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@nkhelios/video/7616456214494465301",
+     "id": "7616456214494465301",
+     "handle": "nkhelios",
+     "posted": "2026-03-12",
+     "duration_s": 82,
+     "views": 529000,
+     "likes": 37600,
+     "comments": 435,
+     "shares": 1472,
+     "saves": 2923,
+     "author_followers": 48500,
+     "author_videos": 126,
+     "author_verified": false,
+     "views_per_follower": 10.91,
+     "caption": "Nunca puede con el rey #fyp #guardiola#realmadrid #championsleague ",
+     "hashtags": [
+      "fyp",
+      "guardiola",
+      "realmadrid",
+      "championsleague"
+     ],
+     "sound": {
+      "title": "sonido original",
+      "author": "nkhelios",
+      "original": true,
+      "id": "7616456343343450901"
+     },
+     "fetched_at": "2026-11-28T04:08:17Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@nkhelios/video/7535174070162214150",
+     "id": "7535174070162214150",
+     "handle": "nkhelios",
+     "posted": "2025-08-05",
+     "duration_s": 52,
+     "views": 365400,
+     "likes": 43800,
+     "comments": 467,
+     "shares": 3230,
+     "saves": 3517,
+     "author_followers": 48500,
+     "author_videos": 126,
+     "author_verified": false,
+     "views_per_follower": 7.53,
+     "caption": "Guardiola domado#guardiola #realmadrid #ancelotti #bayernmunich #venganza ",
+     "hashtags": [
+      "guardiola",
+      "realmadrid",
+      "ancelotti",
+      "bayernmunich",
+      "venganza"
+     ],
+     "sound": {
+      "title": "sonido original",
+      "author": "nkhelios",
+      "original": true,
+      "id": "7535174063569767174"
+     },
+     "fetched_at": "2026-11-28T04:08:26Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@moody.aepp/video/7708863131799325973",
+     "id": "7708863131799325973",
+     "handle": "moody.aepp",
+     "posted": "2026-11-16",
+     "duration_s": 22,
+     "views": 182500,
+     "likes": 4684,
+     "comments": 51,
+     "shares": 290,
+     "saves": 456,
+     "author_followers": 18000,
+     "author_videos": 47,
+     "author_verified": false,
+     "views_per_follower": 10.14,
+     "caption": "\"The special one\" literally | Song: FUNK ROYAL (Slowed) | Mourinho \"I'am Him\" edit | #josemourinho #mourinho #realmadrid #footballedit #highqualityedit ",
+     "hashtags": [
+      "josemourinho",
+      "mourinho",
+      "realmadrid",
+      "footballedit",
+      "highqualityedit"
+     ],
+     "sound": {
+      "title": "Royal Funk",
+      "author": "Artefxct",
+      "original": false,
+      "id": "7693178966001633332"
+     },
+     "fetched_at": "2026-11-28T04:03:46Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "sonido original",
+     "author": "nkhelios",
+     "seen_on": [
+      "https://www.tiktok.com/@nkhelios/video/7626465686738636052",
+      "https://www.tiktok.com/@nkhelios/video/7616456214494465301",
+      "https://www.tiktok.com/@nkhelios/video/7535174070162214150"
+     ]
+    },
+    {
+     "title": "Royal Funk",
+     "author": "Artefxct",
+     "seen_on": [
+      "https://www.tiktok.com/@moody.aepp/video/7708863131799325973"
+     ]
+    }
+   ],
+   "hashtags": [
+    "klopp",
+    "mourinho",
+    "dortmund",
+    "realmadrid",
+    "ucl",
+    "fyp",
+    "guardiola",
+    "championsleague",
+    "ancelotti",
+    "bayernmunich",
+    "venganza",
+    "josemourinho",
+    "footballedit",
+    "highqualityedit"
+   ]
+  },
+  {
+   "id": "nhl_young_stars_celebrini_bedard",
+   "name": "NHL young stars: Macklin Celebrini, Connor Bedard, Team Canada juniors",
+   "category": "sports",
+   "subjects": [
+    "macklin celebrini",
+    "connor bedard",
+    "san jose sharks",
+    "chicago blackhawks",
+    "team canada world juniors"
+   ],
+   "summary": "Fan edits/clips of the NHL's young stars and the World Juniors. Two small hockey accounts (2.5K and 11.2K followers) have repeat 100K+ posts in Sep-Nov 2026 (575.4K on the 2.5K account); a third (prods.mdy, 11.4K) hit 254.7K on a Bedard edit in 2025. Hypothesis: hockey fan-editing is far less saturated than NBA/football, and a young, online fanbase follows these players.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Event pegs (World Juniors 'canada for gold', rookie of the year race) and personality moments (warmup discomfort, teammate banter).",
+     "evidence": "observed",
+     "source": "captions of hockey_prodz2k and connorbedardsveeners top videos"
+    },
+    {
+     "aspect": "footage",
+     "claim": "Mix of edits and lightly edited fan clips; not all are beat-synced edits.",
+     "evidence": "hypothesis",
+     "source": "captions only"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "NHL / broadcaster game footage",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No reuse licence found (no NHL terms page fetched)",
+     "notes": "All probed hockey videos use broadcast footage."
+    },
+    {
+     "name": "DVIDS (US military public affairs media)",
+     "url": "https://www.dvidshub.net/about/copyright",
+     "permission": "permitted",
+     "licence": "US Government works 'are not eligible for copyright protection in the United States' (observed on fetched page); some items may carry third-party rights",
+     "notes": "Relevant for US sports only where the military is involved (service academy football, flyovers, anthem moments at NFL games). Check each item's credit line."
+    }
+   ],
+   "competition": "Observed: small accounts dominate the results; the only big account seen is the official NHL. Hypothesis: low competition.",
+   "risks": [
+    "Broadcast claims",
+    "Young players (some under 20): keep it to on-ice content, avoid shipping/romance edits (dalibrinii-style)"
+   ],
+   "concept_seeds": [
+    "World Juniors gold run: one goal per beat, Canada red grade, final-whistle freeze (hypothesis)",
+    "Celebrini vs Bedard: 'the one to beat' rivalry split edit (hypothesis)",
+    "Rookie-of-the-year race: stat cards between goals (hypothesis)"
+   ],
+   "queries_used": [
+    "nhl edit hockey fyp celebrini bedard edit (tiktok.com)"
+   ],
+   "notes": "dalibrinii (2.2K) probed: weak (median 1.4K). prods.mdy's 33.5M top video is MLB (José Ramírez), not hockey.",
+   "accounts": [
+    {
+     "handle": "connorbedardsveeners",
+     "role": "small_outperformer",
+     "niche_share": "most (Celebrini / Sharks / NHL)",
+     "probe": {
+      "followers": 2551,
+      "n": 30,
+      "median_views": 8070,
+      "median_views_per_follower": 3.16,
+      "share_over_100k": 0.07,
+      "share_over_followers": 0.83,
+      "posts_per_week": 1.9,
+      "window": [
+       "2026-07-28",
+       "2026-11-16"
+      ],
+      "fetched_at": "2026-11-28T04:06:36Z"
+     }
+    },
+    {
+     "handle": "hockey_prodz2k",
+     "role": "small_outperformer",
+     "niche_share": "most (Team Canada WJC, rookies, Bedard)",
+     "probe": {
+      "followers": 11200,
+      "n": 30,
+      "median_views": 19050,
+      "median_views_per_follower": 1.7,
+      "share_over_100k": 0.17,
+      "share_over_followers": 0.6,
+      "posts_per_week": 4.1,
+      "window": [
+       "2026-10-07",
+       "2026-11-27"
+      ],
+      "fetched_at": "2026-11-28T04:05:06Z"
+     }
+    },
+    {
+     "handle": "prods.mdy",
+     "role": "small_outperformer",
+     "niche_share": "some (Bedard, Michigan athletics, MLB)",
+     "probe": {
+      "followers": 11400,
+      "n": 27,
+      "median_views": 31400,
+      "median_views_per_follower": 2.75,
+      "share_over_100k": 0.22,
+      "share_over_followers": 0.89,
+      "posts_per_week": 0.4,
+      "window": [
+       "2025-02-09",
+       "2026-04-11"
+      ],
+      "fetched_at": "2026-11-28T04:04:36Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@connorbedardsveeners/video/7703032299952016670",
+     "id": "7703032299952016670",
+     "handle": "connorbedardsveeners",
+     "posted": "2026-11-01",
+     "duration_s": 8,
+     "views": 575400,
+     "likes": 74200,
+     "comments": 554,
+     "shares": 40300,
+     "saves": 5628,
+     "author_followers": 2551,
+     "author_videos": 248,
+     "author_verified": false,
+     "views_per_follower": 225.56,
+     "caption": "what’s going on over there in philly 😭😭 #philadelphiaflyers #nhl #hockey",
+     "hashtags": [
+      "philadelphiaflyers",
+      "nhl",
+      "hockey"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Connor Bedard’s Veneers",
+      "original": true,
+      "id": "7703032285485927198"
+     },
+     "fetched_at": "2026-11-28T04:08:56Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@connorbedardsveeners/video/7684372992620580109",
+     "id": "7684372992620580109",
+     "handle": "connorbedardsveeners",
+     "posted": "2026-09-11",
+     "duration_s": 9,
+     "views": 105000,
+     "likes": 12100,
+     "comments": 10,
+     "shares": 137,
+     "saves": 1417,
+     "author_followers": 2551,
+     "author_videos": 248,
+     "author_verified": false,
+     "views_per_follower": 41.16,
+     "caption": "😭😭 #macklincelebrini #aidencelebrini #sanjosesharks #nhl ",
+     "hashtags": [
+      "macklincelebrini",
+      "aidencelebrini",
+      "sanjosesharks",
+      "nhl"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Connor Bedard’s Veneers",
+      "original": true,
+      "id": "7684373097310325517"
+     },
+     "fetched_at": "2026-11-28T04:08:58Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hockey_prodz2k/video/7708897563142901044",
+     "id": "7708897563142901044",
+     "handle": "hockey_prodz2k",
+     "posted": "2026-11-16",
+     "duration_s": 26,
+     "views": 133300,
+     "likes": 18300,
+     "comments": 476,
+     "shares": 1315,
+     "saves": 1259,
+     "author_followers": 11200,
+     "author_videos": 303,
+     "author_verified": false,
+     "views_per_follower": 11.9,
+     "caption": "wjc 26-27 || canada for gold #teamcanada #wjc #fyp #hockey #connorbedard ",
+     "hashtags": [
+      "teamcanada",
+      "wjc",
+      "fyp",
+      "hockey",
+      "connorbedard"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐇𝐨𝐜𝐤𝐞𝐲 𝐩𝐫𝐨𝐝𝐳",
+      "original": true,
+      "id": "7708897657158486790"
+     },
+     "fetched_at": "2026-11-28T04:08:35Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@hockey_prodz2k/video/7701090930819861812",
+     "id": "7701090930819861812",
+     "handle": "hockey_prodz2k",
+     "posted": "2026-10-26",
+     "duration_s": 13,
+     "views": 154900,
+     "likes": 18700,
+     "comments": 268,
+     "shares": 1151,
+     "saves": 1221,
+     "author_followers": 11200,
+     "author_videos": 303,
+     "author_verified": false,
+     "views_per_follower": 13.83,
+     "caption": "fowler is lock in right now 😮‍💨 #jacobfowler #rookieoftheyear #calder #nhl #fyp ",
+     "hashtags": [
+      "jacobfowler",
+      "rookieoftheyear",
+      "calder",
+      "nhl",
+      "fyp"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐇𝐨𝐜𝐤𝐞𝐲 𝐩𝐫𝐨𝐝𝐳",
+      "original": true,
+      "id": "7701091003973208853"
+     },
+     "fetched_at": "2026-11-28T04:08:50Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@prods.mdy/video/7497855512168385823",
+     "id": "7497855512168385823",
+     "handle": "prods.mdy",
+     "posted": "2025-04-27",
+     "duration_s": 21,
+     "views": 254700,
+     "likes": 25300,
+     "comments": 98,
+     "shares": 1029,
+     "saves": 2280,
+     "author_followers": 11400,
+     "author_videos": 27,
+     "author_verified": false,
+     "views_per_follower": 22.34,
+     "caption": "is this tuff?? || #bedard #blackhawks #fyp #hockey #nhl #edit ",
+     "hashtags": [
+      "bedard",
+      "blackhawks",
+      "fyp",
+      "hockey",
+      "nhl",
+      "edit"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "〽️d.ʏ",
+      "original": true,
+      "id": "7497855497924528927"
+     },
+     "fetched_at": "2026-11-28T04:08:54Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Connor Bedard’s Veneers",
+     "seen_on": [
+      "https://www.tiktok.com/@connorbedardsveeners/video/7703032299952016670",
+      "https://www.tiktok.com/@connorbedardsveeners/video/7684372992620580109"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "𝐇𝐨𝐜𝐤𝐞𝐲 𝐩𝐫𝐨𝐝𝐳",
+     "seen_on": [
+      "https://www.tiktok.com/@hockey_prodz2k/video/7708897563142901044",
+      "https://www.tiktok.com/@hockey_prodz2k/video/7701090930819861812"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "〽️d.ʏ",
+     "seen_on": [
+      "https://www.tiktok.com/@prods.mdy/video/7497855512168385823"
+     ]
+    }
+   ],
+   "hashtags": [
+    "philadelphiaflyers",
+    "nhl",
+    "hockey",
+    "macklincelebrini",
+    "aidencelebrini",
+    "sanjosesharks",
+    "teamcanada",
+    "wjc",
+    "fyp",
+    "connorbedard",
+    "jacobfowler",
+    "rookieoftheyear",
+    "calder",
+    "bedard",
+    "blackhawks",
+    "edit"
+   ]
+  },
+  {
+   "id": "rugby_union_flair",
+   "name": "Rugby union flair players (Quade Cooper, Springboks, All Blacks)",
+   "category": "sports",
+   "subjects": [
+    "quade cooper",
+    "baptiste serin",
+    "springboks",
+    "all blacks",
+    "eben etzebeth",
+    "kurt-lee arendse"
+   ],
+   "summary": "Skill/aggression edits of rugby union players and Test rivalries. Two small rugby editors (34K, 48.2K) get 100K-2M posts; the 2M one is an All Blacks haka edit (2024). Hypothesis: rugby's audience is under-served by editors, and hits/sidesteps cut well to a beat.",
+   "evidence_strength": "moderate",
+   "craft": [
+    {
+     "aspect": "hook",
+     "claim": "Player-legacy captions ('Could of been one of the greats', 'One of rugbys most skilful players').",
+     "evidence": "observed",
+     "source": "exchiefs.ae captions"
+    },
+    {
+     "aspect": "structure",
+     "claim": "Rivalry framing ('The day the All Blacks destroyed the Springboks').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@rugby.ed1tz4k/video/7436837789389409552"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "World Rugby / union broadcasts",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No reuse licence found (no rugby body terms page fetched)",
+     "notes": "All probed rugby edits use broadcast footage."
+    }
+   ],
+   "competition": "Observed: few dedicated editors; exchiefs.ae median 28.7K with 10% over 100K, rugby.ed1tz4k stronger but inactive. Hypothesis: low competition, smaller ceiling.",
+   "risks": [
+    "Broadcast claims",
+    "Haka is a Māori cultural practice: a haka-centred edit belongs to the cultural slice and must be respectful",
+    "Big hits / injuries: avoid glorifying head contact"
+   ],
+   "concept_seeds": [
+    "Quade Cooper flick-pass reel, one pass per beat with ball-trail zoom (hypothesis)",
+    "Springboks vs All Blacks: anthem/stare-down build, then hits on the drop (hypothesis)",
+    "Sidestep anthology: every defender left behind, freeze-frame at the moment of the step (hypothesis)"
+   ],
+   "queries_used": [
+    "antoine dupont edit rugby (tiktok.com)",
+    "all blacks edit rugby fyp (tiktok.com)"
+   ],
+   "notes": "No small Antoine Dupont editor found (search results were broadcasters). rugbytokz_4k could not be probed; rugbyera1 has only 2 videos.",
+   "accounts": [
+    {
+     "handle": "exchiefs.ae",
+     "role": "small_outperformer",
+     "niche_share": "most (rugby union players)",
+     "probe": {
+      "followers": 48200,
+      "n": 30,
+      "median_views": 28700,
+      "median_views_per_follower": 0.6,
+      "share_over_100k": 0.1,
+      "share_over_followers": 0.43,
+      "posts_per_week": 1.0,
+      "window": [
+       "2026-04-15",
+       "2026-11-12"
+      ],
+      "fetched_at": "2026-11-28T04:07:38Z"
+     }
+    },
+    {
+     "handle": "rugby.ed1tz4k",
+     "role": "small_outperformer",
+     "niche_share": "most (inactive since 2025-02)",
+     "probe": {
+      "followers": 34000,
+      "n": 30,
+      "median_views": 67950,
+      "median_views_per_follower": 2.0,
+      "share_over_100k": 0.4,
+      "share_over_followers": 0.73,
+      "posts_per_week": 0.9,
+      "window": [
+       "2024-06-23",
+       "2025-02-25"
+      ],
+      "fetched_at": "2026-11-28T04:03:55Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@exchiefs.ae/video/7674000590321667361",
+     "id": "7674000590321667361",
+     "handle": "exchiefs.ae",
+     "posted": "2026-08-14",
+     "duration_s": 60,
+     "views": 290100,
+     "likes": 27000,
+     "comments": 26,
+     "shares": 666,
+     "saves": 1141,
+     "author_followers": 48200,
+     "author_videos": 368,
+     "author_verified": false,
+     "views_per_follower": 6.02,
+     "caption": "Could of been one of the greats 🤩#rugbyedit #quadecooper #fyp #rugby ",
+     "hashtags": [
+      "rugbyedit",
+      "quadecooper",
+      "fyp",
+      "rugby"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Ruggersreels",
+      "original": true,
+      "id": "7674000606771694369"
+     },
+     "fetched_at": "2026-11-28T04:09:03Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@exchiefs.ae/video/7684334473634254112",
+     "id": "7684334473634254112",
+     "handle": "exchiefs.ae",
+     "posted": "2026-09-11",
+     "duration_s": 60,
+     "views": 243600,
+     "likes": 35500,
+     "comments": 37,
+     "shares": 939,
+     "saves": 1668,
+     "author_followers": 48200,
+     "author_videos": 368,
+     "author_verified": false,
+     "views_per_follower": 5.05,
+     "caption": "One of rugbys most skilful players 🤩#rugbyedit #baptiseserin #rugbyunion ",
+     "hashtags": [
+      "rugbyedit",
+      "baptiseserin",
+      "rugbyunion"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Ruggersreels",
+      "original": true,
+      "id": "7684334491522894625"
+     },
+     "fetched_at": "2026-11-28T04:09:04Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rugby.ed1tz4k/video/7398326867016682760",
+     "id": "7398326867016682760",
+     "handle": "rugby.ed1tz4k",
+     "posted": "2024-08-02",
+     "duration_s": 26,
+     "views": 2000000,
+     "likes": 179600,
+     "comments": 631,
+     "shares": 2505,
+     "saves": 21730,
+     "author_followers": 34000,
+     "author_videos": 138,
+     "author_verified": false,
+     "views_per_follower": 58.82,
+     "caption": "THE HAKA🥶 #fyp #foryou #viral #viralvideo #viraltiktok #rugbyed1tz4k #rugby #rugbyunion #rugbytok #4k #edit #nztiktok #nzrugby #blowthisup #rugbyedit",
+     "hashtags": [
+      "fyp",
+      "foryou",
+      "viral",
+      "viralvideo",
+      "viraltiktok",
+      "rugbyed1tz4k",
+      "rugby",
+      "rugbyunion",
+      "rugbytok",
+      "4k",
+      "edit",
+      "nztiktok",
+      "nzrugby",
+      "blowthisup",
+      "rugbyedit"
+     ],
+     "sound": {
+      "title": "original sound - Rugbyed1tz4K🇳🇿",
+      "author": "Rugby.Ed1tz4k",
+      "original": true,
+      "id": "7398328041081998097"
+     },
+     "fetched_at": "2026-11-28T04:09:00Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@rugby.ed1tz4k/video/7436837789389409552",
+     "id": "7436837789389409552",
+     "handle": "rugby.ed1tz4k",
+     "posted": "2024-11-13",
+     "duration_s": 26,
+     "views": 222200,
+     "likes": 24400,
+     "comments": 304,
+     "shares": 509,
+     "saves": 2348,
+     "author_followers": 34000,
+     "author_videos": 138,
+     "author_verified": false,
+     "views_per_follower": 6.54,
+     "caption": "The day the All Blacks destroyed the Springboks.#fy#foryou#viral#viralvideo#viraltiktok#rugby#rugbyunion#rugbytok#rugbyed1tz4k#rugbyedit#4k#edit#nzrugby#nztiktok#blowthisup",
+     "hashtags": [
+      "fy",
+      "foryou",
+      "viral",
+      "viralvideo",
+      "viraltiktok",
+      "rugby",
+      "rugbyunion",
+      "rugbytok",
+      "rugbyed1tz4k",
+      "rugbyedit",
+      "4k",
+      "edit",
+      "nzrugby",
+      "nztiktok",
+      "blowthisup"
+     ],
+     "sound": {
+      "title": "original sound - Rugby.Ed1tz4k",
+      "author": "Rugby.Ed1tz4k",
+      "original": true,
+      "id": "7436837880779098896"
+     },
+     "fetched_at": "2026-11-28T04:09:02Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "Ruggersreels",
+     "seen_on": [
+      "https://www.tiktok.com/@exchiefs.ae/video/7674000590321667361",
+      "https://www.tiktok.com/@exchiefs.ae/video/7684334473634254112"
+     ]
+    },
+    {
+     "title": "original sound - Rugbyed1tz4K🇳🇿",
+     "author": "Rugby.Ed1tz4k",
+     "seen_on": [
+      "https://www.tiktok.com/@rugby.ed1tz4k/video/7398326867016682760"
+     ]
+    },
+    {
+     "title": "original sound - Rugby.Ed1tz4k",
+     "author": "Rugby.Ed1tz4k",
+     "seen_on": [
+      "https://www.tiktok.com/@rugby.ed1tz4k/video/7436837789389409552"
+     ]
+    }
+   ],
+   "hashtags": [
+    "rugbyedit",
+    "quadecooper",
+    "fyp",
+    "rugby",
+    "baptiseserin",
+    "rugbyunion",
+    "foryou",
+    "viral",
+    "viralvideo",
+    "viraltiktok",
+    "rugbyed1tz4k",
+    "rugbytok",
+    "4k",
+    "edit",
+    "nztiktok",
+    "nzrugby",
+    "blowthisup",
+    "fy"
+   ]
+  },
+  {
+   "id": "virat_kohli_rcb",
+   "name": "Virat Kohli / RCB edits",
+   "category": "sports",
+   "subjects": [
+    "virat kohli",
+    "royal challengers bengaluru",
+    "ipl"
+   ],
+   "summary": "Kohli 'king' aura edits. One small Kohli-dedicated account (15.5K) has a 323.9K post but a median of 9.6K. Search results suggest RCB won the 2026 IPL (unverified). Hypothesis: enormous fanbase, but TikTok is banned in India, so reach skews to Pakistan/Bangladesh/diaspora.",
+   "evidence_strength": "weak",
+   "craft": [
+    {
+     "aspect": "music",
+     "claim": "Song-mash captions ('Virat Kohli X Bandana edit').",
+     "evidence": "observed",
+     "source": "caption of https://www.tiktok.com/@usmandilawar26/video/7684912703286119701"
+    }
+   ],
+   "footage_sources": [
+    {
+     "name": "BCCI / IPL broadcast footage",
+     "url": "",
+     "permission": "restricted",
+     "licence": "No reuse licence found (no BCCI/IPL terms page fetched)",
+     "notes": ""
+    }
+   ],
+   "competition": "Observed: only one small outperformer found, with low repeatability (share over 100K 0.03). Weak because evidence is thin, not necessarily because demand is low.",
+   "risks": [
+    "TikTok unavailable in India (hypothesis: the main audience is elsewhere)",
+    "India-Pakistan rivalry content can turn political",
+    "Broadcast claims"
+   ],
+   "concept_seeds": [
+    "Kohli chase masterclass: each boundary on a beat, scoreboard overlay (hypothesis)",
+    "'King' celebration montage with crown title card (hypothesis)",
+    "RCB title run: 18 years of waiting compressed into 30 s (hypothesis; title unverified)"
+   ],
+   "queries_used": [
+    "virat kohli edit aura (tiktok.com)",
+    "kohli edit rcb ipl 2026 cricketedit (tiktok.com)"
+   ],
+   "notes": "ahmedniazi100 is a high-volume cricket news account (268.8K, median 13.9K), not an edit account. bibekspeaker18 could not be probed.",
+   "accounts": [
+    {
+     "handle": "usmandilawar26",
+     "role": "small_outperformer",
+     "niche_share": "most (Kohli)",
+     "probe": {
+      "followers": 15500,
+      "n": 30,
+      "median_views": 9596,
+      "median_views_per_follower": 0.62,
+      "share_over_100k": 0.03,
+      "share_over_followers": 0.13,
+      "posts_per_week": 5.4,
+      "window": [
+       "2026-08-09",
+       "2026-09-17"
+      ],
+      "fetched_at": "2026-11-28T04:03:40Z"
+     }
+    }
+   ],
+   "videos": [
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@usmandilawar26/video/7675235452349091092",
+     "id": "7675235452349091092",
+     "handle": "usmandilawar26",
+     "posted": "2026-08-18",
+     "duration_s": 0,
+     "views": 323900,
+     "likes": 5719,
+     "comments": 55,
+     "shares": 72,
+     "saves": 265,
+     "author_followers": 15500,
+     "author_videos": 1344,
+     "author_verified": false,
+     "views_per_follower": 20.9,
+     "caption": "#foryou #viratkohli_18_ #viratkohli #viratkholifans ",
+     "hashtags": [
+      "foryou",
+      "viratkohli_18_",
+      "viratkohli",
+      "viratkholifans"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "𝐫𝐚𝐡𝐚𝐭 ? 🤾🏽‍♂️",
+      "original": true,
+      "id": "7631589174827944712"
+     },
+     "fetched_at": "2026-11-28T04:09:10Z",
+     "source": "tiktok video page (embedded JSON)"
+    },
+    {
+     "ok": true,
+     "url": "https://www.tiktok.com/@usmandilawar26/video/7684912703286119701",
+     "id": "7684912703286119701",
+     "handle": "usmandilawar26",
+     "posted": "2026-09-13",
+     "duration_s": 37,
+     "views": 24800,
+     "likes": 3474,
+     "comments": 33,
+     "shares": 69,
+     "saves": 199,
+     "author_followers": 15500,
+     "author_videos": 1344,
+     "author_verified": false,
+     "views_per_follower": 1.6,
+     "caption": "Virat Kohli X Bandana edit 👑❤️#viratkohli_18_ #viratkholifans #foryou #viratkohli ",
+     "hashtags": [
+      "viratkohli_18_",
+      "viratkholifans",
+      "foryou",
+      "viratkohli"
+     ],
+     "sound": {
+      "title": "original sound",
+      "author": "Usmandilawar26🇵🇰",
+      "original": true,
+      "id": "7684912741941889812"
+     },
+     "fetched_at": "2026-11-28T04:09:13Z",
+     "source": "tiktok video page (embedded JSON)"
+    }
+   ],
+   "sounds": [
+    {
+     "title": "original sound",
+     "author": "𝐫𝐚𝐡𝐚𝐭 ? 🤾🏽‍♂️",
+     "seen_on": [
+      "https://www.tiktok.com/@usmandilawar26/video/7675235452349091092"
+     ]
+    },
+    {
+     "title": "original sound",
+     "author": "Usmandilawar26🇵🇰",
+     "seen_on": [
+      "https://www.tiktok.com/@usmandilawar26/video/7684912703286119701"
+     ]
+    }
+   ],
+   "hashtags": [
+    "foryou",
+    "viratkohli_18_",
+    "viratkohli",
+    "viratkholifans"
+   ]
+  }
+ ]
+}

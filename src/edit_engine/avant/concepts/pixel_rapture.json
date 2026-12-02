@@ -1,0 +1,31 @@
+{
+ "name": "pixel_rapture",
+ "title": "PIXEL RAPTURE",
+ "logline": "Ascension by brightness.",
+ "rules": [
+  {
+   "technique": "pixelsort",
+   "where": {
+    "bars_before_drop": 1,
+    "overlapping": true
+   },
+   "params": {
+    "mode": "ramp",
+    "lo": 0.3,
+    "hi": 0.92
+   }
+  },
+  {
+   "technique": "pixelsort",
+   "where": {
+    "range": "post_drop",
+    "last": 1
+   },
+   "params": {
+    "mode": "ramp",
+    "lo": 0.18,
+    "hi": 0.9
+   }
+  }
+ ]
+}

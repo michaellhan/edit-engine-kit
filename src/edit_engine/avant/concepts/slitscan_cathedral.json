@@ -1,0 +1,20 @@
+{
+ "name": "slitscan_cathedral",
+ "title": "SLIT-SCAN CATHEDRAL",
+ "logline": "Time becomes architecture.",
+ "rules": [
+  {
+   "technique": "slitscan",
+   "where": {
+    "range": "post_drop",
+    "last": 2
+   },
+   "params": {
+    "shape": "center",
+    "maxDelay": 22,
+    "source": "bass",
+    "floor": 0.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "qing",
+  "description": "Victor Gao / Xi quote into a grey parade-and-skyline montage (from houseofqing, 41K followers, 1-9M views per edit, most on 'ski slopes' by Lex Amarni): one interview line plays with its own sound and one-word-at-a-time white serif caps low in the frame, the song quiet underneath; on the next beat after the last word the montage takes over (PLA march-past, J-20s, Tiananmen, Shanghai/Chongqing at night, Great Wall, mountains), a cut every 1-2 beats. Dark, faded, almost colourless grade (mean luma ~60/255, highlights held near 140), neutral grey, no flashes, no shakes, no title.",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.025,
+    "punch_scale": 1.0,
+    "punch_frames": 7
+  },
+  "impacts": {
+    "flash_opacity": 0.0,
+    "flash_frames": 2,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 4
+  },
+  "grade": {
+    "contrast": 1.05,
+    "saturate": 0.45,
+    "brightness": 0.78,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#2a2f33",
+    "tintOpacity": 0.18,
+    "tintBlend": "soft-light",
+    "vignette": 0.3,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Tinos",
+        "color": "#ffffff",
+        "weight": 700,
+        "size": 64,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "none",
+        "emph_color": "#F2D21B",
+        "shadow": "soft"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 1.5,
+    "target_lufs": -9.0
+  }
+}

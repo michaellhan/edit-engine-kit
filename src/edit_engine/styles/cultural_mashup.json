@@ -1,0 +1,100 @@
+{
+  "name": "cultural_mashup",
+  "description": "Cultural dance / music mashup: punchy saturated grade, fast on-beat cutting, zoom punches and shake on every big hit.",
+  "keywords": [
+    "dance",
+    "music",
+    "mashup",
+    "culture",
+    "festival",
+    "street",
+    "kpop",
+    "afrobeats",
+    "bollywood",
+    "latin"
+  ],
+  "cut": {
+    "beats_per_cut": {
+      "low": 2,
+      "mid": 1,
+      "high": 1
+    },
+    "intro_hold_beats": 2,
+    "min_clip_s": 0.28,
+    "max_clip_s": 2.0,
+    "pacing": {
+      "intro": {
+        "beats_per_cut": 2
+      },
+      "groove": {
+        "pattern": [
+          2,
+          1,
+          1
+        ]
+      },
+      "build": {
+        "beats_per_cut": 2,
+        "accelerate_to": 0.5
+      },
+      "drop": {
+        "pattern": [
+          1,
+          1,
+          2
+        ],
+        "hold_first": 2
+      },
+      "breakdown": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "outro": {
+        "beats_per_cut": 2
+      }
+    }
+  },
+  "motion": {
+    "kenburns": 0.05,
+    "punch_scale": 1.2,
+    "punch_frames": 6,
+    "punch_on": [
+      "mid",
+      "high"
+    ],
+    "punch_every": 3
+  },
+  "impacts": {
+    "onset_percentile": 80,
+    "flash_opacity": 0.7,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 22,
+    "shake_frames": 7,
+    "max_per_second": 0.8,
+    "flash_every_bars": 2,
+    "shake_sections": [
+      "drop"
+    ]
+  },
+  "grade": {
+    "contrast": 1.18,
+    "saturate": 1.45,
+    "brightness": 1.04,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#ff3d7f",
+    "tintOpacity": 0.12,
+    "tintBlend": "soft-light",
+    "vignette": 0.35,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": true,
+    "uppercase": true,
+    "color": "#ffffff",
+    "letterSpacing": 0.12,
+    "weight": 900,
+    "fontFamily": "Impact, 'Arial Black', sans-serif"
+  }
+}

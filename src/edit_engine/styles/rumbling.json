@@ -1,0 +1,45 @@
+{
+  "name": "rumbling",
+  "description": "Cinematic anime 'aura' remake look (learned from the user's 2.7M-view Attack on Titan Rumbling edit): widescreen band, heavy film grain, two graded worlds (scorched sepia-orange for the destruction, blown-out icy blue-white for the other world / reactions) applied per shot by remake.py, hard cuts on the music, one white flash into the declaration, a VHS glitch on the last face.",
+  "keywords": ["anime", "aot", "rumbling", "cinematic", "remake"],
+  "motion": {
+    "kenburns": 0.0,
+    "punch_scale": 1.08,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 1.0,
+    "flash_frames": 8,
+    "flash_color": "#ffffff",
+    "shake_px": 10,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.0,
+    "saturate": 1.0,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.35,
+    "letterbox": 0.0
+  },
+  "audio": {
+    "bass_db": 0.0,
+    "target_lufs": -11.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "subtitle": {"fontFamily": "Inter", "color": "#f2f2f0", "weight": 500, "size": 40},
+      "impact": {"fontFamily": "Anton", "color": "#ffffff", "weight": 700}
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "name": "datamosh_memory",
+ "title": "DATAMOSH MEMORY",
+ "logline": "The new image inherits the old one's ghosts.",
+ "rules": [
+  {
+   "technique": "datamosh",
+   "where": {
+    "range": "post_drop",
+    "first": 1
+   },
+   "params": {
+    "frames": 24,
+    "amplify": 2.2
+   }
+  },
+  {
+   "technique": "datamosh",
+   "where": {
+    "range": "post_drop",
+    "on_bars": true,
+    "offset": 1,
+    "every": 2
+   },
+   "params": {
+    "frames": 14,
+    "amplify": 1.8
+   }
+  },
+  {
+   "technique": "datamosh",
+   "where": {
+    "range": "post_drop",
+    "last": 1
+   },
+   "params": {
+    "frames": 26,
+    "amplify": 2.0
+   }
+  }
+ ]
+}

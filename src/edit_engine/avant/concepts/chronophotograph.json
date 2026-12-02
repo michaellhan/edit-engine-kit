@@ -1,0 +1,31 @@
+{
+ "name": "chronophotograph",
+ "title": "CHRONOPHOTOGRAPH",
+ "logline": "You can see the rhythm in the motion.",
+ "rules": [
+  {
+   "technique": "trails",
+   "where": {
+    "range": "post_drop",
+    "every": 2
+   },
+   "params": {
+    "div": 4,
+    "keep": 4,
+    "decay": 0.68
+   }
+  },
+  {
+   "technique": "portal",
+   "where": {
+    "range": "post_drop",
+    "offset": 1,
+    "every": 4
+   },
+   "params": {
+    "frames": 9,
+    "s0": 0.09
+   }
+  }
+ ]
+}

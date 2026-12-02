@@ -1,0 +1,139 @@
+{
+  "name": "mono_poster",
+  "description": "Monochrome poster edit (inbox-1129 reference, dodobowe's Gojo 'the strongest' edit). All black and white. It opens on a title list: the subject's epithets one every ~0.4 s in a tall serif over the quiet intro, then the name fills the frame, and the beat comes in after a silence. Montage cuts of 1-2 beats; white cards instead of flash frames; poster freezes with the name. Full frame.",
+  "keywords": [
+    "mono",
+    "poster",
+    "epithet",
+    "title",
+    "anime edit"
+  ],
+  "instructions": "Open with the spoken line on camera, captions on, nothing else on screen; the music sits low under it. The drop lands on the frame after the last word, on the strongest close-up of the subject. From the drop, cut every half beat to one beat. Cut together RUNS of near-identical shots: the same face, pose or motif from slightly different angles, crops or moments, so it reads as one rapid stutter of a single idea and not a slideshow. Alternate dark frames with bright ones so the flashes hit hard. Use a glitch transition on a few drop cuts (about one in five, never two in a row), the rest hard cuts. Just before the end, a stutter burst: 3-5 near-identical shots at the shortest length, then the final close-up held on a downbeat. Faces and eyes in tight close-up, nothing wide or busy. Cards and screenshots get at most one beat each, and only if one big word reads at a glance. No impact text, no titles.",
+  "cut": {
+    "beats_per_cut": {
+      "low": 1,
+      "mid": 1,
+      "high": 1
+    },
+    "intro_hold_beats": 4,
+    "min_clip_s": 0.13,
+    "max_clip_s": 1.2,
+    "pacing": {
+      "intro": {
+        "beats_per_cut": 4,
+        "snap": "downbeat"
+      },
+      "groove": {
+        "beats_per_cut": 1
+      },
+      "build": {
+        "beats_per_cut": 1,
+        "accelerate_to": 0.25
+      },
+      "drop": {
+        "pattern": [
+          1,
+          0.5,
+          0.5
+        ],
+        "hold_first": 1
+      },
+      "breakdown": {
+        "beats_per_cut": 1
+      },
+      "outro": {
+        "beats_per_cut": 2
+      }
+    }
+  },
+  "motion": {
+    "kenburns": 0.06,
+    "punch_scale": 1.12,
+    "punch_frames": 5,
+    "punch_on": [
+      "mid",
+      "high"
+    ],
+    "punch_every": 2,
+    "slowmo": null
+  },
+  "impacts": {
+    "onset_percentile": 82,
+    "flash_opacity": 1.0,
+    "flash_frames": 2,
+    "flash_color": "#ffffff",
+    "flash_mode": "invert",
+    "shake_px": 16,
+    "shake_frames": 5,
+    "max_per_second": 3.0,
+    "flash_every_bars": 1,
+    "shake_sections": [
+      "drop",
+      "build"
+    ]
+  },
+  "audio": {
+    "bass_db": 6.0,
+    "target_lufs": -9.0
+  },
+  "grade": {
+    "contrast": 1.22,
+    "saturate": 0.0,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.3,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": true,
+    "color": "#f2f2f2",
+    "letterSpacing": 0.04,
+    "weight": 500,
+    "fontFamily": "Montserrat, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 500,
+        "size": 44,
+        "reveal": true,
+        "emphasis": "bright",
+        "shadow": "lift"
+      },
+      "subtitle": {
+        "fontFamily": "Montserrat",
+        "color": "#e8e8e8",
+        "weight": 400,
+        "size": 40
+      },
+      "impact": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 300
+      },
+      "title": {
+        "fontFamily": "Montserrat",
+        "color": "#f2f2f2",
+        "weight": 400
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#f2f2f2",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Montserrat",
+        "color": "#e8e8e8",
+        "weight": 400
+      }
+    }
+  }
+}

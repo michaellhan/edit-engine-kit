@@ -1,0 +1,182 @@
+"""Music catalog: valid tags, edit-type reading, pairing suggestions, the director's catalog line."""
+
+import json
+
+import pytest
+
+from edit_engine import musiccatalog as mc
+from edit_engine.ai.concepts import concept_prompt
+from edit_engine.ai.design import MusicOption
+
+
+def test_every_song_is_tagged_with_known_lanes_and_edit_types():
+    lanes, types = set(mc.load()["lanes"]), set(mc.edit_types())
+    stems = [s["stem"] for s in mc.songs()]
+    assert len(stems) == len(set(stems))
+    for s in mc.songs():
+        assert s["lane"] in lanes, s["stem"]
+        assert s["fits"] and set(s["fits"]) <= types, s["stem"]
+        assert 1 <= s["energy"] <= 5 and s["vocals"] in {"rap", "sung", "chant", "vocoder", "none"}
+        assert s.get("rating", "") in mc.RATING_WEIGHT
+    for et in mc.edit_types().values():
+        assert set(et["lanes"]) <= lanes and et["words"]
+
+
+def test_types_for_reads_the_edit_type_from_a_topic():
+    assert mc.types_for("rage")[0][0] == "rage"
+    assert mc.types_for("Kobe Bryant tribute, RIP")[0][0] == "sad"
+    assert mc.types_for("Napoleon's empire and his wars")[0][0] == "epic"
+    assert mc.types_for("Isle of Man TT bikes racing")[0][0] == "speed"
+    assert mc.types_for("a cooking video") == []
+    # reference evidence (docs/REFERENCES.md): a game told with its commentary is a storyline, soft music under it
+    assert mc.types_for("Wemby comeback storyline with commentary")[0][0] == "storyline"
+    assert mc.edit_types()["aura"]["lanes"][0] == "uk_rap"  # ajm_films movie-dialogue aura edits run UK rap
+
+
+def test_suggest_pairs_by_type_and_ranks_loved_songs_higher():
+    rage = mc.suggest(edit_type="rage", n=50, on_disk=False)
+    assert rage and all("rage" in p.song["fits"] for p in rage)
+    top = rage[0].song
+    assert top["lane"] in mc.edit_types()["rage"]["lanes"] and top.get("rating") == "love"
+    # a sad edit gets sad / nostalgic music, not the hype songs the user loves
+    sad = mc.suggest(edit_type="sad", n=5, on_disk=False)
+    assert all(p.song["lane"] in {"sad_cinematic", "slowed_rap", "nostalgic", "epic_orchestral", "phonk",
+                                  "dark_electronic", "dance_classic"} for p in sad)
+    assert not any(p.song["stem"] == "skepta_shutdown" for p in sad)
+    # a "no" heard alone ranks lower but is never banned (user: the right edit can make it work)
+    s = dict(mc.song("vertigo_insensible_enouement"))
+    no, _ = mc.score({**s, "rating": "no"}, [("sad", 1.0)])
+    love, _ = mc.score({**s, "rating": "love"}, [("sad", 1.0)])
+    assert 0 < no < love
+    assert mc.suggest(edit_type="rage", n=50, on_disk=False, exclude=("mist_esdeekid_rico_ace",))[0].stem != \
+        "mist_esdeekid_rico_ace"
+
+
+def test_director_sees_the_catalog_line_and_the_pairing_guide():
+    d = mc.describe("phantom_esdeekid_rico_ace@slowed")
+    assert "Phantom" in d and "uk rap" in d and "rage" in d
+    assert mc.describe("not_a_song") == ""
+    opt = MusicOption(id="phantom_esdeekid_rico_ace", path="x.m4a", treatment="normal", tempo=98.0, duration=110.0,
+                      bar_map="bar 1 ...")
+    p = concept_prompt(topic="t", style_brief="", playbook="", feedback="", soundbites=[], sources={},
+                       music=[opt], n=2)
+    assert "catalog: \"Phantom\"" in p and "PAIR THE MUSIC TYPE WITH THE EDIT TYPE" in p
+
+
+def test_pairing_verdict_outranks_the_songs_alone_rating():
+    base = {"stem": "x", "title": "X", "lane": "sad_cinematic", "moods": ["sad"], "energy": 2, "vocals": "none",
+            "fits": ["sad"], "rating": "no"}
+    alone, _ = mc.score(base, [("sad", 1.0)])
+    fits, _ = mc.score({**base, "pairs": {"sad": "fits"}}, [("sad", 1.0)])
+    no, _ = mc.score({**base, "rating": "love", "pairs": {"sad": "no"}}, [("sad", 1.0)])
+    assert fits > alone > no > 0
+    # "fits" on a type the tags missed makes the song a candidate for it; other verdicts don't
+    assert mc.score({**base, "pairs": {"rage": "fits"}}, [("rage", 1.0)])[0] > 0
+    assert mc.score({**base, "pairs": {"rage": "maybe"}}, [("rage", 1.0)])[0] == 0
+
+
+def test_refresh_reads_pairing_ratings(tmp_path, monkeypatch):
+    import json
+
+    page = tmp_path / "music-pairing"
+    page.mkdir()
+    stem = mc.songs()[0]["stem"]
+    (page / "ratings.json").write_text(json.dumps({"folder": "music-pairing", "ratings": {
+        f"sad/{stem}": {"r": "fits", "note": "perfect for a tribute"}, f"rage/{stem}": {"r": "no"},
+        f"hype/{stem}": {"r": "", "t": "x"}}}))
+    cat = tmp_path / "music_catalog.json"
+    cat.write_text(mc.CATALOG.read_text())
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    monkeypatch.setattr(mc, "PAIRING_PAGE", str(page))
+    monkeypatch.setattr(mc, "TASTE_PAGES", ())
+    mc.load.cache_clear()
+    try:
+        assert mc.refresh() == 1
+        s = mc.song(stem)
+        assert s["pairs"] == {"rage": "no", "sad": "fits"} and s["pair_notes"] == {"sad": "perfect for a tribute"}
+        d = mc.describe(stem)
+        assert "does NOT fit rage" in d and "fits sad / tribute / loss edits (\"perfect for a tribute\")" in d
+        assert mc.refresh() == 0
+    finally:
+        mc.load.cache_clear()
+
+
+def test_pairing_page_picks_cover_every_edit_type():
+    from edit_engine.musictaste import PAIR_VISUALS, pair_picks
+
+    assert set(PAIR_VISUALS) == set(mc.edit_types())
+    if not any(mc.find_file(s["stem"]) for s in mc.songs()):
+        pytest.skip("the page pairs on-disk songs; none under assets/*/music (a fresh checkout, e.g. the friend kit)")
+    picks = pair_picks()
+    assert set(picks) == set(mc.edit_types())
+    for tid, p in picks.items():
+        stems = [s["stem"] for s, _ in p]
+        assert len(stems) == len(set(stems)) and len(stems) >= 3, tid
+        assert sum(w for _, w in p) <= 1
+        for s, wild in p:
+            assert (tid not in s["fits"]) == wild or s.get("pairs", {}).get(tid) == "fits", (tid, s["stem"])
+
+
+def test_used_songs_are_marked_and_skipped_when_fresh(tmp_path, monkeypatch):
+    cat = tmp_path / "music_catalog.json"
+    cat.write_text(mc.CATALOG.read_text())
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    mc.load.cache_clear()
+    try:
+        top = mc.suggest(edit_type="rage", n=1, on_disk=False, fresh=True)[0]
+        assert "test-edit" in mc.use(top.stem, "test-edit")
+        assert mc.use(top.stem, "test-edit").count("test-edit") == 1
+        assert top.stem not in [p.stem for p in mc.suggest(edit_type="rage", n=50, on_disk=False, fresh=True)]
+        again = [p for p in mc.suggest(edit_type="rage", n=50, on_disk=False) if p.stem == top.stem]
+        assert again and "USED BY" in again[0].line()
+    finally:
+        mc.load.cache_clear()
+
+
+def test_refresh_never_writes_a_null_rating(tmp_path, monkeypatch):
+    """A cleared taste-page rating ("r": null) and a null already in the catalog both become "" (a RATING_WEIGHT
+    key), so suggest() and the catalog check keep working."""
+    import json
+
+    data = json.loads(mc.CATALOG.read_text())
+    a, b = data["songs"][0]["stem"], data["songs"][1]["stem"]
+    data["songs"][1]["rating"] = None
+    cat = tmp_path / "music_catalog.json"
+    cat.write_text(json.dumps(data))
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    monkeypatch.setattr(mc, "PAIRING_PAGE", str(tmp_path / "none"))
+    monkeypatch.setattr(mc, "_taste_ratings", lambda: {a: {"r": None, "note": "kept"}})
+    mc.load.cache_clear()
+    try:
+        mc.refresh()
+        assert mc.song(a)["rating"] == "" and mc.song(a)["note"] == "kept"
+        assert mc.song(b)["rating"] == ""
+    finally:
+        mc.load.cache_clear()
+
+
+def test_an_over_used_lane_gives_way(tmp_path, monkeypatch):
+    """"too much uk drill applies for all edits fix more niche songs": a lane past its fair share of the songs
+    placed under edits has its songs ranked lower; lanes at or under it are untouched."""
+    cat = tmp_path / "music_catalog.json"
+    data = json.loads(mc.CATALOG.read_text())
+    for s in data["songs"]:
+        s["used_by"] = []
+    uk = [s for s in data["songs"] if s["lane"] == "uk_rap"][:30]
+    for i, s in enumerate(uk):
+        s["used_by"] = [f"edit-{i}"]
+    other = [s for s in data["songs"] if s["lane"] != "uk_rap"][:10]
+    for i, s in enumerate(other):
+        s["used_by"] = [f"other-{i}"]
+    cat.write_text(json.dumps(data))
+    monkeypatch.setattr(mc, "CATALOG", cat)
+    mc.load.cache_clear()
+    try:
+        tired = mc.lane_tiredness()
+        assert mc.LANE_TIRE_FLOOR <= tired["uk_rap"] < 0.8 and all(v < 1 for v in tired.values())
+        assert all(lane == "uk_rap" or v > tired["uk_rap"] for lane, v in tired.items())
+        p = next(p for p in mc.suggest(edit_type="aura", n=200, on_disk=False) if p.song["lane"] == "uk_rap")
+        raw, _ = mc.score(p.song, [("aura", 1.0)])
+        assert p.score == pytest.approx(raw * tired["uk_rap"], abs=2e-3)
+    finally:
+        mc.load.cache_clear()

@@ -1,0 +1,50 @@
+{
+  "name": "math_edit",
+  "description": "Math / AI 'edit audio' aura edit, the way high-view TikTok edits do it (not a film trailer): a spoken setup with small word-by-word captions (a doubting expert, a question), then a hard cut on the drop of a recognizable, upbeat edit song into a fast montage of the person's photos, tweets and the problem's visuals. Near black-and-white high-contrast grade, no amber tint, light grain; punch-ins and shakes on the beat, white flashes on the drop; almost no impact words (the captions and the screenshots carry the text).",
+  "keywords": [],
+  "motion": {
+    "kenburns": 0.03,
+    "punch_scale": 1.12,
+    "punch_frames": 6
+  },
+  "impacts": {
+    "flash_opacity": 0.9,
+    "flash_frames": 3,
+    "flash_color": "#ffffff",
+    "shake_px": 12,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.22,
+    "saturate": 0.18,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#101418",
+    "tintOpacity": 0.08,
+    "tintBlend": "soft-light",
+    "vignette": 0.3,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {"fontFamily": "Inter", "color": "#f2f2f0", "weight": 600, "size": 50, "accent": "#ffffff", "phrase": true, "emphasis": "bright", "shadow": "lift"},
+      "subtitle": {"fontFamily": "Oswald", "color": "#111111", "weight": 600, "size": 34, "box": "#EFE8D8", "tracking": 0.08},
+      "impact": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "case": "upper", "tracking": 0.14, "shadow": "glow"},
+      "title": {"fontFamily": "Tinos", "color": "#ffffff", "weight": 400, "tracking": 0.04, "shadow": "glow"},
+      "kinetic": {"fontFamily": "League Gothic", "color": "#f2f2f0", "weight": 400, "case": "upper", "tracking": 0.18, "shadow": "soft"},
+      "typewriter": {"fontFamily": "Inter", "color": "#e8e8e6", "weight": 500},
+      "drop": {"fontFamily": "Montserrat", "color": "#d9d9d9", "weight": 600, "opacity": 0.85, "tracking": 0.02, "shadow": "none"}
+    }
+  },
+  "audio": {
+    "bass_db": 3.0,
+    "target_lufs": -9.0
+  }
+}
