@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "293026fd134f0cdf529561b3443e84ad1efb620d",
+ "commit": "e60a91b8243667ffce437e7331d0ddc7ee963692",
  "committed": "2026-12-02",
- "subject": "Music catalog: All White under iron-man (pickup + drop times), the big-band Iron Man bait tagged",
+ "subject": "Music catalog: song-swap redos of 2026-12-02 marked under their edits (trending / liked sounds only), get away (slowed) tagged",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
