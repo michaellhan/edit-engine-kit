@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "f0b46514030a8aecff3d93ce6501f7d84a7344ac",
+ "commit": "a6d34a85be6eff388533f45512212bd80dc00e79",
  "committed": "2026-12-02",
- "subject": "Standing rule trending-tiktok-audio-only: Gangnam Style off the hard-no list (the user loved it alone; the note on its edit was about clips)",
+ "subject": "Trending TikTok sounds: scan 166 edit accounts' latest posts (yt-dlp, public), rank named sounds by accounts/videos/views/recency; musiccatalog tiers songs by it",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
