@@ -13,9 +13,10 @@ Set-Location -LiteralPath $PSScriptRoot
 
 function Say($msg) { Write-Host "`n==> $msg" -ForegroundColor Cyan }
 function Die($msg) { Write-Host "`nSetup stopped: $msg" -ForegroundColor Red; exit 1 }
-function Run($exe) {  # a native command; stop when it fails
-  & $exe @args
-  if ($LASTEXITCODE -ne 0) { Die "$exe $($args -join ' ') failed (exit $LASTEXITCODE)" }
+function Run {  # a native command; stop when it fails (no named parameters: pip's -e must pass through)
+  $exe, $rest = $args
+  & $exe @rest
+  if ($LASTEXITCODE -ne 0) { Die "$($args -join ' ') failed (exit $LASTEXITCODE)" }
 }
 function Refresh-Path {  # pick up what winget just installed without opening a new terminal
   $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" +
