@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1d35253a116c3f07c17fa2cacf6f91a787fd36bd",
+ "commit": "e4b26b09ef1d347cc9f452c72f1c34e5327527d0",
  "committed": "2026-12-02",
- "subject": "Music catalog: Heaven Is a Place on Earth (Belinda Carlisle) under Kristi Yamaguchi's Albertville 1992 free skate",
+ "subject": "Music catalog: Perfect 10 (The Beautiful South) under Mary Lou Retton's perfect 10s at Los Angeles 1984",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
