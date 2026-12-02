@@ -488,6 +488,18 @@ def caption_words(words: list, start: float, end: float, speed: float, at: int, 
     return out
 
 
+def settle_limit(cuts: list[float], end: float, duration: float) -> float:
+    """Latest source time the intro's settled picture may run to: a frame before the first camera cut at or after
+    `end`, else the source's last frame. A cut within half a frame of `end` counts (miliband-hell-yes: the end sat
+    at 91.75 against a cut at 91.77, the old `> end + 0.02` test let it pass, and the settle ran 0.4 s into
+    Channel 4's end card)."""
+    limit = duration - 1.0 / FPS
+    nxt = [c for c in cuts if c > end - 0.5 / FPS]
+    if nxt:
+        limit = min(limit, min(nxt) - 1.0 / FPS)
+    return limit
+
+
 CUT_SCAN_FPS = 30  # source_cuts samples every source at this fixed rate, so frame i is at t0 + i / CUT_SCAN_FPS
 
 
@@ -981,10 +993,8 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
             from .media import probe_video
 
             src = (project / shot.src).resolve()
-            nxt = [c for c in source_cuts(str(src), shot.end, shot.end + LAND_SETTLE_S + 0.5) if c > shot.end + 0.02]
-            limit = probe_video(src).duration - 1.0 / FPS
-            if nxt:
-                limit = min(limit, nxt[0] - 1.0 / FPS)
+            cuts = source_cuts(str(src), max(0.0, shot.end - 0.1), shot.end + LAND_SETTLE_S + 0.5)
+            limit = settle_limit(cuts, shot.end, probe_video(src).duration)
             pic_end, aud_end = settle_end(env, [(w.text, w.start, w.end) for w in all_words], shot.end, limit=limit)
             if pic_end - shot.end >= 1.0 / FPS:
                 notes.append(f"{Path(shot.src).stem}: the intro's last word settles before the cut: picture "

@@ -780,3 +780,14 @@ def test_a_story_job_lowers_everything_before_a_drop_that_is_not_the_loudest(kit
     assert plan.clips[1].from_frame == 60 and plan.clips[1].section == "drop"
     assert_lifted(plan, 60, {0: Song(path="music.wav").gain_db})
     assert calls and all(c == tmp_path / "work" / "cache" / "audio" for c in calls)  # the render's mix cache
+
+
+def test_settle_limit_stops_before_a_cut_right_at_the_end():
+    """miliband-hell-yes: the intro ended at 91.75 with a camera cut at 91.77 (to an end card); the settle must not
+    run past it."""
+    from edit_engine.story import settle_limit
+
+    assert settle_limit([91.77], 91.75, 101.8) <= 91.77 - 1.0 / FPS + 1e-9
+    assert abs(settle_limit([92.3], 91.75, 101.8) - (92.3 - 1.0 / FPS)) < 1e-9
+    assert abs(settle_limit([], 91.75, 92.0) - (92.0 - 1.0 / FPS)) < 1e-9
+    assert abs(settle_limit([91.0, 93.0], 91.75, 101.8) - (93.0 - 1.0 / FPS)) < 1e-9

@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b007b88ed33850914543f88f43e91f2a9f90a58b",
+ "commit": "330a8ba028c0c970b8b9638275c6d1575bd32ee0",
  "committed": "2026-12-01",
- "subject": "Music catalog: Diva (Beyonce) under Sha'Carri Richardson's Paris 4x100 m anchor leg",
+ "subject": "story: the intro's settle stops before a camera cut that sits right at its end (no run into an end card)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
