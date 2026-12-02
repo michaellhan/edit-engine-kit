@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "29ebc584fd2fb07afd7b48743c52d700fa3531ed",
+ "commit": "74adc53bc9178abd490d6ad7c06e6c62b9c414ef",
  "committed": "2026-12-02",
- "subject": "Music catalog: Apple (Charli XCX) under Ryuk's 'I was bored' (Death Note)",
+ "subject": "Music catalog: Jane (Jefferson Starship) under Dan Jansen's Lillehammer 1000 m gold",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
