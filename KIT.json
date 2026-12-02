@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c9f57f3c7d0fac0797b105b741d8e6f60aa8d610",
+ "commit": "293026fd134f0cdf529561b3443e84ad1efb620d",
  "committed": "2026-12-02",
- "subject": "Music catalog: Tokyo Drift under harrie-lavreysen",
+ "subject": "Music catalog: All White under iron-man (pickup + drop times), the big-band Iron Man bait tagged",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
