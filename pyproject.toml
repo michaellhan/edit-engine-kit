@@ -20,11 +20,13 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
-voice = ["demucs==4.1.0"]
-# transcription on this machine (Apple silicon only; the main setup sends whisper to the Mac mini). The kit's
-# setup.sh installs it. Keep in step with tools/remote/whisper-requirements.txt.
+voice = ["demucs==4.1.0"]  # remake: separate a reference's song from its voice, isolate dialogue from scene music
+# transcription on this machine (the main setup sends whisper to the Mac mini; the kit's setup scripts install it):
+# mlx-whisper on Apple silicon (keep in step with tools/remote/whisper-requirements.txt), faster-whisper elsewhere
+# (the friend kit on Windows; transcribe._whisper_faster).
 whisper = ["mlx==0.32.5; sys_platform == 'darwin' and platform_machine == 'arm64'",
-           "mlx-whisper==0.4.3; sys_platform == 'darwin' and platform_machine == 'arm64'"]  # remake: separate a reference's song from its voice, isolate dialogue from scene music
+           "mlx-whisper==0.4.3; sys_platform == 'darwin' and platform_machine == 'arm64'",
+           "faster-whisper==1.2.1; sys_platform != 'darwin' or platform_machine != 'arm64'"]
 
 [project.scripts]
 edit-engine = "edit_engine.cli:main"

@@ -26,6 +26,7 @@ command -v python3.12 >/dev/null 2>&1 || [ -x "$(brew --prefix)/opt/python@3.12/
 command -v ffmpeg >/dev/null 2>&1 || need+=(ffmpeg)
 command -v node >/dev/null 2>&1 || need+=(node)
 command -v yt-dlp >/dev/null 2>&1 || need+=(yt-dlp)
+command -v deno >/dev/null 2>&1 || need+=(deno)  # yt-dlp needs a JavaScript runtime for YouTube
 if [ ${#need[@]} -gt 0 ]; then
   say "brew install ${need[*]}"
   brew install "${need[@]}"

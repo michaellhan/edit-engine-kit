@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1cdbac3cc9334edb55ead84a375b002a8593a85b",
+ "commit": "23b8b1f48e761cc09b5c198a3c482e651fcdc6a0",
  "committed": "2026-12-02",
- "subject": "Music catalog: Non-Stop (Hamilton) under Doss's 'help me get one more' (Hacksaw Ridge)",
+ "subject": "wip: Windows port",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

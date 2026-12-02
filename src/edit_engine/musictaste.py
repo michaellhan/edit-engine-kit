@@ -16,8 +16,10 @@ from __future__ import annotations
 
 import html
 import json
+import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -180,7 +182,13 @@ def link_song(p: Path) -> str:
     link = d / f"{_key(p.stem)}{p.suffix.lower()}"
     if link.is_symlink() or link.exists():
         link.unlink()
-    link.symlink_to(p.resolve())
+    try:
+        link.symlink_to(p.resolve())
+    except OSError:  # Windows without Developer Mode can't make symlinks: a hard link, else a copy
+        try:
+            os.link(p.resolve(), link)
+        except OSError:
+            shutil.copy2(p, link)
     return f"songs/{link.name}"
 
 

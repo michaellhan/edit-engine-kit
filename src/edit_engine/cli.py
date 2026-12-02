@@ -493,6 +493,9 @@ def build_parser() -> argparse.ArgumentParser:
 def main(argv: list[str] | None = None) -> int:
     if argv is None:  # the console entry point: whole jobs go to the Mac mini, else wait for a local `heavy` slot
         from .heavywrap import maybe_reexec
+        from .portable import utf8_check
+
+        utf8_check()  # Windows (friend kit) without PYTHONUTF8=1: say how to fix it
         from .remotejob import maybe_run_remote
 
         maybe_run_remote(sys.argv[1:])  # exits with the mini's status when the job ran there

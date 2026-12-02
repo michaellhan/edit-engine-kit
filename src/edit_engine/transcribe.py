@@ -1,4 +1,4 @@
-"""Word-timed transcripts of speech sources with mlx-whisper (local, Apple-silicon GPU).
+"""Word-timed transcripts of speech sources with mlx-whisper (local, Apple-silicon GPU; faster-whisper elsewhere).
 
 `transcribe(path, cache_dir=...)` extracts the audio with ffmpeg (16 kHz mono), runs whisper large-v3-turbo with
 word timestamps and returns a `Transcript` whose times are absolute seconds in the source file (also when a
@@ -10,6 +10,9 @@ exists (`create` transcribes whole speech files with SPEECH_PROMPT), so it needs
 transcribed.
 
 Transcribing a long interview is a long GPU/CPU job: callers run it under `heavy`, one file at a time.
+Where mlx can't run (the friend kit on Windows, Linux, Intel Macs) faster-whisper runs the same model (large-v3-turbo)
+with the same options on the CPU (`_whisper_faster`); its results have mlx-whisper's shape, so the cache and
+from_whisper are shared.
 """
 
 from __future__ import annotations
@@ -18,7 +21,9 @@ import hashlib
 import json
 import logging
 import os
+import platform
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -241,8 +246,15 @@ def _span_of_full(path: Path, cache_dir: Path, start: float | None, end: float |
     return None
 
 
+def mlx_ok() -> bool:
+    """mlx-whisper runs here (Apple silicon); elsewhere faster-whisper does."""
+    return sys.platform == "darwin" and platform.machine() == "arm64"
+
+
 def _whisper_local(audio: np.ndarray, *, path: Path, model: str, prompt: str | None, language: str | None) -> dict:
     """mlx-whisper on this Mac. tools/remote/whisper.py runs the same call on the Mac mini: keep them in step."""
+    if not mlx_ok():
+        return _whisper_faster(audio, path=path, model=model, prompt=prompt, language=language)
     import mlx.core as mx
     import mlx_whisper  # heavy import (mlx); only when we actually transcribe
 
@@ -261,3 +273,39 @@ def _whisper_local(audio: np.ndarray, *, path: Path, model: str, prompt: str | N
         )
     finally:
         _release_mlx()
+
+
+# faster-whisper names for the mlx models (same weights, CTranslate2 format); other names pass through
+FASTER_MODELS = {"mlx-community/whisper-large-v3-turbo": "large-v3-turbo"}
+_faster: dict[tuple[str, str], object] = {}  # one loaded model per process (CPU memory, freed at exit)
+
+
+def _whisper_faster(audio: np.ndarray, *, path: Path, model: str, prompt: str | None, language: str | None) -> dict:
+    """faster-whisper where mlx can't run: the same model and options as _whisper_local, greedy like mlx-whisper,
+    int8 on the CPU with half the cores (EDIT_ENGINE_WHISPER_DEVICE=cuda for an NVIDIA GPU with CUDA 12 + cuDNN 9).
+    Returns mlx-whisper's result shape. The model downloads on first use (~1.6 GB)."""
+    from faster_whisper import WhisperModel
+
+    name = FASTER_MODELS.get(model, model)
+    device = os.environ.get("EDIT_ENGINE_WHISPER_DEVICE", "cpu").strip() or "cpu"
+    if (name, device) not in _faster:
+        _faster.clear()
+        _faster[(name, device)] = WhisperModel(name, device=device, compute_type="int8" if device == "cpu" else "default",
+                                               cpu_threads=max(1, (os.cpu_count() or 2) // 2))
+    fw = _faster[(name, device)]
+    log.info("transcribing %s (%.0f s) with faster-whisper %s on %s", path.name, len(audio) / WHISPER_SR, name, device)
+    segments, info = fw.transcribe(
+        np.ascontiguousarray(audio, dtype=np.float32),
+        beam_size=1,
+        word_timestamps=True,
+        condition_on_previous_text=False,
+        hallucination_silence_threshold=2.0,
+        initial_prompt=prompt,
+        language=language,
+        vad_filter=False,
+    )
+    segs = [{"text": s.text, "start": s.start, "end": s.end, "avg_logprob": s.avg_logprob,
+             "no_speech_prob": s.no_speech_prob,
+             "words": [{"word": w.word, "start": w.start, "end": w.end, "probability": w.probability}
+                       for w in (s.words or [])]} for s in segments]
+    return {"language": info.language, "segments": segs}
