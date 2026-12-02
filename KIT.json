@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c0c8fa82530598aaf697cbda64eb9c178ba364df",
+ "commit": "c0dd488bd207cd2a5cd297667567f7bd4ab28ec9",
  "committed": "2026-12-02",
- "subject": "Music catalog: Lose Yourself and the Mockingbird bait under Rabbit's 'tell these people something they don't know about me' (8 Mile)",
+ "subject": "Music catalog: Time (Hans Zimmer) under Simba's 'Run away, Scar, and never return' (The Lion King)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
