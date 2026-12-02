@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "26e80e8da6f9e688034b9decafdc1e84f45917d6",
+ "commit": "41ecd213e0bbb913aac63ff5f64f0c6ed66a1da8",
  "committed": "2026-12-02",
- "subject": "New page: song picks first (site_song_picks.json): the unrated edits whose songs fit, marked pick/pick_why by sitegallery new",
+ "subject": "Song picks: Kill Bill (FUNK VENENO) and Mortal Kombat (GOOD LOOKING) re-dos after their song notes",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
