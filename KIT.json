@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "8e3fec9c98de8bab5d545d5186d167de7ed35cdf",
+ "commit": "aae1f67df0a036969d9d88fd8fbe63ea298d622a",
  "committed": "2026-12-02",
- "subject": "Music catalog: Mente Ma Nakama under Alex Karp's 'I don't think in win-lose, I think in domination' (Palantir, 92NY)",
+ "subject": "Music catalog: Cool (hardtekk, super slowed) under the blacktip reef sharks and trevally feeding frenzy (BBC nature)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
