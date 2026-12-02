@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7c5792513bc5a537b09986dca5084e83667de517",
+ "commit": "e67139731919b72ed767cf64c62f270838c87d6f",
  "committed": "2026-12-02",
- "subject": "Music catalog: Ere Mela Mela (Mahmoud Ahmed) under Gebrselassie's Sydney 2000 10,000 m, the horns entering at the line",
+ "subject": "Music catalog: Everybody Hurts (R.E.M.) under Michelle Kwan's Nagano 1998 free skate, silver behind Lipinski",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
