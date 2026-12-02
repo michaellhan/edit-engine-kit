@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "0a048968a70a16e8cf66b8665d6d1bb8c4a29bed",
+ "commit": "80a28a78cb300d44afc4fabe791f4b4f7b9309ec",
  "committed": "2026-12-01",
- "subject": "Music catalog: Bling-Bang-Bang-Born (Creepy Nuts) under Asta's Devil Union (Black Clover)",
+ "subject": "Music catalog: Cradles (Sub Urban, slowed) under Light's 'I am justice' (Death Note)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
