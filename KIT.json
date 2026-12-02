@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "e4b26b09ef1d347cc9f452c72f1c34e5327527d0",
+ "commit": "c307446ac712244312510fb1f097baaa99778277",
  "committed": "2026-12-02",
- "subject": "Music catalog: Perfect 10 (The Beautiful South) under Mary Lou Retton's perfect 10s at Los Angeles 1984",
+ "subject": "Standing rule: trending TikTok audios only, hard-no genres (classic rock, oldies, novelty, bossa, national songs), no title-pun picks",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
