@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "ae0b7d3ae7689dd174391af73b74b6627f458721",
+ "commit": "0a7aede9b2e1f664bc8455ba89b6dfbd79572afb",
  "committed": "2026-12-02",
- "subject": "Music catalog: batch 14 song swaps' used_by (michael-johnson, sergey-bubka, kristi-yamaguchi, mary-lou-retton)",
+ "subject": "Music catalog: SOLTA and MALEMO (trending; YouTube copies, SoundCloud's are DRM-locked) tagged and reserved for alex-pereira and ronaldinho",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
