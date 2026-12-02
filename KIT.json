@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "ea19b494f64fc76fc615c7de93de6e277778696b",
+ "commit": "84051150da1f1c7afb89982e268538ceecfb4495",
  "committed": "2026-12-02",
- "subject": "Music catalog: batch U songs reserved (revolt under Sukuna, AGRESSAO under Alejandro, Dexter blood theme under Lou Bloom, Funk do Patr\u00e3o slowed under Roy Batty, Toxic under Amy Dunne)",
+ "subject": "Music catalog: MONTAGEM DIOSA under Lou Bloom (replaces the Dexter blood theme reservation: a flat piano with no drop for beat cuts)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
