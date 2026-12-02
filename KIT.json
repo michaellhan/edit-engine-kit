@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6f281e1360c0dd99bebe3c45295021ec3dcde9bf",
+ "commit": "72280b0fce3efa55b6dbd4ed52d771649bbe86cd",
  "committed": "2026-12-02",
- "subject": "Music catalog: Oops!... I Did It Again under Jessup's 'you're goddamn right I did' (A Few Good Men)",
+ "subject": "Music catalog: The Man (Taylor Swift) under Ardern's 'did anyone ask Barack Obama and John Key' clapback",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
@@ -12,5 +12,5 @@
   "nfl",
   "palantir"
  ],
- "pinned_packages": 79
+ "pinned_packages": 78
 }
