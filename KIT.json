@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "5a5d05759347d79c5358dae1161a7157fd976dea",
+ "commit": "445e4991fadab6a97fd1c0fd5550c90cea7f2993",
  "committed": "2026-12-02",
- "subject": "Music catalog: Automotivo Bibi Fogosa, Sua Cavalona (hardstyle) and Von Dutch under the Wemby and Ben Johnson presser edits",
+ "subject": "Friend kit runs on Windows: setup.ps1, faster-whisper fallback, portable locks and Remotion launch",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

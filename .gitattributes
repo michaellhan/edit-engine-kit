@@ -1,0 +1,3 @@
+# Same bytes on Windows as on a Mac: LF line endings in every checkout (Git for Windows would otherwise turn text
+# files into CRLF, which breaks the shell scripts and byte-compared test fixtures).
+* text=auto eol=lf

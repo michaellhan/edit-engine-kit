@@ -4,12 +4,14 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 import subprocess
 from pathlib import Path
 
 from .config import get_settings
 from .edl import EditPlan
 from .media import MediaError, ffmpeg
+from .portable import node_cli
 
 log = logging.getLogger(__name__)
 
@@ -49,7 +51,7 @@ def render_plan(plan: EditPlan, job_dir: Path, out_path: Path, *, concurrency: i
         "@OUT@",
         "--props=@PROPS@",
         "--public-dir=@PUBLIC@",
-        f"--concurrency={concurrency or settings.render_concurrency}",
+        f"--concurrency={min(concurrency or settings.render_concurrency, os.cpu_count() or 1)}",  # Remotion refuses more
         "--codec=h264",
         f"--crf={crf}",
         *([f"--scale={scale:g}"] if scale != 1.0 else []),
@@ -89,6 +91,7 @@ def _render_once(args: list[str], job_dir: Path, raw: Path, props_path: Path) ->
         return 0, out
     local = [a.replace("@OUT@", str(raw)).replace("@PROPS@", str(props_path))
              .replace("@PUBLIC@", str(job_dir / "public")) for a in args]
-    proc = subprocess.run([str(remotion_bin()), *local], cwd=get_settings().remotion_dir, capture_output=True,
-                          text=True)
+    cli = node_cli(remotion_bin(), get_settings().remotion_dir / "node_modules" / "@remotion" / "cli" / "remotion-cli.js")
+    proc = subprocess.run([*cli, *local], cwd=get_settings().remotion_dir, capture_output=True, text=True,
+                          encoding="utf-8", errors="replace")
     return proc.returncode, proc.stdout + "\n" + proc.stderr

@@ -18,6 +18,18 @@ needs_model = pytest.mark.skipif(
 )
 
 
+def _fake_mlx(monkeypatch, fake_transcribe) -> None:
+    """Stand-in mlx-whisper (and mlx itself where it isn't installed: Windows, the faster-whisper machines)."""
+    monkeypatch.setitem(sys.modules, "mlx_whisper", types.SimpleNamespace(transcribe=fake_transcribe))
+    monkeypatch.setattr(tx, "mlx_ok", lambda: True)
+    try:
+        import mlx.core  # noqa: F401
+    except ImportError:
+        core = types.SimpleNamespace(set_cache_limit=lambda n: None, clear_cache=lambda: None)
+        monkeypatch.setitem(sys.modules, "mlx", types.SimpleNamespace(core=core))
+        monkeypatch.setitem(sys.modules, "mlx.core", core)
+
+
 def test_cache_hit_skips_model(tmp_path, monkeypatch):
     src = tmp_path / "a.wav"
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i",
@@ -30,7 +42,7 @@ def test_cache_hit_skips_model(tmp_path, monkeypatch):
                                                  "words": [{"word": " Hi.", "start": 0.2, "end": 0.6,
                                                             "probability": 0.9}]}]}
 
-    monkeypatch.setitem(sys.modules, "mlx_whisper", types.SimpleNamespace(transcribe=fake_transcribe))
+    _fake_mlx(monkeypatch, fake_transcribe)
     a = tx.transcribe(src, cache_dir=tmp_path / "c", start=0.25, end=1.0)
     b = tx.transcribe(src, cache_dir=tmp_path / "c", start=0.25, end=1.0)
     assert a == b and len(calls) == 1
@@ -85,7 +97,7 @@ def test_span_cut_from_cached_whole_file_transcript(tmp_path, monkeypatch):
                 {"word": " Three", "start": 1.6, "end": 2.0, "probability": 0.9},
                 {"word": " four.", "start": 2.2, "end": 2.7, "probability": 0.9}]}]}
 
-    monkeypatch.setitem(sys.modules, "mlx_whisper", types.SimpleNamespace(transcribe=fake_transcribe))
+    _fake_mlx(monkeypatch, fake_transcribe)
     tx.transcribe(src, cache_dir=tmp_path / "c", prompt=tx.SPEECH_PROMPT)  # create's whole-file pass
     assert len(calls) == 1
     span = tx.transcribe(src, cache_dir=tmp_path / "c", start=1.4, end=3.0)  # story's caption span

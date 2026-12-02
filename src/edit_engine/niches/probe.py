@@ -19,7 +19,6 @@ Fails soft: a video or account that cannot be fetched returns {"ok": False, "err
 
 from __future__ import annotations
 
-import fcntl
 import hashlib
 import json
 import re
@@ -31,6 +30,7 @@ import urllib.request
 from datetime import UTC, datetime
 
 from ..config import REPO_ROOT
+from ..portable import exclusive
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36")
@@ -60,8 +60,7 @@ def handle_of(s: str) -> str:
 
 def _throttle() -> None:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    with open(CACHE_DIR / ".throttle", "a+") as f:
-        fcntl.flock(f, fcntl.LOCK_EX)
+    with open(CACHE_DIR / ".throttle", "a+") as f, exclusive(f):
         f.seek(0)
         try:
             last = float(f.read() or 0)
@@ -73,7 +72,7 @@ def _throttle() -> None:
         f.seek(0)
         f.truncate()
         f.write(str(time.time()))
-        fcntl.flock(f, fcntl.LOCK_UN)
+        f.flush()
 
 
 def _cached(key: str, fn, ttl: float = CACHE_TTL_S) -> dict:

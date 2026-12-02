@@ -12,6 +12,7 @@ import hashlib
 import json
 import logging
 import subprocess
+import sys
 from dataclasses import asdict, dataclass, field
 from fractions import Fraction
 from pathlib import Path
@@ -177,7 +178,12 @@ def build_mezzanine(rep: ProbeReport, out: Path) -> Path:
     fps = _target_fps(rep)
     filters: list[str] = []
     pre: list[str] = []
-    if rep.hdr:
+    if rep.hdr and sys.platform != "darwin":
+        # no VideoToolbox (the friend kit on Windows): tone-map in software with zscale (Windows/Linux ffmpeg builds
+        # include libzimg); ffmpeg's autorotate turns the frames upright as usual
+        filters += ["zscale=t=linear:npl=100", "format=gbrpf32le", "zscale=p=bt709", "tonemap=hable:desat=0",
+                    "zscale=t=bt709:m=bt709:r=tv"]
+    elif rep.hdr:
         # VideoToolbox does the PQ/HLG -> BT.709 conversion (this FFmpeg has no zscale/libplacebo).
         pre = ["-hwaccel", "videotoolbox", "-hwaccel_output_format", "videotoolbox_vld"]
         filters += [
@@ -188,7 +194,7 @@ def build_mezzanine(rep: ProbeReport, out: Path) -> Path:
         filters.append("bwdif=mode=send_frame")
     # Rotation is applied automatically by ffmpeg's autorotate when decoding (not under hwaccel frames,
     # so do it explicitly there).
-    if rep.hdr and rep.rotation:
+    if rep.hdr and rep.rotation and sys.platform == "darwin":
         filters.append({90: "transpose=2", 180: "transpose=2,transpose=2", 270: "transpose=1"}[rep.rotation])
     w, h = rep.width, rep.height
     scale = min(1.0, MAX_SHORT_SIDE / min(w, h))

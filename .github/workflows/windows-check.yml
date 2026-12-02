@@ -1,0 +1,90 @@
+name: Windows check
+# Michael's check that the kit installs, passes its tests and renders on a clean Windows machine: setup.ps1, pytest,
+# vitest + tsc, the demo render, faster-whisper, the end-to-end renders. It never runs on normal updates: start it
+# from the Actions tab (Run workflow) or push to the windows-check branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [windows-check]
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 150
+    env:
+      PYTHONUTF8: "1"  # setup.ps1 sets it for the user; a new terminal (here: a new step) sees it
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tools already on the runner
+        shell: pwsh
+        run: Get-Command winget, py, python, node, ffmpeg, yt-dlp, deno -ErrorAction SilentlyContinue | Format-Table Name, Version, Source -AutoSize
+
+      - name: setup.ps1
+        id: setup
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File setup.ps1
+
+      - name: New terminal (the PATH and PYTHONUTF8 that setup set for the user)
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          foreach ($scope in "User", "Machine") {
+            [Environment]::GetEnvironmentVariable("Path", $scope).Split(";") | Where-Object { $_ } | Add-Content $env:GITHUB_PATH
+          }
+
+      - name: setup.ps1 again (nothing to do)
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: powershell
+        run: powershell -ExecutionPolicy Bypass -File setup.ps1
+
+      - name: Python tests
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: .venv\bin\python -m pytest -q -p no:cacheprovider
+
+      - name: Remotion tests and typecheck
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        working-directory: remotion
+        run: |
+          npx.cmd vitest run
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          npx.cmd tsc --noEmit
+
+      - name: Demo render
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: |
+          .venv\bin\edit-engine demo
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .venv\bin\edit-engine verify output\demo-corporate_dystopia.mp4
+
+      - name: Speech sample (Windows text-to-speech)
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: powershell
+        run: |
+          Add-Type -AssemblyName System.Speech
+          $s = New-Object System.Speech.Synthesis.SpeechSynthesizer
+          $s.SetOutputToWaveFile("$PWD\speech.wav")
+          $s.Speak("The quick brown fox jumps over the lazy dog. Palantir builds software for the West.")
+          $s.Dispose()
+
+      - name: Whisper (faster-whisper on the CPU)
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: .venv\bin\python .github\windows-check\whisper_check.py speech.wav
+
+      - name: End-to-end renders
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        shell: pwsh
+        run: .venv\bin\python -m pytest -q -p no:cacheprovider -m e2e
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-check
+          path: |
+            output/*.mp4
+            work/jobs/*/remotion.log
+          if-no-files-found: ignore

@@ -1,7 +1,8 @@
 # edit-engine kit
 
-Michael's automated TikTok edit maker, set up to run on your own Mac. You give it a topic, footage and a song. It
-gives you a finished 1080x1920 edit cut to the beat, with the grade, captions and effects done. No CapCut.
+Michael's automated TikTok edit maker, set up to run on your own computer (Windows or Mac). You give it a topic,
+footage and a song. It gives you a finished 1080x1920 edit cut to the beat, with the grade, captions and effects
+done. No CapCut.
 
 The code decides the timing (beats, drops, cut frames). Gemini makes the creative choices (which shots, which
 order, the hook). The defaults come from Michael's ratings of ~200 edits: the taste rules in `CLAUDE.md`, the song
@@ -9,42 +10,67 @@ ratings in `src/edit_engine/music_catalog.json`, and the playbooks in `work/pres
 
 ## What you need
 
-- An **Apple-silicon Mac** (M1 or later) on macOS 14+. 16 GB of memory is comfortable; 8 GB works for previews.
-- About **15 GB free** disk (tools ~4 GB, plus your footage).
+- A **Windows 10/11 PC (64-bit, x64)** or an **Apple-silicon Mac** (M1 or later, macOS 14+). 16 GB of memory is
+  comfortable; 8 GB works for previews.
+- About **15 GB free** disk (tools ~5 GB, plus your footage).
 - A **Gemini API key** of your own: https://aistudio.google.com/apikey. An edit usually costs well under $1 in
   Gemini calls. The kit caps your spend at an estimated $5 a day (`.env`, `EDIT_ENGINE_GEMINI_DAILY_USD`).
 - Recommended: **Claude Code** (https://claude.com/claude-code). It's how Michael makes most edits (see below).
 
-## Setup (once, ~10 minutes)
+## Setup on Windows (once, ~15 minutes)
 
-1. Accept the GitHub invite Michael sent you, then clone the repo:
+1. Install Git if you don't have it. In PowerShell:
 
-   ```bash
-   git clone https://github.com/michaellhan/edit-engine-kit.git ~/edit-engine-kit
+   ```powershell
+   winget install --id Git.Git -e
    ```
 
-2. Run the setup. It installs Homebrew packages (python 3.12, ffmpeg, node, yt-dlp), a Python venv, the Remotion
-   renderer and the speech-to-text model. If it asks for the Xcode command line tools, let them install, then run
-   it again.
+   Then close PowerShell and open a new one.
 
-   ```bash
-   cd ~/edit-engine-kit && ./setup.sh
+2. Accept the GitHub invite Michael sent you, then clone the repo (Git asks you to sign in to GitHub the first
+   time):
+
+   ```powershell
+   git clone https://github.com/michaellhan/edit-engine-kit.git $HOME\edit-engine-kit
+   cd $HOME\edit-engine-kit
    ```
 
-3. Put your Gemini key in `.env` (setup created it):
+3. Run the setup. It installs Python 3.12, FFmpeg, Node.js, yt-dlp and Deno with winget, then a Python venv, the
+   Remotion renderer and the speech-to-text engine. Click Yes if Windows asks for permission to install.
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File setup.ps1
+   ```
+
+   If it stops and says a tool "is not on PATH yet", close PowerShell, open a new one, `cd $HOME\edit-engine-kit`
+   and run the same line again.
+
+4. Put your Gemini key in `.env` (setup created it; `notepad .env`):
 
    ```
    GEMINI_API_KEY=your-key-here
    ```
 
-4. Check it works. This renders a short test edit from synthetic footage to `output/`:
+5. **Open a new PowerShell window** (so it picks up the settings setup made), then check it works. This renders a
+   short test edit from synthetic footage to `output\`:
 
-   ```bash
-   make demo
+   ```powershell
+   cd $HOME\edit-engine-kit
+   .venv\bin\edit-engine demo
    ```
 
-The first real render downloads Remotion's headless Chrome (~100 MB). The first transcription downloads the
-whisper model (~1.6 GB). Both happen only once.
+## Setup on a Mac (once, ~10 minutes)
+
+```bash
+git clone https://github.com/michaellhan/edit-engine-kit.git ~/edit-engine-kit
+cd ~/edit-engine-kit && ./setup.sh     # Homebrew tools, venv, Remotion, speech-to-text
+```
+
+Put your Gemini key in `.env` (`GEMINI_API_KEY=...`), then `make demo`. If setup asks for the Xcode command line
+tools, let them install, then run `./setup.sh` again.
+
+On both: the first real render downloads Remotion's headless Chrome (~100 MB). The first transcription downloads
+the whisper model (~1.6 GB). Both happen only once.
 
 ## Making an edit
 
@@ -56,10 +82,13 @@ a song that fits the edit type, writes the edit and renders it. Then tell it wha
 
 ### By hand
 
+The commands below work the same in PowerShell on Windows (`.venv\bin\...` with backslashes is fine too) and in a
+Mac terminal.
+
 1. Make a project folder with footage and a song:
 
    ```bash
-   mkdir -p assets/edwards/footage assets/edwards/music
+   mkdir assets/edwards/footage, assets/edwards/music    # Mac: mkdir -p assets/edwards/footage assets/edwards/music
    yt-dlp -S res,fps --write-info-json -o "assets/edwards/footage/%(title).80s.%(ext)s" "<youtube url>"
    ```
 
@@ -101,13 +130,21 @@ The finished edit lands in `output/`. Other useful commands:
 
 Michael's improvements reach this repo automatically. To get them:
 
-```bash
-make update
-```
+- Windows: `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update`
+- Mac: `make update`
 
 It pulls, then reinstalls only what changed. Your `.env`, `assets/`, `work/` and `output/` are never touched.
-If you changed engine files yourself, git may stop with a conflict. `git stash` your changes, then run
-`make update` again.
+If you changed engine files yourself, git may stop with a conflict. `git stash` your changes, then update again.
+
+## Windows notes
+
+- Speech-to-text runs on the CPU on Windows, so the first transcription of a long clip takes a while (each file is
+  transcribed once, then cached). With an NVIDIA GPU and CUDA 12 + cuDNN 9 installed, put
+  `EDIT_ENGINE_WHISPER_DEVICE=cuda` in `.env`.
+- Two Mac-only effects fall back: giant caption words show in front of the person instead of behind them, and the
+  silhouette-window / double-exposure treatments aren't available. Everything else is the same.
+- If YouTube asks you to sign in, add `--cookies-from-browser firefox` (or `edge`) to the yt-dlp command. yt-dlp
+  usually can't read Chrome's cookies on Windows.
 
 ## Posting tips
 
@@ -118,13 +155,15 @@ If you changed engine files yourself, git may stop with a conflict. `git stash` 
 
 ## What's Michael-only (inactive here)
 
-`KIT.json` switches this copy to standalone, so everything runs on your Mac. Some code and docs still mention
+`KIT.json` switches this copy to standalone, so everything runs on your computer. Some code and docs still mention
 Michael's setup: a Mac mini that runs his jobs (`remote.py`, `remotejob.py`), his edits website and rerender queue
 (`site*.py`, `queue*.py`, `pendingpage.py`), and footage cleanup (`assetclean.py`). They do nothing here.
 
 ## If something goes wrong
 
-- `make test` runs the offline test suite (~2 minutes).
+- Tests: `.venv/bin/python -m pytest -q` (Mac: `make test`), ~3 minutes.
 - A job that says it waits for "the mini" means `KIT.json` is missing: run `git checkout KIT.json`.
-- Renders are slow on 8 GB Macs. Use the preview scale while trying ideas, then render once with `--scale 1`.
+- Windows says "running scripts is disabled": run setup with `powershell -ExecutionPolicy Bypass -File setup.ps1`,
+  exactly as written above.
+- Renders are slow on 8 GB machines. Use the preview scale while trying ideas, then render once with `--scale 1`.
 - Ask Michael, or ask Claude Code in this folder. It can read the engine's code and docs.

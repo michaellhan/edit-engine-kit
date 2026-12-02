@@ -267,8 +267,14 @@ def test_e2e_preview_render_and_proxy_cache(tmp_path, kit, monkeypatch):
     for k in (0, 1):
         info = probe_video(vroot / f"v{k}" / "preview.mp4")
         assert (info.width, info.height) == (540, 960) and info.has_audio
-    cached = list((vroot / "proxy-cache").glob("*.mp4"))
-    assert len(cached) == len(res.plan.clips)  # retitle changes no clip: v1 reused every v0 proxy
+    from edit_engine.cliprender import render_key
+    from edit_engine.prep import proxy_crf
+
+    cached = {p.name for p in (vroot / "proxy-cache").glob("*.mp4")}
+    # retitle changes no clip: v1 reused every v0 proxy, so the cache holds exactly one render per distinct clip
+    # (two clips of the same source span share one; the Windows check's plan has such a pair)
+    want = {f"r{render_key(c, res.plan, 540, 960, proxy_crf(0.5))}.mp4" for c in res.plan.clips}
+    assert cached == want
     assert res.plan.texts[0].text == "Again"
 
 

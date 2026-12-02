@@ -13,7 +13,6 @@ timed-out reasoning call may still be billed for its thinking, so the estimate c
 
 from __future__ import annotations
 
-import fcntl
 import json
 import os
 import sys
@@ -23,6 +22,8 @@ from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
+
+from ..portable import exclusive
 
 # USD per 1M tokens (input, output incl. thinking), standard tier, as published 2026-11 (ai.google.dev and
 # Vertex pricing disagree; the higher figure is used). Flex is half. A model not listed is priced like the
@@ -97,11 +98,8 @@ class Ledger:
         self.dir.mkdir(parents=True, exist_ok=True)
         line = (json.dumps(entry) + "\n").encode()
         with open(self._file(now.date().isoformat()), "ab") as f:
-            fcntl.flock(f, fcntl.LOCK_EX)
-            try:
+            with exclusive(f):
                 f.write(line)
-            finally:
-                fcntl.flock(f, fcntl.LOCK_UN)
         return usd
 
     def today(self) -> DayTotals:
