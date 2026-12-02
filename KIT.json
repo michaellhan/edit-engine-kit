@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "6ecdcab9855a3ca0f11fe35e55fddbc6510886b4",
+ "commit": "00be25396c04ad9f78162382b323355c5d393328",
  "committed": "2026-12-02",
- "subject": "Music catalog: Bol\u00e9ro (Ravel) under Torvill and Dean's Sarajevo perfect sixes",
+ "subject": "Music catalog: Golden (Jill Scott) also under Allyson Felix's London 200 m to her 11th medal",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
