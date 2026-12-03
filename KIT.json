@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "bc74eb98f71dd92443230e6ff06fe7cebae490a9",
+ "commit": "c1259626af4e4465d7705b87088ed82f30b7aefe",
  "committed": "2026-12-03",
- "subject": "Music catalog: Duvet (b\u00f4a, 1998) marked a hard no under the no-oldies rule and released from joel-clementine; All I Need (Clams Casino, trending on 3 accounts) goes under it instead",
+ "subject": "Music catalog: Tum Ta (slowed) under messi-getafe (K102 long-take, trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
