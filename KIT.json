@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1adf49cd1ff1d9ccc108d6c11181baae45bd984a",
+ "commit": "4d677c328187173be99c06b7c3d07b4413d119e0",
  "committed": "2026-12-03",
- "subject": "Story: song.grid \"strict\" (drop + k*60/bpm) for steady songs whose re-tracked grid slips in a fill",
+ "subject": "Music catalog: batch Z claims: where did u go under se7en, sun is shining under catch-me-if-you-can, pulso de silicio (slowed) under troy, montagem morrigan (slowed) under the-batman, sound of the south under fury (trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
