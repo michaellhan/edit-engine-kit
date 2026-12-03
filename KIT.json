@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "aeb4a1786e5bee97907e29d2a98dee19549537c1",
+ "commit": "7684cbbf104be3d85ddf9daf484c872ae27276e6",
  "committed": "2026-12-02",
- "subject": "Music catalog: MONTAGEM IMPACTO (slowed) under son-heung-min (K97 long-take, trending, fresh)",
+ "subject": "Music catalog: batch X claims: lumia 2 under driver, can't fall in love under mia-sebastian, impulsive under don-draper, the boy under oliver-quick, feel the same way under gatsby (trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
