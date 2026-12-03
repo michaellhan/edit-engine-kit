@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "650537d118f855d1373c9af57dcf251ad80de607",
- "committed": "2026-12-02",
- "subject": "Music catalog: batch Y claims: duvet under joel-clementine, falling tears under waymond, shared (slowed) under hannibal-lecter, ease your mind under danny-ocean, warriors (hoodtrap cinematic) under aragorn (trending, fresh)",
+ "commit": "bc74eb98f71dd92443230e6ff06fe7cebae490a9",
+ "committed": "2026-12-03",
+ "subject": "Music catalog: Duvet (b\u00f4a, 1998) marked a hard no under the no-oldies rule and released from joel-clementine; All I Need (Clams Casino, trending on 3 accounts) goes under it instead",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
