@@ -209,6 +209,10 @@ class Song(BaseModel):
     # "phrase": the last montage shot moves so the edit ends on the song's break or a phrase line (phrase_end);
     # "as_cut": the montage ends where its beats add up
     end: Literal["phrase", "as_cut"] = "phrase"
+    # "outro": the song stops dead on the outro's first frame and the outro plays on its own sound alone (leon,
+    # 2026-12-03: Stansfield's shot in the corridor kills the song, then 'This is... from... Mathilda.' over the
+    # film's sound). bed_level leaves a silent song silent, so the outro's lines don't pull it back in
+    until: Literal["end", "outro"] = "end"
     # False: never lift the song's quiet opening (introflow.bed_lift). Long-take edits whose only source sound is a
     # crowd / commentary swell at the payoff keep the song's own build into the drop (eddie-hall: Power's 12 dB rise
     # would have been flattened by a 10 dB lift meant for a talking intro)
@@ -1216,9 +1220,12 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                                  shadow="glow"))
 
     # audio: the song across the edit, ducked under source sound; fades out over the last second
-    fade = min(total, to_frames(spec.song.fade_out))
+    stop = montage_end if spec.song.until == "outro" and spec.outro else total
+    fade = min(total, to_frames(spec.song.fade_out)) if stop == total else 1  # one frame: a dead stop, no click
+    if stop < total:
+        notes.append(f"song stops dead at the outro ({stop / FPS:.2f}s, song.until); the outro plays on its own sound")
     hit = spec.song.enter == "drop" and music_at == story_frames
-    music = [MusicPiece(path=song_path, src_start=round(s0, 4), src_end=round(s0 + (total - music_at) / FPS, 4),
+    music = [MusicPiece(path=song_path, src_start=round(s0, 4), src_end=round(s0 + (stop - music_at) / FPS, 4),
                         at_frame=music_at, gain_db=spec.song.gain_db, fade_in_frames=4 if music_at and not hit else 0,
                         fade_out_frames=fade)]
     for cue in spec.bait:

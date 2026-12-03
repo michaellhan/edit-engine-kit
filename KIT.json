@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b0eae122c2abd5664fd28df9c039d1ceee732f9c",
+ "commit": "9126c0e48dd56cf03bd01a64fee34473ba213d34",
  "committed": "2026-12-03",
- "subject": "Music catalog: batch AA claims: SETHRONTEKK (slowed) under tommy-conlon-warrior, MONTAGEM COZES ABECE under keller-dover-prisoners, MONTAGEM MYTHICAL (slowed) under angier-borden-the-prestige, INSTINCT.404 under hunt-lauda-rush, Broken Hearts (Skepta) under vincent-collateral (trending, fresh)",
+ "subject": "Story: song.until \"outro\" stops the song dead on the outro's first frame, so the outro plays on its own sound (bed_level leaves the silent song silent)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
