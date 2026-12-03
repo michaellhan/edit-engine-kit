@@ -296,6 +296,12 @@ class StorySpec(BaseModel):
     narration_size: float = 0.0  # px; 0 = automatic fit
     narration_quotes: bool = True  # wrap each line in curly quotes (the reference's look)
     voiceover: list[Voiceover] = Field(default_factory=list)  # a narrator / a quote heard over other shots
+    # True: voiceover and bait `at` times were worked out from the story shots' written lengths (end - start);
+    # the planner moves each to where that moment landed once word edges and the landing's settle changed those
+    # lengths (retime_at). the-northman / the-revenant, 2026-12-03: the story grew 0.45 / 0.57 s, so each
+    # voiceover ran that far ahead of the shot captioned for it and the song's breath into the drop stopped short
+    # of the crash. False: `at` is plan time, as written
+    retime: bool = False
     end_text: str = ""  # stamp over the last shot (franchise / topic word)
     end_text_s: float = 1.6
     end_font: str = ""
@@ -624,6 +630,25 @@ def seams(shots: list[Shot], i: int) -> tuple[bool, bool]:
     return (i > 0 and joined(shots[i - 1], shots[i]), i + 1 < len(shots) and joined(shots[i], shots[i + 1]))
 
 
+def retime_at(t: float, written: list[float], placed: list[tuple[int, int, float]], fps: int = FPS) -> float:
+    """Spec time `t`, worked out from the story shots' written lengths (`written`, output seconds each), -> plan
+    time, given where each story shot was placed (`placed`: start frame, frames, seconds of source the word edges
+    added in front of its written start). Inside story shot i, t keeps its offset from that shot's start (plus that
+    lead, so it stays on the same moment of the source), clamped to the shot; past the story it keeps its offset
+    from the story's end."""
+    if not written or len(written) != len(placed):
+        return t
+    starts = [0.0]
+    for w in written:
+        starts.append(starts[-1] + w)
+    if t >= starts[-1] - 1e-6:
+        f, n, _ = placed[-1]
+        return (f + n) / fps + (t - starts[-1])
+    i = max(0, min(len(written) - 1, sum(1 for s in starts[1:-1] if s <= t + 1e-6)))
+    f, n, lead = placed[i]
+    return min(max(f / fps + (t - starts[i]) + lead, f / fps), (f + n) / fps)
+
+
 def _looks_alike(src: str, a: tuple[float, float], b: tuple[float, float]) -> bool:
     """Whether two spans of `src` show the same framing: the best edge-layout correlation between span a's middle
     and end frames and span b's start and middle frames reaches scenes.SAME_SHOT_CORR."""
@@ -943,6 +968,7 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
         system window and the onset of "A")."""
         if shot.end is None:
             raise ValueError(f"{section} shot {shot.src}@{shot.start} needs an end")
+        written_start = shot.start
         words = None
         all_words = None  # with their neighbours, for the landing's settle
         env = None
@@ -1033,6 +1059,8 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                 audio_end = aud_end
                 shot = shot.model_copy(update={"end": round(pic_end, 3)})
         n = max(2, to_frames((shot.end - shot.start) / shot.speed))
+        if section == "story":
+            story_placed.append((at, n, (written_start - shot.start) / shot.speed))
         add_clip(shot, at, n, section, words, audio_end=audio_end)
         return at + n
 
@@ -1045,9 +1073,22 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
     land_i = len(spec.story) - 1
     while land_i > 0 and spec.story[land_i].src == BLACK and not spec.story[land_i].audio:
         land_i -= 1
+    story_placed: list[tuple[int, int, float]] = []  # each story shot: start frame, frames, source lead (retime_at)
     for i, shot in enumerate(spec.story):
         at = own_length(shot, at, "story", seams(spec.story, i), landing=i == land_i and bool(spec.montage))
     story_frames = at
+    story_written = [(s.end - s.start) / s.speed for s in spec.story if s.end is not None]
+
+    def timeline_at(t: float, what: str) -> float:
+        """A voiceover / bait cue's `at` in plan time (spec.retime: moved with the story shots it was timed by)."""
+        if not spec.retime:
+            return t
+        t2 = retime_at(t, story_written, story_placed)
+        if abs(t2 - t) >= 0.5 / FPS:
+            notes.append(f"{what} at {t:.2f}s -> {t2:.2f}s (retime: the story runs {story_frames / FPS:.2f}s, "
+                         f"written {sum(story_written):.2f}s)")
+        return t2
+
 
     # song placement and the montage beat grid
     song_path = str((project / spec.song.path).resolve())
@@ -1148,7 +1189,7 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
     for v in spec.voiceover:
         vpath = (project / v.path).resolve()
         end = v.end if v.end is not None else probe_audio(vpath).duration
-        f0 = to_frames(v.at)
+        f0 = to_frames(timeline_at(v.at, f"voiceover {Path(v.path).name} {v.start:.2f}"))
         span = max(0.0, min(end - v.start, (total - f0) / FPS))
         if span <= 0:
             notes.append(f"voiceover {Path(v.path).name} at {v.at:.2f}s is past the end; skipped")
@@ -1157,7 +1198,7 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                                       at_frame=f0, gain_db=v.gain_db,
                                       duck_db=spec.duck_db if v.duck_db is None else v.duck_db,
                                       voice_only=v.voice_only, reverb=v.reverb))
-        notes.append(f"voiceover {Path(v.path).name} {v.start:.2f}-{v.start + span:.2f}s at {v.at:.2f}s")
+        notes.append(f"voiceover {Path(v.path).name} {v.start:.2f}-{v.start + span:.2f}s at {f0 / FPS:.2f}s")
     dialogue.sort(key=lambda d: d.at_frame)
 
     # hook title / end stamp
@@ -1182,14 +1223,14 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                         fade_out_frames=fade)]
     for cue in spec.bait:
         cpath = str((project / cue.path).resolve())
-        f0 = to_frames(cue.at)
+        f0 = to_frames(timeline_at(cue.at, f"bait {Path(cue.path).name} {cue.start:.2f}"))
         span = min(cue.end - cue.start, (total - f0) / FPS)
         if span <= 0:
             notes.append(f"bait {Path(cue.path).name} at {cue.at:.2f}s is empty or past the end; skipped")
             continue
         music.append(MusicPiece(path=cpath, src_start=round(cue.start, 4), src_end=round(cue.start + span, 4),
                                 at_frame=f0, gain_db=cue.gain_db, fade_out_frames=to_frames(cue.fade_out)))
-        notes.append(f"bait {Path(cue.path).name} {cue.start:.2f}-{cue.start + span:.2f}s at {cue.at:.2f}s")
+        notes.append(f"bait {Path(cue.path).name} {cue.start:.2f}-{cue.start + span:.2f}s at {f0 / FPS:.2f}s")
     # standing rules (introflow): the song is there from the first frame of the talking intro -- its opening
     # bars loop when its lead before the drop is shorter than the story, a quiet opening is lifted to a bed
     # level -- and the cut into the montage flows (push in, settle, reverse swell)

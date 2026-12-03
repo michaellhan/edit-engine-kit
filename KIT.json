@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "49f9f1329fa44262334d9b8bdb9a1ff7e06b6048",
+ "commit": "bb86f2dd2773ce45bb47650ab692674f2ddaad67",
  "committed": "2026-12-03",
- "subject": "Story: Shot.keep_start keeps a hand-checked montage in-point (snap_into_shot reads blaster strobes as cuts and misses dark cuts)",
+ "subject": "Story: spec.retime moves voiceover and bait times with the story shots they were timed by",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
