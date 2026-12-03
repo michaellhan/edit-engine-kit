@@ -165,6 +165,10 @@ class Shot(BaseModel):
     area: list[int] | None = None  # vertical: picture [x, y, w, h] px inside baked-in bars (None = detected)
     # a deliberate close-up accent: the framing check (tracking.framing_problems) leaves this shot alone
     close_ok: bool = False
+    # the montage in-point and span were checked on frames: keep them as written, never moved or slowed by
+    # snap_into_shot. Its cut finder reads blaster strobes and lit smoke as cuts and misses dark-to-dark cuts
+    # (rogue-one's hallway, 2026-12-03: it moved 'Help us!' a second early and slowed Vader's close-up into it)
+    keep_start: bool = False
     # this shot's own grade on top of the style's (multipliers, None = as the style): saturate 0 = black and white
     # (the Quincy Hall reference turns mono the moment he crosses the line), contrast/brightness crush a shot to
     # silhouettes (the Kirishima reference)
@@ -1104,7 +1108,7 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                 continue
             k += nb
             need = (f1 - f0) / FPS * shot.speed
-            if shot.src != BLACK and shot.picture != "black":
+            if shot.src != BLACK and shot.picture != "black" and not shot.keep_start:
                 _o, msrc = path_of(shot.src)
                 st, sp, msg = snap_into_shot(msrc, shot.start, need)
                 if msg:

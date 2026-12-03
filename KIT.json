@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4d677c328187173be99c06b7c3d07b4413d119e0",
+ "commit": "49f9f1329fa44262334d9b8bdb9a1ff7e06b6048",
  "committed": "2026-12-03",
- "subject": "Music catalog: batch Z claims: where did u go under se7en, sun is shining under catch-me-if-you-can, pulso de silicio (slowed) under troy, montagem morrigan (slowed) under the-batman, sound of the south under fury (trending, fresh)",
+ "subject": "Story: Shot.keep_start keeps a hand-checked montage in-point (snap_into_shot reads blaster strobes as cuts and misses dark cuts)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
