@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c1259626af4e4465d7705b87088ed82f30b7aefe",
+ "commit": "2d9833a856ba98d96eba27503374bc4cb10032b0",
  "committed": "2026-12-03",
- "subject": "Music catalog: Tum Ta (slowed) under messi-getafe (K102 long-take, trending, fresh)",
+ "subject": "Music catalog: I've Gotta Be Me (Nobody bus scene audio) as the bait for the Nobody switch-up (batch L); CRAMPS (slowed) claimed under nobody-2021 in the working catalog (its entry is still uncommitted library work)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
