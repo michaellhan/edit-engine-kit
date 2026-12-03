@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "92f1c55f718391dcaa542534741c2cb5b31bbbf7",
+ "commit": "aeb4a1786e5bee97907e29d2a98dee19549537c1",
  "committed": "2026-12-02",
- "subject": "Music catalog: batch W claims: u want me under amy-dunne, i wanna under uncut-gems, E.T. under black-swan, Housewife under devil-wears-prada, Nameless 63 under homelander, Music All Over Her Body under challengers (trending, fresh)",
+ "subject": "Music catalog: MONTAGEM IMPACTO (slowed) under son-heung-min (K97 long-take, trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
