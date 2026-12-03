@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7684cbbf104be3d85ddf9daf484c872ae27276e6",
+ "commit": "650537d118f855d1373c9af57dcf251ad80de607",
  "committed": "2026-12-02",
- "subject": "Music catalog: batch X claims: lumia 2 under driver, can't fall in love under mia-sebastian, impulsive under don-draper, the boy under oliver-quick, feel the same way under gatsby (trending, fresh)",
+ "subject": "Music catalog: batch Y claims: duvet under joel-clementine, falling tears under waymond, shared (slowed) under hannibal-lecter, ease your mind under danny-ocean, warriors (hoodtrap cinematic) under aragorn (trending, fresh)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
