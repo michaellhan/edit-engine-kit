@@ -500,3 +500,13 @@ def anchor_beats(beats: list[float], at: float) -> list[float]:
         return beats
     near = min(beats, key=lambda b: abs(b - at))
     return [round(b + (at - near), 4) for b in beats]
+
+
+def strict_beats(drop: float, bpm: float, duration: float) -> list[float]:
+    """A fixed grid, drop + k * 60 / bpm over the whole song (story `song.grid: "strict"`), for a steady song the
+    tracker slips on. Arcane (slowed), 117.04 BPM: held at its tempo and anchored on the 16.005 kick, the tracker
+    squeezed six beats of a fill (29.4-32.0) to 0.46 s and every beat after it sat half a beat off the kicks, while
+    the strict grid stays within 15 ms of them over 16-72 s (2026-12-03). Measure bpm and drop on the kicks."""
+    bt = 60.0 / bpm
+    first = drop - int(drop / bt) * bt
+    return [round(first + k * bt, 4) for k in range(int((duration - first) / bt) + 1)]

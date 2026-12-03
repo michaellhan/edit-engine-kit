@@ -212,6 +212,10 @@ class Song(BaseModel):
     # the song's real tempo when the beat tracker misreads it (Immigrant Song's gallop read as 75 BPM, really 112.5):
     # the montage grid is re-tracked at it (audio.beats_at_tempo)
     bpm: float | None = None
+    # "strict": the montage grid is drop + k * 60 / bpm (audio.strict_beats) instead of the re-tracked one, for a
+    # steady song whose tracked grid slips in a fill (Arcane (slowed), 2026-12-03: half a beat off after it). Needs
+    # bpm and drop, both measured on the kicks
+    grid: Literal["tracked", "strict"] = "tracked"
     # the scene / event this song is actually heard in (the Joker stairs: Rock and Roll Part 2). Only that lets a
     # hard-no song (classic rock, oldies, novelty...) or a title pun on the topic under an edit (user rule
     # trending-tiktok-audio-only, 2026-12-02; musiccatalog.song_guard)
@@ -1052,12 +1056,19 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
         from .audio import anchor_beats, beats_at_tempo
 
         measured = a.tempo
-        beats = beats_at_tempo(song_path, spec.song.bpm)
-        if spec.song.drop is not None:  # the grid's phase comes from the drop measured on the hit
-            beats = anchor_beats(beats, spec.song.drop)
+        if spec.song.grid == "strict" and spec.song.drop is not None:
+            from .audio import strict_beats
+
+            beats = strict_beats(spec.song.drop, spec.song.bpm, a.duration)
+            notes.append(f"beat grid strict at {spec.song.bpm:g} bpm from the drop {spec.song.drop:.3f} (song.grid; "
+                         f"the tracker read {measured:.1f})")
+        else:
+            beats = beats_at_tempo(song_path, spec.song.bpm)
+            if spec.song.drop is not None:  # the grid's phase comes from the drop measured on the hit
+                beats = anchor_beats(beats, spec.song.drop)
+            notes.append(f"beat grid re-tracked at {spec.song.bpm:g} bpm (song.bpm; the tracker read {measured:.1f})"
+                         + (" and anchored on the drop" if spec.song.drop is not None else ""))
         a.beats, a.tempo = beats, float(spec.song.bpm)
-        notes.append(f"beat grid re-tracked at {spec.song.bpm:g} bpm (song.bpm; the tracker read {measured:.1f})"
-                     + (" and anchored on the drop" if spec.song.drop is not None else ""))
     if spec.song.drop is not None:
         s0 = spec.song.drop - story_frames / FPS
     else:

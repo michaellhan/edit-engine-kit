@@ -238,3 +238,17 @@ def test_anchor_beats_takes_its_phase_from_the_drop():
     assert out[1] == 11.52 and abs((out[2] - out[1]) - (grid[2] - grid[1])) < 1e-9
     half = anchor_beats([11.30, 11.94, 12.56], 11.62)  # half a beat off: the beat nearest the drop moves onto it
     assert 11.62 in half and anchor_beats([], 3.0) == []
+
+
+def test_strict_beats_is_a_fixed_grid_through_the_drop():
+    from edit_engine.audio import strict_beats
+    from edit_engine.story import Song
+
+    g = strict_beats(16.005, 117.04, 60.0)  # Arcane (slowed): the kick on the drop, a steady 117.04 BPM
+    bt = 60 / 117.04
+    assert 16.005 in g and 0 <= g[0] < bt and g[-1] <= 60.0 < g[-1] + bt
+    k = g.index(16.005)
+    assert abs(g[k + 32] - (16.005 + 32 * bt)) < 1e-3  # no drift through a fill: beat 32 is exactly 32 beats on
+    assert max(abs((b - a) - bt) for a, b in zip(g, g[1:])) < 2e-4
+    assert Song(path="music/x.flac").grid == "tracked"
+    assert Song(path="music/x.flac", drop=16.005, bpm=117.04, grid="strict").grid == "strict"
