@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "9126c0e48dd56cf03bd01a64fee34473ba213d34",
+ "commit": "492aac27ecc6c53bc02914eade69846a03a18711",
  "committed": "2026-12-03",
- "subject": "Story: song.until \"outro\" stops the song dead on the outro's first frame, so the outro plays on its own sound (bed_level leaves the silent song silent)",
+ "subject": "Music catalog: batch N claims: SOLTA under captain-america-winter-soldier, MONTAGEM DIOSA under man-of-steel, OLYMPUS under kingdom-of-heaven, vintage vuitton under snatch (trending sounds, 16:9 switch-ups)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
