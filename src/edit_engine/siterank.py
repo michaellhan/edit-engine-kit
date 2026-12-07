@@ -1,11 +1,17 @@
 """Ranks the edits on michael-han.com/edits (the user, 2026-11-29: "rank the best by a combo of my feedback (weighed
 50%) how positive/negative it is and then your ai reviewer's feedback from the engine").
 
-score = YOU_WEIGHT x the user's part + (1 - YOU_WEIGHT) x the AI reviewer's part, both 0..1:
+score = YOU_WEIGHT x the user's part + (1 - YOU_WEIGHT) x the AI part, both 0..1:
 - the user's part: their verdict (love / ok / no, VERDICT_BASE) moved by how positive or negative their note is
   (mood -1..1, MOOD_SWAY). A note with no verdict counts from the middle.
-- the AI reviewer's part: Gemini watches the edit on its own (judge.watch_notes, the judge's dimensions scored
-  1-10, the user's standing rules in its prompt) and the mean score maps 1..10 -> 0..1.
+- the AI part: Gemini watches the edit on its own (judge.watch_notes, the judge's dimensions scored 1-10, the user's
+  standing rules in its prompt); `ai.raw` is the mean of those scores. On 302 rated edits (2026-12-07) that raw mean
+  did NOT predict the user's verdicts (love-vs-no AUC 0.42, Spearman -0.10: it judges craft such as black frames,
+  beat sync and letterboxing, while the user's notes are mostly about song fit, the intro's flow and the footage).
+  So `ai.score` is calibrated (calibrate()): a logistic model fitted on the user's own verdicts over the review's
+  sub-scores, its problem flags, the edit's category, length, era and its song's record, mapped to 1..10 (held-out
+  AUC ~0.69, Spearman ~0.26). Rated edits get out-of-fold predictions, so their AI part never sees their own verdict.
+  It is still weak, so YOU_WEIGHT is 0.85: the AI part only orders edits within a verdict and ranks unrated ones.
 
 `sitegallery rank` (also the end of `build` and `new`) reviews any edit whose web copy changed, rates the mood of
 new notes in one batched call, and writes `ai` and `mood` into edits.json and new.json. The page (edits.js
@@ -24,7 +30,7 @@ from pathlib import Path
 
 from pydantic import BaseModel, Field
 
-YOU_WEIGHT = 0.5
+YOU_WEIGHT = 0.85  # was 0.5 until 2026-12-07, when the raw AI score was found to anti-predict the user
 VERDICT_BASE = {"love": 0.85, "ok": 0.5, "no": 0.15}
 MOOD_SWAY = 0.15
 REVIEW_WORKERS = 4  # network-bound Gemini calls; the 720p top-10 copies are scaled to 540x960 first (ffmpeg)
@@ -86,6 +92,74 @@ def score(rating: dict | None, ai: dict | None, mood: float | None = None) -> fl
     if you is None or a is None:
         return you if a is None else a
     return YOU_WEIGHT * you + (1 - YOU_WEIGHT) * a
+
+
+PROBLEM_FLAGS = {  # what the AI reviewer complains about, as calibration features
+    "gap": r"black|gap|dead air", "letterbox": r"letterbox|bars|padded", "genre": r"genre|clash|pairing|mismatch",
+    "late_music": r"music does not|backing track|late", "zoom": r"zoom|crop|face-only|cut off",
+    "quality": r"pixel|artifact|bitrate|blurry|soft", "speech": r"cut off half|clipped|mid-word|halfway",
+    "watermark": r"watermark|logo", "sync": r"beat|sync"}
+CAL_FOLDS = 5
+CAL_MIN = 10  # rated edits per verdict before calibration is trusted; fewer -> the raw score stands
+VERDICT_Y = {"no": 0, "ok": 1, "love": 2}
+
+
+def _song_key(entry: dict) -> str:
+    return re.sub(r"\W+", " ", (entry.get("song") or "").lower().split(",")[0]).strip()[:25]
+
+
+def _features(rv: dict, entry: dict, cats: list[str], song_prior: dict[str, float]) -> list[float]:
+    vals = list((rv.get("dims") or {}).values())
+    text = " ".join(list(rv.get("problems") or []) + [rv.get("summary") or ""])
+    f = [float(rv["score"]), float(min(vals)) if vals else 5.0, float(max(vals)) if vals else 5.0]
+    f += [1.0 if re.search(p, text, re.I) else 0.0 for p in PROBLEM_FLAGS.values()]
+    f += [float(entry.get("seconds") or 30) / 60, 1.0 if entry.get("landscape") else 0.0,
+          1.0 if str(entry.get("made_at") or "") >= "2026-12-02" else 0.0]  # the trending-songs-only era
+    f += [1.0 if entry.get("cat") == c else 0.0 for c in cats]
+    f.append(song_prior.get(_song_key(entry), 1.0))
+    return f
+
+
+def _fold(eid: str) -> int:
+    return int(note_hash(eid), 16) % CAL_FOLDS
+
+
+def calibrate(reviews: dict[str, dict], entries: dict[str, dict], owner: dict[str, dict]) -> dict[str, float]:
+    """{id: calibrated AI score 1..10} for every reviewed edit, or {} when too few verdicts to fit.
+    Expected verdict (no 0 / ok 1 / love 2) from a multinomial logistic model on _features(); rated edits are scored
+    by the model fitted without their fold, unrated ones by the model fitted on every rated edit."""
+    import numpy as np
+    from sklearn.linear_model import LogisticRegression
+
+    ids = [eid for eid in reviews if eid in entries and reviews[eid].get("score")]
+    rated = [eid for eid in ids if (owner.get(eid) or {}).get("r") in VERDICT_Y]
+    y = {eid: VERDICT_Y[owner[eid]["r"]] for eid in rated}
+    if min(sum(1 for v in y.values() if v == k) for k in range(3)) < CAL_MIN:
+        return {}
+    cats = sorted({entries[eid].get("cat") or "" for eid in ids})
+
+    def fit_predict(train: list[str], test: list[str]) -> dict[str, float]:
+        songs: dict[str, list[int]] = {}
+        for eid in train:
+            songs.setdefault(_song_key(entries[eid]), []).append(y[eid])
+        prior = {k: (sum(v) + 2.0) / (len(v) + 2) for k, v in songs.items()}  # shrunk to "ok"
+        X = np.array([_features(reviews[e], entries[e], cats, prior) for e in train + test])
+        Xtr = X[: len(train)]
+        mu, sd = Xtr.mean(0), Xtr.std(0) + 1e-9
+        X = (X - mu) / sd
+        clf = LogisticRegression(C=0.3, max_iter=2000).fit(X[: len(train)], [y[e] for e in train])
+        exp = clf.predict_proba(X[len(train):]) @ clf.classes_
+        return {eid: round(1 + 4.5 * float(v), 1) for eid, v in zip(test, exp)}
+
+    out: dict[str, float] = {}
+    for k in range(CAL_FOLDS):
+        test = [e for e in rated if _fold(e) == k]
+        if test:
+            out.update(fit_predict([e for e in rated if _fold(e) != k], test))
+    unrated = [e for e in ids if e not in y]
+    if unrated:
+        out.update(fit_predict(rated, unrated))
+    return out
 
 
 def _store_path() -> Path:
@@ -242,6 +316,11 @@ def rank(gallery: Path, owner: dict[str, dict], *, client=None, fresh: bool = Fa
     store_path.parent.mkdir(parents=True, exist_ok=True)
     store_path.write_text(json.dumps(store, indent=1, ensure_ascii=False) + "\n")
 
+    try:
+        cal = calibrate(store["reviews"], entries, owner)
+    except Exception as exc:  # noqa: BLE001 - the raw score stands in
+        say(f"AI calibration: {type(exc).__name__}: {exc}; using the raw scores")
+        cal = {}
     scores: dict[str, float] = {}
     for name, m in manifests.items():
         for e in m.get("edits", []):
@@ -249,11 +328,12 @@ def rank(gallery: Path, owner: dict[str, dict], *, client=None, fresh: bool = Fa
             e.pop("ai", None)
             e.pop("mood", None)
             if rv:
-                e["ai"] = {"score": rv["score"], "summary": rv["summary"], "problems": rv["problems"]}
+                e["ai"] = {"score": cal.get(e["id"], rv["score"]), "raw": rv["score"], "summary": rv["summary"],
+                           "problems": rv["problems"]}
             n = notes.get(e["id"])
             if n:
                 e["mood"] = {"h": note_hash(n), "s": store["moods"].get(note_hash(n), 0.0)}
-            s = score(owner.get(e["id"]), rv, e.get("mood", {}).get("s") if n else None)
+            s = score(owner.get(e["id"]), e.get("ai"), e.get("mood", {}).get("s") if n else None)
             if s is not None:
                 scores[e["id"]] = s
         sitecats.apply(m)  # `cat` per edit + the page's category chips (sitecats.py, after `ai` so its summary counts)

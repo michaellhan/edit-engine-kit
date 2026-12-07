@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "681d859ccf2cf9bb1cd200e86f5222b3d6ed80c6",
+ "commit": "81888bf1a7728ea4bee6a236e4b5f4b27221bce0",
  "committed": "2026-12-07",
- "subject": "New page backlog + daily new-edit cap: 315 unrated edits (pre-12-02 songs, over 3 per category) moved to a hidden backlog, 33 kept; new edits capped at 10/day while New has 20+ unrated",
+ "subject": "Site ranking: AI score calibrated on the user's verdicts, Best weighted 85/15",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
