@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "492aac27ecc6c53bc02914eade69846a03a18711",
- "committed": "2026-12-03",
- "subject": "Music catalog: batch N claims: SOLTA under captain-america-winter-soldier, MONTAGEM DIOSA under man-of-steel, OLYMPUS under kingdom-of-heaven, vintage vuitton under snatch (trending sounds, 16:9 switch-ups)",
+ "commit": "681d859ccf2cf9bb1cd200e86f5222b3d6ed80c6",
+ "committed": "2026-12-07",
+ "subject": "New page backlog + daily new-edit cap: 315 unrated edits (pre-12-02 songs, over 3 per category) moved to a hidden backlog, 33 kept; new edits capped at 10/day while New has 20+ unrated",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

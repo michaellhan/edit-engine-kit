@@ -316,6 +316,9 @@ def maybe_run_remote(argv: list[str], *, module: str | None = None) -> None:
         # A render the user rated is never written over unless asked (exit 65, nothing runs). First: before track()
         # sets EDIT_ENGINE_QUEUE_ID for a job that renders an existing name, and before the upload to the mini
         check(cmd, argv)
+        from .newcap import check as newcap_check
+
+        newcap_check(cmd, argv)  # 10 new edits a day while New has 20+ unrated (exit 66; rerenders exempt)
         from .userrules import refresh
 
         refresh()  # notes marked "for all edits" become rules before the job starts (and ship with src/ to the mini)

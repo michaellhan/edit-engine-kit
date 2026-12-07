@@ -306,6 +306,10 @@ def new(limit: int | None = None) -> None:
     kept = [e for e in old if _reviewed(owner.get(e["id"])) and e["id"] not in on_site
             and (NEW_MEDIA / f"{e['id']}.mp4").exists() and (NEW_MEDIA / f"{e['id']}.jpg").exists()]
     items = [it for it in pendingpage.pending_items(OUTPUT, site_ratings=RATINGS) if not it.rated_here]
+    from . import sitebacklog
+
+    backlog = sitebacklog.ids()  # taken off New so the user has a realistic number to review (sitebacklog.py)
+    items = [it for it in items if _new_id(it.rel) not in backlog]
     picked, ids = [], {e["id"] for e in kept}
     for it in items:
         eid = _new_id(it.rel)
@@ -355,7 +359,8 @@ def new(limit: int | None = None) -> None:
     old_index = json.loads(NEW_INDEX.read_text()) if NEW_INDEX.exists() else {}
     NEW_INDEX.parent.mkdir(parents=True, exist_ok=True)
     NEW_INDEX.write_text(json.dumps({**old_index, **index}, indent=1) + "\n")  # keep old ids: their ratings still count
-    manifest = {"updated": time.strftime("%Y-%m-%d %H:%M"), "unrated_total": len(items), "edits": out}
+    manifest = {"updated": time.strftime("%Y-%m-%d %H:%M"), "unrated_total": len(items), "backlog": len(backlog),
+                "edits": out}
     (GALLERY / "new.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n")
     size = sum(f.stat().st_size for f in NEW_MEDIA.iterdir() if f.suffix in (".mp4", ".jpg"))
     print(f"wrote {GALLERY / 'new.json'}: {len(out) - len(kept)} of {len(items)} unrated renders + {len(kept)} "
