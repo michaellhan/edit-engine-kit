@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "81888bf1a7728ea4bee6a236e4b5f4b27221bce0",
- "committed": "2026-12-07",
- "subject": "Site ranking: AI score calibrated on the user's verdicts, Best weighted 85/15",
+ "commit": "a5ce5361a4e62dd7e131a6625a0ad943247b12eb",
+ "committed": "2026-12-08",
+ "subject": "postcopy: full-quality copies of every site edit in R2 for the page's Post button",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
