@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "91726799b75fef939fea18bdb3f6fbaa1bd0159d",
+ "commit": "bdf3d209ae1bf288b17e6f306fc9b0b60f48d4b0",
  "committed": "2026-12-10",
- "subject": "AUTOPOST.md: auto-detected posts, hourly stats, the new Stats section",
+ "subject": "autopost: each video's views over time (series) and its views against the account median in the stats; 0 followers no longer shows as ?",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
