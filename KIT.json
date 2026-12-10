@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4f720942ab2c9d25fa175b38eecd5cf8e6c65d93",
+ "commit": "c03048f0a6612ea6d27075a94674f67dba44c6ce",
  "committed": "2026-12-10",
- "subject": "Auto-poster: plans posts of love/ok edits to the user's TikTok accounts (one niche each, 1/day), Gemini captions, Thompson over hour and caption style, public stats matched per post teach the next plans; iPhone push via the edits worker; official Content Posting API client for later",
+ "subject": "autopost: a new account with no videos reads as 0 videos, not a crash",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
