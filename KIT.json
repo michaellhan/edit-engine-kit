@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "d0d448c504291fac1ad1c7c8043ba09bb08e7c97",
+ "commit": "33ae916db8205b3c0cb5e47c3ea0a9be61b3ef46",
  "committed": "2026-12-10",
- "subject": "Post app: Post to TikTok opens the share sheet with the video (TikTok opens its editor with it loaded); tiktok:// only opened the feed",
+ "subject": "autopost: posts found on TikTok without tapping Posted (caption + length match, early posts too), due plans watched every 10 min, stats hourly, every account video kept with covers, 24 h growth, follower history, engagement and plain-word notes in the stats",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
