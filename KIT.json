@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "9d1fceab41e94b78b342a4476deb9ed5fb801e9d",
+ "commit": "0654a1e17f46d514082d02fd60cbd7e59e71e32d",
  "committed": "2026-12-10",
- "subject": "Post app: new icon (fanned 9:16 cards with a play mark)",
+ "subject": "autopost: a tapped Posted is checked on TikTok every 10 min; no video 3 h later -> waiting again with a note, a late video re-confirms it; matching pairs best fits first",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
