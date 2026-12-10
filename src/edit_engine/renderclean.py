@@ -1,7 +1,7 @@
 """Move reviewed renders in output/ from this Mac to the Mac mini, and copy one back when something here needs it.
 
 output/ was 28 GB on this MacBook and 1 GB on the mini (2026-12-02); the user: "Yes, move reviewed ones". The user
-watches everything on michael-han.com/edits, whose web copies live in ~/projects/website, so a reviewed render's
+watches everything on michael-han.com/edits, whose web copies live in ~/projects/sites/website, so a reviewed render's
 full-quality file in output/ is only read again for a rerender or a gallery re-encode.
 
 **Moved**: every video under output/ whose identity (size + whole-second mtime, as pendingpage groups copies) is
@@ -16,7 +16,7 @@ would put it back on the New page). Kept here:
 - anything changed in the last QUIET_HOURS (12 h);
 - files under OFFLOAD_MIN_BYTES.
 
-**How**: rsync to the mini's ~/projects/edit-engine/output/<same path> (times kept), then the full SHA-256 of both
+**How**: rsync to the mini's ~/projects/ai/edit-engine/output/<same path> (times kept), then the full SHA-256 of both
 copies must match before the file here is deleted; a file the mini already holds under that path with the same hash
 is not sent again, and one that differs there is left alone on both machines. The mini keeps MINI_FLOOR_GB free.
 Logged to work/offloaded_assets_to_mini.txt (`time TAB mini:projects/edit-engine/output/<rel> TAB bytes`), listed
@@ -98,7 +98,7 @@ def write_note(output: Path, entries: dict[str, dict]) -> None:
     total = sum(e["bytes"] for e in entries.values())
     lines = [f"# Renders moved to the Mac mini ({len(entries)} files, {total / 1e9:.1f} GB)", "",
              "Reviewed renders were moved off this MacBook (renderclean.py, the user 2026-12-02: \"Yes, move reviewed",
-             "ones\"). Each one is on the mini at ~/projects/edit-engine/output/<the same path>. The site keeps its own",
+             "ones\"). Each one is on the mini at ~/projects/ai/edit-engine/output/<the same path>. The site keeps its own",
              "web copies, so nothing changes on michael-han.com/edits. Rerenders, the queue and gallery builds copy a",
              "file back by themselves; by hand:", "",
              "    .venv/bin/python -m edit_engine.renderclean restore output/<path>", "",

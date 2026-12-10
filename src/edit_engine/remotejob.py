@@ -4,7 +4,7 @@ remote.py (2026-11-29, e38de16) moved only the Remotion render and whisper; the 
 orchestration, analysis, ffmpeg prep, vision_matte, Gemini) still filled this 16 GB MacBook: edit-engine was behind
 73 of the memory guard's 82 pauses since Nov 27, up to 11 GB a job. Now the CLI entry points call
 `maybe_run_remote` first; for a command in REMOTE_COMMANDS it runs the whole command in the mini's own checkout
-(~/projects/edit-engine, user michaelhan) under the mini's `heavy`, streaming its output here, then copies results
+(~/projects/ai/edit-engine, user michaelhan) under the mini's `heavy`, streaming its output here, then copies results
 back. When no mini answers or the upload fails it waits for the mini (remote.with_host: a fresh ssh check every 30 s
 for up to EDIT_ENGINE_MINI_WAIT_S, default 10 min) and then exits 75 with the cause; it never falls back to running
 the job here (2026-11-30: that silent path ran a final render and a plan-only here at once, swap 9.5 GB).
@@ -46,8 +46,8 @@ from .config import REPO_ROOT, standalone
 REMOTE_COMMANDS = frozenset({"create", "remake", "story", "stills", "avant", "rerender", "finalize", "make", "demo",
                              "mog", "treatment"})  # mog / treatment: `python -m edit_engine.<name>`
 MINI_REPO = "projects/edit-engine"  # under the mini's home
-MINI_ROOT_ABS = "/Users/michaelhan/projects/edit-engine"
-LOCAL_ROOTS = [str(REPO_ROOT), str(Path.home() / "Desktop" / "projects" / "edit-engine")]
+MINI_ROOT_ABS = "/Users/michaelhan/projects/ai/edit-engine"
+LOCAL_ROOTS = [str(REPO_ROOT), str(Path.home() / "Desktop" / "projects" / "ai" / "edit-engine")]
 UP_CODE = ["src", "remotion", "tools", "pyproject.toml", "requirements.lock", "Makefile", ".env"]
 UP_WORK = ["presets", "feedback", "models", "bin", "anchors"]
 SHARED_ASSETS = ["sfx", "references", "synthetic"]

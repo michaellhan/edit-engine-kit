@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "79529743d6330507fde424c9b6292233fceeac92",
+ "commit": "685880d744caf30bd1d14bc20a5bcd933730d42e",
  "committed": "2026-12-10",
- "subject": "Post app: icon says what it does (a vertical edit, loved, sent off to post), same as the edits web app",
+ "subject": "Update paths for the ~/projects reorganization",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

@@ -1,7 +1,7 @@
 """michael-han.com/edits: the public gallery of the best edits, reviewed daily by the user.
 
 The lineup lives in `site_edits.json` (top 10, ranked, then any number of contestants). `build` makes a
-web copy and a poster for each edit in the website repo (~/projects/website/edits/v/), drops the files of
+web copy and a poster for each edit in the website repo (~/projects/sites/website/edits/v/), drops the files of
 edits no longer listed, and writes edits/edits.json, which the page renders. `pull` reads the user's
 ratings back from the page's worker (www.michael-han.com/edits/api, key in ~/.edits/token) into
 work/feedback/site_edits_ratings.json. See docs/SITE_GALLERY.md for the daily loop.
@@ -39,7 +39,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 LINEUP = Path(__file__).with_name("site_edits.json")
 OUTPUT = ROOT / "output"
-SITE = Path(os.environ.get("EDIT_ENGINE_SITE", Path.home() / "projects" / "website"))
+SITE = Path(os.environ.get("EDIT_ENGINE_SITE", Path.home() / "projects" / "sites" / "website"))
 GALLERY = SITE / "edits"
 MEDIA = GALLERY / "v"
 API = "https://www.michael-han.com/edits/api"

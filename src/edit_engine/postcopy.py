@@ -4,7 +4,7 @@ The user (2026-12-08): "make easy way to download and post like if i see a good 
 immediately post it". The site's web copies are review copies (540x960 at 1.4 Mb/s on New, 720p on Best), too soft
 to post. So each edit listed in edits.json / new.json also gets its full-quality file in the R2 bucket edits-media,
 key edits/post/<id>.mp4, served at www.michael-han.com/edits/post/<id>.mp4 by the edits-media worker
-(~/projects/website/.edits/media). The page's Post button fetches it and hands it to the phone's share sheet
+(~/projects/sites/website/.edits/media). The page's Post button fetches it and hands it to the phone's share sheet
 (TikTok, Instagram, Save Video) with a caption already copied. Not in git: the website repo is 7 GB already.
 
 What goes up, from the render in output/ (a render renderclean moved to the mini is read there, not restored):
