@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "286b62ed8b9f8fc37b46a697265d473a2847bd75",
+ "commit": "d0d448c504291fac1ad1c7c8043ba09bb08e7c97",
  "committed": "2026-12-10",
- "subject": "Post app: simpler icon (a heart on a vertical edit)",
+ "subject": "Post app: Post to TikTok opens the share sheet with the video (TikTok opens its editor with it loaded); tiktok:// only opened the feed",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
