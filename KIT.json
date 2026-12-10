@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "29968b5eab74a298a7b6a88a02432b049cd3f7f5",
+ "commit": "567d50411b96ebcfe92ae55c5540a1b4eb11b1fa",
  "committed": "2026-12-10",
- "subject": "ios/EditsPoster: native SwiftUI Post app for the auto-poster (one tap saves to Photos, copies the caption, opens TikTok; APNs alerts open their post); kit excludes ios/",
+ "subject": "Post app: Past list (posted + skipped) with Didn't post / Undo; autopost.sync follows an undone plan back to waiting",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
