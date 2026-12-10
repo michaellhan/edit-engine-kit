@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "0654a1e17f46d514082d02fd60cbd7e59e71e32d",
+ "commit": "79529743d6330507fde424c9b6292233fceeac92",
  "committed": "2026-12-10",
- "subject": "autopost: a tapped Posted is checked on TikTok every 10 min; no video 3 h later -> waiting again with a note, a late video re-confirms it; matching pairs best fits first",
+ "subject": "Post app: icon says what it does (a vertical edit, loved, sent off to post), same as the edits web app",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
