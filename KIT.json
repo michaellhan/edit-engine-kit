@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "2f9e74fafd8a72a1b3b4eecf3dff4fcd708b16c6",
+ "commit": "29968b5eab74a298a7b6a88a02432b049cd3f7f5",
  "committed": "2026-12-10",
- "subject": "autopost: a catch-all (*) account leaves the niche accounts' categories to them (used only when nothing else is left)",
+ "subject": "ios/EditsPoster: native SwiftUI Post app for the auto-poster (one tap saves to Photos, copies the caption, opens TikTok; APNs alerts open their post); kit excludes ios/",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
