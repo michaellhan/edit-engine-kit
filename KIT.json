@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "c03048f0a6612ea6d27075a94674f67dba44c6ce",
+ "commit": "2f9e74fafd8a72a1b3b4eecf3dff4fcd708b16c6",
  "committed": "2026-12-10",
- "subject": "autopost: a new account with no videos reads as 0 videos, not a crash",
+ "subject": "autopost: a catch-all (*) account leaves the niche accounts' categories to them (used only when nothing else is left)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
