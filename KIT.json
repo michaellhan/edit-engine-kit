@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "54abab1ecd4864435739377fe1bfc59f5d7bffbc",
+ "commit": "9d1fceab41e94b78b342a4476deb9ed5fb801e9d",
  "committed": "2026-12-10",
- "subject": "Post app: app icon",
+ "subject": "Post app: new icon (fanned 9:16 cards with a play mark)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
