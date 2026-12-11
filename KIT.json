@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "07b20f42d43ad572b3ab9942fb45611e49efade7",
+ "commit": "503e72281d73686c52c16de5fb2986ce5c6054c3",
  "committed": "2026-12-11",
- "subject": "autopost: 3 posts a day per account while new (explicit per_day no longer capped at 2), 3.5 h apart; never two versions of one edit",
+ "subject": "autopost: a new account's best edits wait until its profile has 9 videos (ramp); pending plans replanned",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
