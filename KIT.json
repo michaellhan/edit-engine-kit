@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "fcce3166d1bba75e1c18ed8d234cf21bdc1b782d",
+ "commit": "639d9995db92df80fbf83ae98dfda49571f0a6fb",
  "committed": "2026-12-11",
- "subject": "Post app: new CFBundleVersion every build (install.sh) so iOS refreshes the cached icon in notifications",
+ "subject": "Post app: video download keeps going in the background, retries 3 times and says why it failed",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
