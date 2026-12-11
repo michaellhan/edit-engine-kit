@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "639d9995db92df80fbf83ae98dfda49571f0a6fb",
+ "commit": "814908d249f5eba1aa62b542a74255dec771ff2c",
  "committed": "2026-12-11",
- "subject": "Post app: video download keeps going in the background, retries 3 times and says why it failed",
+ "subject": "AUTOPOST.md: a stale notification icon needs an iPhone restart",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
