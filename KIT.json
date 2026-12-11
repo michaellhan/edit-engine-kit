@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "814908d249f5eba1aa62b542a74255dec771ff2c",
+ "commit": "491008fd6d658ad255bc9d0a26bfe60a64e2c19e",
  "committed": "2026-12-11",
- "subject": "AUTOPOST.md: a stale notification icon needs an iPhone restart",
+ "subject": "Post app: less lag (lists sorted once per load, shared date parsers, one redraw per download percent, stats redraw only on new stats, cached off-main thumbnails)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
