@@ -1,6 +1,7 @@
 {
- "_doc": "Categories on michael-han.com/edits (search, category chips, sort by category). sitecats.py scores each edit's title (x3), blurb (x2), id (x1) and AI reviewer summary (x1) against these keywords (whole words, accents ignored) and picks the best; ties go to the earlier category. `ids` pins an edit (or every edit whose id starts with the key) to a category. The page shows the chips in this order.",
+ "_doc": "Categories on michael-han.com/edits (search, category chips, sort by category). sitecats.py scores each edit's title (x3), blurb (x2), id (x1) and AI reviewer summary (x1) against these keywords (whole words, accents ignored) and picks the best; ties go to the earlier category. `id_contains` puts every edit whose id contains the key in that category first (meme.py edits are named <topic>-<sound>-meme-<victim>). `ids` pins an edit (or every edit whose id starts with the key) to a category. The page shows the chips in this order.",
  "categories": [
+  {"id": "meme", "label": "Meme sounds", "keywords": ["meme sound", "meme sounds"]},
   {"id": "anime", "label": "Anime", "keywords": [
    "anime", "manga", "attack on titan", "eren", "levi ackerman", "rumbling", "death note", "light yagami", "l lawliet",
    "jujutsu kaisen", "gojo", "toji", "sukuna", "naruto", "shippuden", "itachi", "hinata", "rock lee", "one piece",
@@ -85,5 +86,6 @@
   "hitchens": "politics",
   "christie": "politics",
   "bentsen": "politics"
- }
+ },
+ "id_contains": {"-meme-": "meme"}
 }

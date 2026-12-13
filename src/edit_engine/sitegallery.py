@@ -94,9 +94,36 @@ def encode(entry: dict, tier: str, src: Path, dest: Path) -> None:
     tmp.replace(dest)
 
 
+POSTER_V = "p2"  # bump when poster picking changes: every poster is made again (and its URL changes)
+
+
+def _frame_score(video: Path, t: float) -> float:
+    """How well one frame reads as a tile: lit (not a black or blown-out flash frame), contrasty and sharp."""
+    import numpy as np
+
+    w, h = 90, 160
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
+                          "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"],
+                         capture_output=True, check=False).stdout
+    if len(raw) < w * h:
+        return -1.0
+    g = np.frombuffer(raw[: w * h], np.uint8).reshape(h, w).astype(np.float32)
+    mean, std = float(g.mean()), float(g.std())
+    lap = np.abs(4 * g[1:-1, 1:-1] - g[:-2, 1:-1] - g[2:, 1:-1] - g[1:-1, :-2] - g[1:-1, 2:]).mean()
+    lit = min(1.0, max(0.0, (mean - 22) / 40)) * min(1.0, max(0.0, (235 - mean) / 40))
+    return lit * (std / 64 + min(1.0, float(lap) / 18))
+
+
+def best_poster_time(video: Path, duration: float) -> float:
+    """The clearest of 9 frames over 20-80% of the edit (a fixed 40% often landed on a black or flash frame and the
+    tile showed an empty box); ties lean to 40%."""
+    times = [duration * (0.2 + 0.075 * k) for k in range(9)]
+    return max(times, key=lambda t: _frame_score(video, t) - 0.02 * abs(t / max(duration, 0.1) - 0.4))
+
+
 def poster(entry: dict, tier: str, video: Path, dest: Path, duration: float) -> None:
     t = entry.get("poster")
-    t = min(float(t), duration - 0.1) if t is not None else duration * 0.4
+    t = min(float(t), duration - 0.1) if t is not None else best_poster_time(video, duration)
     subprocess.run(
         ["ffmpeg", "-y", "-v", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-q:v", "4", str(dest)],
         check=True,
@@ -210,12 +237,12 @@ def build(top_only: bool = False) -> None:
             state[e["id"]] = fp
             state_path.write_text(json.dumps(state, indent=1))
         dur = _probe_duration(video)
-        if state.get(e["id"] + ":poster") != fp or not still.exists():
+        if state.get(e["id"] + ":poster") != fp + POSTER_V or not still.exists():
             poster(e, tier, video, still, dur)
-            state[e["id"] + ":poster"] = fp
+            state[e["id"] + ":poster"] = fp + POSTER_V
         items.append({
             "id": e["id"], "tier": tier, "title": e["title"], "blurb": e.get("blurb", ""), "song": e.get("song", ""),
-            "seconds": round(dur, 1), "video": f"v/{video.name}?{fp[:8]}", "poster": f"v/{still.name}?{fp[:8]}",
+            "seconds": round(dur, 1), "video": f"v/{video.name}?{fp[:8]}", "poster": f"v/{still.name}?{fp[:8]}{POSTER_V}",
             "made_at": _made_at(render_time(src)), "band": detect_band(video),
         })
     listed = {e["id"] for e in data["top"] + data.get("contestants", [])}
@@ -330,8 +357,11 @@ def new(limit: int | None = None) -> None:
         if state.get(eid) != fp or not video.exists() or not still.exists():
             print(f"[{n:2}] encode {eid}  <- {it.rel}", flush=True)
             encode_new(it.path, video, landscape=bool(it.width and it.height and it.width > it.height))
-            poster({}, "contestant", video, still, _probe_duration(video))
             state[eid] = fp
+            state_path.write_text(json.dumps(state, indent=1))
+        if state.get(eid + ":poster") != fp + POSTER_V or not still.exists():
+            poster({}, "contestant", video, still, _probe_duration(video))
+            state[eid + ":poster"] = fp + POSTER_V
             state_path.write_text(json.dumps(state, indent=1))
         title = it.topic or _pretty(it.path.stem)
         blurb = it.title if it.title and it.title != title else ""
@@ -341,7 +371,7 @@ def new(limit: int | None = None) -> None:
         out.append({"id": eid, "tier": "new", "title": title, "blurb": blurb, "song": it.song, "made": when,
                     "made_at": made_at, "band": detect_band(video), **({"landscape": True} if landscape else {}),
                     "seconds": round(it.seconds or _probe_duration(video), 1),
-                    "video": f"v/new/{video.name}?{fp[:8]}", "poster": f"v/new/{still.name}?{fp[:8]}"})
+                    "video": f"v/new/{video.name}?{fp[:8]}", "poster": f"v/new/{still.name}?{fp[:8]}{POSTER_V}"})
         index[eid] = it.rel
     keep = {f"{eid}.{x}" for eid in ids for x in ("mp4", "jpg")}
     for f in NEW_MEDIA.iterdir():

@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "25671cbcfd09cc636d99c90df8abd7629f9ef177",
+ "commit": "791539ec5f89e065479597a21f04894cc7bdc133",
  "committed": "2026-12-13",
- "subject": "meme: a meme sound re-captioned for any topic (tempest3.xpp format)",
+ "subject": "site: Meme sounds category (id_contains '-meme-'), posters from the clearest of 9 frames",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

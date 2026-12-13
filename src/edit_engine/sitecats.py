@@ -39,7 +39,8 @@ def taxonomy() -> dict:
         words = [norm(k).strip() for k in c["keywords"]]
         cats.append({"id": c["id"], "label": c["label"],
                      "re": re.compile(r" (?:" + "|".join(sorted(map(re.escape, words), key=len, reverse=True)) + r") ")})
-    return {"cats": cats, "fallback": data.get("fallback", cats[-1]["id"]), "ids": data.get("ids", {})}
+    return {"cats": cats, "fallback": data.get("fallback", cats[-1]["id"]), "ids": data.get("ids", {}),
+            "contains": data.get("id_contains", {})}
 
 
 def labels() -> list[dict]:
@@ -59,6 +60,9 @@ def _hits(rx: re.Pattern, text: str) -> int:
 def category(entry: dict, summary: str = "") -> str:
     tx = taxonomy()
     eid = entry.get("id", "")
+    for key, cat in tx["contains"].items():  # a format named in the id (meme.py: <topic>-<sound>-meme-<victim>)
+        if key in eid:
+            return cat
     for key in sorted(tx["ids"], key=len, reverse=True):
         if eid == key or eid.startswith(key + "-"):
             return tx["ids"][key]
