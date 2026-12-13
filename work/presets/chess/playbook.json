@@ -1,214 +1,179 @@
 {
  "style": "chess",
- "essence": "Chess edits turn a quiet intellectual game into high-status drama, aura, or dark comedy by pairing an unmistakable narrative hook (a cold grandmaster quote, a timely tournament storyline, a creator stat reveal, or a critical blunder) with a sharp two-gear tonal flip on the beat drop. Whether highlighting human legends like Magnus Carlsen, Hikaru Nakamura, and Bobby Fischer or transforming a 2D chessboard into anime-style tactical warfare, the best performers combine crystal-clear premise clarity during the setup with crisp, beat-locked visual payoff and stark low-saturation contrast during the drop.",
+ "essence": "Chess edits transform a quiet, cerebral board game into high-stakes anime or combat-sports drama. They pair sharp narrative tension—grandmaster interview flexes, rivalries, devastating blunders, or tactical sacrifices—with heavy phonk, trap, or slowed cinematic drops, high-contrast monochrome grading, and beat-synced montages of board receipts, brilliant move badges, and player aura.",
  "hook_patterns": [
-  "Clear current-events or rivalry headline cold open: open immediately on a talking head, news clip, or creator monologue stating a concrete chess feat, comeback, or scandal with synced captions (7711428497234873633, TikTok_7704730043586465046).",
-  "Recognizable dialogue or cold-quote setup: start directly on a deadpan interview exchange or third-party legend praise that builds toward an ironic or ruthless punchline aligned with the drop (https_www_tiktok_com_t_ZPNyoMJcQ_, Youtube_OA2-F_pJYtg, TikTok_7710335168078171424, Youtube_S-wnrfFvpyU, Youtube_fqVltcf0I7g).",
-  "Documentary voiceover over visual contrast: pair an authoritative quote framing chess as warfare or genius over gritty athletic training or dark wake-up footage with bold center captions (TikTok_7223708678145281281, Youtube_HLtbeif0TJs).",
-  "Timed feat or viral reaction premise: show raw broadcast footage of a famous blunder, table slam, or instant calculation with a bold opening title or ticking stopwatch that withholds the punchline until the drop (TikTok_7694320633966087457, TikTok_7695182387298192673).",
-  "Matchup or tactical board mystery: open on a grandmaster vs. grandmaster ELO matchup card or a tight tilted board shot flashing an immediate check or blunder badge to promise an imminent brilliant sacrifice (TikTok_7555136429790170369, TikTok_7570561795631484168, TikTok_7642863340858969345, TikTok_7606112568582720788).",
-  "Self-deprecating meme caption over instant drop: place a relatable beginner ELO joke over an immediate stutter-drop grandmaster stare to bait instant reposts (TikTok_7711782850517044488)."
+  "Shocking or ultra-confident quote cold open: start immediately on an iconic GM interview line (e.g. Fischer's 'break his ego', Magnus's 'I am the best') or documentary VO ('benchmark for genius') with word-synced captions.",
+  "Fake-interview / trash-talk meme setup: open with a boxed question in the first frame over a thinking player, then deliver a profane or savage punchline aimed at a rival.",
+  "Bait-and-switch meme to dead silence: open with a recognizable meme clip for 1-2s, cut the audio dead to a black screen with a glowing quote, then explode into the drop.",
+  "Tactical premise / text question hook: frame a Chess.com board or tilted 2.5D board with a bold title promise ('EPIC COMEBACK', 'BRILLIANT MOVES THAT DESTROY YOUR OPPONENT'S QUEEN') or a red blunder ('??') in the first 3 seconds.",
+  "Reaction timer hook: hold a wide tournament shot and overlay a ticking millisecond stopwatch to quantify how fast a grandmaster spots a winning or losing position.",
+  "Matchup hero card: open with a split-screen player face-off (portraits, ELO ratings, tournament year) over an angled chessboard before zooming into the game."
  ],
  "arcs": [
-  "Quote/News Hook -> Beat-Locked Aura Drop (best all-around user-aligned structure): hook (soundbite, music duck) -> quote/build (soundbite, music duck swelling) -> drop (4 to 8 bars, music play, 1-beat/2-beat cuts) -> crisp loopable ending (7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, TikTok_7710335168078171424, TikTok_7704730043586465046).",
-  "Atmospheric Contrast Build -> Cinematic Flow Drop: hook (2 to 4 beats dark setup, music play filtered) -> quote/build (4 to 8 bars VO + kinetic captions, music duck) -> riser bridge (2 beats) -> drop (4 to 8 bars warm/monochrome hero montage, music play) -> hero hold ending (TikTok_7223708678145281281, Youtube_HLtbeif0TJs).",
-  "Split-Quote Double-Drop Bookend: hook/quote part 1 (soundbite, music duck -> silent on punchline) -> drop 1 (4 bars rapid 1-beat montage, music play) -> candid breather/quote 2 (soundbite, music duck) -> drop 2 (4 bars escalated montage, music play) -> callback closing quote or crowning hold (Youtube_S-wnrfFvpyU, Youtube_OA2-F_pJYtg).",
-  "Tactical Sacrifice Story (Board/ChessFX): hook (matchup title or calm board setup, music play) -> build (blunder zoom/color drain, music play) -> drop (brilliant sacrifice impact, music play) -> payoff (king hunt / beat-pulsed glow climax) -> final checkmate or flash-out (TikTok_7555136429790170369, TikTok_7570561795631484168, TikTok_7606112568582720788, TikTok_7642863340858969345).",
-  "Viral Reaction Setup -> Freeze-Frame Drop: hook/build (2 to 4 bars continuous broadcast footage + punch_in zoom, music play) -> drop (2 to 4 bars desaturated freeze frame with impact punchline text, music play) -> abrupt cut (TikTok_7694320633966087457, TikTok_7695182387298192673)."
+  "quote (soundbite, music duck) -> build (punchline + riser) -> drop (rapid beat-synced aura/match montage) -> ending (hard cut to black or return-to-interview mic drop)",
+  "hook (meme bait, music play) -> quote (silent black screen text card) -> drop (white-flash rapid montage) -> ending (desaturated fade out)",
+  "hook (blunder setup / title) -> build (brilliant sacrifice '!!' + shockwaves) -> drop (king-hunt strobe montage) -> payoff (checkmate laser/execution) -> ending (flash to black)",
+  "hook (fake interview question) -> build (progressive red threshold on rival) -> drop (scorecard/board receipts 1-0, 2-0, 3-1 + laughing/walk-in montage) -> ending (loop cutback to board)",
+  "quote (text-over-music storytelling, no voice) -> build (archival struggle/tension) -> drop (payoff line lands on beat entry into 140 BPM highlight montage) -> ending (fade to black)",
+  "hook (swagger/cocky pre-match or showboating long take) -> payoff (single hard cut to devastating blunder/knockout, minimal VFX)"
  ],
  "audio": [
-  "Track genres split cleanly by mood: mid-tempo house/R&B-pop remixes (101 to 124 BPM) for sleek prestige/comeback edits (7711428497234873633, TikTok_7223708678145281281, Youtube_HLtbeif0TJs, Youtube_S-wnrfFvpyU); sped-up electronic/indie-rock or slowed/clipped Brazilian phonk (130 to 158 BPM, or 84/172 BPM half/double-time) for ruthless aura, meme, and tactical board drops (https_www_tiktok_com_t_ZPNyoMJcQ_, TikTok_7570561795631484168, TikTok_7606112568582720788, TikTok_7704730043586465046, Youtube_OA2-F_pJYtg); orchestral ballad ('Skyfall') for mythic revenge narratives (TikTok_7642863340858969345).",
-  "During spoken hooks and builds, keep music continuous on music: duck (low-pass filtered or mixed low) so every word stays crisp, then jump cleanly to full-volume music: play right on the final syllable of the punchline or stat climax.",
-  "Use a brief 1 to 2 second music: silent dropout right before a cold punchline ('I am the best', 'There is no going back') to maximize dynamic contrast when the bass drop slams back in (Youtube_S-wnrfFvpyU, Youtube_fqVltcf0I7g, TikTok_7711782850517044488).",
-  "Keep SFX purposeful and uncluttered: dialogue-to-drop edits often use zero extra SFX and let the track's own drop carry the hit (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, Youtube_OA2-F_pJYtg), whereas VFX and tactical board edits layer tactile click SFX on piece moves/UI clicks, whoosh on fast blurs, riser/glitch into the drop, and impact or subDrop/boom on brilliant sacrifices (TikTok_7223708678145281281, TikTok_7555136429790170369, TikTok_7570561795631484168, TikTok_7606112568582720788, TikTok_7704730043586465046).",
-  "Never let original noisy broadcast commentary fight a phonk or electronic drop; mute raw room audio completely once the montage starts unless using a deliberate ducked livestream breather (Youtube_S-wnrfFvpyU)."
+  "Primary music: drift phonk, Brazilian phonk, bass-boosted trap/UK drill (73-145 BPM) for aura, rivalry, and tactical drops; slowed+reverb orchestral pop ballads (e.g. 'Skyfall', melancholic trap) for tragic legends like Fischer or emotional sacrifices.",
+  "Music ducking & silence: set music to 'duck' under interviews, documentary VO, or streamer commentary, or 'silent' for a 1-6s tension gap right before the drop, then jump straight to the drop bar on the final word of the punchline.",
+  "Tactical SFX: layer crisp chess piece slide/capture 'click' SFX, high-frequency chimes on brilliant moves ('!!'), 'riser' sweeps into the drop, 'subDrop' or 'boom' impacts on sacrifices/checks, and 'glitch' crackles on digital transitions.",
+  "Vocal chops & commentary: use pitched phonk vocal chops to drive rhythmic board moves, or inject iconic hype commentary ('SACRIFICES THE ROOK!') right on the drop transition."
  ],
  "techniques": [
   {
-   "name": "Dialogue-to-Drop Precision Alignment",
-   "recipe": "Structure moment 'hook'/'quote' with length 'soundbite' and music: duck, running clean word-synced text preset 'caption' throughout speech. Time the last_word of the punchline or headline to land on the exact bar boundary where moment 'drop' begins with music: play (jumping straight to the drop bar if needed), hard transition 'cut' or 'flash', and zero captions during 'drop'.",
-   "when": "Opening act of any quote, current-events, or storytelling chess edit.",
-   "why": "Combines a crystal-clear narrative hook with maximum rhythmic payoff on the drop while clearing visual clutter once the montage starts.",
+   "name": "Sentence-End Beat Drop",
+   "recipe": "Moment 'quote' (length 'soundbite', music 'duck') holding a medium shot or punch_in on the speaker with 'caption' text; add 'riser' sfx at 'last_word'. On the exact frame after the final word, cut to moment 'drop' (music 'play' jumping to the drop bar) with 'flash' or 'cut' transition and 'subDrop' sfx.",
+   "when": "Transitioning from an interview flex, press conference bar, or documentary VO into the highlight montage.",
+   "why": "Maximizes psychological contrast between calm verbal confidence and explosive visual proof.",
    "seen_in": [
-    "https_www_tiktok_com_t_ZPNyoMJcQ_",
-    "7711428497234873633",
-    "Youtube_OA2-F_pJYtg",
+    "TikTok_7223708678145281281",
     "TikTok_7704730043586465046",
-    "TikTok_7223708678145281281"
-   ]
-  },
-  {
-   "name": "1-Beat and 2-Beat Hard-Cut Alternation",
-   "recipe": "In moment 'drop' (music: play), sequence shots using clean transition 'cut' with zero shake, alternating shot lengths of 1 beat and 2 beats (for example 1, 2, 1, 2, 1, 1, 2, 2 beats) locked squarely onto musical beats, intercutting contrasting media (live OTB footage, archival portraits, stats/maps, or board close-ups) in layout 'fill'.",
-   "when": "Primary montage body of fast 101 to 158 BPM edits.",
-   "why": "Delivers tight on-beat rhythm without robotic monotony or dizzying camera shake, letting each image stay readable even at 0.4s to 0.8s.",
-   "seen_in": [
-    "https_www_tiktok_com_t_ZPNyoMJcQ_",
-    "7711428497234873633",
-    "Youtube_S-wnrfFvpyU",
     "Youtube_OA2-F_pJYtg",
-    "TikTok_7710335168078171424"
-   ]
-  },
-  {
-   "name": "Pre-Drop Silence Gap",
-   "recipe": "Create a short 2 to 4 beat 'quote' or 'build' moment right before 'drop' with music: silent and a tighter shot (move 'punch_in' or hard 'cut' to close-up) while the speaker delivers the cocky or ominous punchline; trigger moment 'drop' with music: play (jumping to the drop) on last_word with optional sfx 'boom' or 'subDrop' at start.",
-   "when": "Right before the main chorus or bass drop when an interview clip contains a standout deadpan line.",
-   "why": "Creates an instant vacuum of tension that makes the bass drop feel explosive without relying on heavy VFX.",
-   "seen_in": [
     "Youtube_S-wnrfFvpyU",
-    "Youtube_fqVltcf0I7g",
-    "TikTok_7711782850517044488"
+    "https_www_tiktok_com_t_ZPNmqaMc6_",
+    "https_www_tiktok_com_t_ZTP71TYke_"
    ]
   },
   {
-   "name": "Flash-or-Glitch Drop Bridge",
-   "recipe": "At the end of moment 'build' (final 1 to 2 beats), layer sfx 'riser' or 'glitch' at end, optionally paired with effect 'glitch' or 'rgb_split' on the final build shot, then enter moment 'drop' (music: play) via transition 'flash' or 'glitch' with effect 'flash' and sfx 'impact' or 'subDrop' at start.",
-   "when": "Bridging bright broadcast/talking-head or cold desaturated build footage into a dark, high-contrast drop montage.",
-   "why": "Masks jarring lighting or aspect transitions between raw setup footage and graded hero shots while physically accentuating the downbeat.",
+   "name": "Dead Silence Tension Gap (Black Breath)",
+   "recipe": "After a 1-2s 'hook' moment, insert a 'quote' moment (2-6s, music 'silent') on pure black with centered 'impact' or 'title' text (serif or glowing sans-serif). Cut dead out of the intro audio, let the quote breathe, then launch moment 'drop' with a 'flash' transition and 'boom' sfx.",
+   "when": "Bait-and-switch meme intros or existential quote edits before a heavy phonk/drill drop.",
+   "why": "Sensory deprivation forces total focus on the line and makes the incoming bass drop hit twice as hard.",
    "seen_in": [
-    "7711428497234873633",
+    "https_www_tiktok_com_t_ZPNm43Q7u_",
+    "https_www_tiktok_com_t_ZPNmgFCa4_"
+   ]
+  },
+  {
+   "name": "White Blow-Out & Negative Strobe Flashes",
+   "recipe": "In moment 'drop', cut shots on every 0.5 to 1 beat (0.4-0.65s) using 'flash' transitions and 'strobe' or 'flash' effects at 'each_cut', paired with 'impact' sfx on downbeats. Alternate normal high-contrast B&W frames with inverted/negative flash frames on peak snare hits.",
+   "when": "High-energy phonk/rage drops showcasing GM dominance, rapid tactical checkmates, or rivalry roasts.",
+   "why": "Masks aggressive jump cuts and delivers intense percussive dopamine synced to distorted 808s.",
+   "seen_in": [
     "TikTok_7223708678145281281",
+    "TikTok_7561015127542189328",
+    "https_www_tiktok_com_t_ZTP7NdfBm_",
+    "https_www_tiktok_com_t_ZTP7NopjV_",
+    "https_www_tiktok_com_t_ZPNm43Q7u_",
+    "https_www_tiktok_com_t_ZPFL4RnLw_"
+   ]
+  },
+  {
+   "name": "Monochrome Drop Reveal",
+   "recipe": "Keep moment 'hook' and 'quote' in natural broadcast color. On the first beat of moment 'drop', hard 'cut' into a heavily desaturated monochrome grade (crushed blacks, heavy vignette) using 'slow' or 'ramp_in' speed presets on hero shots.",
+   "when": "Moving from a real-world tournament setup, injury/blunder, or streamer talking head into a mythic highlight showcase.",
+   "why": "Visually separates ordinary reality from the stylized, legendary persona of the player.",
+   "seen_in": [
+    "TikTok_7694320633966087457",
+    "TikTok_7704730043586465046",
+    "TikTok_7707062194336271638",
+    "https_www_tiktok_com_t_ZPNPshXKW_"
+   ]
+  },
+  {
+   "name": "Color-Coded Word-Synced Punchline Captions",
+   "recipe": "Use 'caption' or 'kinetic' text preset synced word-by-word to the 'quote' soundbite. Color-code speakers (e.g., yellow for interviewer, white for subject) and switch key punchline words to bold crimson red; optionally apply a 'zoom_punch' or progressive red/black threshold grade on the target during the roast.",
+   "when": "Press conferences, multi-speaker interviews, or fake-interview rivalry memes.",
+   "why": "Makes rapid dialogue instantly readable on mute and telegraphs the exact emotional punchline.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNmqaMc6_",
+    "https_www_tiktok_com_t_ZPFL4RnLw_",
+    "TikTok_7694320633966087457"
+   ]
+  },
+  {
+   "name": "Board Receipts & UI Badge Sync",
+   "recipe": "In moment 'build' or early 'drop', cut between 2D/2.5D chessboard positions (0.45-1.5s per shot) using 'punch_in' moves on the active piece. Trigger 'click' sfx and 'zoom_punch' + 'shake' effects on brilliant ('!!') sacrifices, blunders ('??'), or ticking match scores (1-0, 2-0, 3-1).",
+   "when": "Backing up trash talk with match scores or dramatizing a tactical queen sacrifice and king hunt.",
+   "why": "Gamifies the board with instantly recognizable Chess.com dopamine cues and grounds hype in factual dominance.",
+   "seen_in": [
+    "TikTok_7550627915122117909",
     "TikTok_7555136429790170369",
+    "TikTok_7561015127542189328",
     "TikTok_7570561795631484168",
-    "TikTok_7704730043586465046"
+    "TikTok_7606112568582720788",
+    "https_www_tiktok_com_t_ZPFL4RnLw_"
    ]
   },
   {
-   "name": "Desaturated Freeze-Frame Punchline",
-   "recipe": "In moment 'build' (2 to 4 bars, music: play), hold raw broadcast action in layout 'fill' with speed 'normal' and a smooth move 'push_in' on the subject's reaction; on the drop downbeat, hard 'cut' into moment 'payoff' using speed 'freeze' for 4 to 8 beats with a stark monochrome grade and bold center text preset 'impact' at start.",
-   "when": "Short viral reaction, blunder, or timed-feat clips (10s to 20s) or repetitive compilation loops.",
-   "why": "Turns a subtle 1-second real-life expression or handshake into an immediately legible, high-dopamine punchline even on mute.",
-   "seen_in": [
-    "TikTok_7694320633966087457",
-    "TikTok_7695182387298192673"
-   ]
-  },
-  {
-   "name": "Center-Locked Kinetic or Typewriter Quote Build",
-   "recipe": "Across moment 'build' (music: duck under authoritative VO), cut B-roll every 2 to 4 beats while displaying text preset 'kinetic' (single word-synced punch-ons) or 'typewriter' (clause-by-clause center reveals) anchored center-frame, clearing all text cleanly on last_word before moment 'drop'.",
-   "when": "Voiceover-driven builds over moody training, archival, or chess B-roll where no speaker is on camera.",
-   "why": "Locks the viewer's gaze to center screen through darker moving shots and keeps the conceptual hook engaging for sound-off viewers.",
+   "name": "Whip-Blur & Glitch Montage Cuts",
+   "recipe": "During moment 'drop', link archival stills, portrait close-ups, and match clips on 1-beat intervals using 'whip' or 'glitch' transitions with 'rgb_split' and 'shake' effects at 'each_cut' plus subtle 'whoosh' or 'glitch' sfx.",
+   "when": "Rapid-fire biographical montages (Fischer, Magnus, Hikaru) or static archival photos that need kinetic energy.",
+   "why": "Keeps static photographs and tournament broadcast angles feeling fluid, aggressive, and modern.",
    "seen_in": [
     "TikTok_7223708678145281281",
-    "Youtube_HLtbeif0TJs",
-    "7711428497234873633",
-    "TikTok_7704730043586465046"
-   ]
-  },
-  {
-   "name": "Mid-Shot Punch-In Reaction Zoom",
-   "recipe": "Inside a continuous wide tournament or board shot during moment 'build' (music: play or duck), trigger move 'punch_in' (or a 1 to 2 beat cutaway close-up shot before cutting back wide) to isolate the player's eyes or the blundered square right before the drop, optionally adding subtle effect 'shake' on a blunder tension hold.",
-   "when": "Wide 2-player broadcast shots or full-board tactical setups where small faces or key squares are hard to read on mobile.",
-   "why": "Guides attention directly to subtle facial micro-expressions or critical squares without breaking narrative continuity.",
-   "seen_in": [
-    "TikTok_7694320633966087457",
-    "TikTok_7695182387298192673",
-    "TikTok_7555136429790170369",
-    "Youtube_fqVltcf0I7g"
-   ]
-  },
-  {
-   "name": "Whip-Blur Montage for Archival and Macro Shots",
-   "recipe": "In moment 'drop' (music: play), pace still photos or macro chessboard sweeps at 1 to 2 beats per shot using speed 'ramp_in'/'ramp_out' or 'normal' connected by transition 'whip' or 'blur' with subtle sfx 'whoosh' at each_cut and zero heavy shake.",
-   "when": "Editing static historical chess photographs (Fischer, Kasparov) or smooth commercial B-roll sweeps of chess pieces.",
-   "why": "Injects kinetic forward flow into static archival material while maintaining a sleek, cinematic tone instead of jittery chaos.",
-   "seen_in": [
+    "TikTok_7444968989073165576",
+    "TikTok_7704730043586465046",
     "Youtube_OA2-F_pJYtg",
-    "TikTok_7710335168078171424",
-    "TikTok_7223708678145281281",
+    "Youtube_S-wnrfFvpyU",
+    "https_www_tiktok_com_t_ZPFL4RnLw_"
+   ]
+  },
+  {
+   "name": "Aura Establishing Buffer Shot",
+   "recipe": "On the first 2-4 beats of moment 'drop' (0.7-1.2s), hold a single confident walk-in, stare, or podium shot with 'slow' speed and 'push_in' move before accelerating into rapid 0.4-0.6s action cuts.",
+   "when": "Immediately after a long dialogue/press conference setup to bridge into fast gameplay or match highlights.",
+   "why": "Anchors the player's swagger and gives the viewer a brief visual breath before high-speed cutting.",
+   "seen_in": [
+    "https_www_tiktok_com_t_ZPNmqaMc6_",
+    "TikTok_7707062194336271638",
     "Youtube_HLtbeif0TJs"
    ]
   },
   {
-   "name": "Slow-Mo Prestige Anchor Inside Rapid Drop",
-   "recipe": "Break up a run of rapid 1-beat shots in moment 'drop' (music: play) by inserting a 2 to 4 beat hero shot (hand tapping DGT clock, cuffed hands, rim-lit stare, or triumphant queen capture) with speed 'slow' or 'ramp_out' and move 'drift' or 'push_in', then snap back to 1-beat cuts.",
-   "when": "Midway through or closing out a high-speed montage drop.",
-   "why": "Prevents viewer fatigue, lets iconic aura details breathe, and makes the surrounding rapid cuts feel even faster by contrast.",
+   "name": "Minimalist Two-Shot / Long-Take Contrast",
+   "recipe": "Use only 1-2 long shots ('normal' speed, 'cut' transition, no flash/shake effects) contrasting a playful/cocky setup with a devastating blunder or knockout, letting the music track ('play') and a static top 'title' caption carry the whole narrative.",
+   "when": "When the raw tournament footage or blunder reaction is already hilarious or dramatic enough on its own.",
+   "why": "Preserves real-time tension and authenticity without distracting VFX.",
    "seen_in": [
-    "Youtube_S-wnrfFvpyU",
-    "Youtube_HLtbeif0TJs",
-    "https_www_tiktok_com_t_ZPNyoMJcQ_",
-    "TikTok_7606112568582720788"
-   ]
-  },
-  {
-   "name": "Sub-Second Stat and Proof Flashes",
-   "recipe": "Inside moment 'drop' or 'payoff' (music: play), drop 1 to 4 crisp visual proof shots (Elo rating tables, win-streak screens, leaderboards, or peak-dominance graphs) for just 1 beat each via transition 'cut' or 'whip' with optional sfx 'click' or 'whoosh' at start.",
-   "when": "Mid-to-late drop in legacy, streak, or GOAT-argument edits.",
-   "why": "Supplies undeniable factual authority in a split second and drives pauses and rewatches from viewers trying to read the numbers.",
-   "seen_in": [
-    "TikTok_7710335168078171424",
-    "TikTok_7704730043586465046",
-    "https_www_tiktok_com_t_ZPNyoMJcQ_"
-   ]
-  },
-  {
-   "name": "Beat-Locked Zoom-Punch Climax Pulses",
-   "recipe": "For the final 2 to 4 bars of moment 'payoff' (music: play), lock cuts or pulses to every 1 beat on a key brilliant move or staredown shot using speed 'velocity_hit', effect 'zoom_punch' (and selective 'rgb_split' or light 'shake') at each_cut, plus sfx 'impact' on the first downbeat.",
-   "when": "Final chorus climax of tactical board edits or high-energy phonk aura drops.",
-   "why": "Escalates rhythmic energy into an addictive final peak that makes a single winning move or stare feel monumental.",
-   "seen_in": [
-    "TikTok_7555136429790170369",
-    "TikTok_7606112568582720788",
-    "TikTok_7704730043586465046",
-    "TikTok_7642863340858969345"
-   ]
-  },
-  {
-   "name": "Two-Act Breather or Split-Quote Callback",
-   "recipe": "After moment 'drop' 1 (4 bars, music: play), insert a 2 to 4 bar 'quote' or 'breakdown' moment with music: duck featuring a candid livestream joke or second escalating interview line, then trigger 'drop' 2 (music: play) before closing on moment 'ending' with the final clause of the original opening quote.",
-   "when": "Longer 30s to 60s grandmaster profile edits where a single drop would burn out too early.",
-   "why": "Resets ear fatigue, adds human humor or biographical depth, and creates a rewarding narrative loop that boosts completion rate.",
-   "seen_in": [
-    "Youtube_S-wnrfFvpyU",
-    "Youtube_OA2-F_pJYtg"
+    "https_www_tiktok_com_t_ZPNPTtWbo_",
+    "https_www_tiktok_com_t_ZPNmqFjRQ_"
    ]
   }
  ],
  "typography": [
-  "During spoken hooks and setups, use high-legibility word-synced 'caption' text (bold white sans-serif with crisp black stroke or tight solid black pill/box) anchored at bottom-center or top-center clear of faces, then remove captions completely on the drop downbeat so rapid visuals stay uncluttered (7711428497234873633, https_www_tiktok_com_t_ZPNyoMJcQ_, TikTok_7704730043586465046).",
-  "For narrator voiceovers over B-roll, use bold wide-extended all-caps 'kinetic' single words or tall condensed 'typewriter' clauses dead-centered with subtle shadow to hold eye-line across dark shots (TikTok_7223708678145281281, Youtube_HLtbeif0TJs).",
-  "For viral freeze-frame punchlines and opening listicle/matchup hooks, use heavy condensed all-caps 'impact' or 'title' text pairing pure white with one high-contrast accent color—crimson red for threats/punchlines/names or glowing cyan for tournament titles and brilliant moves (TikTok_7694320633966087457, TikTok_7695182387298192673, TikTok_7555136429790170369).",
-  "In pure tactical/ChessFX board edits and dark archival tributes, keep text_share near 0% and let iconic Chess.com move badges ('!!', '!', '??', green star) or visual contrast do the storytelling (TikTok_7570561795631484168, TikTok_7606112568582720788, TikTok_7642863340858969345, Youtube_OA2-F_pJYtg).",
-  "Always proofread every word in 'caption', 'title', and 'impact' overlays—several otherwise strong references suffer from amateur typos."
+  "Word-synced 'caption' preset: bold geometric sans-serif (Montserrat/Impact/Futura style), white with black drop shadow or black bar box, centered or lower-third, popping 1-3 words at a time.",
+  "Color-coded emphasis: highlight key words, numbers, or punchlines in bright crimson red (e.g. '2.13 SECONDS', '3 TIMES', 'GENIUS') or yellow/white to separate speakers.",
+  "Existential / story quotes: all-caps classic serif (Garamond/Times style) in crisp white on pure black, or clean italicized white serif with quotation marks along the lower third.",
+  "Minimal board overlays: keep gameplay free of long sentences; rely on Chess.com UI glyphs ('!!', '??', '!') and concise 1-line opening 'title' hooks."
  ],
  "look": [
-  "Full-bleed vertical or square framing (layout 'fill', letterbox 0.0 in 14 of 16 references) dominates mobile feeds; use 'fit_blur' rather than distorting aspect ratios when source footage is too wide to crop cleanly.",
-  "Strongly desaturated monochrome or near-monochrome base (measured saturation 0.00 to 0.11 across 14 of 16 references) paired with dark, low-key crushed shadows (measured luma 0.18 to 0.42 in most edits) and moderate-to-heavy radial vignetting (0.32 to 0.91 in atmospheric and board edits).",
-  "Use deliberate Act-1 to Act-2 visual state flips at the drop: bright raw studio/broadcast footage flipping to crushed high-contrast monochrome or dark neon-accented lighting (7711428497234873633, TikTok_7704730043586465046, Youtube_S-wnrfFvpyU, TikTok_7694320633966087457), or cold steel-cyan training footage flipping to warm tungsten amber at the chessboard (TikTok_7223708678145281281, Youtube_HLtbeif0TJs).",
-  "Selective neon color isolation on dark monochrome bases gives instant chess readability: electric cyan for brilliant moves ('!!'), crimson red for checks/blunders/threats, emerald green for winning/best moves, or signature brand/subject accent hues (TikTok_7555136429790170369, TikTok_7570561795631484168, TikTok_7606112568582720788, TikTok_7642863340858969345).",
-  "Restrained effects beat constant jitter: keep shake_rate low or zero (0.0 to 0.07 in 15 of 16 edits), reserving 'rgb_split', 'flash', and highlight bloom strictly for drop entries, brilliant captures, and climax accents."
+  "Heavily desaturated / near-monochrome grade (measured saturation 0.01-0.08) with crushed blacks, high micro-contrast, and strong dark vignettes (0.3-0.75) for aura and sigma edits.",
+  "Selective neon accents on monochrome boards: electric cyan/emerald green for brilliant moves and knight paths, crimson red for blunders, checks, and rival roasts.",
+  "Aspect ratio flexibility: use 9:16 'fill' or 4:5 (1080x1350) for vertical board/mobile dominance, 1:1 square for punchy meme roasts, or crisp 16:9 horizontal for high-cinema widescreen edits.",
+  "Texture & polish: subtle film grain, CRT scanlines, or dust/bokeh particles over 2.5D tilted boards to break flat digital monotony."
  ],
  "pacing": [
-  "Short punchy aura, meme, and current-events edits typically run 12s to 26s; narrative profiles, tactical king-hunt stories, and multi-act tributes run 32s to 68s.",
-  "Two-gear pacing contrast is the dominant signature: setup/hook/build shots hold patiently at 2.5s to 10s+ (6 to 15 beats per cut) to establish the quote, news premise, or position, then accelerate sharply on the drop.",
-  "Rapid beat-locked drop montages typically sit at 0.40s to 0.85s per shot (1 to 2 beats per cut across 101 to 158 BPM tracks), often mixing 1-beat punches with 2-beat breathers (https_www_tiktok_com_t_ZPNyoMJcQ_, 7711428497234873633, Youtube_S-wnrfFvpyU, Youtube_OA2-F_pJYtg, TikTok_7710335168078171424, TikTok_7555136429790170369).",
-  "Cinematic flow, lyrical, and VFX-heavy drop edits breathe slightly slower at 1.0s to 2.0s median shot lengths (2 to 4 beats per cut), relying on internal speed ramps ('ramp_in'/'ramp_out'), camera moves ('push_in'/'drift'), or flashes for kinetic energy (TikTok_7223708678145281281, Youtube_HLtbeif0TJs, Youtube_fqVltcf0I7g, TikTok_7642863340858969345).",
-  "Tactical board edits with continuous camera tracking can hold 3s to 10s without hard cuts during the build and early king hunt, tightening to 0.40s to 0.55s (1-beat) hits only during the climactic brilliant-move barrage (TikTok_7555136429790170369, TikTok_7570561795631484168, TikTok_7606112568582720788)."
+  "Total duration: 11-18s for punchy memes/reactions/rage drops; 22-43s for standard interview-to-drop or tactical puzzle edits; 55-68s for narrative stories or cinematic epics.",
+  "Setup / quote moments: slow and patient, 2.0-8.0s per shot (or a single unbroken 10-34s monologue hold) so the viewer absorbs the premise or dialogue.",
+  "Drop montages: rapid beat-locked cuts at 0.40-0.85s median shot length (0.7-1.5 beats per cut) at 73-145 BPM.",
+  "Tactical board builds: moderate 1.0-3.7s per move so chess viewers can read the sacrifice, accelerating to 0.45-0.65s strobe pulses during the king hunt.",
+  "Slow-motion share: keep low (1-15%) overall, reserving 'slow' or 'ramp_in' for hero walk-ins, 3D king climaxes, or final emotional holds."
  ],
  "endings": [
-  "Abrupt loop-ready cut on a peak-energy frame or final beat (no outro card, no black pad) so the video snaps immediately back into the spoken hook on rewatch (7711428497234873633, Youtube_S-wnrfFvpyU).",
-  "Quick 0.5s to 0.85s bright white 'flash' out on the final heroic glare or winning queen/checkmate move (TikTok_7704730043586465046, TikTok_7555136429790170369).",
-  "Callback closing line returning to the opening interview to deliver the final confident mic-drop clause (Youtube_S-wnrfFvpyU).",
-  "Emotional hero hold (2s to 6s) on an iconic triumph or bittersweet motif—crowning laurel wreath, victorious knight glint, or lone symbolic prop—followed by a clean synchronized 'fade_black' as the track resolves (Youtube_OA2-F_pJYtg, TikTok_7642863340858969345).",
-  "Avoid dead untrimmed black screens after the final shot; if cutting to black on a hard musical hit, keep the tail tight (under 0.8s) or reserve it only for a deliberate muffled vocal-reverb fade."
+  "Hard smash cut to black on the final beat with a brief 0.5-1.0s music reverb tail decaying into silence.",
+  "Seamless loop cutback: end right back on the chessboard or opening visual so TikTok replays feel continuous.",
+  "Return-to-interview mic drop: cut back to the grandmaster delivering a final 2-3s deadpan closer ('I don't have any doubt about that') before fading to black.",
+  "Slow-mo hero/symbolic resolve: decelerate from rapid cuts into a single 2-3s slow-motion stare, 3D king render, or checkmate laser fading into black."
  ],
  "footage_priorities": [
-  "1. Clear hook A-roll or premise anchor: an authoritative interview punchline, breaking-news/creator clip, or iconic rivalry/blunder moment that immediately communicates why the viewer should care.",
-  "2. Direct eye-contact hero portraits and intense OTB stares: close-ups of grandmasters glaring into the lens, hand on chin, smirking, or rim-lit in dark tournament halls for drop downbeats and closing shots.",
-  "3. Tactile chess action and signature props: crisp piece captures, macro chessboard sweeps, hands slapping a DGT clock, resignations, or animated 2D board sequences with clear move highlights/badges.",
-  "4. Tangible proof visuals: Elo rating tables, win-streak match histories, leaderboard rankings, or matchup cards that validate dominance in 1 to 2 beats.",
-  "5. High-contrast atmospheric or lifestyle B-roll: suited arena walk-ins, athletic training/discipline shots, archival career-span photos (childhood to prime), or candid livestream moments for tonal contrast."
+  "1. Iconic grandmaster interviews, press conference flexes, and candid emotional reactions (smirks, disbelief, rage resignations, handshakes).",
+  "2. High-stakes over-the-board tournament moments (clock smacks, intense stares, sudden blunders, trophy lifts, walk-ins in suits).",
+  "3. Clean digital chessboard replays (Chess.com/Lichess) featuring undeniable tactical brilliance (queen sacrifices, smothered mates, knight forks) and score receipts.",
+  "4. Archival black-and-white photography and newsreels of chess legends (Bobby Fischer, Garry Kasparov, Mikhail Tal) for mythic gravitas.",
+  "5. Stylized 3D chess piece renders, vintage chess book diagrams, or symbolic B-roll (athletic training, glowing eyes, cosmic/laser VFX) for cinematic transitions."
  ],
  "avoid": [
-  "Untrimmed dead black-screen tails at the end (1.4s to 6.5s of pure black kills completion rate and ruins TikTok looping, seen as a weakness in TikTok_7695182387298192673, TikTok_7694320633966087457, TikTok_7570561795631484168, and https_www_tiktok_com_t_ZPNyoMJcQ_).",
-  "Non-uniform vertical aspect-ratio stretching that squishes faces and logos (seen in TikTok_7694320633966087457, TikTok_7695182387298192673, TikTok_7710335168078171424); always use layout 'fill' or 'fit_blur'.",
-  "Off-beat or sloppy cut timing during the drop—cuts must lock intentionally onto beats/phrases, especially in fast rhythmic montages (user explicitly praised on-beat editing).",
-  "Slow, captionless, or pitch-black cold opens that delay the hook past 3 seconds without visual urgency or text context (weakness in TikTok_7223708678145281281, Youtube_OA2-F_pJYtg, Youtube_S-wnrfFvpyU, TikTok_7694320633966087457).",
-  "Long branded editor outros (3s to 5.5s logo cards eat up to 23% of runtime and trigger instant swipe-aways before completion, seen in TikTok_7223708678145281281 and Youtube_HLtbeif0TJs).",
-  "Unproofread caption/title typos and factual errors ('LOOSING', 'reinstaed', 'TAPALOV', 'the the trouble') that undercut production polish.",
-  "Over-applying jittery camera shakes, blinding 1-second smear blurs, or overly tight crops that make chess positions, hardware/props, or subtle facial reactions unreadable during the payoff (weakness in TikTok_7555136429790170369, Youtube_HLtbeif0TJs, TikTok_7570561795631484168).",
-  "Repetitive unvaried loop blocks (repeating the exact same 4-bar formula 9 times in a row without escalation, as in TikTok_7695182387298192673) or blowing out bass audio into harsh phone-speaker distortion (TikTok_7704730043586465046)."
+  "Long dead black screens at the end (>2 seconds of static black or slow logo outros bleed TikTok loop retention).",
+  "Unstyled, flat 2D screen recordings of chess apps without 2.5D tilt, zoom pulses, glow highlights, or vignette.",
+  "Over-editing raw dramatic moments (like a hilarious showboating blunder or iconic knockout) that hit harder as clean long takes.",
+  "30+ second static talking-head intros without a compelling hook in the first 3 seconds and word-synced captions.",
+  "Moving board tactics too fast during the setup phase for viewers to read the blunder or sacrifice before the drop.",
+  "Aspect ratio squishing/stretching on archival 4:3 footage (use 'fill' crop or 'fit_blur' instead of distorting faces).",
+  "Jarring, unrelated B-roll or meme cutaways at the climax that have no thematic bridge to the chess match."
  ]
 }

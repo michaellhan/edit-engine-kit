@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "491008fd6d658ad255bc9d0a26bfe60a64e2c19e",
- "committed": "2026-12-11",
- "subject": "Post app: less lag (lists sorted once per load, shared date parsers, one redraw per download percent, stats redraw only on new stats, cached off-main thumbnails)",
+ "commit": "062b98019f6755b57012ad29cd00784e83457d7f",
+ "committed": "2026-12-12",
+ "subject": "REFERENCES: tempest3.xpp Sindarov fake-interview chess edit (user's 'solid TikTok edit'), studied into the chess playbook",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
