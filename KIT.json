@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "e590cbd38426506f0241c1d64a2070f2f064933c",
+ "commit": "2645f00144637bb2bf5ef264df5957058697b4aa",
  "committed": "2026-12-13",
- "subject": "autopost: every newly measured reel re-plans everything not yet pushed (grids, edits; same edit keeps its caption)",
+ "subject": "autopost: new plan ids never reuse an old plan's",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
