@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "30be7208477768f09472b0ba0ce1c4eb694f06a9",
+ "commit": "b5751a624359aa769cfae8a81ad5ec2ab19103a6",
  "committed": "2026-12-13",
- "subject": "sitegallery build: loop variable no longer shadows rank() (build crashed at its final rank pass)",
+ "subject": "autopost: posts evenly spaced on a daily grid (N posts 15 h / N apart, each account's spread evenly, Thompson picks offset + order); waiting plans move onto it",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
