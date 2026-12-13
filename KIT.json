@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "2af081e4253d73964c541df85f6c300b3efad1e1",
+ "commit": "e590cbd38426506f0241c1d64a2070f2f064933c",
  "committed": "2026-12-13",
- "subject": "autopost: learn from posts at 6 h (views projected to 24 h from older posts' growth), batch posts kept out of the hour arms, feature weight 0.3",
+ "subject": "autopost: every newly measured reel re-plans everything not yet pushed (grids, edits; same edit keeps its caption)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
