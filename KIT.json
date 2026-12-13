@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b5751a624359aa769cfae8a81ad5ec2ab19103a6",
+ "commit": "2af081e4253d73964c541df85f6c300b3efad1e1",
  "committed": "2026-12-13",
- "subject": "autopost: posts evenly spaced on a daily grid (N posts 15 h / N apart, each account's spread evenly, Thompson picks offset + order); waiting plans move onto it",
+ "subject": "autopost: learn from posts at 6 h (views projected to 24 h from older posts' growth), batch posts kept out of the hour arms, feature weight 0.3",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
