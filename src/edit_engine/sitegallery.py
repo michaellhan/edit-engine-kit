@@ -217,7 +217,7 @@ def build(top_only: bool = False) -> None:
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     items, keep = [], set()
     entries = [(e, "top") for e in data["top"]] + ([] if top_only else [(e, "contestant") for e in data.get("contestants", [])])
-    for rank, (e, tier) in enumerate(entries, 1):
+    for pos, (e, tier) in enumerate(entries, 1):
         src = OUTPUT / e["src"]
         if not src.exists():
             from . import renderclean  # a reviewed render moved to the mini comes back
@@ -232,7 +232,7 @@ def build(top_only: bool = False) -> None:
         keep |= {video.name, still.name}
         fp = _fingerprint(e, tier, src)
         if state.get(e["id"]) != fp or not video.exists() or not still.exists():
-            print(f"[{rank:2}] encode {e['id']} ({tier})", flush=True)
+            print(f"[{pos:2}] encode {e['id']} ({tier})", flush=True)
             encode(e, tier, src, video)
             state[e["id"]] = fp
             state_path.write_text(json.dumps(state, indent=1))

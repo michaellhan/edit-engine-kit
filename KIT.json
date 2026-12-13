@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "791539ec5f89e065479597a21f04894cc7bdc133",
+ "commit": "30be7208477768f09472b0ba0ce1c4eb694f06a9",
  "committed": "2026-12-13",
- "subject": "site: Meme sounds category (id_contains '-meme-'), posters from the clearest of 9 frames",
+ "subject": "sitegallery build: loop variable no longer shadows rank() (build crashed at its final rank pass)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
