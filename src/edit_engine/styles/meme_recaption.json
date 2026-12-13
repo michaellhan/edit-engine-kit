@@ -1,0 +1,102 @@
+{
+  "name": "meme_recaption",
+  "description": "Meme sound re-captioned (tempest3.xpp 'sindarov is the next wcc', the user's reference 2026-12-12: 'a good example of a solid TikTok edit ... this can work for a lot of things'). A known meme sound plays as it is (the 'what is your favourite thing to do in Minecraft' interview, its beat under it) while the captions re-word it for the subject: black caption box low in the frame, words cut on as heard, the swapped words and the punch words red. The subject thinks under the question, flexes on 'maybe <verb> little f*cking kids', the rival is crushed red and black word by word on 'like you <receipt>', then the beat hits and the receipts play (scores, the KO, the trophy) on 1-4 beat cuts with a red or black-and-white crush frame. 12-13 s, one joke. Made with `python -m edit_engine.meme`.",
+  "keywords": [
+    "meme",
+    "meme sound",
+    "re-caption",
+    "fake interview",
+    "roast",
+    "receipts",
+    "rivalry"
+  ],
+  "motion": {
+    "kenburns": 0.0,
+    "punch_scale": 1.0,
+    "punch_frames": 0
+  },
+  "impacts": {
+    "flash_opacity": 0.85,
+    "flash_frames": 4,
+    "flash_color": "#ffffff",
+    "shake_px": 0,
+    "shake_frames": 6
+  },
+  "grade": {
+    "contrast": 1.1,
+    "saturate": 1.04,
+    "brightness": 1.0,
+    "sepia": 0.0,
+    "hueRotate": 0,
+    "tint": "#000000",
+    "tintOpacity": 0.0,
+    "tintBlend": "soft-light",
+    "vignette": 0.1,
+    "letterbox": 0.0
+  },
+  "text": {
+    "show_title": false,
+    "uppercase": false,
+    "color": "#f2f2f0",
+    "letterSpacing": 0.02,
+    "weight": 600,
+    "fontFamily": "Inter, Helvetica Neue, Arial, sans-serif",
+    "presets": {
+      "caption": {
+        "fontFamily": "Oswald",
+        "color": "#ffffff",
+        "weight": 600,
+        "size": 64,
+        "accent": "#ffffff",
+        "phrase": false,
+        "emphasis": "color",
+        "emph_color": "#ff2626",
+        "shadow": "none",
+        "box": "#000000"
+      },
+      "subtitle": {
+        "fontFamily": "Oswald",
+        "color": "#111111",
+        "weight": 600,
+        "size": 34,
+        "box": "#EFE8D8",
+        "tracking": 0.08
+      },
+      "impact": {
+        "fontFamily": "Anton",
+        "color": "#ffffff",
+        "weight": 700
+      },
+      "title": {
+        "fontFamily": "Inter Tight",
+        "color": "#f2f2f0",
+        "weight": 600
+      },
+      "kinetic": {
+        "fontFamily": "League Gothic",
+        "color": "#ffffff",
+        "weight": 400,
+        "case": "upper",
+        "tracking": 0.18,
+        "shadow": "soft"
+      },
+      "typewriter": {
+        "fontFamily": "Inter",
+        "color": "#e8e8e6",
+        "weight": 500
+      },
+      "drop": {
+        "fontFamily": "Montserrat",
+        "color": "#d9d9d9",
+        "weight": 600,
+        "opacity": 0.85,
+        "tracking": 0.02,
+        "shadow": "none"
+      }
+    }
+  },
+  "audio": {
+    "bass_db": 1.5,
+    "target_lufs": -9.0
+  }
+}

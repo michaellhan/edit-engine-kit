@@ -372,6 +372,37 @@ Engine: the same story + cards path. Overlays for the re-read: `dictionary`, `sy
 labels), `evidence` (a source line and a finding with its key phrase marked; real studies only, never invented
 numbers); per-shot `saturate: 0` / `contrast` / `brightness` turn the B&W; captions colour per shot.
 
+## tempest3.xpp: a meme sound re-captioned (any subject; Sindarov, 127K views in 2 days)
+
+The user, 2026-12-12: "a good example of a solid TikTok edit" ... "this isnt just chess this can work for a lot of
+things". The audio is a reused meme sound, not the subject's voice: "What is your favorite thing to do in Minecraft?
+Hmm, good question. Maybe kill little f*cking kids like you with my diamonds." (12.9 s, the bass drops at 6.45 s).
+The editor re-captions it for the topic ("...to do in CHESS?? ... BEAT little f*cking kids like you IN THE WCC 3
+TIMES??#!"), word by word in black caption boxes with the swapped and punch words in red, over the subject
+(question: him thinking; "hm, good question": a look away; the flex: him at his best; "like you": the rival, turned
+red and black one word at a time). On the bass, the receipts cut on the beat (the score, the win, whip cuts, red /
+black flash frames), ending on a frame that loops. One joke, 13 s. The format is the sound: any topic with a winner
+and a victim fits (a fighter and the man he knocked out, a player and the team he beat, a CEO and a rival company).
+
+Engine: `python -m edit_engine.meme assets/X/story/NAME.json` (a story spec + a `"meme"` block; `meme.py`):
+
+- `src/edit_engine/meme_sounds/<sound>.json`: the sound's template, measured once: its audio
+  (`assets/memesounds/<sound>.wav`, sent to the mini with the shared assets), whisper word times, the parts
+  (`question`, `think`, `flex`, `victim`: where each starts), the punch words, the censor map, the drop, the bpm
+  (the montage grid is strict from the drop) and how many beats of receipts it holds (`payoff_beats`).
+- `"meme": {"sound", "swap": {heard words: new words}, "parts": {part: [shots]}, "crush": {"montage:i": "red" |
+  "mono"}}`. A swap's new words share the heard run's time in proportion to their length. The parts' shots fill
+  the story to the drop (split evenly; a part with no shots extends the one before). `montage` is the usual list
+  cut on the beats from the drop.
+- Captions: one black box per phrase, words cut on as heard; a new box at a part change, a colour change or a
+  sentence end; red = swapped words + the sound's punch words (or `"red": [...]`). No spoken captions.
+- The crush: the `victim` part's shots go red and black deeper on each of its words (`meme.crush_frame`, a
+  replace overlay on the planned proxy, cached in work/cache/meme_crush); `crush` adds full red / mono receipts.
+- No reverse swell on the drop (the sound's own bass is the hit); the song is the sound (`song.asked`).
+- A new sound: download it, whisper it (`transcribe.transcribe`), measure the drop on the bass, write its template.
+- First edit: `assets/gervonta-davis/story/gervonta-davis-favorite-thing-meme-rolly.json` (Tank Davis, "KNOCK
+  OUT little f*cking kids like you IN ROUND 6??#!", Rolly Romero crushed red).
+
 ## Making one
 
 A spec lives at `assets/<project>/story/<name>.json` (see `src/edit_engine/story.py` `StorySpec`). Shots are

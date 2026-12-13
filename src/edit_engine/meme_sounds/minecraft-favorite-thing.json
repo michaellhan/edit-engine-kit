@@ -1,0 +1,43 @@
+{
+  "name": "minecraft-favorite-thing",
+  "audio": "assets/memesounds/minecraft-favorite-thing.wav",
+  "source": "https://www.tiktok.com/t/ZPFL4RnLw/ (tempest3.xpp, 'sindarov is the next wcc', 127K; the user, 2026-12-12: 'a good example of a solid TikTok edit ... this isnt jsut chess this can work for a lot of things')",
+  "heard": "What is your favorite thing to do in Minecraft? Hmm, good question. Maybe kill little fucking kids like you with my diamonds.",
+  "notes": "A known meme sound: a squeaky interviewer asks the question, a deadpan voice answers, a trap beat (152 BPM) under all of it hits with its bass at 6.45 s. Edits keep the sound and re-caption it for their subject: 'Minecraft' becomes the subject's game, 'kill' their verb, 'with my diamonds' their receipt ('in the WCC 3 times'). Word times measured with mlx-whisper and checked against the reference's caption changes (0.43, 1.03, 1.43, 2.27, 2.60, 3.37 ... s).",
+  "words": [
+    {"w": "What", "t0": 0.00, "t1": 0.30},
+    {"w": "is", "t0": 0.30, "t1": 0.60},
+    {"w": "your", "t0": 0.60, "t1": 0.72},
+    {"w": "favorite", "t0": 0.72, "t1": 0.96},
+    {"w": "thing", "t0": 0.96, "t1": 1.14},
+    {"w": "to", "t0": 1.14, "t1": 1.28},
+    {"w": "do", "t0": 1.28, "t1": 1.40},
+    {"w": "in", "t0": 1.40, "t1": 1.52},
+    {"w": "Minecraft?", "t0": 1.52, "t1": 1.84},
+    {"w": "Hmm.", "t0": 2.20, "t1": 2.44},
+    {"w": "good", "t0": 2.62, "t1": 2.74},
+    {"w": "question.", "t0": 2.74, "t1": 3.16},
+    {"w": "Maybe", "t0": 3.48, "t1": 3.70},
+    {"w": "kill", "t0": 3.70, "t1": 4.16},
+    {"w": "little", "t0": 4.16, "t1": 4.58},
+    {"w": "fucking", "t0": 4.58, "t1": 4.90},
+    {"w": "kids", "t0": 4.90, "t1": 5.24},
+    {"w": "like", "t0": 5.24, "t1": 5.48},
+    {"w": "you", "t0": 5.48, "t1": 5.66},
+    {"w": "with", "t0": 5.66, "t1": 5.84},
+    {"w": "my", "t0": 5.84, "t1": 5.96},
+    {"w": "diamonds.", "t0": 5.96, "t1": 6.34}
+  ],
+  "parts": [
+    {"name": "question", "t0": 0.0, "first_word": 0, "why": "the subject thinking while the question is asked"},
+    {"name": "think", "t0": 2.05, "first_word": 9, "why": "'hm... good question': the subject still thinking (or smirking)"},
+    {"name": "flex", "t0": 3.40, "first_word": 12, "why": "'maybe <verb> little f*cking kids': the subject at their proudest (trophy, belt, celebration)"},
+    {"name": "victim", "t0": 5.20, "first_word": 17, "why": "'like you <receipt>': the rival the joke is aimed at, crushed into red and black word by word"}
+  ],
+  "punch": [13, 14, 15, 16],
+  "censor": {"fucking": "f*cking", "fuck": "f*ck"},
+  "drop": 6.45,
+  "bpm": 150.7,
+  "end": 12.86,
+  "payoff_beats": 16
+}

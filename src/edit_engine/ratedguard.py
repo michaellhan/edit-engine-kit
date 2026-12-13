@@ -40,7 +40,7 @@ OVERRIDE_ENV = "EDIT_ENGINE_OVERWRITE_RATED"
 ASK_ENV = "EDIT_ENGINE_ASK"  # queuetrack's names
 QID_ENV = "EDIT_ENGINE_QUEUE_ID"
 EX_RATED = 65  # EX_DATAERR: the job's output name is taken. Not 75 (EX_TEMPFAIL): waiting and retrying won't help
-CHECKED = frozenset({"story", "mog", "treatment", "remake"})
+CHECKED = frozenset({"story", "mog", "treatment", "remake", "meme"})
 NO_RENDER = frozenset({"--plan-only", "--no-render", "-h", "--help"})  # treatment --animatic still renders
 VALUE_OPTS = frozenset({"--spec", "--scale", "--name"})  # remake's options that take a value
 

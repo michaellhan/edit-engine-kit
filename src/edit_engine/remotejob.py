@@ -44,13 +44,13 @@ from .config import REPO_ROOT, standalone
 
 # Not here: ref-music (yt-dlp with this Mac's Chrome cookies), review (local server), eval/learn/study (rare).
 REMOTE_COMMANDS = frozenset({"create", "remake", "story", "stills", "avant", "rerender", "finalize", "make", "demo",
-                             "mog", "treatment"})  # mog / treatment: `python -m edit_engine.<name>`
+                             "mog", "treatment", "meme"})  # mog / treatment / meme: `python -m edit_engine.<name>`
 MINI_REPO = "projects/edit-engine"  # under the mini's home
 MINI_ROOT_ABS = "/Users/michaelhan/projects/ai/edit-engine"
 LOCAL_ROOTS = [str(REPO_ROOT), str(Path.home() / "Desktop" / "projects" / "ai" / "edit-engine")]
 UP_CODE = ["src", "remotion", "tools", "pyproject.toml", "requirements.lock", "Makefile", ".env"]
 UP_WORK = ["presets", "feedback", "models", "bin", "anchors"]
-SHARED_ASSETS = ["sfx", "references", "synthetic"]
+SHARED_ASSETS = ["sfx", "references", "synthetic", "memesounds"]
 CODE_EXCLUDES = ["__pycache__", "*.pyc", "node_modules", "remotion/out", ".remotion", ".DS_Store"]
 
 

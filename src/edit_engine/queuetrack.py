@@ -41,7 +41,7 @@ from . import sitegallery, sitequeue
 ASK_ENV = "EDIT_ENGINE_ASK"
 QID_ENV = "EDIT_ENGINE_QUEUE_ID"
 OFF_ENV = "EDIT_ENGINE_QUEUE_TRACK"
-SPEC_COMMANDS = {"story", "mog", "treatment", "remake"}
+SPEC_COMMANDS = {"story", "mog", "treatment", "remake", "meme"}
 ALWAYS = {"rerender": "Rerender", "finalize": "Final render"}
 NOT_RENDERS = {"--plan-only", "--no-render", "--animatic", "--list", "-h", "--help"}
 HOST = socket.gethostname().split(".")[0]

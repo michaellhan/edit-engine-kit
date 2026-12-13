@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "062b98019f6755b57012ad29cd00784e83457d7f",
- "committed": "2026-12-12",
- "subject": "REFERENCES: tempest3.xpp Sindarov fake-interview chess edit (user's 'solid TikTok edit'), studied into the chess playbook",
+ "commit": "25671cbcfd09cc636d99c90df8abd7629f9ef177",
+ "committed": "2026-12-13",
+ "subject": "meme: a meme sound re-captioned for any topic (tempest3.xpp format)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

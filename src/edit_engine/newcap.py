@@ -13,7 +13,7 @@ from __future__ import annotations
 import os
 import sys
 
-NEW_COMMANDS = frozenset({"create", "story", "mog", "treatment", "remake", "make", "avant"})
+NEW_COMMANDS = frozenset({"create", "story", "mog", "treatment", "remake", "make", "avant", "meme"})
 NEW_FULL = int(os.environ.get("EDIT_ENGINE_NEWCAP_FULL", "20"))
 DAILY = int(os.environ.get("EDIT_ENGINE_NEWCAP_DAILY", "10"))
 EXIT = 66

@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `062b98019f` (2026-12-12) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `25671cbcfd` (2026-12-13) (KIT.json). It runs every job
 on this computer: an Apple-silicon Mac or a Windows 10/11 PC (x64). Updates arrive with `make update` (Mac) or
 `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update` (Windows). Don't edit the engine's code here unless you
 mean to keep a local change: the next update can conflict with it.
@@ -107,6 +107,9 @@ story formats (`edit-engine story`, docs/STORY_FORMATS.md): ajm_films movie dial
 locoprezident43 NBA storyline (quote/label/stat text), both rendered full 9:16 with subject-tracked crops
   └─ story.py        <project>/story/<name>.json: story shots (own audio, voice_only, word-timed captions,
                      fit_words) then a montage cut on the song's beats from its drop, snapped inside one camera shot
+  └─ meme.py         a meme sound re-captioned for any topic (tempest3.xpp ref): meme_sounds/<sound>.json (word times,
+                     parts, punch, drop) + spec "meme" {swap, parts, crush} -> word-timed red/black caption boxes, the
+                     victim crushed red word by word, receipts cut on the beat from the sound's drop
 studio treatments (docs/PLAN.md S1): a story spec + premise (idea, why, setup/turn/payoff); the technique is the cut
   ├─ treatment.py    chant (a line cut on the beat grid into a stutter ending on the drop, over the demucs stem),
   │                 before shots (beat-length, end on the drop), hush, @black; -> output/studio/<name>.mp4 + taste check
@@ -258,6 +261,8 @@ powershell -ExecutionPolicy Bypass -File setup.ps1 [-Update]   # Windows: the sa
 .venv/bin/python -m edit_engine.mog assets/X/story/S.json [--final] [--plan-only]
                                    # mogged edit: story spec + "mog" list -> black MOGGED bar on the victim's eyes
                                    # (YuNet-tracked through the crop), per-shot "pan" keyframes; preview -> output/unreviewed/
+.venv/bin/python -m edit_engine.meme assets/X/story/S.json [--final] [--plan-only]
+                                   # meme sound re-captioned for the topic (docs/STORY_FORMATS.md tempest3.xpp)
 .venv/bin/edit-engine story assets/X/story/NAME.json [--plan-only] [--final]
                                    # hand-curated dialogue->drop / storyline edit; preview 0.5 -> output/unreviewed/
 .venv/bin/python -m edit_engine.treatment assets/X/treatment/NAME.json [--plan-only] [--animatic]
