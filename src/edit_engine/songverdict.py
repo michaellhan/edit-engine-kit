@@ -112,7 +112,9 @@ def edit_songs(edit_ids, catalog_songs: list[dict], jobs: Path = JOBS) -> dict[s
 
 
 def compute(ratings: dict[str, dict], catalog_songs: list[dict], jobs: Path = JOBS) -> dict:
-    """{stem: {"bad": [edit ids], "good": [edit ids], "notes": {edit id: note}}} from the user's site ratings."""
+    """{stem: {"bad": [edit ids], "good": [...], "loved": [...], "notes": {edit id: note}}} from the user's site
+    ratings. "loved": edits rated love whose note doesn't reject the song (the user, 2026-12-15: "all the edits I've
+    liked, make sure it frequently uses the songs in them")."""
     songs_of = edit_songs(list(ratings), catalog_songs, jobs)
     out: dict[str, dict] = {}
     for eid, v in sorted(ratings.items(), key=lambda kv: str(kv[1].get("t", ""))):
@@ -120,13 +122,27 @@ def compute(ratings: dict[str, dict], catalog_songs: list[dict], jobs: Path = JO
         if not stem:
             continue
         verdict = classify(v.get("r", ""), v.get("note", ""))
-        if not verdict:
+        loved = v.get("r") == "love" and verdict != "bad"
+        if not verdict and not loved:
             continue
-        e = out.setdefault(stem, {"bad": [], "good": [], "notes": {}})
-        e[verdict].append(eid)
+        e = out.setdefault(stem, {"bad": [], "good": [], "loved": [], "notes": {}})
+        if verdict:
+            e[verdict].append(eid)
+        if loved:
+            e["loved"].append(eid)
         if (v.get("note") or "").strip():
             e["notes"][eid] = v["note"].strip()[:160]
     return out
+
+
+@lru_cache(maxsize=1)
+def recent_songs(n: int = 8) -> tuple[str, ...]:
+    """Song stems of the `n` newest edits in work/jobs, so back-to-back edits don't share a song."""
+    if not JOBS.is_dir():
+        return ()
+    names = _job_names(JOBS)
+    newest = sorted(names.values(), key=lambda d: d.name, reverse=True)[:n]
+    return tuple(s for s in (plan_song(d) for d in newest) if s)
 
 
 def refresh(path: Path = OUT) -> dict:

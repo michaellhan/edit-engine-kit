@@ -63,7 +63,8 @@ def test_types_for_reads_the_edit_type_from_a_topic():
     assert mc.edit_types()["aura"]["lanes"][0] == "uk_rap"  # ajm_films movie-dialogue aura edits run UK rap
 
 
-def test_suggest_pairs_by_type_and_ranks_loved_songs_higher():
+def test_suggest_pairs_by_type_and_ranks_loved_songs_higher(monkeypatch):
+    monkeypatch.setattr("edit_engine.songverdict.recent_songs", lambda: ())  # not this machine's job history
     rage = mc.suggest(edit_type="rage", n=50, on_disk=False)
     assert rage and all("rage" in p.song["fits"] for p in rage)
     top = rage[0].song
@@ -156,6 +157,7 @@ def test_used_songs_are_marked_and_skipped_when_fresh(tmp_path, monkeypatch):
     cat = tmp_path / "music_catalog.json"
     cat.write_text(json.dumps(data))
     monkeypatch.setattr(mc, "CATALOG", cat)
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [stem], "loved": [], "notes": {}})
     mc.load.cache_clear()
     try:
         top = mc.suggest(edit_type="rage", n=1, on_disk=False, fresh=True)[0]
@@ -205,6 +207,7 @@ def test_an_over_used_lane_gives_way(tmp_path, monkeypatch):
         s["used_by"] = [f"other-{i}"]
     cat.write_text(json.dumps(data))
     monkeypatch.setattr(mc, "CATALOG", cat)
+    monkeypatch.setattr("edit_engine.songverdict.recent_songs", lambda: ())
     mc.load.cache_clear()
     try:
         tired = mc.lane_tiredness()
@@ -330,3 +333,22 @@ def test_song_guard_refuses_a_hard_no_song_in_a_spec(monkeypatch):
     assert refuse and "not in the music catalog" in refuse[0]
     refuse, notes = mc.song_guard("music/not_in_the_catalog_at_all.m4a", asked="the user named it")
     assert not refuse and "not in the music catalog" in notes[0]
+
+
+def test_songs_from_loved_edits_come_first_and_stay_in_fresh(monkeypatch):
+    """The user, 2026-12-15: "all the edits I've liked, make sure it frequently uses the songs in them". A song from a
+    loved edit outranks a trending one of equal fit, `fresh` keeps it, and one the last edits used steps back."""
+    used = next(s for s in mc.songs() if s.get("used_by") and not mc.hard_no(s) and "hype" in s["fits"]
+                and mc.score(s, [("hype", 1.0)])[0] > 0)
+    loved = {"bad": [], "good": [], "loved": ["some-edit"], "notes": {}}
+    none = {"bad": [], "good": [], "loved": [], "notes": {}}
+    monkeypatch.setattr(mc, "verdicts", lambda stem: loved if stem == used["stem"] else none)
+    monkeypatch.setattr(mc, "trending_info", lambda s: {"accounts": 9})
+    monkeypatch.setattr("edit_engine.songverdict.recent_songs", lambda: ())
+    assert mc.tiktok_tier(used)[0] == "loved" and mc.TREND_WEIGHT["loved"] > mc.TREND_WEIGHT["trending"]
+    fresh = {p.stem: p.score for p in mc.suggest(edit_type="hype", n=500, on_disk=False, fresh=True)}
+    assert used["stem"] in fresh
+    assert all(not mc.song(st).get("used_by") for st in fresh if st != used["stem"])
+    monkeypatch.setattr("edit_engine.songverdict.recent_songs", lambda: (used["stem"],))
+    again = {p.stem: p.score for p in mc.suggest(edit_type="hype", n=500, on_disk=False, fresh=True)}
+    assert again[used["stem"]] < fresh[used["stem"]]

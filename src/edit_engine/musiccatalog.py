@@ -9,7 +9,7 @@ context": it ranks a song lower, it never bans it.
     python -m edit_engine.musiccatalog suggest "Kobe tribute"   # ranked songs for an edit (topic, brief or type)
     python -m edit_engine.musiccatalog suggest --type rage -n 5
     python -m edit_engine.musiccatalog show phantom_esdeekid_rico_ace
-    python -m edit_engine.musiccatalog use 4_raws_esdeekid gojo  # mark a song as used by an edit (suggest --fresh skips it)
+    python -m edit_engine.musiccatalog use 4_raws_esdeekid gojo  # mark a song as used by an edit (suggest --fresh skips it unless loved)
     python -m edit_engine.musiccatalog use STEM TOPIC --scene "the Joker stairs dance"   # a hard-no song heard IN that scene
     python -m edit_engine.musiccatalog hardno                   # the hard-no genres and how many songs each holds
     python -m edit_engine.musiccatalog refresh                  # pull ratings from output/music-taste*/ and
@@ -62,13 +62,15 @@ FIT_WEIGHT = (1.0, 0.85, 0.7, 0.6)
 # ("no vocal before the drop", "wordless choir") goes in the note. `check` lists off-schema tags, `use` refuses them.
 VOCALS = ("rap", "sung", "chant", "vocoder", "none")
 # trending TikTok audios first (user rule trending-tiktok-audio-only): a tier's weight on a song's score
-TREND_WEIGHT = {"trending": 1.6, "liked": 1.3, "seen": 0.9, "edit_audio": 0.85, "": 0.3}
+# "loved" first: the user, 2026-12-15, "all the edits I've liked, make sure it frequently uses the songs in them"
+TREND_WEIGHT = {"loved": 2.0, "trending": 1.6, "liked": 1.3, "seen": 0.9, "edit_audio": 0.85, "": 0.3}
 # a sound counts as trending once this many TikTok edit accounts posted with it in the scan window: one account in
 # 45 days is a pick of theirs, not a trend (user, 2026-12-02: "just use what's trending on tiktok no need to be
 # experimental there")
 TREND_MIN_ACCOUNTS = 2
 # the tiers a NEW edit may use; "seen" (one account), "edit_audio" (a lane guess) and untiered songs are experiments
-OK_TIERS = ("trending", "liked")
+OK_TIERS = ("loved", "trending", "liked")
+RECENT_WEIGHT = 0.5  # a song one of the last few edits used steps back, so loved songs rotate
 NOT_EXPERIMENTAL = "just use what's trending on tiktok no need to be experimental there"
 # tests only (conftest sets it "off" so synthetic songs pass; the gate tests turn it "on"); it never reaches a whole
 # job on the mini, which does not inherit this Mac's environment
@@ -127,9 +129,12 @@ def trending_info(s: dict) -> dict | None:
 
 
 def tiktok_tier(s: dict) -> tuple[str, str]:
-    """(tier, evidence): "trending" (TREND_MIN_ACCOUNTS+ edit accounts post with it now) > "liked" (the user liked
+    """(tier, evidence): "loved" (it runs under an edit the user rated love) > "trending" (TREND_MIN_ACCOUNTS+ edit accounts post with it now) > "liked" (the user liked
     it inside an edit) > "seen" (one edit account used it) > "edit_audio" (an edit-audio lane, by its tags) > ""
     (not a TikTok sound we can vouch for). Only OK_TIERS go under a new edit."""
+    v = verdicts(s["stem"])
+    if v.get("loved"):
+        return "loved", f"from an edit the user loved ({', '.join(v['loved'][:2])}): use it often where it fits"
     t = trending_info(s)
     n = 0
     if t:
@@ -137,7 +142,6 @@ def tiktok_tier(s: dict) -> tuple[str, str]:
         n = int(n or 0)
         if n >= TREND_MIN_ACCOUNTS:
             return "trending", f"trending on TikTok: {n} edit accounts"
-    v = verdicts(s["stem"])
     if v["good"] and not v["bad"]:
         return "liked", f"the user liked it in {', '.join(v['good'][:2])}"
     if t:
@@ -326,15 +330,17 @@ def suggest(text: str = "", *, edit_type: str | None = None, n: int = 8, on_disk
             exclude: tuple[str, ...] = (), fresh: bool = False, any_song: bool = False) -> list[Pick]:
     """Songs for an edit, best first: they fit the edit type (from `edit_type` or read from `text`), weighted by
     the user's rating, their TikTok tier and what the user said about them inside other edits. Never a hard-no
-    song; only trending / liked songs (OK_TIERS) unless `any_song`. `exclude`: stems to leave out; `fresh`: also leave out
-    songs another edit uses (`used_by`)."""
+    song; only loved / trending / liked songs (OK_TIERS) unless `any_song`. `exclude`: stems to leave out; `fresh`: also leave out
+    songs another edit uses (`used_by`), except songs from edits the user loved, which are meant to come back."""
+    from .songverdict import recent_songs
     wanted = [(edit_type, 1.0)] if edit_type else types_for(text)
     if not wanted:
         return []
     out = []
     tired = lane_tiredness()
     for s in songs():
-        if s["stem"] in exclude or (fresh and s.get("used_by")) or hard_no(s):
+        loved = bool(verdicts(s["stem"]).get("loved"))
+        if s["stem"] in exclude or (fresh and s.get("used_by") and not loved) or hard_no(s):
             continue
         v, t = score(s, wanted)
         if v <= 0:
@@ -344,6 +350,7 @@ def suggest(text: str = "", *, edit_type: str | None = None, n: int = 8, on_disk
             continue  # no experimental picks: trending or liked only (NOT_EXPERIMENTAL)
         v *= TREND_WEIGHT[tier]  # trending TikTok audios first (user rule trending-tiktok-audio-only)
         v *= REJECTED_WEIGHT ** len(verdicts(s["stem"])["bad"])  # "wrong song" inside an edit
+        v *= RECENT_WEIGHT if s["stem"] in recent_songs() else 1.0
         v *= tired.get(s["lane"], 1.0)  # an over-used lane (UK drill) gives way to other songs that fit
         f = find_file(s["stem"])
         if v > 0 and (f or not on_disk):

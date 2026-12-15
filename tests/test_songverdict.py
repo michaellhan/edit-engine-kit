@@ -32,4 +32,6 @@ def test_verdicts_follow_the_edit_to_its_song(tmp_path):
     out = sv.compute(ratings, songs, jobs)
     assert out["summer_of_69_bryan_adams"]["bad"] == ["summer-mcintosh-summer-of-69"]
     assert out["derniere_danse_indila"]["good"] == ["teddy-riner-derniere-danse-fourth-gold"]  # job name is shorter
+    assert out["derniere_danse_indila"]["loved"] == ["teddy-riner-derniere-danse-fourth-gold"]
+    assert out["summer_of_69_bryan_adams"]["loved"] == []
     assert out["chan_chan"]["bad"] == ["mijain-lopez-chan-chan-shoes"]  # no job: the catalog's used_by topic

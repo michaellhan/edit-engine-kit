@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "cd9e0afa87296335516381272a3dfd4cdadc848c",
+ "commit": "b4d2a8ecb179e78ef15701c44dbae52416a68ad3",
  "committed": "2026-12-15",
- "subject": "docs: makers find and fix flaws before the final render, and report only what the footage can't fix",
+ "subject": "songs from loved edits rank first and stay in --fresh (recently used ones step back); the New page re-encodes rated edits that were fixed under the same name",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

@@ -313,6 +313,34 @@ def song_picks() -> dict[str, tuple[int, str]]:
     return {p["id"]: (n, p.get("why", "")) for n, p in enumerate(data.get("picks", []), 1)}
 
 
+def _render_fp(rel: str, path: Path) -> str:
+    """What a v/new web copy was made from: the render's path, size and mtime."""
+    st = path.stat()
+    return hashlib.sha1(json.dumps([rel, st.st_size, int(st.st_mtime), "vt1400"]).encode()).hexdigest()[:12]
+
+
+def _new_state() -> dict:
+    p = NEW_MEDIA / ".state.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def stale_reviewed() -> list[tuple[str, str, Path]]:
+    """(id, path under output/, file) of reviewed New-page edits whose render changed since their web copy was made:
+    a fixed version under the same name (2026-12-15: eight fixes stayed invisible because reviewed edits were never
+    encoded again). Renders moved to the mini are unchanged by definition and skipped."""
+    man = GALLERY / "new.json"
+    if not (man.exists() and NEW_INDEX.exists()):
+        return []
+    owner, state, index = _owner(), _new_state(), json.loads(NEW_INDEX.read_text())
+    out = []
+    for e in json.loads(man.read_text()).get("edits", []):
+        rel = index.get(e["id"])
+        if rel and _reviewed(owner.get(e["id"])) and (OUTPUT / rel).exists():
+            if state.get(e["id"]) != _render_fp(rel, OUTPUT / rel):
+                out.append((e["id"], rel, OUTPUT / rel))
+    return out
+
+
 def new(limit: int | None = None) -> None:
     """edits/new/: the newest renders nobody has rated yet (output/pending's list, minus edits already on the
     lineup), on the same Rate / Compare / All page. A rating there takes the edit off this list and off
@@ -348,11 +376,22 @@ def new(limit: int | None = None) -> None:
             break
     NEW_MEDIA.mkdir(parents=True, exist_ok=True)
     state_path = NEW_MEDIA / ".state.json"
-    state = json.loads(state_path.read_text()) if state_path.exists() else {}
+    state = _new_state()
     out, index = [], {}
+    by_id = {e["id"]: e for e in kept}
+    for eid, rel, path in stale_reviewed():  # a fixed version of a reviewed edit: same entry, new web copy
+        if eid not in by_id:
+            continue
+        print(f"[fixed] encode {eid}  <- {rel}", flush=True)
+        video, still, fp = NEW_MEDIA / f"{eid}.mp4", NEW_MEDIA / f"{eid}.jpg", _render_fp(rel, path)
+        encode_new(path, video, landscape=bool(by_id[eid].get("landscape")))
+        poster({}, "contestant", video, still, _probe_duration(video))
+        state[eid], state[eid + ":poster"] = fp, fp + POSTER_V
+        state_path.write_text(json.dumps(state, indent=1))
+        by_id[eid].update(seconds=round(_probe_duration(video), 1), band=detect_band(video),
+                          video=f"v/new/{video.name}?{fp[:8]}", poster=f"v/new/{still.name}?{fp[:8]}{POSTER_V}")
     for n, (eid, it) in enumerate(picked, 1):
-        st = it.path.stat()
-        fp = hashlib.sha1(json.dumps([it.rel, st.st_size, int(st.st_mtime), "vt1400"]).encode()).hexdigest()[:12]
+        fp = _render_fp(it.rel, it.path)
         video, still = NEW_MEDIA / f"{eid}.mp4", NEW_MEDIA / f"{eid}.jpg"
         if state.get(eid) != fp or not video.exists() or not still.exists():
             print(f"[{n:2}] encode {eid}  <- {it.rel}", flush=True)
