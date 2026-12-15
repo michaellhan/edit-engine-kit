@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "b4d2a8ecb179e78ef15701c44dbae52416a68ad3",
+ "commit": "ca9635384644009dd7482e77fd72cbf3381725d4",
  "committed": "2026-12-15",
- "subject": "songs from loved edits rank first and stay in --fresh (recently used ones step back); the New page re-encodes rated edits that were fixed under the same name",
+ "subject": "standing rule: often reuse the songs from edits the user loved",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

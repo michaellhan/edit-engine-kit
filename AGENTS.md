@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `b4d2a8ecb1` (2026-12-15) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `ca96353846` (2026-12-15) (KIT.json). It runs every job
 on this computer: an Apple-silicon Mac or a Windows 10/11 PC (x64). Updates arrive with `make update` (Mac) or
 `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update` (Windows). Don't edit the engine's code here unless you
 mean to keep a local change: the next update can conflict with it.
@@ -173,7 +173,8 @@ by-ear rating (docs/MUSIC_TASTE.md; UK rap is their strongest lane). Tag every n
 `src/edit_engine/music_catalog.json` (`musiccatalog check` lists untagged ones). `create` shows the director each
 track's catalog line and the pairing guide. The user's verdicts on a song heard inside an edit type (the
 `musictaste pairing` page, fits / maybe / doesn't fit) outrank their songs-alone ratings. Mark a song you put under
-an edit with `musiccatalog use STEM TOPIC`; `suggest --fresh` leaves used songs out.
+an edit with `musiccatalog use STEM TOPIC`; `suggest --fresh` leaves used songs out, except those from
+edits the user loved, which are meant to come back.
 
 One talking intro (user rule, 2026-11-29): ONE talking clip opens an edit. Never two talking clips back to back,
 even related ones ("dont like two back to back intro talking clips even if some relevance maybe could pull off a
@@ -220,6 +221,7 @@ you write by hand (story, treatment, remake, mog, avant) too:
 - **When someone shouts or speaks a line in Japanese (or any language other than English) in an edit, show an English subtitle for it, timed to the line (the user, on luffy-gear5-warrior-of-liberation-drums, 2026-11-30).** (from the note on `luffy-gear5-warrior-of-liberation-drums`, 2026-11-29)
 - **Said again on an NBA edit (kyrie, 2026-11-29, 'gonna stop repeating myself for nba edits'): every NBA edit shows several clips of the player making shots (the ball through the net, the finish at the rim), and the cut from the talking intro into the edit is smooth, carried by the song, the crowd or motion.** (from the note on `chat`, 2026-11-29)
 - **Songs: use trending TikTok audios, the sounds edit accounts are posting with right now, picked for the edit's emotion (the user, 2026-12-02, after about 60 edits, most marked 'wrong song'). What worked: Dernière danse (Indila), Alors on danse (Stromae), Another Love (Tom Odell) with a slowed montagem, slowed phonk (Lunatic), EsDeeKid, Skepta, Hoppipolla. HARD NO, whatever the topic: classic and dad rock (Summer of '69, Queen, AC/DC, Journey, RHCP, Rage Against the Machine, Talking Heads, Huey Lewis, Johnny Cash, Bowie's Heroes), 60s-90s oldies, crooners and soft rock (Sinatra, Badfinger, Steam, R.E.M., Phil Collins), novelty and stadium party songs (Who Let the Dogs Out, The Final Countdown, Eye of the Tiger, Tubthumping, Waka Waka, Sandstorm), bossa nova / samba / Cuban son (Mas Que Nada, Chan Chan), national and patriotic songs (Chak De India, Dil Dil Pakistan, Muchachos), and a film's own main theme. Never pick a song because its title names the subject, their country, the sport or the stat (Jessica, Summer of '69, Snow (Hey Oh), Born to Run, Perfect 10, Goldfinger). The one exception: the song actually heard in that scene or event (Rock and Roll Part 2 on the Joker stairs, Space Oddity on the Starman launch). No experimental picks (the user, 2026-12-02: "just use what's trending on tiktok no need to be experimental there"): a new edit uses only a sound that 2 or more TikTok edit accounts post with now (trending_sounds.json, rescanned every day or two) or a song the user liked inside an edit; never a sound one account used, a niche library song or an untagged file. musiccatalog suggest offers only those, and story, mog, treatment and create refuse anything else unless the user named the song themselves (song.asked = their words) or it is a rerender of an edit already made with it.** (from the note on `chat`, 2026-12-02)
+- **Songs: often reuse the songs from the edits the user liked (rated love on the site), wherever they fit the edit's type; rotate through them so back-to-back new edits don't share one. A love in one edit is not a pass everywhere: the song still has to fit, and the hard-no list stands. `musiccatalog suggest` ranks them first and keeps them with --fresh.** (from the note on `chat`, 2026-12-15)
 <!-- user-rules:end -->
 
 ## Getting footage and music
@@ -278,7 +280,7 @@ powershell -ExecutionPolicy Bypass -File setup.ps1 [-Update]   # Windows: the sa
 .venv/bin/python -m edit_engine.musiccatalog suggest "Kobe tribute" | --type rage   # songs that fit the edit type
 .venv/bin/python -m edit_engine.musictaste build [--only P --out DIR]   # by-ear rating page; then `musiccatalog refresh`
 .venv/bin/python -m edit_engine.musictaste pairing   # songs rated per edit type (fits/maybe/no); then `musiccatalog refresh`
-.venv/bin/python -m edit_engine.musiccatalog use STEM TOPIC   # this edit uses the song; `suggest --fresh` skips it
+.venv/bin/python -m edit_engine.musiccatalog use STEM TOPIC   # this edit uses the song; `suggest --fresh` skips it unless loved
 .venv/bin/python -m edit_engine.trending scan | list [--niche X]   # trending TikTok sounds on edit accounts (public)
 .venv/bin/python -m edit_engine.trendlib fetch -n 110 && .venv/bin/python -m edit_engine.trendlib tag   # into the library
 .venv/bin/python -m edit_engine.songswap SPEC STEM [--payoff T]   # copy of a spec with another song, re-timed
