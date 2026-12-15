@@ -79,7 +79,7 @@ class CardSpec(BaseModel):
     image card (small, then filling the frame)."""
 
     kind: Literal["definition", "toggle", "branch", "highlight", "strike", "stack", "chat", "pin", "statement",
-                  "image", "flash", "dictionary", "symbol", "evidence", "sketch"]
+                  "image", "flash", "dictionary", "symbol", "evidence", "sketch", "rank"]
     at: float = 0.0  # seconds into the shot (output time)
     dur: float | None = None  # seconds; None = to the end of the shot
     text: str = ""
@@ -265,6 +265,8 @@ class StorySpec(BaseModel):
     style: str  # look preset (grade, impacts, text)
     # vertical = the full 9:16 screen (user rule 2026-11-28: always fill it, never a band inside 9:16); the 9:16
     # window follows each shot's subject (tracking.subject_track). landscape = a true 1920x1080 edit, which
+    # plate colour behind the line ("#000000"); it grows word by word as the line is said (div1echelon's quiet scenes)
+    box: str = ""
     # TikTok plays with its "full screen" button (user ask 2026-11-29, realizedsanth reference); films with
     # baked-in cinema bars are zoomed to fill the 16:9 frame. vertical_band is kept only for comparison.
     canvas: Literal["vertical", "landscape", "vertical_band"] = "vertical"
@@ -712,9 +714,9 @@ def make_card(cd: CardSpec, at: int, n: int, project: Path, cache: Path) -> Card
                            zoom=cd.zoom, aspect=cd.aspect, strength=cd.strength)
         return Card(kind="image", from_frame=at, duration_frames=n, path=str(png), src=f"cards/{png.name}",
                     **fields)
-    if cd.kind == "image":
+    if cd.kind == "image" or cd.path:  # an image card, or a rank card's portrait
         p = (project / cd.path).resolve()
-        return Card(kind="image", from_frame=at, duration_frames=n, path=str(p), src=f"cards/{p.name}", **fields)
+        return Card(kind=cd.kind, from_frame=at, duration_frames=n, path=str(p), src=f"cards/{p.name}", **fields)
     return Card(kind=cd.kind, from_frame=at, duration_frames=n, **fields)
 
 
@@ -947,7 +949,8 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
                     weight=cs.weight, size=cs.size,
                     y=cs.y if shot.caption_y is None else shot.caption_y, case=cs.case, shadow=cs.shadow,
                     phrase=cs.phrase, italic=cs.italic,
-                    emphasis="color", emph_color=cs.emph_color, max_words=cs.max_words))
+                    emphasis="color", emph_color=cs.emph_color, max_words=cs.max_words,
+                    box=cs.box, reveal=bool(cs.box)))
         for lb in shot.labels:
             a = at + min(n - 1, to_frames(lb.at))
             d = n - (a - at) if lb.dur is None else min(to_frames(lb.dur), n - (a - at))

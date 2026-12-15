@@ -403,6 +403,39 @@ Engine: `python -m edit_engine.meme assets/X/story/NAME.json` (a story spec + a 
 - First edit: `assets/gervonta-davis/story/gervonta-davis-favorite-thing-meme-rolly.json` (Tank Davis, "KNOCK
   OUT little f*cking kids like you IN ROUND 6??#!", Rolly Romero crushed red).
 
+## Three references from 2026-12-15 (t4ctix, div1echelon, amidtrd)
+
+The user: "make some in this style" for each, then "From these 3, you can start making 10." References:
+`assets/references/{t4ctix-g20-red,div1echelon-erased,amidtrd-shadow-diver}/`. Ours fill 9:16 with their own words, clips
+and songs.
+
+**Red ranking (t4ctix "G20").** A list told in crimson and black: giant condensed caps partly behind a cut-out
+portrait that flips between silhouette and lit on the beat. `redrank.py`: portraits in `assets/X/portraits/` (free
+licence, SOURCES.json), `redrank cutouts assets/X`, the list in `assets/X/rank/N.json`, `redrank spec` writes a normal
+story spec of "rank" cards. Every figure carries its source on screen, checked on two pages. An arm or a neighbour left
+in a cut-out goes with an outline in `erase.json` (a box leaves stumps).
+
+**Erased (div1echelon).** ~13 s of one quiet scene in two or three held shots, then white, ~8 s of montage, ~1 s black.
+- Captions: `"captions": {"font_family": "Tinos", "weight": 700, "case": "lower", "shadow": "none", "max_words": 5,
+  "box": "#000000"}`. With `box` the plate holds only the words said so far, so it grows with the line.
+- White-out on the last word: a card `{"kind": "flash", "color": "#ffffff", "params": {"rise": 10}}` at the shot's end;
+  the first montage shot opens out of white (a flash card with `hold` 1).
+- A line in another language: the English goes in labels with the caption look (`"preset": "caption", "phrase": true,
+  "box": ...`), one label per step of the growing line ("why", "why didn't", ...), timed to the measured voice. Keep each
+  label under 0.2 s a word (repeat it to hold longer): a longer one is split into single words.
+- A reply over a source close-up that fills the crop with half a face: run the line as a `voiceover` and show a wide shot.
+
+**Transformation (amidtrd).** ~11 s, nobody talks: one unbroken transformation (~3.5 s, white flashes in the first
+0.6 s), one nearly still shot (~2.3 s), a title card in crimson brush lettering for one beat with the drop on it, then
+15 half-beat shots jumping between colours with red as the thread, ending on an action shot.
+- Style `sakuga_cut` (no zooms, flashes or grade). Flashes are cards; `fx: "punch"` on the title shot removes the
+  default white flash. The title is an image card on "@black" (params `w` 1, `s0` 1, `s1` 1, `drift` 0), drawn inside the frame.
+- Give every half-beat shot its own `x` and `"track": false`: the tracker has too few frames to settle. A subject that
+  moves across a long shot (Eddie turning into Venom) needs a panned crop made first with ffmpeg (keep a `.source.json`).
+- The reference's song: "You Could Be the One" by Snow Strippers, from about 79.9 s at original speed (Shazam match, not
+  checked by chroma); `assets/music-library/music/you_could_be_the_one_snow_strippers.m4a`.
+- An official clip's end card can follow its last shot by one frame: end the final shot 3+ frames before that cut.
+
 ## Find and fix flaws before the final render (every new edit, the user 2026-12-15)
 
 "if you know flaws why doesnt maker just fix them". A maker never hands over an edit with a known, fixable flaw.

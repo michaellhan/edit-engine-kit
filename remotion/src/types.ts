@@ -156,7 +156,8 @@ export type CardKind =
   | 'flash'
   | 'dictionary'
   | 'symbol'
-  | 'evidence';
+  | 'evidence'
+  | 'rank';
 
 /** A designed motion-graphic card (Cards.tsx), above the graded picture and under the texts. */
 export type Card = {

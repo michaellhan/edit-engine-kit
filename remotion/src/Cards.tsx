@@ -16,6 +16,7 @@ import {
   flashOpacity,
   mixHex,
   popScale,
+  rankBeat,
   revealCount,
   step,
   togglePos,
@@ -525,6 +526,101 @@ const Evidence: React.FC<KindProps> = ({c, t, u}) => {
   );
 };
 
+const RANK_FONT = "'League Gothic', 'Bebas Neue', sans-serif";
+const INK = '#0b0002';
+
+/** One card of a red ranking (redrank.py): crimson gradient, black condensed caps partly behind a black cut-out
+ * that jumps between silhouette and dark red lit face on the beat. params: layout group | title | name | number |
+ * side, beats on the card, lit ("0101" per beat), imgH (the portrait's height at 1080 wide, anchored to the
+ * bottom of the frame). The caps sit on the head: their bottom quarter is behind the hair. */
+const Rank: React.FC<KindProps> = ({c, t, d, u, W, H}) => {
+  const layout = str(c.params, 'layout', 'name');
+  const b = rankBeat(t, d, num(c.params, 'beats', 1), str(c.params, 'lit', '1'));
+  const rows = c.text.split('\n');
+  const ink = c.color || INK;
+  const caps = (px: number, extra?: React.CSSProperties): React.CSSProperties => ({
+    fontFamily: RANK_FONT,
+    fontWeight: 400,
+    fontSize: px,
+    lineHeight: 0.86,
+    color: ink,
+    whiteSpace: 'nowrap',
+    textAlign: 'center',
+    ...extra,
+  });
+  const fit = (maxW: number, lo: number, hi: number) =>
+    fitPx(rows.map((s) => measure100(s, RANK_FONT, 400)), maxW * u, lo * u, hi * u);
+  const small = (s: string, px: number, extra?: React.CSSProperties) => (
+    <div style={{fontFamily: SANS, fontWeight: 700, fontSize: px * u, color: ink, letterSpacing: '-0.01em', textAlign: 'center', lineHeight: 1.25, ...extra}}>
+      {s}
+    </div>
+  );
+  const gradient = (
+    <AbsoluteFill style={{background: 'linear-gradient(168deg, #dc0040 0%, #db001f 45%, #d2000c 100%)'}} />
+  );
+  if (layout === 'title' || layout === 'number') {
+    const px = layout === 'title' ? fit(900, 200, 430) : fit(920, 220, 520);
+    return (
+      <AbsoluteFill>
+        {gradient}
+        <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', transform: `scale(${(b.big ? 1 : 0.74) * b.push})`}}>
+          {rows.map((s, i) => (
+            <div key={i} style={caps(px)}>
+              {s}
+            </div>
+          ))}
+          {c.sub ? small(c.sub, 54, {marginTop: 30 * u, maxWidth: 940 * u}) : null}
+        </AbsoluteFill>
+      </AbsoluteFill>
+    );
+  }
+  // portrait layouts: the cut-out stands on the bottom edge
+  const imgW = (layout === 'group' ? 1080 : 1240) * u;
+  const imgH = num(c.params, 'imgH', 1200) * u;
+  const zoom = (b.big ? 1.09 : 1) * b.push;
+  const top = Math.max(H - imgH, (layout === 'side' ? 0.42 : 0.36) * H); // a tall cut-out runs off the bottom
+  const px = layout === 'side' ? fit(900, 200, 400) : layout === 'group' ? Math.min(fit(980, 160, 480), (top - 190 * u) / (rows.length * 0.86 - 0.15)) : fit(1000, 220, 560);
+  const block = rows.length * px * 0.86;
+  const behind = layout === 'side' ? -0.2 : 0.15; // share of the last line hidden by the head
+  const textTop = Math.max((c.sub || c.note ? 250 : 170) * u, top - block + behind * px);
+  return (
+    <AbsoluteFill>
+      {gradient}
+      {layout === 'name' ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: textTop - 138 * u, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22 * u}}>
+          {c.note ? <span style={caps(140 * u)}>{c.note}</span> : null}
+          {c.sub ? small(c.sub, 54) : null}
+        </div>
+      ) : null}
+      <div style={{position: 'absolute', left: 0, right: 0, top: textTop, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+        {rows.map((s, i) => (
+          <div key={i} style={caps(px)}>
+            {s}
+          </div>
+        ))}
+      </div>
+      {layout === 'side' && c.sub ? (
+        <div style={{position: 'absolute', left: 0, right: 0, top: textTop - 78 * u}}>{small(c.sub, 46)}</div>
+      ) : null}
+      {c.src ? (
+        <Img
+          src={staticFile(c.src)}
+          style={{
+            position: 'absolute',
+            width: imgW,
+            height: imgH,
+            left: (W - imgW) / 2,
+            top,
+            transform: `scale(${zoom})`,
+            transformOrigin: `50% ${H - top}px`,
+            filter: b.lit ? undefined : 'brightness(0.05)',
+          }}
+        />
+      ) : null}
+    </AbsoluteFill>
+  );
+};
+
 const KINDS: Record<string, React.FC<KindProps>> = {
   definition: Definition,
   toggle: Toggle,
@@ -539,10 +635,11 @@ const KINDS: Record<string, React.FC<KindProps>> = {
   dictionary: Dictionary,
   symbol: Symbol,
   evidence: Evidence,
+  rank: Rank,
 };
 
 /** Kinds that draw their own full-frame SVG (positioning is theirs, not the centred block's). */
-const FULL_FRAME = new Set(['branch', 'pin']);
+const FULL_FRAME = new Set(['branch', 'pin', 'rank']);
 
 export const CardLayer: React.FC<{c: Card; frame: number; W: number; H: number}> = ({c, frame, W, H}) => {
   const t = frame - c.fromFrame;
@@ -550,7 +647,7 @@ export const CardLayer: React.FC<{c: Card; frame: number; W: number; H: number}>
   if (t < 0 || t >= d) return null;
   const u = Math.min(W, (H * 9) / 16) / 1080;
   if (c.kind === 'flash') {
-    return <AbsoluteFill style={{backgroundColor: c.color || '#d0000f', opacity: flashOpacity(t, d, num(c.params, 'hold', 2), num(c.params, 'tail', 0.45))}} />;
+    return <AbsoluteFill style={{backgroundColor: c.color || '#d0000f', opacity: flashOpacity(t, d, num(c.params, 'hold', 2), num(c.params, 'tail', 0.45), num(c.params, 'rise', 0))}} />;
   }
   const Kind = KINDS[c.kind];
   if (!Kind) return null;

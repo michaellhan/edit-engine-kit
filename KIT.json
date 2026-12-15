@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "ca9635384644009dd7482e77fd72cbf3381725d4",
+ "commit": "f353abfa2e667c72058ff8dcbb8e6b853499facb",
  "committed": "2026-12-15",
- "subject": "standing rule: often reuse the songs from edits the user loved",
+ "subject": "story formats: the transformation reference's song (Snow Strippers, You Could Be the One)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

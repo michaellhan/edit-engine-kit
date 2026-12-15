@@ -190,7 +190,8 @@ const Caption: React.FC<{t: TextOverlay; frame: number; r: Resolved}> = ({t, fra
           }}
         >
           <TimedLine
-            words={g.words}
+            // a plate that builds word by word holds only what has been said, so it grows with the line
+            words={t.box && t.reveal ? g.words.filter((w) => w.frame <= frame) : g.words}
             frame={t.phrase ? Math.max(frame, g.words[g.words.length - 1].frame) : frame}
             text={(w) => cased(w.text, r, t)}
             style={emphStyle}

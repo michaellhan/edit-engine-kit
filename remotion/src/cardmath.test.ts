@@ -8,6 +8,7 @@ import {
   flashOpacity,
   mixHex,
   popScale,
+  rankBeat,
   revealCount,
   togglePos,
 } from './cardmath';
@@ -59,6 +60,9 @@ describe('card timing', () => {
     expect(flashOpacity(1, 12)).toBe(1);
     expect(flashOpacity(2, 12)).toBeCloseTo(0.45, 5);
     expect(flashOpacity(12, 12)).toBe(0);
+    // a white-out: floods in over `rise` frames and stays
+    expect(flashOpacity(0, 20, 2, 0.45, 10)).toBeLessThan(0.05);
+    expect(flashOpacity(12, 20, 2, 0.45, 10)).toBe(1);
   });
   it('branch draws in order then pushes', () => {
     const [a0, b0, c0, p0] = branchPhases(0, 30);
@@ -74,5 +78,17 @@ describe('card timing', () => {
     expect(mixHex('#8e8e93', '#34c759', 1)).toBe('#34c759');
     expect(fitPx([500], 900, 20, 400)).toBe(180);
     expect(fitPx([5000], 900, 20, 400)).toBe(20);
+  });
+});
+
+describe('red ranking beat', () => {
+  it('steps size and light on every beat of the card', () => {
+    const at = (t: number) => rankBeat(t, 40, 4, '0101');
+    expect([0, 10, 20, 30].map((t) => at(t).k)).toEqual([0, 1, 2, 3]);
+    expect([0, 10, 20, 39].map((t) => at(t).lit)).toEqual([false, true, false, true]);
+    expect(at(0).big).toBe(false);
+    expect(at(12).big).toBe(true);
+    expect(at(9).push).toBeGreaterThan(at(0).push);
+    expect(at(0).push).toBe(1);
   });
 });

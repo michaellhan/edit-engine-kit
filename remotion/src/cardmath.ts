@@ -91,8 +91,10 @@ export function popScale(t: number, d: number, s0 = 0.34, s1 = 1, growAt = 0.4):
   return (s0 + (s1 - s0) * g) * (t < 6 ? appear : 1);
 }
 
-/** Flash card opacity: fully opaque for `hold` frames, then a tint that fades from `tail` to 0. */
-export function flashOpacity(t: number, d: number, hold = 2, tail = 0.45): number {
+/** Flash card opacity: fully opaque for `hold` frames, then a tint that fades from `tail` to 0. With `rise` it runs
+ * the other way: the colour floods in over `rise` frames and stays to the cut (the white-out that ends a scene). */
+export function flashOpacity(t: number, d: number, hold = 2, tail = 0.45, rise = 0): number {
+  if (rise > 0) return clamp01((t + 1) / rise) ** 2;
   if (t < hold) return 1;
   return tail * (1 - clamp01((t - hold) / Math.max(1, d - hold)));
 }
@@ -109,4 +111,17 @@ export function branchPhases(t: number, d: number, drawShare = 0.7): [number, nu
 export function fitPx(widths100: number[], maxWidth: number, minPx: number, maxPx: number): number {
   const w = Math.max(1, ...widths100);
   return Math.max(minPx, Math.min(maxPx, (100 * maxWidth) / w));
+}
+
+export type RankBeat = {k: number; big: boolean; lit: boolean; push: number};
+
+/** A red ranking card's beat: which beat k of the card frame t is on, its size step (small on even beats, big on
+ * odd ones, pushing in a little through each), and whether the portrait is lit or a silhouette on it (`lit`, one
+ * character a beat, repeated). */
+export function rankBeat(t: number, d: number, beats: number, lit = '1'): RankBeat {
+  const n = Math.max(1, Math.round(beats));
+  const x = (clamp01(t / Math.max(1, d)) * n) % n;
+  const k = Math.min(n - 1, Math.floor(x + 1e-6));
+  const pat = lit || '1';
+  return {k, big: k % 2 === 1, lit: pat[k % pat.length] !== '0', push: 1 + 0.035 * easeOut(x - k)};
 }

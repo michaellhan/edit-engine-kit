@@ -1,6 +1,6 @@
 # edit-engine (kit)
 
-A standalone copy of Michael's edit-engine, exported from his repo at `ca96353846` (2026-12-15) (KIT.json). It runs every job
+A standalone copy of Michael's edit-engine, exported from his repo at `f353abfa2e` (2026-12-15) (KIT.json). It runs every job
 on this computer: an Apple-silicon Mac or a Windows 10/11 PC (x64). Updates arrive with `make update` (Mac) or
 `powershell -ExecutionPolicy Bypass -File setup.ps1 -Update` (Windows). Don't edit the engine's code here unless you
 mean to keep a local change: the next update can conflict with it.
@@ -110,6 +110,8 @@ locoprezident43 NBA storyline (quote/label/stat text), both rendered full 9:16 w
   └─ meme.py         a meme sound re-captioned for any topic (tempest3.xpp ref): meme_sounds/<sound>.json (word times,
                      parts, punch, drop) + spec "meme" {swap, parts, crush} -> word-timed red/black caption boxes, the
                      victim crushed red word by word, receipts cut on the beat from the sound's drop
+  └─ redrank.py       red ranking edits (t4ctix ref): portraits -> Vision cut-outs -> "rank" cards -> a story spec; the two
+                     other 2026-12-15 formats (erased dialogue, transformation) are plain story specs, see STORY_FORMATS.md
 studio treatments (docs/PLAN.md S1): a story spec + premise (idea, why, setup/turn/payoff); the technique is the cut
   ├─ treatment.py    chant (a line cut on the beat grid into a stutter ending on the drop, over the demucs stem),
   │                 before shots (beat-length, end on the drop), hush, @black; -> output/studio/<name>.mp4 + taste check

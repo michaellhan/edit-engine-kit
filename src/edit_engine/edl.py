@@ -242,7 +242,7 @@ class TextOverlay(_Model):
 
 
 CardKind = Literal["definition", "toggle", "branch", "highlight", "strike", "stack", "chat", "pin", "statement",
-                   "image", "flash", "dictionary", "symbol", "evidence"]
+                   "image", "flash", "dictionary", "symbol", "evidence", "rank"]
 
 
 class Card(_Model):
@@ -255,7 +255,8 @@ class Card(_Model):
     (a solid colour frame that falls into a tint). The isaac3or overlays: dictionary (a dark dictionary panel),
     symbol (a labelled triangle stamp), evidence (a search-snippet finding with its key phrase marked). Timing
     is in card-local frames (cardmath.ts); `params` holds per-kind knobs (toggle from/to bits, branch win, image
-    s0/s1/grow, flash hold/tail, drift, flash_frames)."""
+    s0/s1/grow, flash hold/tail, drift, flash_frames). rank = one card of a red ranking (redrank.py): layout, beats,
+    lit, imgH in params."""
 
     kind: CardKind
     from_frame: int

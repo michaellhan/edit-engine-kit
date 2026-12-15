@@ -159,7 +159,7 @@ def stage_card_images(plan: EditPlan, public_dir: Path) -> None:
 
     keep = []
     for c in plan.cards:
-        if c.kind == "image":
+        if c.kind == "image" or c.path:
             src = Path(c.path) if c.path else None
             if not c.src or src is None or not src.exists():
                 log.warning("image card at %d: %s missing, card dropped", c.from_frame, c.path or "(no path)")
