@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "584160143c9920decb13a8a2100c4af61883e268",
+ "commit": "7e3aedcc8a88b1e054b9810843b9486a98eb0b39",
  "committed": "2026-12-15",
- "subject": "drivestore: idle footage and old renders go from the mini to Google Drive (MD5 checked), every whole job fetches its projects back first; interrupted 10-character rsync leftovers count as junk; two date / catalog dependent tests fixed",
+ "subject": "autopost: hourly missed-post check in tick: past-due pushes found on TikTok count as posted, the rest get a new time or go back in the pool 1 h 45 min after their alert (was 20 h); a late post from an old alert cancels the new time",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
