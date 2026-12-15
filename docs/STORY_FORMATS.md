@@ -403,6 +403,23 @@ Engine: `python -m edit_engine.meme assets/X/story/NAME.json` (a story spec + a 
 - First edit: `assets/gervonta-davis/story/gervonta-davis-favorite-thing-meme-rolly.json` (Tank Davis, "KNOCK
   OUT little f*cking kids like you IN ROUND 6??#!", Rolly Romero crushed red).
 
+## Find and fix flaws before the final render (every new edit, the user 2026-12-15)
+
+"if you know flaws why doesnt maker just fix them". A maker never hands over an edit with a known, fixable flaw.
+
+1. Before `--final`, run `--plan-only`, read its notes and look at the crop sheet (`tools/cropsheet.py PLAN OUT.jpg`,
+   three frames per shot) from first shot to last.
+2. Look for: the subject leaving the frame or the head touching the top edge; a face-only shot; the speaker's line
+   playing over someone else's picture; a subtitle, watermark, scoreboard or channel mark; white, near-black, empty or
+   blurred frames; the same take or pose twice; a shot running past the end of its source; a wrong caption word; a
+   drop quieter than the moment before it ("drop lift" note, aim for +2 dB).
+3. Fix each one in the spec, then plan again: move `start`, set `x` / `keep_x` / `keep_start`, crop a mark out with
+   `area`, shorten to 1 beat, swap the shot, pick a stronger drop, or lower the intro with the story shot's `gain_db`.
+   When the source cuts away from the speaker, make a clip with the line's audio over another shot of them (ffmpeg on
+   the mini, into the project's `footage/`).
+4. Render once. Check the finished video at the timestamps that had problems.
+5. In the report, list only what the footage could not fix, and why. Never list a flaw that has a fix.
+
 ## Making one
 
 A spec lives at `assets/<project>/story/<name>.json` (see `src/edit_engine/story.py` `StorySpec`). Shots are

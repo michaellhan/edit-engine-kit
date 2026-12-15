@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7e3aedcc8a88b1e054b9810843b9486a98eb0b39",
+ "commit": "cd9e0afa87296335516381272a3dfd4cdadc848c",
  "committed": "2026-12-15",
- "subject": "autopost: hourly missed-post check in tick: past-due pushes found on TikTok count as posted, the rest get a new time or go back in the pool 1 h 45 min after their alert (was 20 h); a late post from an old alert cancels the new time",
+ "subject": "docs: makers find and fix flaws before the final render, and report only what the footage can't fix",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
