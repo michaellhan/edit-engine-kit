@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "f353abfa2e667c72058ff8dcbb8e6b853499facb",
+ "commit": "d6eaf2d5ac3ee5f252aac4e40437dab3594ecdb0",
  "committed": "2026-12-15",
- "subject": "story formats: the transformation reference's song (Snow Strippers, You Could Be the One)",
+ "subject": "redrank: keep.json fills in parts of the subject the matte dropped (Ohtani's bat handle)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

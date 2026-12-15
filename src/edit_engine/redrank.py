@@ -16,7 +16,8 @@ assets/<project>/rank/<name>.json:
    "source": "Forbes, December 1, 2026", "entries": [{"name": "MUSK", "role": "Elon · Tesla, SpaceX",
    "value": "$890B", "portrait": "musk", "note": ""}, ...]}   # first to last as shown; ranks count down to 1
 Portraits are photos in assets/<project>/portraits/<key>.jpg|png (free licence, SOURCES.json beside them;
-erase.json = {"<key>": [[x0, y0, x1, y1], ...]} (or outlines x, y, x, y, ...) removes a neighbour who touches the subject).
+erase.json = {"<key>": [[x0, y0, x1, y1], ...]} (or outlines x, y, x, y, ...) removes a neighbour who touches the subject;
+keep.json, same shape, fills in a part of the subject the matte dropped).
 
     python -m edit_engine.redrank cutouts assets/X            # Vision matte -> assets/X/cut/<key>.png (macOS)
     python -m edit_engine.redrank spec assets/X/rank/N.json   # -> assets/X/story/N.json, then `edit-engine story`
@@ -123,9 +124,11 @@ def _outline(area: list[float]) -> np.ndarray:
     return np.array(area, np.float32).reshape(-1, 2)
 
 
-def cutout(photo: Path, out: Path, cache: Path, erase: list[list[float]] | None = None) -> Path:
+def cutout(photo: Path, out: Path, cache: Path, erase: list[list[float]] | None = None,
+           keep: list[list[float]] | None = None) -> Path:
     """`erase`: areas (fractions of the photo) the matte must not keep, for a neighbour who touches the subject:
-    a box [x0, y0, x1, y1] or an outline [x, y, x, y, x, y, ...]."""
+    a box [x0, y0, x1, y1] or an outline [x, y, x, y, x, y, ...]. `keep`: areas it dropped that belong to the
+    subject (the handle of a bat held across the chest), filled back in from the photo."""
     from .matte import person_matte
     from .tracking import yunet_detector
 
@@ -153,6 +156,8 @@ def cutout(photo: Path, out: Path, cache: Path, erase: list[list[float]] | None 
                             "-c:v", "libx264", "-crf", "10", "-pix_fmt", "yuv420p", str(vid)], check=True)
     h, w = img.shape[:2]
     alpha = np.array(person_matte(vid, 0, 0.1, 30, "accurate", size=(w, h), cache_dir=cache)[0])
+    for k in keep or []:
+        cv2.fillPoly(alpha, [(_outline(k) * (w, h)).astype(np.int32)], 255, cv2.LINE_AA)
     for e in erase or []:
         cv2.fillPoly(alpha, [(_outline(e) * (w, h)).astype(np.int32)], 0, cv2.LINE_AA)
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -265,11 +270,13 @@ def main(argv: list[str] | None = None) -> None:
 
     ej = a.project / "portraits" / "erase.json"
     erase = json.loads(ej.read_text()) if ej.exists() else {}
+    kj = a.project / "portraits" / "keep.json"
+    keep = json.loads(kj.read_text()) if kj.exists() else {}
     for p in sorted((a.project / "portraits").glob("*")):
         if p.suffix.lower() in (".jpg", ".jpeg", ".png") and (not a.keys or p.stem in a.keys):
             try:
                 print(cutout(p, a.project / "cut" / f"{p.stem}.png", get_settings().work_dir / "cache" / "redrank",
-                             erase.get(p.stem)))
+                             erase.get(p.stem), keep.get(p.stem)))
             except ValueError as e:
                 print(f"SKIPPED {e}")
 
