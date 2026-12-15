@@ -148,8 +148,13 @@ def test_pairing_page_picks_cover_every_edit_type():
 
 
 def test_used_songs_are_marked_and_skipped_when_fresh(tmp_path, monkeypatch):
+    import json
+
+    data = json.loads(mc.CATALOG.read_text())
+    for s in data["songs"]:  # the live catalog can run out of unused songs for a type
+        s.pop("used_by", None)
     cat = tmp_path / "music_catalog.json"
-    cat.write_text(mc.CATALOG.read_text())
+    cat.write_text(json.dumps(data))
     monkeypatch.setattr(mc, "CATALOG", cat)
     mc.load.cache_clear()
     try:

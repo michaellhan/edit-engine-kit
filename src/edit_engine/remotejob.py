@@ -134,17 +134,27 @@ def _upload(h: str, inputs: list[Path], marker: str) -> None:
     # the asset projects the args name (assets/<project>/...), plus the shared ones every job may read
     projects = {p.relative_to(REPO_ROOT).parts[1] for p in inputs
                 if len(p.relative_to(REPO_ROOT).parts) > 1 and p.relative_to(REPO_ROOT).parts[0] == "assets"}
-    # footage deleted once its edit was finished (assetclean) comes back first when neither machine has it
-    from . import assetclean
+    # footage of these projects that the mini put in Google Drive (drivestore) is on its disk before anything starts;
+    # a job never renders without it: RemoteUnavailable makes with_host wait, then exit 75
+    from . import assetclean, drivestore
 
+    reads = projects | assetclean.job_projects(inputs)
     try:
-        projects |= assetclean.restore_for_job(projects | assetclean.job_projects(inputs),
+        drivestore.ensure_on_mini(h, {pr: None for pr in sorted(reads - assetclean.PROTECTED)}, say=_say)
+    except (drivestore.DriveError, OSError, ValueError, subprocess.TimeoutExpired) as exc:
+        raise remote.RemoteUnavailable(f"footage in Google Drive couldn't be fetched: {exc}") from exc
+    # footage deleted once its edit was finished (assetclean) comes back first when neither machine has it
+    try:
+        projects |= assetclean.restore_for_job(reads,
                                                remote_has=lambda pr, rels: assetclean.mini_has(h, pr, rels))
     except Exception as exc:  # noqa: BLE001 - never block the job on a restore
         _say(f"restoring deleted footage failed ({exc}); going on")
     projects |= {a for a in SHARED_ASSETS if (REPO_ROOT / "assets" / a).exists()}
     if projects:
-        _rsync(["--update", "--relative", *[f"assets/{a}" for a in sorted(projects)], f"{m}/"], cwd=REPO_ROOT)
+        # the mini's own Drive list (and its lock) never gets overwritten by this Mac's copy of it
+        _rsync(["--update", "--relative", "--exclude=.offloaded/drive.json", "--exclude=.offloaded/in_use",
+                "--exclude=.offloaded/drive.lock",
+                *[f"assets/{a}" for a in sorted(projects)], f"{m}/"], cwd=REPO_ROOT)
     work = REPO_ROOT / "work"
     small = [w for w in UP_WORK if (work / w).exists()]
     if small:
@@ -206,7 +216,8 @@ def _download(h: str, marker: str | None) -> list[Path]:
     # ! -name '.*.??????': rsync's in-flight temp files (another copy into the mini, e.g. renderclean moving renders
     # there) are new, listed, then gone before the copy: rsync exit 23 failed two whole jobs' results (2026-12-02)
     r = remote._ssh(h, f"cd {MINI_REPO} && find {' '.join(DOWN_DIRS)} -type f {newer} ! -name '.DS_Store' "
-                       "! -name '.*.??????' 2>/dev/null; true", timeout=300)
+                       "! -name '.*.??????' ! -path '*/.offloaded/in_use' ! -path '*/.offloaded/fetch-*' "
+                       "! -path '*/.offloaded/drive.*' 2>/dev/null; true", timeout=300)
     if r.returncode != 0:
         raise remote.RemoteUnavailable(f"listing results on {h} failed: {r.stderr.strip()[-300:]}")
     files = [ln for ln in r.stdout.splitlines() if ln.strip() and not _render_scratch(ln)]

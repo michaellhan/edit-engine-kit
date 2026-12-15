@@ -100,7 +100,7 @@ def write_note(output: Path, entries: dict[str, dict]) -> None:
              "Reviewed renders were moved off this MacBook (renderclean.py, the user 2026-12-02: \"Yes, move reviewed",
              "ones\"). Each one is on the mini at ~/projects/ai/edit-engine/output/<the same path>. The site keeps its own",
              "web copies, so nothing changes on michael-han.com/edits. Rerenders, the queue and gallery builds copy a",
-             "file back by themselves; by hand:", "",
+             "file back by themselves (old ones live in Google Drive, drivestore.py, and come back by way of the mini); by hand:", "",
              "    .venv/bin/python -m edit_engine.renderclean restore output/<path>", "",
              "List: output/.offloaded/macbook.json; log: work/offloaded_assets_to_mini.txt.", ""]
     by_dir: dict[str, list[str]] = {}
@@ -235,11 +235,13 @@ def copy_to_mini(h: str, rels: list[str], output: Path = OUTPUT) -> None:
 
 
 def copy_from_mini(rel: str, entry: dict, output: Path = OUTPUT) -> Path:
+    from . import drivestore
     from .assetclean import mini_host
 
     h = mini_host()
     if not h:
         raise RuntimeError(f"output/{rel} is on the mini, which doesn't answer ssh")
+    drivestore.ensure_on_mini(h, {drivestore.OUTPUT: [rel]})  # an old render the mini put in Google Drive
     target = output / rel
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_name(f".{target.name}.fromini")

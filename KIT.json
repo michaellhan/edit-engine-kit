@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "be60721576673b33b4d3b58eb84e3fd08ca3b991",
+ "commit": "584160143c9920decb13a8a2100c4af61883e268",
  "committed": "2026-12-15",
- "subject": "autopost replan [--missed]: plan everything not yet pushed again now (after a re-rank), and free past pushes TikTok shows were never posted without the 20 h wait",
+ "subject": "drivestore: idle footage and old renders go from the mini to Google Drive (MD5 checked), every whole job fetches its projects back first; interrupted 10-character rsync leftovers count as junk; two date / catalog dependent tests fixed",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

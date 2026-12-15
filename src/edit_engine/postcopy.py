@@ -119,12 +119,14 @@ def locate(rel: str) -> tuple[Path | None, int, float, bool]:
 
 
 def fetch_from_mini(rel: str, dest: Path) -> Path:
+    from . import drivestore
     from .assetclean import mini_host
     from .renderclean import MINI_REPO, _ssh_opts
 
     h = mini_host()
     if not h:
         raise RuntimeError("the mini doesn't answer ssh")
+    drivestore.ensure_on_mini(h, {drivestore.OUTPUT: [rel]})  # an old render the mini put in Google Drive
     r = subprocess.run(["rsync", "-a", "-e", "ssh " + " ".join(_ssh_opts()), f"{h}:{MINI_REPO}/output/{rel}",
                         str(dest)], capture_output=True, text=True, timeout=1800)
     if r.returncode != 0:

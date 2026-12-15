@@ -75,13 +75,14 @@ ROOT = Path(__file__).resolve().parents[2]
 PROTECTED = frozenset({"sfx", "references", "synthetic"})
 VIDEO = frozenset({".mp4", ".mov", ".mkv", ".webm", ".m4v"})
 KEEP_TOP = frozenset({"music", "stills", ".offloaded"})
-JUNK = re.compile(r"^\..+\.[A-Za-z0-9]{6}$|\.part$|\.ytdl$|\.part-Frag\d+$|\.temp\.\w+$")
+JUNK = re.compile(r"^\..+\.(?:[A-Za-z0-9]{6}|[A-Za-z0-9]{10})$|\.part$|\.ytdl$|\.part-Frag\d+$|\.temp\.\w+$")
 JOB_SKIP = frozenset({"public", "clips", "proxies", "frames", "stage"})
 SPEC_DIRS = ("story", "treatment", "avant")
 QUIET_HOURS = 12.0
 STALE_DAYS = 5.0
 AUTO_EVERY_MIN = 30.0
 OFF_DIR = ".offloaded"
+NO_RENDER = "no render in output/ yet"
 NOTE = "FOOTAGE_MOVED.md"  # a visible note in the project folder: what went where, how to get it back
 ENV_RATE = 50  # loudness envelope frames per second (20 ms)
 ASSET_REF = re.compile(r"(?:^|[/\"'\s=@])assets/([A-Za-z0-9][^/\"'\s]*)/([^\"'\n]*?\.[A-Za-z0-9]{2,5})(?=[\"'\s@]|$)")
@@ -344,7 +345,7 @@ def project_status(project: str, paths: Paths, facts: Facts, *, quiet_hours: flo
             except OSError:
                 pass
     if not render_ids:
-        why.append("no render in output/ yet")
+        why.append(NO_RENDER)
     unrated = [facts.outputs[i][0] for i in render_ids & facts.pending]
     if unrated and not include_unrated:
         why.append(f"{len(unrated)} render(s) not rated yet ({unrated[0]})")
@@ -578,12 +579,15 @@ def write_note(pdir: Path) -> None:
         note.unlink(missing_ok=True)
         return
     on_mini = sorted(r for r, e in gone.items() if e.get("kind") == "offloaded")
-    deleted = sorted(r for r, e in gone.items() if e.get("kind") != "offloaded")
+    in_drive = sorted(r for r, e in gone.items() if e.get("kind") == "drive")
+    deleted = sorted(r for r, e in gone.items() if e.get("kind") not in ("offloaded", "drive"))
     lines = ["# Footage not on this machine (edit-engine assetclean)", "",
-             "Whole jobs get it back on their own (the mini's copy, or a fresh download). To have it here:",
+             "Whole jobs get it back on their own (the mini's copy, Google Drive, or a fresh download). To have it here:",
              f"`.venv/bin/python -m edit_engine.assetclean restore {pdir.name}`", ""]
     if on_mini:
         lines += [f"## On the Mac mini ({len(on_mini)})", *[f"- {r}" for r in on_mini], ""]
+    if in_drive:
+        lines += [f"## In Google Drive ({len(in_drive)})", *[f"- {r}" for r in in_drive], ""]
     if deleted:
         lines += [f"## Deleted, downloadable again ({len(deleted)})",
                   *[f"- {r} ({gone[r].get('url', '')})" for r in deleted], ""]
@@ -695,7 +699,7 @@ def restore_file(pdir: Path, entry: dict, *, fetch=None) -> Path:
     fetch = fetch or download
     target = pdir / entry["rel"]
     target.parent.mkdir(parents=True, exist_ok=True)
-    if entry.get("kind") == "offloaded":
+    if entry.get("kind") in ("offloaded", "drive"):
         return copy_from_mini(pdir, entry)
     with tempfile.TemporaryDirectory(dir=pdir, prefix=".restore-") as td:
         tdir = Path(td)
@@ -736,7 +740,7 @@ def restore_file(pdir: Path, entry: dict, *, fetch=None) -> Path:
 
 def missing(pdir: Path) -> dict[str, dict]:
     return {rel: e for rel, e in read_manifests(pdir).items()
-            if e.get("kind") in ("download", "trimmed", "offloaded") and not (pdir / rel).exists()}
+            if e.get("kind") in ("download", "trimmed", "offloaded", "drive") and not (pdir / rel).exists()}
 
 
 def restore(project: str, paths: Paths | None = None, *, skip: set[str] | None = None, fetch=None,
@@ -745,10 +749,19 @@ def restore(project: str, paths: Paths | None = None, *, skip: set[str] | None =
     paths = paths or Paths()
     pdir = paths.assets / project
     done, failed = [], []
-    for rel, e in sorted(missing(pdir).items()):
-        if skip and rel in skip:
-            continue
-        say(f"assetclean: restoring assets/{project}/{rel} from {e.get('url') or 'the mini'}")
+    todo = {rel: e for rel, e in missing(pdir).items() if not (skip and rel in skip)}
+    in_drive = sorted(rel for rel, e in todo.items() if e.get("kind") == "drive")
+    if in_drive and fetch is None:  # all at once; copy_from_mini then finds each one on the mini
+        from . import drivestore
+
+        h = mini_host()
+        try:
+            if h:
+                drivestore.ensure_on_mini(h, {project: in_drive})
+        except Exception as exc:  # noqa: BLE001 - each file reports for itself below
+            say(f"assetclean: {exc}")
+    for rel, e in sorted(todo.items()):
+        say(f"assetclean: restoring assets/{project}/{rel} from {e.get('url') or ('Google Drive' if e.get('kind') == 'drive' else 'the mini')}")
         try:
             restore_file(pdir, e, fetch=fetch or download)
             done.append(rel)
@@ -961,12 +974,14 @@ def copy_to_mini(h: str, project: str, rels: list[str], paths: Paths) -> None:
 
 
 def copy_from_mini(pdir: Path, entry: dict) -> Path:
-    """An offloaded file back from the mini (a job running here needs it)."""
+    """An offloaded file back from the mini (a job running here needs it), by way of Drive when the mini stored it."""
+    from . import drivestore
     from .remote import SSH_OPTS
 
     h = mini_host()
     if not h:
         raise RuntimeError(f"{entry['rel']} is on the mini, which doesn't answer ssh")
+    drivestore.ensure_on_mini(h, {pdir.name: [entry["rel"]]})
     target = pdir / entry["rel"]
     target.parent.mkdir(parents=True, exist_ok=True)
     tmp = target.with_name(f".{target.name}.fromini")
@@ -979,6 +994,9 @@ def copy_from_mini(pdir: Path, entry: dict) -> Path:
     if entry.get("fingerprint") and fingerprint(tmp) != entry["fingerprint"]:
         tmp.unlink(missing_ok=True)
         raise RuntimeError(f"{entry['rel']}: the mini's copy changed since it was offloaded")
+    if entry.get("kind") == "drive" and drivestore.md5(tmp) != entry["md5"]:
+        tmp.unlink(missing_ok=True)
+        raise RuntimeError(f"{entry['rel']}: the copy differs from the one put in Drive")
     tmp.replace(target)
     return target
 
@@ -1194,9 +1212,13 @@ def move_sig(pdir: Path) -> str:
 
 def _move_pass(paths: Paths, facts: Facts, projects: list[str], done: dict, *, dry: bool, quiet_hours: float,
                only: bool, max_projects: int | None) -> int:
-    """This Mac's footage of every rendered, quiet project goes to the mini (rated or not: nothing is lost)."""
-    ready = [pr for pr in projects
-             if project_status(pr, paths, facts, quiet_hours=quiet_hours, include_unrated=True).finished]
+    """This Mac's footage of every rendered, quiet project goes to the mini (rated or not: nothing is lost), and so
+    does a project's without a render once nothing touched it for drivestore.UNRENDERED_QUIET_HOURS."""
+    from . import drivestore
+
+    idle = {} if drivestore.held(paths) else drivestore.ready_projects(paths, facts)
+    ready = [pr for pr in projects if pr in idle
+             or project_status(pr, paths, facts, quiet_hours=quiet_hours, include_unrated=True).finished]
     sig = {pr: move_sig(paths.assets / pr) for pr in ready}
     if not only:
         ready = [pr for pr in ready if done.get(f"move:{pr}") != sig[pr]]
@@ -1235,7 +1257,7 @@ def auto(paths: Paths | None = None) -> None:
         print(f"assetclean: not run: {exc}")
     if paths.root != ROOT:
         return  # tests
-    from . import renderclean  # reviewed renders in output/ move to the mini too (2026-12-02)
+    from . import drivestore, renderclean  # reviewed renders in output/ move to the mini too (2026-12-02)
 
     try:
         rep = renderclean.offload()
@@ -1243,6 +1265,10 @@ def auto(paths: Paths | None = None) -> None:
             print(f"renderclean: moved {rep['files']} reviewed renders to the mini, {_gb(rep['freed'])} freed here")
     except Exception as exc:  # noqa: BLE001
         print(f"renderclean: not run: {exc}")
+    try:  # last: what both passes just handed to the mini can go on to Drive once it is idle there
+        drivestore.auto(paths, gather(paths))
+    except Exception as exc:  # noqa: BLE001
+        print(f"drivestore: not run: {exc}")
 
 
 def status(paths: Paths, projects: list[str], quiet_hours: float) -> None:
