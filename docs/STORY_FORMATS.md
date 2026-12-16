@@ -436,6 +436,24 @@ in a cut-out goes with an outline in `erase.json` (a box leaves stumps).
   checked by chroma); `assets/music-library/music/you_could_be_the_one_snow_strippers.m4a`.
 - An official clip's end card can follow its last shot by one frame: end the final shot 3+ frames before that cut.
 
+## icreateyouconsume: "lean back", a strange little story that runs backwards (2026-12-15)
+
+The user: "This is a very experimental edit that did well. Can you make some in this style?" Reference:
+`assets/references/icreateyouconsume-lean-back/` (a skeleton unicorn turns villagers to bones, ~9.5 s, Young Thug
+"Playin With It"). The shape: one strange little story in one world and one palette, about four states, each change
+hidden in a full white-out on the beat (one every ~2 s), dead-still holds between the bursts, the picture acting out a
+lyric, then the story played backwards as the last surprise. Ours end on their first frame, so they loop.
+- Style `sakuga_cut`; every shot `"track": false, "keep_x": true, "keep_start": true, "close_ok": true` with a hand-set
+  `x` and an `area` for pillarbox / thin bars. White-out = a `rise` flash card over a shot's last 0.3 s, the next shot
+  opens out of white (a flash card with `hold` 1). `fx: "punch"` on the first montage shot removes the default flash.
+- Reverse playback: story.py has none, so cut reversed extracts with ffmpeg (`-vf reverse`) and a `.source.json`.
+- One palette: a black-and-white source gets a duotone made by ffmpeg `curves` before the plan (the Skeleton Dance:
+  navy shadows, hot pink mids, bone highlights). An HDR (PQ) source needs a tone-map to SDR first: this ffmpeg has no
+  zscale, so map PQ -> linear -> BT.709 in numpy (`snow-white/footage/hag_sdr.mp4`).
+- Songs used (all from loved edits; Toxic is not trending, so it was left out): Alors on danse (drop 51.08, the hook),
+  The Perfect Girl ("turn you upside down", drop 148.47), Cradles (Slowed) ("ink and bleach", drop 34.99, its low-band
+  kick). Specs: `assets/{skeleton-dance,snow-white,coraline}/story/*.json`.
+
 ## Find and fix flaws before the final render (every new edit, the user 2026-12-15)
 
 "if you know flaws why doesnt maker just fix them". A maker never hands over an edit with a known, fixable flaw.

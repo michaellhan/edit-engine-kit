@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "d6eaf2d5ac3ee5f252aac4e40437dab3594ecdb0",
+ "commit": "4705e43e27524004b7fd18a848316a7bdcc126fb",
  "committed": "2026-12-15",
- "subject": "redrank: keep.json fills in parts of the subject the matte dropped (Ohtani's bat handle)",
+ "subject": "story formats: icreateyouconsume 'lean back' (white-outs on the beat, still holds, the story run backwards)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
