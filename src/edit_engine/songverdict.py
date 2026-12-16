@@ -174,7 +174,11 @@ def load() -> dict[str, dict]:
         stale = RATINGS.exists()
     if stale:
         try:
-            return refresh()
+            got = refresh()
+            # {} = the ratings can't be read here (the mini lists none of the user's browsers): keep the saved
+            # verdicts. Returning {} made every loved song "not trending" once the file was 6 h old (2026-12-15).
+            if got:
+                return got
         except Exception as e:  # noqa: BLE001 - verdicts help ranking; never block a pick
             print(f"(song verdicts not refreshed: {e})", file=sys.stderr)
     try:

@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "4705e43e27524004b7fd18a848316a7bdcc126fb",
+ "commit": "508bb2616759cac29d01fc13b0d8c3bad75654cc",
  "committed": "2026-12-15",
- "subject": "story formats: icreateyouconsume 'lean back' (white-outs on the beat, still holds, the story run backwards)",
+ "subject": "songverdict: keep the saved verdicts when the ratings can't be read here (mini refused every loved song once the file was 6 h old)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

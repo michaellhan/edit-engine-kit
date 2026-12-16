@@ -35,3 +35,27 @@ def test_verdicts_follow_the_edit_to_its_song(tmp_path):
     assert out["derniere_danse_indila"]["loved"] == ["teddy-riner-derniere-danse-fourth-gold"]
     assert out["summer_of_69_bryan_adams"]["loved"] == []
     assert out["chan_chan"]["bad"] == ["mijain-lopez-chan-chan-shoes"]  # no job: the catalog's used_by topic
+
+
+def test_stale_verdicts_are_kept_when_ratings_cannot_be_read(tmp_path, monkeypatch):
+    """The mini has the ratings file but lists none of the user's browsers: refresh() gives {}. The saved verdicts
+    must still load, or every loved song is refused as "not trending" once the file is 6 h old."""
+    import json
+    import os
+
+    from edit_engine import songverdict
+
+    out = tmp_path / "song_verdicts.json"
+    out.write_text(json.dumps({"songs": {"alors_on_danse_stromae": {"bad": [], "good": [], "loved": ["x"], "notes": {}}}}))
+    old = out.stat().st_mtime - songverdict.STALE_S - 60
+    os.utime(out, (old, old))
+    ratings = tmp_path / "ratings.json"
+    ratings.write_text("{}")
+    monkeypatch.setattr(songverdict, "OUT", out)
+    monkeypatch.setattr(songverdict, "RATINGS", ratings)
+    monkeypatch.setattr(songverdict, "refresh", lambda path=out: {})
+    songverdict.load.cache_clear()
+    try:
+        assert songverdict.load()["alors_on_danse_stromae"]["loved"] == ["x"]
+    finally:
+        songverdict.load.cache_clear()
