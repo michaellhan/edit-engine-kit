@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "79c9f09a8f0bcb443ee8856b0e71a8a007ac8b46",
+ "commit": "448aa5dc6dae038a1e1dff3cb5071d17c77eb5ca",
  "committed": "2026-12-22",
- "subject": "autopost: never suggest another render of a posted edit (same title + song or length, whatever the id), cancel its waiting push, keep dropped plans' captions so their posts are still recognised",
+ "subject": "newpage_refresh: the live copy takes merged work by itself every 10 min (fast-forward only, local edits kept, one notification when they block it)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
