@@ -15,6 +15,22 @@ Numbers below come from the measured references: cuts, shot lengths, beats per c
 
 ## ajm_films: movie dialogue → drop (16:9 landscape)
 
+**The one to copy (the user, 2026-12-20: "make like 5 to 10 in this style"):** "It was foolish of you to come here
+tonight Tom" (Dumbledore, 34 s, 2.6M views, 550K likes, EsDeeKid; `assets/references/ajm_films/TikTok_7700561670376148256.mp4`).
+- **The scene is an exchange, not a monologue:** ~20 s of one scene (Order of the Phoenix, Dumbledore's escape from
+  his office) where several people talk (Fudge, Umbridge, Kingsley, Dumbledore). It is one source, so one talking
+  clip. The room turns against the hero, he answers with a flex, and the last line is someone else naming it:
+  Kingsley's "you may not like it, Minister, but you can't deny... Dumbledore's got *style*", the drop on "style".
+  Cutaways inside the scene (the phoenix, the fire, Harry's face) keep the picture moving under the talk.
+- **Captions are the look:** 2-4 words a card, stacked in 2-3 lines with every word its own size (a ladder:
+  "I / HAVE / **NO** / intention"), in the film's own display face, a new bright colour each card (lime, hot pink,
+  yellow, purple, white) on the punch word, set beside the speaker's face, cut on with the words. Ours: `caption_style:
+  "ajm"` (caption_styles/ajm.json: franz with at most 3 words a card and one serif face, the `emph` word 1.6x and
+  coloured) with `emph` on each line's punch word, short ones too ("no"). Not plain franz: in speech it sends a card of
+  4+ words to the small whisper tier, which drops the emphasis.
+- **Montage after the drop:** ~11 s of the character's biggest moments in colour-clashing shots (green spell fire,
+  orange blaze, pink-blue duel), 1.5-2 beats each, a flash on the drop, then one held last shot (~2.5 s).
+
 - **Canvas (theirs, not to copy):** 1920x1080 landscape, posted as is (TikTok letterboxes it). Ours fill 9:16.
 - **Length:** 26-34 s. Usually 0.5-1.0 cuts/s overall, median shot 0.5-1.4 s.
 - **Shape:** a famous scene plays first with its own sound for about 10-17 s. Word-timed captions sit mid-frame,
@@ -453,6 +469,52 @@ lyric, then the story played backwards as the last surprise. Ours end on their f
 - Songs used (all from loved edits; Toxic is not trending, so it was left out): Alors on danse (drop 51.08, the hook),
   The Perfect Girl ("turn you upside down", drop 148.47), Cradles (Slowed) ("ink and bleach", drop 34.99, its low-band
   kick). Specs: `assets/{skeleton-dance,snow-white,coraline}/story/*.json`.
+- The user's verdicts: Coraline loved ("no need for weird transitoin soound in middl rest fine"), the other two ok ("choose
+  a cooler song", "Song doesn't fit"). So set `song.swell: false` (no reverse swell into the drop: with nobody talking it
+  is a sound from nowhere), and pick a dark, stylish trending sound whose bass stops before a hard drop, not a sing-along.
+  Rerendered 2026-12-21 with FUNK NANA (slowed) (drop 76.52, 103.45 bpm) and u want me by vowl. (drop 23.33, 125 bpm),
+  both `grid: "strict"`, every story shot a whole number of beats long.
+- Rebuilding a reversed extract from a URL: put `-t` before `-i`. After it, ffmpeg reverses the whole rest of the video first.
+
+## kkodaa7: "lwk tuff", candid celebration dance in an HDR look (2026-12-20)
+
+The user: "get on this trend. Should be very easy to make 10 of them right now. Just find good clips and use good
+songs." Reference: https://www.tiktok.com/t/ZPFP3yDNC/ (kkodaa7, "lwk tuff #hdr #jewish #dance #tuff #edit", 14.2 s,
+105K views and 21K likes in its first day: a 20% like rate, very high). Phone footage of a Hasidic wedding: one man
+dancing alone in front of packed stands, hat in hand, then the men's circle dance on the hall floor, then a shaky
+handheld shot inside the circle.
+- **Shape:** no intro, no text, no talking. 5 shots cut at 2.8 / 4.6 / 7.8 / 10.6 s (about 2.8 s each, 5 beats at the
+  sound's ~104 BPM), each one an uncut stretch of real dancing; the song runs from frame 0 to the end. The picture
+  does the work: one standout dancer the crowd is watching, then the whole room moving.
+- **Look ("#hdr"):** the TikTok "HDR" filter look: bright, punchy, saturated, lifted highlights, crisp. The source is
+  plain SDR BT.709 phone video; the look is a grade. Ours: style `long_take` timing with a vivid grade (contrast
+  ~1.15, saturate ~1.35, brightness ~1.05, a little sharpness), no flashes, shakes or punch-ins.
+- **Sound:** "original sound - Play" (~104 BPM, a hard bouncy beat). Ours: a trending / loved song for a hype or
+  dance edit (`musiccatalog suggest --type dance` or `--type hype`), loud from the start, the first cut on a downbeat.
+- **Footage:** candid celebration dancing where one person (or a small group) is unreasonably good and the crowd
+  reacts: Hasidic weddings (the hat dance, the mitzvah tantz, chair lifts), Simchat Torah in the street, yeshiva
+  bochurim circles, and the same energy elsewhere (Greek / Pontic weddings, Cossack hopak, bhangra at a wedding,
+  Irish set dancing at a pub, a grandmother taking over a dance floor). 2-4 sources a video, 4-6 shots, 12-16 s.
+  Prefer vertical phone footage at its best resolution; keep it full 9:16 with the dancer whole (feet in frame where
+  the source allows). Celebrate the dancers: no mocking captions or meme text about the people or their faith.
+- One topic per edit (`hasidic-wedding-hat-dance-...`, `simchat-torah-street-...`), a different song each, never a
+  song chosen for its title.
+
+The first batch uses five shots per edit and ten different songs. The archival Cossack performance keeps its
+original soft film texture. The other performances use the candid footage's own lighting and camera motion.
+
+| Edit | Sound |
+| --- | --- |
+| Hasidic wedding hat toss | That's Not Me · Skepta |
+| Hasidic table dance | JOGAR (slowed) · Honeywood |
+| Bobov wedding mitzvah tantz | Praise The Lord (Da Shine) · A$AP Rocky feat. Skepta |
+| Hasidic wedding circle dance | Gangnam Style · PSY |
+| Bhangra wedding dance floor | Ladbroke Grove · AJ Tracey |
+| Zeibekiko floor slap | AFTERPARTY FUNK · DJ Maldito |
+| Sirtaki kick line | Feet Don't Fail Me Now · Joy Crookes |
+| Irish wedding and pub dance | Right Before My Eyes 4x4 · Grant Nelson |
+| Hopak jumps | BREGA DO SANS · Sekimane |
+| Cossack dance, 1965 | SICKO MODE · Travis Scott |
 
 ## Find and fix flaws before the final render (every new edit, the user 2026-12-15)
 

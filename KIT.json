@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "508bb2616759cac29d01fc13b0d8c3bad75654cc",
- "committed": "2026-12-15",
- "subject": "songverdict: keep the saved verdicts when the ratings can't be read here (mini refused every loved song once the file was 6 h old)",
+ "commit": "79c9f09a8f0bcb443ee8856b0e71a8a007ac8b46",
+ "committed": "2026-12-22",
+ "subject": "autopost: never suggest another render of a posted edit (same title + song or length, whatever the id), cancel its waiting push, keep dropped plans' captions so their posts are still recognised",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

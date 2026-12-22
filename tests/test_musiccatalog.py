@@ -132,12 +132,13 @@ def test_refresh_reads_pairing_ratings(tmp_path, monkeypatch):
         mc.load.cache_clear()
 
 
-def test_pairing_page_picks_cover_every_edit_type():
+def test_pairing_page_picks_cover_every_edit_type(tmp_path, monkeypatch):
     from edit_engine.musictaste import PAIR_VISUALS, pair_picks
 
     assert set(PAIR_VISUALS) == set(mc.edit_types())
-    if not any(mc.find_file(s["stem"]) for s in mc.songs()):
-        pytest.skip("the page pairs on-disk songs; none under assets/*/music (a fresh checkout, e.g. the friend kit)")
+    # Selection only checks availability. A worktree may contain just one production batch of songs.
+    monkeypatch.setattr(mc, "find_file", lambda stem: tmp_path / f"{stem}.wav")
+    monkeypatch.setattr(mc, "verdicts", lambda stem: {"bad": [], "good": [stem], "notes": {}})
     picks = pair_picks()
     assert set(picks) == set(mc.edit_types())
     for tid, p in picks.items():

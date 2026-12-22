@@ -90,6 +90,9 @@ class TierSpec(BaseModel):
     hold_max: int = 16
     speech_size_w: float = 0.2
     line_chars: int = 0  # whisper: break lines past this many characters (0 = 26)
+    # normal: a card with an emphasised word keeps the base colour and gives the accent to that word only (ajm's
+    # white "I HAVE" over a lime "NO"); False = the whole card may take the accent (franz)
+    accent_on_emph: bool = False
 
 
 class CardRules(BaseModel):
@@ -537,7 +540,8 @@ def build_cards(words: Sequence[TimedWord], punch: set[int], *, fps: float, styl
         prev = merged[-1] if merged else None
         if (prev is not None and prev.tier != "punch" and c.tier != "punch" and len(prev.words) == 1
                 and not _strong(norm(prev.words[0].text)) and prev.words[0].voice == c.words[0].voice
-                and c.words[0].frame - prev.words[0].end <= 1.2 * fps and len(c.words) <= r.max_words):
+                and c.words[0].frame - prev.words[0].end <= 1.2 * fps
+                and len(prev.words) + len(c.words) <= r.max_words):
             prev.words = prev.words + c.words  # "I'M" alone for a second reads as a glitch
             continue
         merged.append(c)
@@ -715,7 +719,8 @@ def design_cards(words: Sequence[TimedWord], *, fps: float, width: int, height: 
     for c in cards:
         if c.tier == "punch":
             continue
-        strong = [w for w in c.words if _strong(norm(w.text))]
+        # a word the spec marked (emph) counts even when short: ajm's "I HAVE NO intention" sets NO big
+        strong = [w for w in c.words if _strong(norm(w.text)) or index[id(w)] in emph]
         chars = sum(len(w.text) for w in c.words)
         if any(w.aside for w in c.words):
             c.tier, c.why = "whisper", "the question (a labelled voice) stays small"
@@ -792,6 +797,10 @@ def design_cards(words: Sequence[TimedWord], *, fps: float, width: int, height: 
             if view is not None and view.accent and colour != view.accent and \
                     contrast(hex_rgb(view.accent), tuple(_grid_mean(view.mean_rgb, box) if view.mean_rgb else (0.1,) * 3)) >= st.colour.min_contrast:
                 emph_color = view.accent
+            if spec.accent_on_emph and view is not None and view.accent and colour == view.accent:
+                colour, cwhy = _colour_for(view, box, st, False, "", 1.0)
+                emph_color = view.accent
+                cwhy += f"; the accent {view.accent} on the emphasised word only"
         elif c.tier == "whisper":
             cw = [w.model_copy(update={"emph": False}) for w in cw]
         card = TextOverlay(
@@ -942,14 +951,14 @@ def apply_to_plan(plan: EditPlan, *, style: str = "franz", lyrics: bool = False,
     for ws, mode in groups:
         if ws:
             cards, _ = design_cards(ws, fps=fps, width=plan.width, height=plan.height, total_frames=total, beats=beats,
-                                    drops=drops, cuts=cuts, mode=mode, stars=stars, outro_from=outro_from)  # type: ignore[arg-type]
+                                    drops=drops, cuts=cuts, mode=mode, stars=stars, outro_from=outro_from, style=style)  # type: ignore[arg-type]
             probe += cards
     mids = [(t.from_frame + t.from_frame + t.duration_frames) // 2 for t in probe]
     views = plan_views(plan, mids, cache / "captiondesign")
     for ws, mode in groups:
         if ws:
             cards, ns = design_cards(ws, fps=fps, width=plan.width, height=plan.height, total_frames=total, beats=beats,
-                                     drops=drops, cuts=cuts, views=views, mode=mode, stars=stars, outro_from=outro_from)  # type: ignore[arg-type]
+                                     drops=drops, cuts=cuts, views=views, mode=mode, stars=stars, outro_from=outro_from, style=style)  # type: ignore[arg-type]
             texts += cards
             notes += ns
     kept = [t for k, t in enumerate(plan.texts) if k not in used]

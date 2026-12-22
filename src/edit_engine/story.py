@@ -217,6 +217,9 @@ class Song(BaseModel):
     # crowd / commentary swell at the payoff keep the song's own build into the drop (eddie-hall: Power's 12 dB rise
     # would have been flattened by a 10 dB lift meant for a talking intro)
     lift: bool = True
+    # False: no reverse swell into the drop. With no talking intro it is a sound effect out of nowhere (coraline-eyes-
+    # covered-in-ink-and-bleach, loved 2026-12-20: "no need for weird transitoin soound in middl rest fine")
+    swell: bool = True
     # the song's real tempo when the beat tracker misreads it (Immigrant Song's gallop read as 75 BPM, really 112.5):
     # the montage grid is re-tracked at it (audio.beats_at_tempo)
     bpm: float | None = None
@@ -257,6 +260,7 @@ class CaptionStyle(BaseModel):
     phrase: bool = False
     italic: bool = False
     max_words: int = 0  # words shown at once (0 = groups of up to 3; 1 = one word at a time, the p4pulya card)
+    box: str = ""  # opaque colour behind a caption that grows word by word
 
 
 class StorySpec(BaseModel):
@@ -265,8 +269,6 @@ class StorySpec(BaseModel):
     style: str  # look preset (grade, impacts, text)
     # vertical = the full 9:16 screen (user rule 2026-11-28: always fill it, never a band inside 9:16); the 9:16
     # window follows each shot's subject (tracking.subject_track). landscape = a true 1920x1080 edit, which
-    # plate colour behind the line ("#000000"); it grows word by word as the line is said (div1echelon's quiet scenes)
-    box: str = ""
     # TikTok plays with its "full screen" button (user ask 2026-11-29, realizedsanth reference); films with
     # baked-in cinema bars are zoomed to fill the 16:9 frame. vertical_band is kept only for comparison.
     canvas: Literal["vertical", "landscape", "vertical_band"] = "vertical"
@@ -1137,6 +1139,9 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
         if not grid or abs(grid[0] - drop) > 0.08:
             grid = [drop, *[b for b in a.beats if b > drop + 0.1]]
             notes.append(f"drop {drop:.2f}s is not on a beat; the first cut is the drop, then the beat grid")
+        else:
+            # The nearby detected beat identifies the grid position, but the declared drop owns the cut.
+            grid[0] = drop
         plan_beats = [shot.beats or spec.montage_beats for shot in spec.montage]
         tail = spec.montage[-1]
         if spec.song.end == "phrase" and not spec.outro and tail.src != BLACK and tail.picture != "black":
@@ -1273,7 +1278,8 @@ def build_plan(spec: StorySpec, project: Path, cache: Path) -> EditPlan:
     if spec.song.enter == "under" and 0 < story_frames < total and spec.montage:
         from .introflow import flow_cut
 
-        notes.extend(flow_cut(clips, tracks, sfx, story_frames, FPS, 60.0 / max(a.tempo, 1.0)))
+        notes.extend(flow_cut(clips, tracks, sfx, story_frames, FPS, 60.0 / max(a.tempo, 1.0),
+                              swell=spec.song.swell))
     mix = AudioMix(music=music, dialogue=dialogue, sfx=sfx, automation=automation, bass_db=style.audio.bass_db,
                    target_lufs=spec.target_lufs if spec.target_lufs is not None else style.audio.target_lufs)
     # the transition the user keeps asking for (introflow, 2026-11-30): every line that hands over to the song

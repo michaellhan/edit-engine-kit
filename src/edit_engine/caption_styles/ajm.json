@@ -1,0 +1,143 @@
+{
+ "name": "ajm",
+ "label": "ajm captions",
+ "about": "ajm_films' speech captions (assets/references/ajm_films/TikTok_7700561670376148256.mp4, Dumbledore, 2.6M views; the user 2026-12-20: 'make like 5 to 10 in this style'): 2-3 words a card stacked in short lines, one display face for the whole edit, the punch word set bigger in a bright colour, beside the speaker's face. franz's speech cards of 4+ words drop to the small whisper tier and lose their emphasis, so cards here hold at most 3 words.",
+ "refs": [
+  "assets/references/ajm_films/TikTok_7700561670376148256.mp4"
+ ],
+ "cards": {
+  "max_words": 3,
+  "max_line_chars": 8,
+  "gap_break_s": 0.32,
+  "min_frames": 6,
+  "tail_frames": 5,
+  "max_hold_s": 2.0,
+  "end_on_cut_frames": 8,
+  "snap_cut_frames": 2
+ },
+ "tiers": {
+  "whisper": {
+   "fonts": [
+    {
+     "family": "Inter",
+     "weight": 400,
+     "italic": true,
+     "case": "upper",
+     "tracking": 0.01,
+     "em": 0.62
+    }
+   ],
+   "size_w": 0.085,
+   "shadow": "soft",
+   "color": "base",
+   "width": 0.84,
+   "line_chars": 26
+  },
+  "normal": {
+   "fonts": [
+    {
+     "family": "Tinos",
+     "weight": 700,
+     "case": "upper",
+     "tracking": 0.02,
+     "em": 0.66,
+     "scale": 0.95
+    }
+   ],
+   "size_w": 0.2,
+   "shadow": "lift",
+   "color": "accent_or_base",
+   "accent_every": 1,
+   "width": 0.82,
+   "emph_scale": 1.6,
+   "accent_on_emph": true
+  },
+  "punch": {
+   "fonts": [
+    {
+     "family": "League Gothic",
+     "weight": 400,
+     "case": "upper",
+     "tracking": 0.0,
+     "em": 0.36
+    },
+    {
+     "family": "Anton",
+     "weight": 400,
+     "case": "upper",
+     "tracking": 0.0,
+     "em": 0.5
+    },
+    {
+     "family": "League Gothic",
+     "weight": 400,
+     "case": "upper",
+     "tracking": 0.0,
+     "em": 0.36
+    },
+    {
+     "family": "Tinos",
+     "weight": 700,
+     "case": "upper",
+     "tracking": -0.01,
+     "em": 0.66
+    }
+   ],
+   "fill": 0.5,
+   "width": 0.94,
+   "shadow": "none",
+   "color": "accent_or_base",
+   "blend_over_face": "difference",
+   "hold_min": 6,
+   "speech_size_w": 0.2
+  }
+ },
+ "punch": {
+  "max_share": 0.2,
+  "min_gap_s": 1.4,
+  "lyrics_min_gap_s": 3.0,
+  "snap_beat_frames": 3,
+  "min_chars": 3,
+  "hold_beats": [
+   0.5,
+   2.0
+  ],
+  "strobe": true
+ },
+ "colour": {
+  "base_on_dark": "#ffffff",
+  "base_on_light": "#0c0c0c",
+  "light_luma": 0.62,
+  "accent_min_sat": 0.42,
+  "accent_min_val": 0.35,
+  "accent_min_share": 0.015,
+  "min_contrast": 3.0
+ },
+ "placement": {
+  "ys": [
+   0.5,
+   0.42,
+   0.6,
+   0.33,
+   0.7,
+   0.26,
+   0.78
+  ],
+  "side_xs": [
+   0.3,
+   0.7
+  ],
+  "face_margin": 0.035,
+  "outro_free": true
+ },
+ "behind": {
+  "about": "Giant words behind the subject (behind.py): a giant lyric word goes behind the person or character when the subject covers 6-42% of the word (no frame over 60%), so the figure is seen in front and the word still reads; otherwise it stays in front (difference over a face). Person matte, else Vision's subject lift (anime, game art).",
+  "enabled": true,
+  "min_cover": 0.06,
+  "max_cover": 0.42,
+  "peak_cover": 0.6,
+  "matte": "auto",
+  "spread": 0.003,
+  "feather": 0.002
+ }
+}

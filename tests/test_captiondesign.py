@@ -297,3 +297,53 @@ def test_a_dark_fill_gets_a_halo_not_an_outline():
     assert [t.shadow for t in out.texts] == ["halo", "outline"]
     assert "halo added" in notes[0] and "outline added" in notes[1]
 
+
+
+def test_ajm_short_marked_word_keeps_stacked_emphasis():
+    # ajm_films: "I HAVE NO intention" -> a stacked card with NO set big; franz's speech rules sent a card with
+    # only a short marked word ("no") to the whisper tier, which drops emphasis
+    ws = words("I have no intention of going to Azkaban")
+    ws[2].emph = True
+    texts, _ = design_cards(ws, fps=FPS, width=1080, height=1920, total_frames=200, mode="speech", style="ajm")
+    first = texts[0]
+    assert first.text.upper() == "I HAVE NO"
+    assert len(first.lines) >= 2 and first.emph_scale > 1.0
+    assert [w.emph for w in first.words] == [False, False, True]
+    assert all(len(t.words) <= 3 for t in texts)
+
+
+def test_ajm_lone_word_never_pushes_a_card_past_three_words():
+    ws = [TimedWord("I", 0, 6), *words("have no intention", 9, 9)]
+    ws[2].emph = True
+    texts, _ = design_cards(ws, fps=FPS, width=1080, height=1920, total_frames=120, mode="speech", style="ajm")
+    assert all(len(t.words) <= 3 for t in texts)
+    assert any(w.emph for t in texts for w in t.words)
+
+
+def test_ajm_accent_goes_on_the_emphasised_word_only():
+    dark = [[[0.06, 0.06, 0.08]] * 9 for _ in range(16)]
+    views = {f: View(frame=f, mean_rgb=dark, accent="#ff66cc", accent_share=0.2) for f in range(120)}
+    ws = words("I have no intention")
+    ws[2].emph = True
+    texts, _ = design_cards(ws, fps=FPS, width=1080, height=1920, total_frames=120, mode="speech", style="ajm",
+                            views=views)
+    card = next(t for t in texts if any(w.emph for w in t.words))
+    assert card.emph_color.lower() == "#ff66cc" and card.color.lower() != "#ff66cc"
+
+
+def test_apply_to_plan_uses_the_requested_style(monkeypatch, tmp_path):
+    import json
+    from pathlib import Path
+
+    from edit_engine import captiondesign
+    from edit_engine.edl import EditPlan, TextOverlay, Word
+
+    plan = EditPlan.model_validate(json.loads(Path("tests/fixtures/edit_plan.sample.json").read_text()))
+    ws = [Word(text=t, frame=i * 9, emph=t == "no") for i, t in enumerate("I have no intention of going".split())]
+    cap = TextOverlay(text="I have no intention of going", from_frame=0, duration_frames=60, preset="caption",
+                      words=ws)
+    plan = plan.model_copy(update={"texts": [cap]})
+    monkeypatch.setattr(captiondesign, "plan_views", lambda *a, **k: {})
+    out, _ = captiondesign.apply_to_plan(plan, style="ajm", cache_dir=tmp_path)
+    first = next(t for t in out.texts if t.preset == "franz")
+    assert first.text.upper() == "I HAVE NO" and first.emph_scale > 1.0

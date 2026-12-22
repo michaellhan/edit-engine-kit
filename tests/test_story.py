@@ -138,6 +138,22 @@ def test_build_plan_cuts_on_beats_after_the_drop(kit, music_analysis, tmp_path):
     assert any("no-tag-watermark" in n for n in tagged.meta.notes)
 
 
+@pytest.mark.parametrize("drop_offset", [-0.06, 0.025])
+def test_drop_owns_first_montage_frame_near_detected_beat(kit, music_analysis, tmp_path, drop_offset):
+    beats = music_analysis.beats
+    drop = beats[6] + drop_offset
+    spec = StorySpec(
+        name="drop", topic="drop", style="long_take",
+        song=Song(path="music.wav", drop=drop),
+        montage=[Shot(src=BLACK, start=0.0), Shot(src=BLACK, start=0.0)],
+        montage_beats=2,
+    )
+    plan = build_plan(spec, Path(kit["root"]), tmp_path)
+    first, second = plan.clips
+    assert first.from_frame == 0
+    assert first.duration_frames == second.from_frame == round((beats[8] - drop) * FPS)
+
+
 def test_caption_words_keep_a_first_word_whisper_clamped_to_the_span_start():
     from edit_engine.story import caption_words
     from edit_engine.transcribe import TWord
@@ -386,7 +402,7 @@ def test_one_word_card_and_accent_label(kit, music_analysis, tmp_path, monkeypat
     spec = StorySpec(name="t", topic="t", style="sakuga_cut", canvas="landscape",
                      song=Song(path="music.wav", drop=music_analysis.beats[6]),
                      captions=CaptionStyle(font_family="Tinos", weight=400, size=150, y=0.5, shadow="none",
-                                           emph_color="#c1121f", max_words=1),
+                                           emph_color="#c1121f", max_words=1, box="#000000"),
                      story=[Shot(src="footage/dance.mp4", start=0.0, end=0.5,
                                  labels=[Label(text="EVERYONE", kind="accent")]),
                             Shot(src="footage/portrait.mp4", start=0.0, end=1.4, captions=True, picture="black",
@@ -395,6 +411,7 @@ def test_one_word_card_and_accent_label(kit, music_analysis, tmp_path, monkeypat
     plan = build_plan(spec, root, tmp_path)
     cap = next(t for t in plan.texts if t.preset == "caption")
     assert cap.max_words == 1 and [w.text for w in cap.words] == ["my", "thing"] and cap.words[1].emph
+    assert cap.box == "#000000" and cap.reveal
     lab = next(t for t in plan.texts if t.text == "EVERYONE")
     assert (lab.color, lab.font_family, lab.weight, lab.shadow, lab.case) == ("#c1121f", "Tinos", 400, "none", "upper")
     assert plan.to_props()["texts"][0].keys() >= {"maxWords"}

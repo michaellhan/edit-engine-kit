@@ -119,6 +119,8 @@ def test_story_song_plays_from_the_first_frame_and_the_cut_flows(kit, music_anal
     assert any(t.target == first.id and t.prop == "scale" for t in plan.tracks)
     assert any(x.kind == "reverse" and x.at_frame == story_frames for x in plan.audio.mix.sfx)
     assert build_plan(spec, root, tmp_path).model_dump() == plan.model_dump()  # deterministic
+    quiet = spec.model_copy(update={"song": spec.song.model_copy(update={"swell": False})})
+    assert not build_plan(quiet, root, tmp_path).audio.mix.sfx  # song.swell off: no sound effect into the drop
 
 
 def test_bed_level_raises_a_duck_that_buries_the_song_and_never_deepens_one(tmp_path):

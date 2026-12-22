@@ -1,0 +1,7 @@
+{
+  "name": "edit-engine",
+  "private": true,
+  "scripts": {
+    "test": "make test-python PYTEST_ARGS='-q -x'"
+  }
+}
