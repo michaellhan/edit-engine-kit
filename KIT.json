@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "448aa5dc6dae038a1e1dff3cb5071d17c77eb5ca",
- "committed": "2026-12-22",
- "subject": "newpage_refresh: the live copy takes merged work by itself every 10 min (fast-forward only, local edits kept, one notification when they block it)",
+ "commit": "7579eb74d22eb799154c578b8178e3713ab1fc5e",
+ "committed": "2026-12-24",
+ "subject": "Post app: videos show how far along they are, resume after a dropped connection, keep downloading with the app closed, and the next 3 are fetched ahead on Wi-Fi",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
