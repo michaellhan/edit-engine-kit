@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "25aadf490a4cdb3c5ec07bb9260e744356a341d4",
+ "commit": "1f546faf2b2a6aa8a6727a279755a150f823fcdb",
  "committed": "2026-12-24",
- "subject": "newpage_refresh: publish the New page past other sessions' uncommitted edits instead of waiting for them",
+ "subject": "remotejob: copying results back skips other uploads' temp files (openrsync's ten-character names)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

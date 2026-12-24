@@ -214,9 +214,10 @@ def _download(h: str, marker: str | None) -> list[Path]:
     m = f"{h}:{MINI_REPO}"
     newer = f"-newer work/.remote/{marker}.start" if marker else "-mmin -1440"
     # ! -name '.*.??????': rsync's in-flight temp files (another copy into the mini, e.g. renderclean moving renders
-    # there) are new, listed, then gone before the copy: rsync exit 23 failed two whole jobs' results (2026-12-02)
+    # there) are new, listed, then gone before the copy: rsync exit 23 failed two whole jobs' results (2026-12-02).
+    # macOS's openrsync adds ten characters, not six (another job's upload failed two finals' copies, 2026-12-24)
     r = remote._ssh(h, f"cd {MINI_REPO} && find {' '.join(DOWN_DIRS)} -type f {newer} ! -name '.DS_Store' "
-                       "! -name '.*.??????' ! -path '*/.offloaded/in_use' ! -path '*/.offloaded/fetch-*' "
+                       "! -name '.*.??????' ! -name '.*.??????????' ! -path '*/.offloaded/in_use' ! -path '*/.offloaded/fetch-*' "
                        "! -path '*/.offloaded/drive.*' 2>/dev/null; true", timeout=300)
     if r.returncode != 0:
         raise remote.RemoteUnavailable(f"listing results on {h} failed: {r.stderr.strip()[-300:]}")
