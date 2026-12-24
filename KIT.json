@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "38aeb33c331e6f3819e3e700084ac96d1fdd499b",
+ "commit": "25aadf490a4cdb3c5ec07bb9260e744356a341d4",
  "committed": "2026-12-24",
- "subject": "autopost: unreviewed edits fill in when an account runs out of rated ones, marked Not reviewed yet; a waiting plan rated no is dropped",
+ "subject": "newpage_refresh: publish the New page past other sessions' uncommitted edits instead of waiting for them",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
