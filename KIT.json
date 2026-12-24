@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "7579eb74d22eb799154c578b8178e3713ab1fc5e",
+ "commit": "00faa4772f148fbe10f22b9acbf365cf2e5b6f1f",
  "committed": "2026-12-24",
- "subject": "Post app: videos show how far along they are, resume after a dropped connection, keep downloading with the app closed, and the next 3 are fetched ahead on Wi-Fi",
+ "subject": "autopost: the site finds posts on TikTok by itself, the 3 accounts take turns with the same number of posts a day, evenly spaced; Post app checks every 5 s",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
