@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "00faa4772f148fbe10f22b9acbf365cf2e5b6f1f",
+ "commit": "38aeb33c331e6f3819e3e700084ac96d1fdd499b",
  "committed": "2026-12-24",
- "subject": "autopost: the site finds posts on TikTok by itself, the 3 accounts take turns with the same number of posts a day, evenly spaced; Post app checks every 5 s",
+ "subject": "autopost: unreviewed edits fill in when an account runs out of rated ones, marked Not reviewed yet; a waiting plan rated no is dropped",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
