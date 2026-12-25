@@ -911,6 +911,9 @@ def compile_with_tracks(design: EditDesign, lib: Library, music: dict[str, Music
 
     plan = make_legible(plan, cache)  # plain captions that would not read on their shot change colour
     plan.meta.notes.extend(guard(plan, cache / "audio"))  # the drop (its "drop" moment) is the loudest moment
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     return plan
 
 

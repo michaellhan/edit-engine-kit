@@ -396,6 +396,9 @@ def run(spec_path: Path, *, final: bool = False, plan_only: bool = False, scale:
 
     plan = make_legible(plan, s.work_dir / "cache")
     plan.meta.notes.extend(guard(plan, s.work_dir / "cache" / "audio"))
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     (job / "plan.json").write_text(plan.model_dump_json(indent=1))
     print(f"plan: {plan.duration_frames / plan.fps:.2f}s, {len(plan.clips)} clips, {len(plan.texts)} texts -> {job}",
           flush=True)

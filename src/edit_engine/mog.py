@@ -213,6 +213,9 @@ def run(spec_path: Path, *, final: bool = False, plan_only: bool = False, scale:
     from .droplift import guard
 
     plan.meta.notes.extend(guard(plan, s.work_dir / "cache" / "audio"))  # the drop is the loudest moment
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     (job / "plan.json").write_text(plan.model_dump_json(indent=1))
     print(f"plan: {plan.duration_frames / plan.fps:.2f}s, {len(plan.clips)} clips, {len(plan.fx)} bars -> {job}",
           flush=True)

@@ -328,7 +328,19 @@
    "added": "2026-12-15",
    "status": "active",
    "curated": true
+  },
+  {
+   "id": "open-on-the-line",
+   "statement": "Open on the line: the talking clip's first word is heard within the first second, with its caption on screen, and it is the strongest line there is (a surprise, a question, a threat, a stake). Cut throat-clearing ('let me say something') off the front, and put scenic, silent or walking-in shots after the drop. An edit with no speech has words on screen in the first second instead. The other rules stand: one talking clip, its last word whole, the song under it from frame 0.",
+   "quote": "in general check analytics of all and try to optimize the edits",
+   "source": "TikTok watch time, 18 posts (docs/AUTOPOST.md)",
+   "item": "chat",
+   "verdict": "",
+   "noted": "2026-12-24",
+   "added": "2026-12-24",
+   "status": "active",
+   "curated": true
   }
  ],
- "updated": "2026-12-15 12:21"
+ "updated": "2026-12-24 20:25"
 }

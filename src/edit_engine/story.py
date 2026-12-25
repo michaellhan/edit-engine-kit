@@ -1344,6 +1344,9 @@ def story(spec_path: Path, *, scale: float = 0.5, render: bool = True, final: bo
     # the drop is the loudest moment (taste drop_lift), measured on the plan's own mix before the render. Here and
     # not in build_plan: treatment builds on build_plan, changes the audio (chant, hush) and levels it itself
     plan.meta.notes.extend(guard(plan, s.work_dir / "cache" / "audio"))
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     (job / "plan.json").write_text(plan.model_dump_json(indent=1))
     print(f"plan: {plan.duration_frames / plan.fps:.2f}s, {len(plan.clips)} clips, {len(plan.texts)} texts "
           f"-> {job / 'plan.json'}", flush=True)

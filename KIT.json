@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "170813c7ca045c3f8f3331ea7a6545340ab607d8",
+ "commit": "0d7799b9cf1b4d89d5a68c4ddbbcefc44e13c32f",
  "committed": "2026-12-24",
- "subject": "site categories: more anime names (Cowboy Bebop, Gurren Lagann, Blue Lock and others were filed under culture)",
+ "subject": "edits open on the line: a HOOK warning before the render, a rule for the directors, and the poster ranks them first (TikTok watch time, 18 posts)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

@@ -530,6 +530,9 @@ def treatment(spec_path: Path, *, render: bool = True, animatic: bool = False) -
     from .captiondesign import make_legible
 
     plan = make_legible(plan, s.work_dir / "cache")  # plain captions that would not read on their shot change colour
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     (job / "plan.json").write_text(plan.model_dump_json(indent=1))
     print(f"plan: {plan.duration_frames / FPS:.2f}s, {len(plan.clips)} clips -> {job / 'plan.json'}", flush=True)
     for n in plan.meta.notes:

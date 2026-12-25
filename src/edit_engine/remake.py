@@ -735,6 +735,9 @@ def build_plan(tpl: Template, spec: RemakeSpec, intro_src: dict[str, str], picks
     from .droplift import guard
 
     plan.meta.notes.extend(guard(plan, cache / "audio"))  # the template's drop is the loudest moment
+    from . import opening
+
+    opening.warn(plan)  # nobody speaks and nothing is written in the first second
     return plan
 
 
