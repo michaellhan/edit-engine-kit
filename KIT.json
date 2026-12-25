@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "0d7799b9cf1b4d89d5a68c4ddbbcefc44e13c32f",
+ "commit": "bf0a6cbe928e872654ae16b44c224c0a28f34223",
  "committed": "2026-12-24",
- "subject": "edits open on the line: a HOOK warning before the render, a rule for the directors, and the poster ranks them first (TikTok watch time, 18 posts)",
+ "subject": "autopost ranks by expected share still watching at 3 seconds (line first, open question, vertical)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
