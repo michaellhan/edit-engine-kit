@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "1f546faf2b2a6aa8a6727a279755a150f823fcdb",
+ "commit": "170813c7ca045c3f8f3331ea7a6545340ab607d8",
  "committed": "2026-12-24",
- "subject": "remotejob: copying results back skips other uploads' temp files (openrsync's ten-character names)",
+ "subject": "site categories: more anime names (Cowboy Bebop, Gurren Lagann, Blue Lock and others were filed under culture)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",
