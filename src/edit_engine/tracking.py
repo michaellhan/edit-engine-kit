@@ -783,7 +783,7 @@ def active_area(path: Path, start: float, end: float, *, cache_dir: Path | None 
     import json
 
     st = path.stat()
-    key = hashlib.sha1(f"{path.resolve()}|{st.st_size}|{st.st_mtime_ns}|{start:.3f}|{end:.3f}|v5".encode()).hexdigest()
+    key = hashlib.sha1(f"{path.resolve()}|{st.st_size}|{st.st_mtime_ns}|{start:.3f}|{end:.3f}|v6".encode()).hexdigest()
     cf = cache_dir / f"active-{key[:20]}.json" if cache_dir else None
     if cf is None:
         return _active_area(path, start, end, fps)
@@ -851,6 +851,11 @@ def _area_in_span(path: Path, start: float, end: float, fps: float
         # beat: a staircase shot, its left in shadow, kept its 2.39:1 bars and the NETFLIX bug in a 16:9 edit).
         vbars = (sh - h) > 0.04 * sh and abs(y0 - (sh - y1)) <= 0.03 * sh + 4
         hbars = (sw - w) > 0.04 * sw and abs(x0 - (sw - x1)) <= 0.03 * sw + 4
+        # Bars of different heights (endgame's i-am-iron-man clip: 56 px over the picture, 138 under it) keep the
+        # same edges in every sampled frame; a dark sky's edge moves with the picture.
+        if lit and len(boxes) >= 4 and len(set(boxes)) == 1:
+            vbars = vbars or (min(y0, sh - y1) > 0.02 * sh and (sh - h) > 0.04 * sh)
+            hbars = hbars or (min(x0, sw - x1) > 0.02 * sw and (sw - w) > 0.04 * sw)
         if lit and (vbars or hbars):
             res = (x0 if hbars else 0, y0 if vbars else 0, w if hbars else sw, h if vbars else sh)
         return res, not lit

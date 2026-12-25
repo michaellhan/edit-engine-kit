@@ -1,8 +1,8 @@
 {
  "source": "edit-engine (Michael's main repo)",
- "commit": "bf0a6cbe928e872654ae16b44c224c0a28f34223",
+ "commit": "26429670dc892322d0bb97772ca3e17430168b81",
  "committed": "2026-12-24",
- "subject": "autopost ranks by expected share still watching at 3 seconds (line first, open question, vertical)",
+ "subject": "tracking: uneven black bars are found too when they never change (Kill Bill, Endgame clips)",
  "standalone": "this file switches the engine to standalone: every job runs on this machine",
  "playbooks": [
   "anime",

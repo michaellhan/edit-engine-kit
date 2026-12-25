@@ -252,6 +252,20 @@ def test_active_area_finds_symmetric_letterbox_and_ignores_full_frames(tmp_path)
     assert cy * 180 - crop_h / 2 >= y - 1 and cy * 180 + crop_h / 2 <= y + h + 1
 
 
+def test_active_area_finds_uneven_bars_that_never_change(tmp_path):
+    import subprocess
+
+    from edit_engine.tracking import active_area
+
+    uneven = tmp_path / "uneven.mp4"
+    # bars of 28 and 42 px (Kill Bill's crazy-88 clip: 140 above, 140 + a dark strip below)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "testsrc2=size=320x110:rate=10:duration=2",
+                    "-vf", "pad=320:180:0:28:black", "-pix_fmt", "yuv420p", str(uneven)], check=True)
+    a = active_area(uneven, 0, 2)
+    assert a is not None
+    assert abs(a[1] - 28) <= 2 and abs(a[3] - 110) <= 4 and a[2] >= 316
+
+
 def test_area_past_picture_flags_corners_written_as_a_size(tmp_path):
     import subprocess
 
